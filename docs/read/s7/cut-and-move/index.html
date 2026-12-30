@@ -1,0 +1,170 @@
+<!doctype html>
+<!--
+  The template of a page of the reader. `mhb site pages` (tamnd/math3-agent)
+  fills each  field and writes the result under site/read/ (and
+  site/vi/read/ for Vietnamese). Pages under site/ are never edited by hand.
+  This file is not deployed.
+
+  Fields: lang, title, description, canonical, alternates (the hreflang
+  links), home, home_label, skip, breadcrumbs_label, breadcrumbs, languages
+  (the links to the other languages), dark, volume_code, volume_title, toc,
+  toc_label, body, pager, footer, byline, licence, edition, font (the
+  regular face to preload), page_class (vol-page on the page of a volume,
+  shelf-page on /read/, else empty).
+-->
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>7 剪拼与移动：平行四边形、三角形和梯形: S7 图形、面积与体积: Math 3.0</title>
+<meta name="description" content="7 剪拼与移动：平行四边形、三角形和梯形 学校有一座新花园，里面有三块花坛。小兰、本和金要为它们买堆肥。一袋堆肥能覆盖 1 平方米，所以他们需要知道每块花坛的面积。他们在方格纸上画了一张平面图，每个小方格代表 1 平方米。请看 图 7.1。 图 7.1. 三块花坛的平面图。每个小方格是 1 m × 1 m。花坛 A ...">
+<meta name="color-scheme" content="light">
+<meta name="theme-color" content="#ffffff">
+<script src="/math3-zh-cn/js/theme.js?v=633878c387"></script>
+<link rel="canonical" href="https://math3.tamnd.com/zh-cn/read/s7/cut-and-move/">
+<link rel="alternate" hreflang="en" href="https://math3.tamnd.com/read/s7/cut-and-move/">
+<link rel="alternate" hreflang="zh-CN" href="https://math3.tamnd.com/zh-cn/read/s7/cut-and-move/">
+<link rel="alternate" hreflang="x-default" href="https://math3.tamnd.com/read/s7/cut-and-move/">
+<link rel="icon" href="/math3-zh-cn/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="/math3-zh-cn/fonts/libertinus-serif-regular.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/math3-zh-cn/katex/katex.css?v=c3f977bb52">
+<link rel="stylesheet" href="/math3-zh-cn/css/math3.css?v=613d522e01">
+<link rel="stylesheet" href="/math3-zh-cn/css/read.css?v=b2f2d30c12">
+<link rel="stylesheet" href="/math3-zh-cn/read/code-a6d4343f.css">
+<link rel="stylesheet" href="/math3-zh-cn/read/covers-0b942e6a.css">
+<script src="/math3-zh-cn/read/build.js?v=e5d7709452" defer></script>
+<script src="/math3-zh-cn/read/nav.js?v=9a3c330c10" defer></script>
+</head>
+<body class="reading ">
+<a class="skip" href="#main">跳到正文</a>
+<header class="masthead">
+  <div class="wrap masthead-in">
+    <a class="wordmark" href="/math3-zh-cn/" aria-label="Math 3.0，首页">Math&#8202;<span>3.0</span></a>
+    <nav aria-label="面包屑导航"><ol class="crumbs"><li><a href="/math3-zh-cn/">首页</a></li><li><a href="/math3-zh-cn/read/">阅读</a></li><li><a href="/math3-zh-cn/read/s7/">S7 图形、面积与体积</a></li><li><span aria-current="page"><span class="num">7</span> 剪拼与移动：平行四边形、三角形和梯形</span></li></ol></nav>
+    <nav class="langs" aria-label="语言"><a href="https://math3.tamnd.com/read/s7/cut-and-move/" hreflang="en" lang="en">English</a></nav>
+    <button type="button" class="theme-switch" aria-pressed="false" hidden><span class="disc" aria-hidden="true"></span>深色</button>
+  </div>
+</header>
+<div class="wrap page">
+  <nav class="toc" aria-label="目录"><p class="toc-head"><a href="/math3-zh-cn/read/s7/">S7 图形、面积与体积</a></p><ol class="toc-list"><li class="toc-front"><a href="/math3-zh-cn/read/s7/s7-how-to-use/">如何使用本书</a></li><li class="toc-front"><a href="/math3-zh-cn/read/s7/s7-how-to-use/#sec-s7-are-you-ready">你准备好了吗？</a></li><li class="toc-front"><a href="/math3-zh-cn/read/s7/s7-for-parents/">给家长和教师的说明</a></li><li class="toc-chapter"><a href="/math3-zh-cn/read/s7/points-lines-angles/"><span class="num">1</span> 点、线与角</a></li><li class="toc-chapter"><a href="/math3-zh-cn/read/s7/measuring-angles/"><span class="num">2</span> 测量角：度与量角器</a></li><li class="toc-chapter"><a href="/math3-zh-cn/read/s7/family-of-shapes/"><span class="num">3</span> 三角形和四边形：图形的家族树</a></li><li class="toc-chapter"><a href="/math3-zh-cn/read/s7/folding-and-turning/"><span class="num">4</span> 折叠与旋转：对称</a></li><li class="toc-chapter"><a href="/math3-zh-cn/read/s7/perimeter/"><span class="num">5</span> 周长：绕一周的长度</a></li><li class="toc-chapter"><a href="/math3-zh-cn/read/s7/area-of-rectangles/"><span class="num">6</span> 需要多少个方格才能铺满？长方形的面积</a></li><li class="toc-chapter"><a href="/math3-zh-cn/read/s7/cut-and-move/" aria-current="page"><span class="num">7</span> 剪拼与移动：平行四边形、三角形和梯形</a><ol><li><a href="/math3-zh-cn/read/s7/cut-and-move/cutm-base-and-height/"><span class="num">7.1</span> 底与高</a></li><li><a href="/math3-zh-cn/read/s7/cut-and-move/cutm-base-and-height/#sec-cutm-parallelogram"><span class="num">7.2</span> 平行四边形的面积</a></li><li><a href="/math3-zh-cn/read/s7/cut-and-move/cutm-base-and-height/#sec-cutm-triangle"><span class="num">7.3</span> 三角形的面积</a></li><li><a href="/math3-zh-cn/read/s7/cut-and-move/cutm-trapezoid/"><span class="num">7.4</span> 梯形的面积</a></li><li><a href="/math3-zh-cn/read/s7/cut-and-move/cutm-trapezoid/#sec-cutm-grids-and-pieces"><span class="num">7.5</span> 方格纸上的图形与由几块拼成的图形</a></li><li><a href="/math3-zh-cn/read/s7/cut-and-move/#notes">注记</a></li><li><a href="/math3-zh-cn/read/s7/cut-and-move/#summary">小结</a></li><li><a href="/math3-zh-cn/read/s7/cut-and-move/cutm-trapezoid/#exercises-7">习题</a></li></ol></li><li class="toc-chapter"><a href="/math3-zh-cn/read/s7/around-a-circle/"><span class="num">8</span> 绕圆一周有多长？</a></li><li class="toc-chapter"><a href="/math3-zh-cn/read/s7/area-of-a-circle/"><span class="num">9</span> 给圆涂色需要多少涂料？</a></li><li class="toc-chapter"><a href="/math3-zh-cn/read/s7/volume-of-boxes/"><span class="num">10</span> 正方体与盒子：体积</a></li><li class="toc-chapter"><a href="/math3-zh-cn/read/s7/nets-and-surface-area/"><span class="num">11</span> 展开盒子：展开图与表面积</a></li><li class="toc-back"><a href="/math3-zh-cn/read/s7/s7-milestone-check/">附录 A：里程碑检测</a></li><li class="toc-back"><a href="/math3-zh-cn/read/s7/s7-how-to-use/#sec-s7-answers">附录 B：测试答案</a></li><li class="toc-notation"><a href="/math3-zh-cn/read/s7/notation/">记号</a></li><li class="toc-index"><a href="/math3-zh-cn/read/s7/notation/#index">索引</a></li></ol></nav>
+  <main id="main" class="prose">
+<h1 id="sec-cut-and-move"><span class="num">7</span> 剪拼与移动：平行四边形、三角形和梯形</h1>
+<p>学校有一座新花园，里面有三块花坛。小兰、本和金要为它们买堆肥。一袋堆肥能覆盖 1 平方米，所以他们需要知道每块花坛的面积。他们在方格纸上画了一张平面图，每个小方格代表 1 平方米。请看 <a href="#fig-cutm-opening">图 7.1</a>。</p>
+<figure id="fig-cutm-opening" class="fig fig-w100">
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape" version="1.1" viewBox="0 0 377.37 97.62" width="377" height="98" class="fig-img" role="img" aria-label="A plan on squares of 1 m with three garden beds. Bed A is a parallelogram 4 m along the bottom and 3 m high. Bed B is a triangle 4 m along the bottom and 3 m high. Bed C is a trapezoid 5 m along the bottom, 3 m along the top and 3 m high. Their slanted edges cut many squares into pieces." data-fig="s7-cutm-opening">
+<defs>
+<path id="s7-cutm-opening--font_1_34" d="M.15499878 .079071048 .20999146 .22418213C.21499634 .23719788 .22099304 .24119568 .24499512 .24119568H.45599366L.5139923 .07206726C.526001 .03804016 .48799134 .03404236 .43998719 .031036377 .43399049 .025039673 .43399049 .004043579 .43998719-.001953125 .47698976-.0009613037 .5319977 .000045776369 .57099917 .000045776369 .6119995 .000045776369 .6499939-.0009613037 .68499758-.001953125 .69099429 .004043579 .69099429 .025039673 .68499758 .031036377 .6459961 .03504944 .6119995 .03804016 .59498599 .08607483L.3889923 .6582031C.37399293 .64920046 .34700013 .63819888 .33399964 .63819888L.10699463 .10209656C.08099365 .040039064 .050994874 .03404236 .0069885256 .031036377 .0009918213 .025039673 .0009918213 .004043579 .0069885256-.001953125 .032989503-.0009613037 .06599426 .000045776369 .09599304 .000045776369 .13699341 .000045776369 .18699646-.0009613037 .22399903-.001953125 .22999573 .004043579 .22999573 .025039673 .22399903 .031036377 .18598938 .03404236 .13899231 .03804016 .15499878 .079071048M.2630005 .28320313C.24099732 .28320313 .23399353 .28619386 .23799134 .29618836L.33999635 .55519106H.34599305L.43998719 .28320313H.2630005Z"/>
+<path id="s7-cutm-opening--font_1_35" d="M.147995 .6454468C.11199951 .6454468 .057998659 .64645388 .018997193 .64746096 .0129852299 .641449 .0129852299 .6204529 .018997193 .6144562 .08898926 .6114502 .10598755 .6064453 .10598755 .5233612V.12208557C.10598755 .03904724 .08898926 .03404236 .018997193 .031036377 .0129852299 .025039673 .0129852299 .004043579 .018997193-.001953125 .057998659-.0009613037 .11199951 .000045776369 .14898682 .000045776369 .18499756 .000045776369 .21099854-.001953125 .29499818-.001953125 .49398805-.001953125 .5469971 .09806824 .5469971 .18412781 .5469971 .28016664 .47999574 .33520509 .3929901 .36019898V.36219789C.44299317 .3872223 .48799134 .43927003 .48799134 .4933319 .48799134 .5603943 .45899964 .64746096 .272995 .64746096 .23799134 .64746096 .18399048 .6454468 .147995 .6454468M.19099427 .3321991H.2599945C.39698792 .3321991 .45399476 .25515748 .45399476 .16511536 .45399476 .09207153 .42599488 .031036377 .27398683 .031036377 .20399475 .031036377 .19099427 .057052614 .19099427 .11808777V.3321991M.19099427 .5503845C.19099427 .60343936 .19099427 .6134491 .27799989 .6134491 .33399964 .6134491 .40699769 .5834198 .40699769 .48132325 .40699769 .39624024 .34799195 .36621095 .2649994 .36621095H.19099427V.5503845Z"/>
+<path id="s7-cutm-opening--font_1_36" d="M.35699464-.009765625C.45399476-.009765625 .54299929 .036224367 .61099246 .12522888 .60598757 .13421631 .598999 .14021302 .58799746 .14021302 .5169983 .06222534 .44898988 .031219483 .35598756 .031219483 .22099304 .031219483 .12799073 .18321228 .12799073 .32920838 .12799073 .4152069 .15098572 .48719789 .18699646 .53219607 .23699951 .5932007 .29499818 .62120059 .34700013 .62120059 .4850006 .62120059 .5399933 .5391998 .56599429 .4532013 .5779877 .4492035 .58799746 .45220948 .598999 .45820619 .59399417 .5101929 .58699038 .558197 .57699587 .6131897 .526001 .6181946 .48098756 .6582031 .35798646 .6582031 .272995 .6582031 .20199585 .62719729 .14299011 .5731964 .07699585 .5121918 .036987306 .41419984 .036987306 .31021119 .036987306 .13621521 .14199829-.009765625 .35699464-.009765625Z"/>
+<path id="s7-cutm-opening--font_1_18" d="M.28799439 .12210083V.46931459C.28799439 .52934268 .2889862 .5903778 .29100038 .60339358 .29100038 .60839846 .2889862 .60839846 .2849884 .60839846 .22999573 .57437136 .1769867 .5493622 .08898926 .5083313 .09098816 .4973297 .09498596 .48731996 .10398865 .48130799 .1499939 .50032046 .17199707 .5063324 .19099427 .5063324 .20799256 .5063324 .21099854 .48231507 .21099854 .44828797V.12210083C.21099854 .03904724 .18399048 .03404236 .11399841 .031036377 .10798645 .025039673 .10798645 .004043579 .11399841-.001953125 .16299439-.0009613037 .19898987 .000045776369 .25299073 .000045776369 .30099488 .000045776369 .32499696-.0009613037 .375-.001953125 .3809967 .004043579 .3809967 .025039673 .375 .031036377 .30499269 .03404236 .28799439 .03904724 .28799439 .12210083Z"/>
+<path id="s7-cutm-opening--font_1_78" d="M.16999817 .35830689C.16899109 .38833619 .16699219 .42436219 .1619873 .43437196 .1599884 .43937684 .1579895 .4423828 .1499939 .4423828 .12199402 .43136598 .09599304 .42236329 .026992798 .4133606 .024993897 .40734864 .026992798 .39134217 .0289917 .3853302 .08299255 .38032533 .09399414 .37532044 .09399414 .317276V.12213135C.09399414 .04006958 .08099365 .035064699 .025985718 .031066895 .019989014 .025054932 .019989014 .004043579 .025985718-.001953125 .055999757-.0009613037 .09399414 .000045776369 .13398743 .000045776369 .17399597 .000045776369 .20498657-.0009613037 .23498535-.001953125 .24099732 .004043579 .24099732 .025054932 .23498535 .031066895 .18399048 .036071779 .17298889 .04006958 .17298889 .12213135V.28625489C.17298889 .3073578 .18199158 .3193817 .18998719 .3283844 .22999573 .36743165 .2669983 .38745118 .2979889 .38745118 .33599855 .38745118 .3639984 .36341859 .3639984 .2963562V.122161868C.3639984 .04008484 .35598756 .035079957 .3019867 .031066895 .29699708 .02507019 .29699708 .004043579 .3019867-.001953125 .32699586-.0009613037 .3639984 .000045776369 .4039917 .000045776369 .44400025 .000045776369 .47698976-.0009613037 .5019989-.001953125 .5069885 .004043579 .5069885 .02507019 .5019989 .031066895 .45199586 .035079957 .44299317 .04008484 .44299317 .122161868V.28134156C.44299317 .29534913 .44299317 .3093567 .44198609 .32138063 .48999024 .37443543 .5349884 .38745118 .57398989 .38745118 .6119995 .38745118 .6339874 .36541749 .6339874 .2983551V.122161868C.6339874 .04008484 .6239929 .035079957 .57199099 .031066895 .5669861 .02507019 .5669861 .004043579 .57199099-.001953125 .5970001-.0009613037 .6339874 .000045776369 .673996 .000045776369 .71398928 .000045776369 .7489929-.0009613037 .7769928-.001953125 .7819977 .004043579 .7819977 .02507019 .7769928 .031066895 .7220001 .035079957 .71299746 .04008484 .71299746 .122161868V.28033448C.71299746 .36943055 .69799807 .43945313 .6100006 .43945313 .5589905 .43945313 .49699403 .42044068 .44499208 .36541749 .44198609 .36242677 .43598939 .35742188 .43399049 .36642457 .4249878 .4074402 .38598634 .43945313 .33399964 .43945313 .27598573 .43945313 .22399903 .40544129 .18199158 .3584137 .1769867 .35331727 .17098999 .34629823 .16999817 .35830689Z"/>
+</defs>
+<path transform="matrix(1,0,0,-1,-2.1166688,2.1967316)" stroke-width=".3985" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#c9ced6" d="M4.30849-93.23268V0"/>
+<path transform="matrix(1,0,0,-1,-2.1166688,2.1967316)" stroke-width=".3985" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#c9ced6" d="M22.96083-93.23268V0"/>
+<path transform="matrix(1,0,0,-1,-2.1166688,2.1967316)" stroke-width=".3985" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#c9ced6" d="M41.61317-93.23268V0"/>
+<path transform="matrix(1,0,0,-1,-2.1166688,2.1967316)" stroke-width=".3985" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#c9ced6" d="M60.2655-93.23268V0"/>
+<path transform="matrix(1,0,0,-1,-2.1166688,2.1967316)" stroke-width=".3985" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#c9ced6" d="M78.9174-93.23268V0"/>
+<path transform="matrix(1,0,0,-1,-2.1166688,2.1967316)" stroke-width=".3985" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#c9ced6" d="M97.56975-93.23268V0"/>
+<path transform="matrix(1,0,0,-1,-2.1166688,2.1967316)" stroke-width=".3985" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#c9ced6" d="M116.22208-93.23268V0"/>
+<path transform="matrix(1,0,0,-1,-2.1166688,2.1967316)" stroke-width=".3985" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#c9ced6" d="M134.84587-93.23268V0"/>
+<path transform="matrix(1,0,0,-1,-2.1166688,2.1967316)" stroke-width=".3985" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#c9ced6" d="M153.49777-93.23268V0"/>
+<path transform="matrix(1,0,0,-1,-2.1166688,2.1967316)" stroke-width=".3985" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#c9ced6" d="M172.1501-93.23268V0"/>
+<path transform="matrix(1,0,0,-1,-2.1166688,2.1967316)" stroke-width=".3985" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#c9ced6" d="M190.80245-93.23268V0"/>
+<path transform="matrix(1,0,0,-1,-2.1166688,2.1967316)" stroke-width=".3985" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#c9ced6" d="M209.45479-93.23268V0"/>
+<path transform="matrix(1,0,0,-1,-2.1166688,2.1967316)" stroke-width=".3985" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#c9ced6" d="M228.10668-93.23268V0"/>
+<path transform="matrix(1,0,0,-1,-2.1166688,2.1967316)" stroke-width=".3985" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#c9ced6" d="M246.75902-93.23268V0"/>
+<path transform="matrix(1,0,0,-1,-2.1166688,2.1967316)" stroke-width=".3985" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#c9ced6" d="M265.3828-93.23268V0"/>
+<path transform="matrix(1,0,0,-1,-2.1166688,2.1967316)" stroke-width=".3985" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#c9ced6" d="M284.03514-93.23268V0"/>
+<path transform="matrix(1,0,0,-1,-2.1166688,2.1967316)" stroke-width=".3985" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#c9ced6" d="M302.68705-93.23268V0"/>
+<path transform="matrix(1,0,0,-1,-2.1166688,2.1967316)" stroke-width=".3985" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#c9ced6" d="M321.3394-93.23268V0"/>
+<path transform="matrix(1,0,0,-1,-2.1166688,2.1967316)" stroke-width=".3985" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#c9ced6" d="M339.9917-93.23268V0"/>
+<path transform="matrix(1,0,0,-1,-2.1166688,2.1967316)" stroke-width=".3985" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#c9ced6" d="M358.64363-93.23268V0"/>
+<path transform="matrix(1,0,0,-1,-2.1166688,2.1967316)" stroke-width=".3985" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#c9ced6" d="M377.29594-93.23268V0"/>
+<path transform="matrix(1,0,0,-1,-2.1166688,2.1967316)" stroke-width=".3985" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#c9ced6" d="M4.30849-93.23268H377.29594"/>
+<path transform="matrix(1,0,0,-1,-2.1166688,2.1967316)" stroke-width=".3985" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#c9ced6" d="M4.30849-74.58035H377.29594"/>
+<path transform="matrix(1,0,0,-1,-2.1166688,2.1967316)" stroke-width=".3985" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#c9ced6" d="M4.30849-55.92845H377.29594"/>
+<path transform="matrix(1,0,0,-1,-2.1166688,2.1967316)" stroke-width=".3985" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#c9ced6" d="M4.30849-37.27611H377.29594"/>
+<path transform="matrix(1,0,0,-1,-2.1166688,2.1967316)" stroke-width=".3985" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#c9ced6" d="M4.30849-18.65231H377.29594"/>
+<path transform="matrix(1,0,0,-1,-2.1166688,2.1967316)" stroke-width=".3985" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#c9ced6" d="M4.30849 0H377.29594"/>
+<path transform="matrix(1,0,0,-1,-2.1166688,2.1967316)" d="M22.96083-74.58035H97.56975L134.84587-18.65231H60.2655Z" fill="#dde4ed"/>
+<path transform="matrix(1,0,0,-1,-2.1166688,2.1967316)" stroke-width=".99628" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#1f2328" d="M22.96083-74.58035H97.56975L134.84587-18.65231H60.2655Z"/>
+<path transform="matrix(1,0,0,-1,-2.1166688,2.1967316)" d="M153.49777-74.58035H228.10668L172.1501-18.65231Z" fill="#dde4ed"/>
+<path transform="matrix(1,0,0,-1,-2.1166688,2.1967316)" stroke-width=".99628" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#1f2328" d="M153.49777-74.58035H228.10668L172.1501-18.65231Z"/>
+<path transform="matrix(1,0,0,-1,-2.1166688,2.1967316)" d="M265.3828-74.58035H358.64363L339.9917-18.65231H284.03514Z" fill="#dde4ed"/>
+<path transform="matrix(1,0,0,-1,-2.1166688,2.1967316)" stroke-width=".99628" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#1f2328" d="M265.3828-74.58035H358.64363L339.9917-18.65231H284.03514Z"/>
+<use data-text="A" xlink:href="#s7-cutm-opening--font_1_34" transform="matrix(9.96264,0,0,-9.96264,73.338687,52.06659)" fill="#1f2328"/>
+<use data-text="B" xlink:href="#s7-cutm-opening--font_1_35" transform="matrix(9.96264,0,0,-9.96264,179.54851,61.33818)" fill="#1f2328"/>
+<use data-text="C" xlink:href="#s7-cutm-opening--font_1_36" transform="matrix(9.96264,0,0,-9.96264,306.6788,52.02675)" fill="#1f2328"/>
+<use data-text="1" xlink:href="#s7-cutm-opening--font_1_18" transform="matrix(8.966376,0,0,-8.966376,4.770935,14.239525)" fill="#1f2328"/>
+<use data-text="m" xlink:href="#s7-cutm-opening--font_1_78" transform="matrix(8.966376,0,0,-8.966376,11.181892,14.239525)" fill="#1f2328"/>
+</svg>
+<figcaption><span class="fig-n">图 7.1.</span> 三块花坛的平面图。每个小方格是 1 m × 1 m。花坛 A 是平行四边形，花坛 B 是三角形，花坛 C 是梯形。 <a class="fig-src" href="https://github.com/tamnd/math3-handbook/blob/main/figs/S7/s7-cutm-opening.py">源文件</a></figcaption>
+</figure>
+<p>“我们来数方格吧，”本说。可是斜边把许多方格切成了碎块。这些碎块有的是一半，有的是三分之一，还有各种不规则的形状，很难加起来。金有另一个主意。她把花坛 A 从平面图上剪下来，再从左端剪下那个小三角形，把它放到右端。两条边正好吻合，这个图形现在是一个 4 m × 3 m 的长方形。“它有 <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>4</mn><mo>×</mo><mn>3</mn><mo>=</mo><mn>12</mn></mrow><annotation encoding="application/x-tex">4 \times 3 = 12</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.7278em;vertical-align:-0.0833em;"></span><span class="mord">4</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">×</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="katex-base"><span class="katex-strut" style="height:0.6444em;"></span><span class="mord">3</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="katex-base"><span class="katex-strut" style="height:0.6444em;"></span><span class="mord">12</span></span></span></span> 个方格，”她说，“所以花坛 A 需要 12 袋。”</p>
+<p>剪开不改变面积，移动也不改变面积。于是金用第 6 章长方形的法则求出了这个斜图形的面积。本章中你会反复用到这个想法：剪开一个图形，移动各个部分，得到一个面积已知的图形；然后写下一个简短的法则，这样下次不用剪刀也能求出面积。</p>
+<h2>目标</h2>
+<p>学完本章后，你能够：</p>
+<ul>
+<li>选择一个图形的底，并找出与它对应的高，这个高可以在图形内部，也可以在图形外部；</li>
+<li>把平行四边形的面积记为底乘高；</li>
+<li>把三角形的面积记为底乘高再除以 2，即使高落在三角形外部也如此；</li>
+<li>把梯形的面积记为其两平行边之和乘高再除以 2；</li>
+<li>由面积求未知的底或高；</li>
+<li>求方格纸上图形的面积，或由三角形、长方形和梯形拼成的图形的面积。</li>
+</ul>
+<h3>开始之前</h3>
+<p>你已经知道长方形的面积等于长乘宽（第 6 章）。你认识<a href="/math3-zh-cn/read/s7/points-lines-angles/pla-points-and-lines/#sec-pla-perpendicular-parallel">垂直</a><span class="homeref"><a href="/math3-zh-cn/read/s7/points-lines-angles/pla-points-and-lines/#sec-pla-perpendicular-parallel">S7 §1.4</a></span>线和<a href="/math3-zh-cn/read/s7/points-lines-angles/pla-points-and-lines/#sec-pla-perpendicular-parallel">平行</a><span class="homeref"><a href="/math3-zh-cn/read/s7/points-lines-angles/pla-points-and-lines/#sec-pla-perpendicular-parallel">S7 §1.4</a></span>线，也会用三角板画<a href="/math3-zh-cn/read/s7/points-lines-angles/pla-points-and-lines/#sec-pla-right-angles">直角</a><span class="homeref"><a href="/math3-zh-cn/read/s7/points-lines-angles/pla-points-and-lines/#sec-pla-right-angles">S7 §1.3</a></span>（第 1 章）。从第 3 章起，你认识了<a href="/math3-zh-cn/read/s7/family-of-shapes/shp-polygons/#sec-shp-quadrilaterals">平行四边形</a><span class="homeref"><a href="/math3-zh-cn/read/s7/family-of-shapes/shp-polygons/#sec-shp-quadrilaterals">S7 §3.4</a></span>、<a href="/math3-zh-cn/read/s7/family-of-shapes/shp-polygons/#sec-shp-quadrilaterals">梯形</a><span class="homeref"><a href="/math3-zh-cn/read/s7/family-of-shapes/shp-polygons/#sec-shp-quadrilaterals">S7 §3.4</a></span>和<a href="/math3-zh-cn/read/s7/family-of-shapes/shp-polygons/#sec-shp-triangles-by-angles">钝角三角形</a><span class="homeref"><a href="/math3-zh-cn/read/s7/family-of-shapes/shp-polygons/#sec-shp-triangles-by-angles">S7 §3.3</a></span>。你还知道<a href="/math3-zh-cn/read/s7/area-of-rectangles/arect-composite/#sec-arect-composite">组合图形</a><span class="homeref"><a href="/math3-zh-cn/read/s7/area-of-rectangles/arect-composite/#sec-arect-composite">S7 §6.4</a></span>是由较简单的图形组成的（第 6 章）。请在手边准备方格纸、直尺、三角板、剪刀和胶水。本章中你要从纸上剪下许多图形。</p>
+<div class="box note">
+<p><span class="box-title">致家长</span></p>
+<p>本章给出平行四边形、三角形和梯形的面积法则。每条法则都来自一次剪切和移动，它们把图形变成长方形或平行四边形。请让孩子真的动手剪纸。亲手剪过平行四边形并把它拼成长方形的孩子，会把这条法则记住很多年。最常见的错误是乘斜边而不是乘高。另一个错误是忘记对三角形除以 2。在计算之前，请让孩子用手指或三角板在每幅图上指出高。</p>
+</div>
+<nav class="in-chapter" aria-label="本章内容">
+<p class="label">本章内容</p>
+<ol>
+<li><a href="/math3-zh-cn/read/s7/cut-and-move/cutm-base-and-height/"><span class="num">7.1</span> 底与高</a></li>
+<li><a href="/math3-zh-cn/read/s7/cut-and-move/cutm-base-and-height/#sec-cutm-parallelogram"><span class="num">7.2</span> 平行四边形的面积</a></li>
+<li><a href="/math3-zh-cn/read/s7/cut-and-move/cutm-base-and-height/#sec-cutm-triangle"><span class="num">7.3</span> 三角形的面积</a></li>
+<li><a href="/math3-zh-cn/read/s7/cut-and-move/cutm-trapezoid/"><span class="num">7.4</span> 梯形的面积</a></li>
+<li><a href="/math3-zh-cn/read/s7/cut-and-move/cutm-trapezoid/#sec-cutm-grids-and-pieces"><span class="num">7.5</span> 方格纸上的图形与由几块拼成的图形</a></li>
+<li><a href="/math3-zh-cn/read/s7/cut-and-move/#notes">注记</a></li>
+<li><a href="/math3-zh-cn/read/s7/cut-and-move/#summary">小结</a></li>
+<li><a href="/math3-zh-cn/read/s7/cut-and-move/cutm-trapezoid/#exercises-7">习题</a></li>
+</ol>
+</nav>
+<section class="chapter-part" id="notes">
+<h2 id="notes-7">注记</h2>
+<div class="box note">
+<p><span class="box-title">你知道吗？</span></p>
+<p>很久以前，人们就已经会求三角形和梯形田地的面积。莱因德纸草书于大约 3,600 年前在埃及抄成。其中一道题是一块三角形的土地，抄写员取底的一半，再乘上第二个长度。学者们至今仍在讨论这个长度是高还是一条边 [<a href="/math3-zh-cn/read/s7/cut-and-move/cutm-trapezoid/#ref-7-robins1987">Robins 和 Shute 1987</a>]。中国古籍《九章算术》给出了许多形状田地的求积法则。对于梯形那样的田地，书中说：把两个宽相加，取一半，再乘长 [<a href="/math3-zh-cn/read/s7/cut-and-move/cutm-trapezoid/#ref-7-shen1999">Shen 等 1999</a>]。后来，学者刘徽以本章的方式解释了这类法则：剪出一块，移到缺口处，面积保持不变 [<a href="/math3-zh-cn/read/s7/cut-and-move/cutm-trapezoid/#ref-7-shen1999">Shen 等 1999</a>]。在希腊，欧几里得在《几何原本》中证明了：同底且夹在同样两条平行线之间的平行四边形面积相等，而三角形是这样一个平行四边形的一半 [<a href="/math3-zh-cn/read/s7/cut-and-move/cutm-trapezoid/#ref-7-heath1921v1">Heath 1921</a>]。</p>
+</div>
+<h3>内容走向</h3>
+<p>第 9 章中，你把一个圆剪成许多薄片并排摆开。它们拼成一个几乎是平行四边形的图形，用本章的法则就能求出圆的面积。第 11 章中，你把一个盒子以及其他立体各个面的面积相加，其中有些面是三角形。在方格纸上，对于顶点都落在格点上的图形，有一条令人惊奇的法则：数出图形内部的格点数和边上的格点数，那么面积等于内部格点数加上边上格点数的一半再减 1。格奥尔格·皮克于 1899 年发现了这条法则 [<a href="/math3-zh-cn/read/s7/cut-and-move/cutm-trapezoid/#ref-7-pick1899">Pick 1899</a>]。请在 <a href="/math3-zh-cn/read/s7/cut-and-move/cutm-trapezoid/#fig-cutm-grid-surround">图 7.13</a> 中的图形上试一试。</p>
+<h3>给陪读的成人</h3>
+<p>许多孩子把“底乘高”背得滚瓜烂熟，却仍然去乘斜边，因为斜边更容易看见。关于儿童如何学习面积的研究表明，剪切和移动纸片能让孩子对法则成立的原因形成持久的理解 [<a href="/math3-zh-cn/read/s7/cut-and-move/cutm-trapezoid/#ref-7-clements2014">Clements 和 Sarama 2014</a>]。请先让孩子动手剪，再让他们计算。先问“高在哪里？”，再问“面积是多少？”。把图形摆成各种位置，让底不在下方，有助于孩子把高看成到底的距离，而不是纸面上竖直的一条线 [<a href="/math3-zh-cn/read/s7/cut-and-move/cutm-trapezoid/#ref-7-vandewalle2019">de Walle 等 2019</a>]。第 2 节中的倾斜框架很容易用四根硬纸条和四个纸扣做成。</p>
+</section>
+<section class="chapter-part" id="summary">
+<h2 id="summary-7">小结</h2>
+<ul>
+<li>图形的底是我们选择让图形立在其上的那条边。高是从底到对边或对顶点的距离，沿垂直于底的方向量取。每条底都有自己的高，在钝角三角形中高可能落在图形外部。</li>
+<li>剪开图形并移动各部分，不改变它的面积。</li>
+<li>平行四边形的面积是底乘高（<a href="/math3-zh-cn/read/s7/cut-and-move/cutm-base-and-height/#prop-cutm-para">命题 7.2</a>）。同底等高的平行四边形面积相等（<a href="/math3-zh-cn/read/s7/cut-and-move/cutm-base-and-height/#prop-cutm-same-base">命题 7.5</a>）。不要乘斜边。</li>
+<li>两个三角形副本拼成一个平行四边形，所以三角形的面积是底乘高除以 2（<a href="/math3-zh-cn/read/s7/cut-and-move/cutm-base-and-height/#prop-cutm-triangle">命题 7.6</a>）。任意一条边都可以作为底。</li>
+<li>两个梯形副本拼成一个底为 <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>a</mi><mo>+</mo><mi>b</mi></mrow><annotation encoding="application/x-tex">a + b</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.6667em;vertical-align:-0.0833em;"></span><span class="mord mathnormal">a</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">+</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="katex-base"><span class="katex-strut" style="height:0.6944em;"></span><span class="mord mathnormal">b</span></span></span></span> 的平行四边形，所以梯形的面积是 <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="false">(</mo><mi>a</mi><mo>+</mo><mi>b</mi><mo stretchy="false">)</mo><mo>×</mo><mi>h</mi><mo>÷</mo><mn>2</mn></mrow><annotation encoding="application/x-tex">(a + b) \times h \div 2</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mopen">(</span><span class="mord mathnormal">a</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">+</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="katex-base"><span class="katex-strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mord mathnormal">b</span><span class="mclose">)</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">×</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="katex-base"><span class="katex-strut" style="height:0.7778em;vertical-align:-0.0833em;"></span><span class="mord mathnormal">h</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">÷</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="katex-base"><span class="katex-strut" style="height:0.6444em;"></span><span class="mord">2</span></span></span></span>（<a href="/math3-zh-cn/read/s7/cut-and-move/cutm-trapezoid/#prop-cutm-trapezoid">命题 7.9</a>）。这里 <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>a</mi></mrow><annotation encoding="application/x-tex">a</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.4306em;"></span><span class="mord mathnormal">a</span></span></span></span> 和 <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>b</mi></mrow><annotation encoding="application/x-tex">b</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.6944em;"></span><span class="mord mathnormal">b</span></span></span></span> 是两条平行边。</li>
+<li>如果知道面积和底，就可以求出高；反过来也一样。</li>
+<li>在方格纸上，给斜的图形套一个长方形，再去掉角上的直角三角形。</li>
+<li>求由几块拼成的图形的面积时，把各块的面积相加，或从较大的图形中去掉某些块。四条直边的图形可以沿一条对角线剪成两个三角形。</li>
+</ul>
+</section>
+<p class="page-src"><a href="https://github.com/tamnd/math3-handbook/blob/main/i18n/zh-cn/S7-shapes-area-and-volume/07-cut-and-move/index.md">本页源文件</a></p>
+  </main>
+  <nav class="pager" aria-label="上一页和下一页"><a class="prev" rel="prev" href="/math3-zh-cn/read/s7/area-of-rectangles/arect-composite/"><span class="pager-word">上一页</span> <span class="pager-title"><span class="num">6.4</span> 由长方形拼成的图形</span></a><a class="next" rel="next" href="/math3-zh-cn/read/s7/cut-and-move/cutm-base-and-height/"><span class="pager-word">下一页</span> <span class="pager-title"><span class="num">7.1</span> 底与高</span></a></nav>
+</div>
+<footer class="colophon">
+  <div class="wrap colophon-in">
+    <p class="wordmark small">Math&#8202;<span>3.0</span></p>
+    <p><span data-built="于 {date} 从 math3-handbook {commit} 构建。">从 <a href="https://github.com/tamnd/math3-handbook">math3-handbook</a> 构建。</span> 作者：Duc-Tam Nguyen。</p>
+    <p class="fine">正文与插图：CC BY-NC-SA 4.0。</p>
+  </div>
+</footer>
+</body>
+</html>

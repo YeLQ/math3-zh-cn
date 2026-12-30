@@ -1,0 +1,13 @@
+/* The cloth of each shelf, from mhb/cover.py of tamnd/math3-agent. Do not edit: mhb site pages writes it. */
+:root { --cloth-ink: #F6F1E4; --cloth-gold: #E9C46A; }
+.shelf-S { --cloth: #A63D2A; --cloth-line: #D8AD9D; }
+.shelf-F { --cloth: #1F3654; --cloth-line: #A4AAAD; }
+.shelf-A { --cloth: #0D5652; --cloth-line: #9DB6AD; }
+.shelf-N { --cloth: #6B1F2D; --cloth-line: #C1A19E; }
+.shelf-G { --cloth: #2C5638; --cloth-line: #A9B6A3; }
+.shelf-T { --cloth: #7D5310; --cloth-line: #C8B593; }
+.shelf-D { --cloth: #4B2A5A; --cloth-line: #B5A5B0; }
+.shelf-P { --cloth: #2A468A; --cloth-line: #A8B0C2; }
+.shelf-C { --cloth: #2E383E; --cloth-line: #AAABA5; }
+.shelf-X { --cloth: #1E1C34; --cloth-line: #A4A0A1; }
+.cloth-F3 { --cloth: #17283E; }

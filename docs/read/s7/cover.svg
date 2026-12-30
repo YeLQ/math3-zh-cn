@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 1000" width="700" height="1000">
+<!-- The cover of S7 Shapes, Area and Volume, drawn by mhb/cover.py of tamnd/math3-agent from content/S7-shapes-area-and-volume/volume.yaml. -->
+<rect width="700" height="1000" fill="#963726"/>
+<g stroke-linecap="round" stroke-linejoin="round">
+<circle cx="193.5" cy="526.5" r="29.2" fill="#D2AA9C"/>
+<circle cx="193.5" cy="422.2" r="29.2" fill="#AF6757"/>
+<circle cx="193.5" cy="317.8" r="29.2" fill="#D2AA9C"/>
+<circle cx="193.5" cy="213.5" r="29.2" fill="#E9C46A"/>
+<circle cx="297.8" cy="526.5" r="29.2" fill="#AF6757"/>
+<circle cx="297.8" cy="422.2" r="29.2" fill="#AF6757"/>
+<circle cx="297.8" cy="317.8" r="29.2" fill="#D2AA9C"/>
+<circle cx="297.8" cy="213.5" r="29.2" fill="#E9C46A"/>
+<circle cx="402.2" cy="526.5" r="29.2" fill="#D2AA9C"/>
+<circle cx="402.2" cy="422.2" r="29.2" fill="#D2AA9C"/>
+<circle cx="402.2" cy="317.8" r="29.2" fill="#D2AA9C"/>
+<circle cx="402.2" cy="213.5" r="29.2" fill="#E9C46A"/>
+<circle cx="506.5" cy="526.5" r="29.2" fill="#E9C46A"/>
+<circle cx="506.5" cy="422.2" r="29.2" fill="#E9C46A"/>
+<circle cx="506.5" cy="317.8" r="29.2" fill="#E9C46A"/>
+<circle cx="506.5" cy="213.5" r="29.2" fill="#E9C46A"/>
+</g>
+</svg>

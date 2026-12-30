@@ -1,0 +1,108 @@
+/* The cloth of each shelf, from mhb/cover.py of tamnd/math3-agent. Do not edit: mhb site pages writes it. */
+:root { --cloth-ink: #F6F1E4; --cloth-gold: #E9C46A; }
+.shelf-S { --cloth: #A63D2A; --cloth-line: #D8AD9D; }
+.shelf-F { --cloth: #1F3654; --cloth-line: #A4AAAD; }
+.shelf-A { --cloth: #0D5652; --cloth-line: #9DB6AD; }
+.shelf-N { --cloth: #6B1F2D; --cloth-line: #C1A19E; }
+.shelf-G { --cloth: #2C5638; --cloth-line: #A9B6A3; }
+.shelf-T { --cloth: #7D5310; --cloth-line: #C8B593; }
+.shelf-D { --cloth: #4B2A5A; --cloth-line: #B5A5B0; }
+.shelf-P { --cloth: #2A468A; --cloth-line: #A8B0C2; }
+.shelf-C { --cloth: #2E383E; --cloth-line: #AAABA5; }
+.shelf-X { --cloth: #1E1C34; --cloth-line: #A4A0A1; }
+.cloth-S1 { --cloth: #873222; }
+.cloth-S2 { --cloth: #9A3927; }
+.cloth-S3 { --cloth: #7B2D1F; }
+.cloth-S4 { --cloth: #8E3424; }
+.cloth-S5 { --cloth: #A23B29; }
+.cloth-S6 { --cloth: #833021; }
+.cloth-S7 { --cloth: #963726; }
+.cloth-S8 { --cloth: #772C1E; }
+.cloth-S9 { --cloth: #8A3323; }
+.cloth-S10 { --cloth: #9D3A28; }
+.cloth-S11 { --cloth: #7E2E20; }
+.cloth-S12 { --cloth: #913525; }
+.cloth-S13 { --cloth: #A43C2A; }
+.cloth-S14 { --cloth: #863122; }
+.cloth-S15 { --cloth: #993827; }
+.cloth-S16 { --cloth: #7A2D1F; }
+.cloth-S17 { --cloth: #8D3424; }
+.cloth-S18 { --cloth: #A03B28; }
+.cloth-S19 { --cloth: #812F21; }
+.cloth-S20 { --cloth: #943625; }
+.cloth-S21 { --cloth: #752B1E; }
+.cloth-S22 { --cloth: #883222; }
+.cloth-S23 { --cloth: #9B3927; }
+.cloth-S24 { --cloth: #7D2E20; }
+.cloth-F1 { --cloth: #192C44; }
+.cloth-F2 { --cloth: #1D324E; }
+.cloth-F3 { --cloth: #17283E; }
+.cloth-F4 { --cloth: #1B2E48; }
+.cloth-F5 { --cloth: #1E3552; }
+.cloth-F6 { --cloth: #182B42; }
+.cloth-F7 { --cloth: #1C314C; }
+.cloth-F9 { --cloth: #1A2D46; }
+.cloth-A1 { --cloth: #0B4643; }
+.cloth-A2 { --cloth: #0C504C; }
+.cloth-A3 { --cloth: #0A403D; }
+.cloth-A4 { --cloth: #0B4A46; }
+.cloth-A5 { --cloth: #0D5450; }
+.cloth-A6 { --cloth: #0A4441; }
+.cloth-A7 { --cloth: #0C4E4A; }
+.cloth-A8 { --cloth: #093E3B; }
+.cloth-A9 { --cloth: #0B4744; }
+.cloth-A10 { --cloth: #0C514E; }
+.cloth-N1 { --cloth: #571925; }
+.cloth-N2 { --cloth: #631D2A; }
+.cloth-N3 { --cloth: #501721; }
+.cloth-N4 { --cloth: #5C1B27; }
+.cloth-N5 { --cloth: #681E2C; }
+.cloth-N6 { --cloth: #541823; }
+.cloth-N7 { --cloth: #611C29; }
+.cloth-N8 { --cloth: #4D1620; }
+.cloth-N9 { --cloth: #591A25; }
+.cloth-N10 { --cloth: #651D2B; }
+.cloth-N11 { --cloth: #511822; }
+.cloth-N12 { --cloth: #5E1B27; }
+.cloth-N13 { --cloth: #6A1F2D; }
+.cloth-N16 { --cloth: #4E1721; }
+.cloth-N20 { --cloth: #5F1C28; }
+.cloth-G1 { --cloth: #24462E; }
+.cloth-G2 { --cloth: #295034; }
+.cloth-G3 { --cloth: #21402A; }
+.cloth-G4 { --cloth: #264A30; }
+.cloth-G5 { --cloth: #2B5436; }
+.cloth-G6 { --cloth: #23442C; }
+.cloth-G7 { --cloth: #284E33; }
+.cloth-G8 { --cloth: #203E28; }
+.cloth-G9 { --cloth: #25472F; }
+.cloth-G12 { --cloth: #274B31; }
+.cloth-G13 { --cloth: #2C5537; }
+.cloth-G17 { --cloth: #25492F; }
+.cloth-T1 { --cloth: #66440D; }
+.cloth-T2 { --cloth: #744D0F; }
+.cloth-T3 { --cloth: #5D3E0C; }
+.cloth-T4 { --cloth: #6B470E; }
+.cloth-T5 { --cloth: #7A5110; }
+.cloth-T8 { --cloth: #5A3B0B; }
+.cloth-D1 { --cloth: #3D2249; }
+.cloth-D2 { --cloth: #462754; }
+.cloth-D3 { --cloth: #381F43; }
+.cloth-D4 { --cloth: #40244D; }
+.cloth-D5 { --cloth: #492958; }
+.cloth-D7 { --cloth: #442651; }
+.cloth-D11 { --cloth: #392044; }
+.cloth-D12 { --cloth: #42254F; }
+.cloth-D14 { --cloth: #3C2248; }
+.cloth-P1 { --cloth: #223970; }
+.cloth-P2 { --cloth: #274180; }
+.cloth-P3 { --cloth: #1F3467; }
+.cloth-P4 { --cloth: #243C76; }
+.cloth-P8 { --cloth: #1E3263; }
+.cloth-C1 { --cloth: #252E33; }
+.cloth-C3 { --cloth: #222A2E; }
+.cloth-C4 { --cloth: #273035; }
+.cloth-C5 { --cloth: #2D363C; }
+.cloth-C6 { --cloth: #242C31; }
+.cloth-C8 { --cloth: #21282C; }
+.cloth-C9 { --cloth: #262F34; }

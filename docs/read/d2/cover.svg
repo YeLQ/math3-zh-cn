@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 1000" width="700" height="1000">
+<!-- The cover of D2 Combinatorics, drawn by mhb/cover.py of tamnd/math3-agent from content/D2-combinatorics/volume.yaml. -->
+<rect width="700" height="1000" fill="#462754"/>
+<g stroke-linecap="round" stroke-linejoin="round">
+<polyline points="350,138 550.9,254" fill="none" stroke="#B3A4AD" stroke-width="2.6"/>
+<polyline points="350,258 447,426" fill="none" stroke="#B3A4AD" stroke-width="2.6"/>
+<polyline points="350,138 350,258" fill="none" stroke="#E9C46A" stroke-width="3.4"/>
+<polyline points="550.9,254 550.9,486" fill="none" stroke="#B3A4AD" stroke-width="2.6"/>
+<polyline points="447,314 350,482" fill="none" stroke="#B3A4AD" stroke-width="2.6"/>
+<polyline points="550.9,254 447,314" fill="none" stroke="#745C79" stroke-width="2.6"/>
+<polyline points="550.9,486 350,602" fill="none" stroke="#B3A4AD" stroke-width="2.6"/>
+<polyline points="447,426 253,426" fill="none" stroke="#B3A4AD" stroke-width="2.6"/>
+<polyline points="550.9,486 447,426" fill="none" stroke="#745C79" stroke-width="2.6"/>
+<polyline points="350,602 149.1,486" fill="none" stroke="#B3A4AD" stroke-width="2.6"/>
+<polyline points="350,482 253,314" fill="none" stroke="#B3A4AD" stroke-width="2.6"/>
+<polyline points="350,602 350,482" fill="none" stroke="#745C79" stroke-width="2.6"/>
+<polyline points="149.1,486 149.1,254" fill="none" stroke="#B3A4AD" stroke-width="2.6"/>
+<polyline points="253,426 350,258" fill="none" stroke="#B3A4AD" stroke-width="2.6"/>
+<polyline points="149.1,486 253,426" fill="none" stroke="#745C79" stroke-width="2.6"/>
+<polyline points="149.1,254 350,138" fill="none" stroke="#B3A4AD" stroke-width="2.6"/>
+<polyline points="253,314 447,314" fill="none" stroke="#B3A4AD" stroke-width="2.6"/>
+<polyline points="149.1,254 253,314" fill="none" stroke="#745C79" stroke-width="2.6"/>
+<circle cx="350" cy="138" r="13" fill="#E9C46A"/>
+<circle cx="550.9" cy="254" r="13" fill="#462754" stroke="#F6F1E4" stroke-width="2.6"/>
+<circle cx="550.9" cy="486" r="13" fill="#462754" stroke="#F6F1E4" stroke-width="2.6"/>
+<circle cx="350" cy="602" r="13" fill="#462754" stroke="#F6F1E4" stroke-width="2.6"/>
+<circle cx="149.1" cy="486" r="13" fill="#462754" stroke="#F6F1E4" stroke-width="2.6"/>
+<circle cx="149.1" cy="254" r="13" fill="#462754" stroke="#F6F1E4" stroke-width="2.6"/>
+<circle cx="350" cy="258" r="13" fill="#E9C46A"/>
+<circle cx="447" cy="314" r="13" fill="#462754" stroke="#F6F1E4" stroke-width="2.6"/>
+<circle cx="447" cy="426" r="13" fill="#462754" stroke="#F6F1E4" stroke-width="2.6"/>
+<circle cx="350" cy="482" r="13" fill="#462754" stroke="#F6F1E4" stroke-width="2.6"/>
+<circle cx="253" cy="426" r="13" fill="#462754" stroke="#F6F1E4" stroke-width="2.6"/>
+<circle cx="253" cy="314" r="13" fill="#462754" stroke="#F6F1E4" stroke-width="2.6"/>
+</g>
+</svg>

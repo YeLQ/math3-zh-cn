@@ -1,0 +1,243 @@
+<!doctype html>
+<!--
+  The template of a page of the reader. `mhb site pages` (tamnd/math3-agent)
+  fills each  field and writes the result under site/read/ (and
+  site/vi/read/ for Vietnamese). Pages under site/ are never edited by hand.
+  This file is not deployed.
+
+  Fields: lang, title, description, canonical, alternates (the hreflang
+  links), home, home_label, skip, breadcrumbs_label, breadcrumbs, languages
+  (the links to the other languages), dark, volume_code, volume_title, toc,
+  toc_label, body, pager, footer, byline, licence, edition, font (the
+  regular face to preload), page_class (vol-page on the page of a volume,
+  shelf-page on /read/, else empty).
+-->
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>记号: S17 函数与图象: Math 3.0</title>
+<meta name="description" content="记号 本附录列出本卷的符号、含义以及每个符号首次出现的节。 拉丁字母 符号 含义 章 f(x) f 在 x 处的函数值 1 f : A → B 从定义域 A 到陪域 B 的函数 f 1 ℝ 全体实数组成的集合 1 x ↦ x² 把每个 x 映到 x² 的函数 1 其他符号 符号 含义 章 (a, b) 从 a 到 b ...">
+<meta name="color-scheme" content="light">
+<meta name="theme-color" content="#ffffff">
+<script src="/math3-zh-cn/js/theme.js?v=633878c387"></script>
+<link rel="canonical" href="https://math3.tamnd.com/zh-cn/read/s17/notation/">
+<link rel="alternate" hreflang="en" href="https://math3.tamnd.com/read/s17/notation/">
+<link rel="alternate" hreflang="zh-CN" href="https://math3.tamnd.com/zh-cn/read/s17/notation/">
+<link rel="alternate" hreflang="x-default" href="https://math3.tamnd.com/read/s17/notation/">
+<link rel="icon" href="/math3-zh-cn/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="/math3-zh-cn/fonts/libertinus-serif-regular.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/math3-zh-cn/katex/katex.css?v=c3f977bb52">
+<link rel="stylesheet" href="/math3-zh-cn/css/math3.css?v=613d522e01">
+<link rel="stylesheet" href="/math3-zh-cn/css/read.css?v=b2f2d30c12">
+<link rel="stylesheet" href="/math3-zh-cn/read/code-a6d4343f.css">
+<link rel="stylesheet" href="/math3-zh-cn/read/covers-5938f112.css">
+<script src="/math3-zh-cn/read/build.js?v=e5d7709452" defer></script>
+<script src="/math3-zh-cn/read/nav.js?v=9a3c330c10" defer></script>
+</head>
+<body class="reading ">
+<a class="skip" href="#main">跳到正文</a>
+<header class="masthead">
+  <div class="wrap masthead-in">
+    <a class="wordmark" href="/math3-zh-cn/" aria-label="Math 3.0，首页">Math&#8202;<span>3.0</span></a>
+    <nav aria-label="面包屑导航"><ol class="crumbs"><li><a href="/math3-zh-cn/">首页</a></li><li><a href="/math3-zh-cn/read/">阅读</a></li><li><a href="/math3-zh-cn/read/s17/">S17 函数与图象</a></li><li><span aria-current="page">记号</span></li></ol></nav>
+    <nav class="langs" aria-label="语言"><a href="https://math3.tamnd.com/read/s17/notation/" hreflang="en" lang="en">English</a></nav>
+    <button type="button" class="theme-switch" aria-pressed="false" hidden><span class="disc" aria-hidden="true"></span>深色</button>
+  </div>
+</header>
+<div class="wrap page">
+  <nav class="toc" aria-label="目录"><p class="toc-head"><a href="/math3-zh-cn/read/s17/">S17 函数与图象</a></p><ol class="toc-list"><li class="toc-front"><a href="/math3-zh-cn/read/s17/s17-how-to-use/">如何使用本书</a></li><li class="toc-front"><a href="/math3-zh-cn/read/s17/s17-how-to-use/#sec-s17-are-you-ready">你准备好了吗？</a></li><li class="toc-front"><a href="/math3-zh-cn/read/s17/s17-for-teachers/">给教师和家长的说明</a></li><li class="toc-chapter"><a href="/math3-zh-cn/read/s17/function-machine/"><span class="num">1</span> 函数是一台机器：定义域与值域</a></li><li class="toc-chapter"><a href="/math3-zh-cn/read/s17/moving-graphs/"><span class="num">2</span> 移动图象：平移、拉伸与反射</a></li><li class="toc-chapter"><a href="/math3-zh-cn/read/s17/symmetry/"><span class="num">3</span> 对称性：偶函数与奇函数</a></li><li class="toc-chapter"><a href="/math3-zh-cn/read/s17/absolute-value-functions/"><span class="num">4</span> 绝对值与分段函数</a></li><li class="toc-chapter"><a href="/math3-zh-cn/read/s17/composite-functions/"><span class="num">5</span> 复合函数：机器连成一排</a></li><li class="toc-chapter"><a href="/math3-zh-cn/read/s17/inverse/"><span class="num">6</span> 反函数：倒着运转的机器</a></li><li class="toc-chapter"><a href="/math3-zh-cn/read/s17/dividing-polynomials/"><span class="num">7</span> 多项式的除法</a></li><li class="toc-chapter"><a href="/math3-zh-cn/read/s17/remainder-factor/"><span class="num">8</span> 余数定理与因式定理</a></li><li class="toc-chapter"><a href="/math3-zh-cn/read/s17/rational-roots/"><span class="num">9</span> 哪些分数可以是根？</a></li><li class="toc-chapter"><a href="/math3-zh-cn/read/s17/polynomial-graphs/"><span class="num">10</span> 多项式的图象：两端、根与符号</a></li><li class="toc-chapter"><a href="/math3-zh-cn/read/s17/rational-functions/"><span class="num">11</span> 有理函数与渐近线</a></li><li class="toc-chapter"><a href="/math3-zh-cn/read/s17/sign-charts/"><span class="num">12</span> 符号表：解不等式</a></li><li class="toc-back"><a href="/math3-zh-cn/read/s17/s17-milestone-check/">附录 A：里程碑检查</a></li><li class="toc-back"><a href="/math3-zh-cn/read/s17/s17-how-to-use/#sec-s17-answers">附录 B：里程碑检查的答案</a></li><li class="toc-notation"><a href="/math3-zh-cn/read/s17/notation/" aria-current="page">记号</a></li><li class="toc-index"><a href="/math3-zh-cn/read/s17/notation/#index">索引</a></li></ol></nav>
+  <main id="main" class="prose">
+<h1 id="notation">记号</h1>
+<p>本附录列出本卷的符号、含义以及每个符号首次出现的节。</p>
+<h2 id="notation-latin">拉丁字母</h2>
+<table>
+<thead>
+<tr>
+<th class="al-l">符号</th>
+<th class="al-l">含义</th>
+<th class="al-l">章</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td class="al-l"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>f</mi><mo stretchy="false">(</mo><mi>x</mi><mo stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">f(x)</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mord mathnormal" style="margin-right:0.1076em;">f</span><span class="mopen">(</span><span class="mord mathnormal">x</span><span class="mclose">)</span></span></span></span></td>
+<td class="al-l"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>f</mi></mrow><annotation encoding="application/x-tex">f</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.8889em;vertical-align:-0.1944em;"></span><span class="mord mathnormal" style="margin-right:0.1076em;">f</span></span></span></span> 在 <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>x</mi></mrow><annotation encoding="application/x-tex">x</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.4306em;"></span><span class="mord mathnormal">x</span></span></span></span> 处的函数值</td>
+<td class="al-l"><a href="/math3-zh-cn/read/s17/function-machine/dom-machine/#sec-dom-notation">1</a></td>
+</tr>
+<tr>
+<td class="al-l"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>f</mi><mspace></mspace><mspace width="0.1111em"/><mo lspace="0em" rspace="0.17em"></mo><mtext> ⁣</mtext><mo lspace="0em" rspace="0em">:</mo><mspace width="0.3333em"/><mi>A</mi><mo>→</mo><mi>B</mi></mrow><annotation encoding="application/x-tex">f \colon A \to B</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.8889em;vertical-align:-0.1944em;"></span><span class="mord mathnormal" style="margin-right:0.1076em;">f</span><span class="mspace nobreak"></span><span class="mspace" style="margin-right:0.1111em;"></span><span class="mpunct"></span><span class="mspace" style="margin-right:-0.1667em;"></span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mord"><span class="mrel">:</span></span><span class="mspace" style="margin-right:0.3333em;"></span><span class="mord mathnormal">A</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">→</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="katex-base"><span class="katex-strut" style="height:0.6833em;"></span><span class="mord mathnormal" style="margin-right:0.0502em;">B</span></span></span></span></td>
+<td class="al-l">从定义域 <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>A</mi></mrow><annotation encoding="application/x-tex">A</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.6833em;"></span><span class="mord mathnormal">A</span></span></span></span> 到陪域 <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>B</mi></mrow><annotation encoding="application/x-tex">B</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.6833em;"></span><span class="mord mathnormal" style="margin-right:0.0502em;">B</span></span></span></span> 的函数 <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>f</mi></mrow><annotation encoding="application/x-tex">f</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.8889em;vertical-align:-0.1944em;"></span><span class="mord mathnormal" style="margin-right:0.1076em;">f</span></span></span></span></td>
+<td class="al-l"><a href="/math3-zh-cn/read/s17/function-machine/dom-machine/#sec-dom-machine">1</a></td>
+</tr>
+<tr>
+<td class="al-l"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi mathvariant="double-struck">R</mi></mrow><annotation encoding="application/x-tex">\mathbb{R}</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.6889em;"></span><span class="mord mathbb">R</span></span></span></span></td>
+<td class="al-l">全体实数组成的集合</td>
+<td class="al-l"><a href="/math3-zh-cn/read/s17/function-machine/dom-machine/#sec-dom-machine">1</a></td>
+</tr>
+<tr>
+<td class="al-l"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>x</mi><mo>↦</mo><msup><mi>x</mi><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">x \mapsto x^2</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.522em;vertical-align:-0.011em;"></span><span class="mord mathnormal">x</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">↦</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="katex-base"><span class="katex-strut" style="height:0.8141em;"></span><span class="mord"><span class="mord mathnormal">x</span><span class="msupsub"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:0.8141em;"><span style="top:-3.063em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mtight">2</span></span></span></span></span></span></span></span></span></span></span></td>
+<td class="al-l">把每个 <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>x</mi></mrow><annotation encoding="application/x-tex">x</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.4306em;"></span><span class="mord mathnormal">x</span></span></span></span> 映到 <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mi>x</mi><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">x^2</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.8141em;"></span><span class="mord"><span class="mord mathnormal">x</span><span class="msupsub"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:0.8141em;"><span style="top:-3.063em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mtight">2</span></span></span></span></span></span></span></span></span></span></span> 的函数</td>
+<td class="al-l"><a href="/math3-zh-cn/read/s17/function-machine/dom-machine/#sec-dom-machine">1</a></td>
+</tr>
+</tbody>
+</table>
+<h2 id="notation-other">其他符号</h2>
+<table>
+<thead>
+<tr>
+<th class="al-l">符号</th>
+<th class="al-l">含义</th>
+<th class="al-l">章</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td class="al-l"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="false">(</mo><mi>a</mi><mo separator="true">,</mo><mi>b</mi><mo stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">(a, b)</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mopen">(</span><span class="mord mathnormal">a</span><span class="mpunct">,</span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mord mathnormal">b</span><span class="mclose">)</span></span></span></span></td>
+<td class="al-l">从 <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>a</mi></mrow><annotation encoding="application/x-tex">a</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.4306em;"></span><span class="mord mathnormal">a</span></span></span></span> 到 <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>b</mi></mrow><annotation encoding="application/x-tex">b</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.6944em;"></span><span class="mord mathnormal">b</span></span></span></span> 的开区间</td>
+<td class="al-l"><a href="/math3-zh-cn/read/s17/function-machine/dom-graph/#sec-dom-domain">1</a></td>
+</tr>
+<tr>
+<td class="al-l"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="false">[</mo><mi>a</mi><mo separator="true">,</mo><mi>b</mi><mo stretchy="false">]</mo></mrow><annotation encoding="application/x-tex">[a, b]</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mopen">[</span><span class="mord mathnormal">a</span><span class="mpunct">,</span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mord mathnormal">b</span><span class="mclose">]</span></span></span></span></td>
+<td class="al-l">从 <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>a</mi></mrow><annotation encoding="application/x-tex">a</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.4306em;"></span><span class="mord mathnormal">a</span></span></span></span> 到 <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>b</mi></mrow><annotation encoding="application/x-tex">b</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.6944em;"></span><span class="mord mathnormal">b</span></span></span></span> 的闭区间</td>
+<td class="al-l"><a href="/math3-zh-cn/read/s17/function-machine/dom-graph/#sec-dom-domain">1</a></td>
+</tr>
+<tr>
+<td class="al-l"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi mathvariant="normal">∞</mi></mrow><annotation encoding="application/x-tex">\infty</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.4306em;"></span><span class="mord">∞</span></span></span></span></td>
+<td class="al-l">无穷大，出现在如 <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="false">[</mo><mi>a</mi><mo separator="true">,</mo><mi mathvariant="normal">∞</mi><mo stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">[a, \infty)</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mopen">[</span><span class="mord mathnormal">a</span><span class="mpunct">,</span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mord">∞</span><span class="mclose">)</span></span></span></span> 的区间的开端；不是实数</td>
+<td class="al-l"><a href="/math3-zh-cn/read/s17/function-machine/dom-graph/#sec-dom-domain">1</a></td>
+</tr>
+<tr>
+<td class="al-l"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="false">⌈</mo><mi>x</mi><mo stretchy="false">⌉</mo></mrow><annotation encoding="application/x-tex">\lceil x \rceil</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mopen">⌈</span><span class="mord mathnormal">x</span><span class="mclose">⌉</span></span></span></span></td>
+<td class="al-l"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>x</mi></mrow><annotation encoding="application/x-tex">x</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.4306em;"></span><span class="mord mathnormal">x</span></span></span></span> 的向上取整，即不小于 <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>x</mi></mrow><annotation encoding="application/x-tex">x</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.4306em;"></span><span class="mord mathnormal">x</span></span></span></span> 的最小整数</td>
+<td class="al-l"><a href="/math3-zh-cn/read/s17/absolute-value-functions/abs-steps/#sec-abs-steps">4</a></td>
+</tr>
+<tr>
+<td class="al-l"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="false">⌊</mo><mi>x</mi><mo stretchy="false">⌋</mo></mrow><annotation encoding="application/x-tex">\lfloor x \rfloor</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mopen">⌊</span><span class="mord mathnormal">x</span><span class="mclose">⌋</span></span></span></span></td>
+<td class="al-l"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>x</mi></mrow><annotation encoding="application/x-tex">x</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.4306em;"></span><span class="mord mathnormal">x</span></span></span></span> 的向下取整，即不超过 <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>x</mi></mrow><annotation encoding="application/x-tex">x</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.4306em;"></span><span class="mord mathnormal">x</span></span></span></span> 的最大整数</td>
+<td class="al-l"><a href="/math3-zh-cn/read/s17/absolute-value-functions/abs-steps/#sec-abs-steps">4</a></td>
+</tr>
+<tr>
+<td class="al-l"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="false">∣</mo><mi>x</mi><mo stretchy="false">∣</mo></mrow><annotation encoding="application/x-tex">\lvert x \rvert</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mopen">∣</span><span class="mord mathnormal">x</span><span class="mclose">∣</span></span></span></span></td>
+<td class="al-l"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>x</mi></mrow><annotation encoding="application/x-tex">x</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.4306em;"></span><span class="mord mathnormal">x</span></span></span></span> 的绝对值，即它到 0 的距离</td>
+<td class="al-l"><a href="/math3-zh-cn/read/s17/absolute-value-functions/abs-distance/#sec-abs-distance">4</a></td>
+</tr>
+</tbody>
+</table>
+<h2 id="index">索引</h2>
+<div class="index">
+<p>每个术语链接到其出现的节。粗体节是术语定义所在处。</p>
+<p><span class="idxletter">符号</span></p>
+<p>一一对应 <strong><a href="/math3-zh-cn/read/s17/inverse/finv-one-to-one/#idx-42">6.1</a></strong></p>
+<p>一次函数的迭代值 <strong><a href="/math3-zh-cn/read/s17/composite-functions/fcomp-iterate/#thm-fcomp-linear-iterate">5.5</a></strong></p>
+<p>三角不等式 <strong><a href="/math3-zh-cn/read/s17/absolute-value-functions/abs-distance/#thm-abs-triangle">4.1</a></strong></p>
+<p>不动点 <strong><a href="/math3-zh-cn/read/s17/composite-functions/fcomp-iterate/#idx-40">5.5</a></strong></p>
+<p>两个多项式的最大公因式 <strong><a href="/math3-zh-cn/read/s17/dividing-polynomials/pdiv-gcd/#idx-60">7.5</a></strong></p>
+<p>乘积在根之间保持符号 <strong><a href="/math3-zh-cn/read/s17/sign-charts/sgn-chart/#thm-sgn-constant">12.1</a></strong></p>
+<p>代数数 <strong><a href="/math3-zh-cn/read/s17/rational-roots/rrt-search/#idx-77">9.4</a></strong></p>
+<p>余式 <strong><a href="/math3-zh-cn/read/s17/dividing-polynomials/pdiv-long/#idx-54">7.2</a></strong></p>
+<p>余数定理 <strong><a href="/math3-zh-cn/read/s17/remainder-factor/rft-remainder/#thm-rft-remainder">8.1</a></strong></p>
+<p>候选根 <strong><a href="/math3-zh-cn/read/s17/rational-roots/rrt-search/#idx-76">9.3</a></strong></p>
+<p>值域 <strong><a href="/math3-zh-cn/read/s17/function-machine/dom-machine/#idx-3">1.1</a></strong></p>
+<p>偶函数 <strong><a href="/math3-zh-cn/read/s17/symmetry/eo-even/#idx-23">3.1</a></strong></p>
+<p>偶函数的图象 <strong><a href="/math3-zh-cn/read/s17/symmetry/eo-even/#thm-eo-even-graph">3.1</a></strong></p>
+<p>偶部 <strong><a href="/math3-zh-cn/read/s17/symmetry/eo-split/#idx-28">3.4</a></strong></p>
+<p>偶部与奇部 <strong><a href="/math3-zh-cn/read/s17/symmetry/eo-split/#thm-eo-split">3.4</a></strong></p>
+<p>关于 <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>x</mi></mrow><annotation encoding="application/x-tex">x</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.4306em;"></span><span class="mord mathnormal">x</span></span></span></span> 轴的反射 <strong><a href="/math3-zh-cn/read/s17/moving-graphs/tr-stretch/#thm-tr-mirror-x">2.4</a></strong></p>
+<p>关于点的对称性 <strong><a href="/math3-zh-cn/read/s17/symmetry/eo-split/#thm-eo-centre">3.5</a></strong></p>
+<p>关于竖直直线的对称性 <strong><a href="/math3-zh-cn/read/s17/symmetry/eo-split/#thm-eo-line">3.5</a></strong></p>
+<p>减函数 <strong><a href="/math3-zh-cn/read/s17/inverse/finv-one-to-one/#idx-46">6.1</a></strong></p>
+<p>几何平均数 <strong><a href="/math3-zh-cn/read/s17/sign-charts/sgn-uses/#idx-105">12.5</a></strong></p>
+<p>函数 <strong><a href="/math3-zh-cn/read/s17/function-machine/dom-machine/#idx-0">1.1</a></strong></p>
+<p>函数值 <strong><a href="/math3-zh-cn/read/s17/function-machine/dom-machine/#idx-4">1.2</a></strong></p>
+<p>函数图象 <strong><a href="/math3-zh-cn/read/s17/function-machine/dom-graph/#idx-5">1.3</a></strong></p>
+<p>分段函数 <strong><a href="/math3-zh-cn/read/s17/absolute-value-functions/abs-equations/#idx-34">4.4</a></strong></p>
+<p>分母的根 <strong><a href="/math3-zh-cn/read/s17/rational-functions/rfn-vertical/#thm-rfn-vertical">11.2</a></strong></p>
+<p>区间 <strong><a href="/math3-zh-cn/read/s17/function-machine/dom-graph/#idx-8">1.4</a></strong></p>
+<p>卡丹公式 <strong><a href="/math3-zh-cn/read/s17/rational-roots/rrt-cubics/#thm-rrt-cardano">9.5</a></strong></p>
+<p>反函数 <strong><a href="/math3-zh-cn/read/s17/inverse/finv-one-to-one/#idx-47">6.2</a></strong></p>
+<p>反函数的反函数 <strong><a href="/math3-zh-cn/read/s17/inverse/finv-rules/#thm-finv-double">6.5</a></strong></p>
+<p>变号给出一个根 <strong><a href="/math3-zh-cn/read/s17/polynomial-graphs/pgr-signs/#thm-pgr-ivt">10.3</a></strong></p>
+<p>可去间断点 <strong><a href="/math3-zh-cn/read/s17/rational-functions/rfn-vertical/#idx-92">11.2</a></strong></p>
+<p>可去间断点还是渐近线 <strong><a href="/math3-zh-cn/read/s17/rational-functions/rfn-vertical/#thm-rfn-hole-or-asymptote">11.2</a></strong></p>
+<p>向下取整函数 <strong><a href="/math3-zh-cn/read/s17/absolute-value-functions/abs-steps/#idx-35">4.5</a></strong></p>
+<p>商 <strong><a href="/math3-zh-cn/read/s17/dividing-polynomials/pdiv-long/#idx-53">7.2</a></strong></p>
+<p>因式定理 <strong><a href="/math3-zh-cn/read/s17/remainder-factor/rft-remainder/#thm-rft-factor">8.2</a></strong></p>
+<p>在足够多的数处相等的多项式 <strong><a href="/math3-zh-cn/read/s17/remainder-factor/rft-at-most-n/#thm-rft-identity">8.4</a></strong></p>
+<p>垂直渐近线 <strong><a href="/math3-zh-cn/read/s17/rational-functions/rfn-vertical/#idx-89">11.2</a></strong></p>
+<p>垂线检验 <strong><a href="/math3-zh-cn/read/s17/function-machine/dom-graph/#thm-dom-vertical-line">1.3</a></strong></p>
+<p>增函数 <strong><a href="/math3-zh-cn/read/s17/inverse/finv-one-to-one/#idx-45">6.1</a></strong></p>
+<p>复合 <strong><a href="/math3-zh-cn/read/s17/composite-functions/fcomp-row/#idx-37">5.1</a></strong></p>
+<p>复合的反函数 <strong><a href="/math3-zh-cn/read/s17/inverse/finv-rules/#thm-finv-composite">6.5</a></strong></p>
+<p>多项式不等式 <strong><a href="/math3-zh-cn/read/s17/sign-charts/sgn-chart/#idx-101">12.2</a></strong></p>
+<p>多项式的两端 <strong><a href="/math3-zh-cn/read/s17/polynomial-graphs/pgr-ends/#thm-pgr-ends">10.1</a></strong></p>
+<p>多项式长除法 <strong><a href="/math3-zh-cn/read/s17/dividing-polynomials/pdiv-long/#idx-52">7.1</a></strong></p>
+<p>奇函数 <strong><a href="/math3-zh-cn/read/s17/symmetry/eo-even/#idx-25">3.2</a></strong></p>
+<p>奇函数的图象 <strong><a href="/math3-zh-cn/read/s17/symmetry/eo-even/#thm-eo-odd-graph">3.2</a></strong></p>
+<p>奇次幂处变号 <strong><a href="/math3-zh-cn/read/s17/sign-charts/sgn-chart/#thm-sgn-multiplicity">12.2</a></strong></p>
+<p>奇部 <strong><a href="/math3-zh-cn/read/s17/symmetry/eo-split/#idx-29">3.4</a></strong></p>
+<p>定义域 <strong><a href="/math3-zh-cn/read/s17/function-machine/dom-machine/#idx-1">1.1</a></strong></p>
+<p>待定系数法 <strong><a href="/math3-zh-cn/read/s17/remainder-factor/rft-at-most-n/#idx-69">8.4</a></strong></p>
+<p>按重数计数的根 <strong><a href="/math3-zh-cn/read/s17/polynomial-graphs/pgr-ends/#thm-pgr-count">10.2</a></strong></p>
+<p>插值 <strong><a href="/math3-zh-cn/read/s17/remainder-factor/rft-at-most-n/#thm-rft-interpolation">8.5</a></strong></p>
+<p>插值多项式 <strong><a href="/math3-zh-cn/read/s17/remainder-factor/rft-at-most-n/#idx-70">8.5</a></strong></p>
+<p>整数根整除常数项 <strong><a href="/math3-zh-cn/read/s17/rational-roots/rrt-integer/#thm-rrt-integer">9.1</a></strong></p>
+<p>整数的方根 <strong><a href="/math3-zh-cn/read/s17/rational-roots/rrt-search/#thm-rrt-roots">9.4</a></strong></p>
+<p>整系数多项式 <strong><a href="/math3-zh-cn/read/s17/rational-roots/rrt-integer/#idx-72">9.1</a></strong></p>
+<p>斜渐近线 <strong><a href="/math3-zh-cn/read/s17/rational-functions/rfn-horizontal/#idx-96">11.4</a></strong></p>
+<p>最简形式 <strong><a href="/math3-zh-cn/read/s17/rational-functions/rfn-vertical/#thm-rfn-lowest">11.2</a></strong></p>
+<p>有理不等式 <strong><a href="/math3-zh-cn/read/s17/sign-charts/sgn-rational/#idx-103">12.3</a></strong></p>
+<p>有理函数 <strong><a href="/math3-zh-cn/read/s17/rational-functions/rfn-reciprocal/#idx-88">11.1</a></strong></p>
+<p>有理函数的符号 <strong><a href="/math3-zh-cn/read/s17/rational-functions/rfn-sketch/#thm-rfn-sign">11.5</a></strong></p>
+<p>有理根定理 <strong><a href="/math3-zh-cn/read/s17/rational-roots/rrt-integer/#thm-rrt-rational-root">9.2</a></strong></p>
+<p>横向拉伸 <strong><a href="/math3-zh-cn/read/s17/moving-graphs/tr-stretch/#thm-tr-horizontal-stretch">2.3</a></strong></p>
+<p>欧几里得算法 <strong><a href="/math3-zh-cn/read/s17/dividing-polynomials/pdiv-gcd/#thm-pdiv-euclid">7.5</a></strong></p>
+<p>水平平移 <strong><a href="/math3-zh-cn/read/s17/moving-graphs/tr-up-down/#thm-tr-horizontal">2.2</a></strong></p>
+<p>水平渐近线 <strong><a href="/math3-zh-cn/read/s17/rational-functions/rfn-horizontal/#idx-94">11.3</a></strong></p>
+<p>水平线检验 <strong><a href="/math3-zh-cn/read/s17/inverse/finv-one-to-one/#thm-finv-horizontal-line">6.1</a></strong></p>
+<p>由次数判定水平渐近线 <strong><a href="/math3-zh-cn/read/s17/rational-functions/rfn-horizontal/#thm-rfn-horizontal">11.3</a></strong></p>
+<p>由除法得到斜渐近线 <strong><a href="/math3-zh-cn/read/s17/rational-functions/rfn-horizontal/#thm-rfn-slant">11.4</a></strong></p>
+<p>相邻两根之间的符号 <strong><a href="/math3-zh-cn/read/s17/polynomial-graphs/pgr-signs/#thm-pgr-sign-between">10.3</a></strong></p>
+<p>真分式 <strong><a href="/math3-zh-cn/read/s17/dividing-polynomials/pdiv-synthetic/#idx-59">7.4</a></strong></p>
+<p>移动的组合 <strong><a href="/math3-zh-cn/read/s17/moving-graphs/tr-combine/#thm-tr-combined">2.5</a></strong></p>
+<p>穿过与相切 <strong><a href="/math3-zh-cn/read/s17/polynomial-graphs/pgr-ends/#thm-pgr-cross-touch">10.2</a></strong></p>
+<p>竖直平移 <strong><a href="/math3-zh-cn/read/s17/moving-graphs/tr-up-down/#thm-tr-vertical">2.1</a></strong></p>
+<p>端点行为 <strong><a href="/math3-zh-cn/read/s17/polynomial-graphs/pgr-ends/#idx-81">10.1</a></strong></p>
+<p>符号表 <strong><a href="/math3-zh-cn/read/s17/sign-charts/sgn-chart/#idx-100">12.1</a></strong></p>
+<p>等价不等式 <strong><a href="/math3-zh-cn/read/s17/sign-charts/sgn-rational/#idx-104">12.4</a></strong></p>
+<p>纵向拉伸 <strong><a href="/math3-zh-cn/read/s17/moving-graphs/tr-stretch/#thm-tr-vertical-stretch">2.3</a></strong></p>
+<p>结合律 <strong><a href="/math3-zh-cn/read/s17/composite-functions/fcomp-row/#thm-fcomp-assoc">5.2</a></strong></p>
+<p>绝对值函数 <strong><a href="/math3-zh-cn/read/s17/absolute-value-functions/abs-distance/#idx-33">4.2</a></strong></p>
+<p>综合除法 <strong><a href="/math3-zh-cn/read/s17/dividing-polynomials/pdiv-synthetic/#idx-57">7.3</a></strong></p>
+<p>综合除法给出商和余式 <strong><a href="/math3-zh-cn/read/s17/dividing-polynomials/pdiv-synthetic/#thm-pdiv-synthetic">7.3</a></strong></p>
+<p>缺二次项的三次多项式 <strong><a href="/math3-zh-cn/read/s17/rational-roots/rrt-cubics/#idx-79">9.5</a></strong></p>
+<p>自然定义域 <strong><a href="/math3-zh-cn/read/s17/function-machine/dom-graph/#idx-9">1.4</a></strong></p>
+<p>迭代值 <strong><a href="/math3-zh-cn/read/s17/composite-functions/fcomp-iterate/#idx-39">5.5</a></strong></p>
+<p>重数 <strong><a href="/math3-zh-cn/read/s17/polynomial-graphs/pgr-ends/#idx-83">10.2</a></strong></p>
+<p>阶梯函数 <strong><a href="/math3-zh-cn/read/s17/absolute-value-functions/abs-steps/#idx-36">4.5</a></strong></p>
+<p>限制 <strong><a href="/math3-zh-cn/read/s17/inverse/finv-mirror/#idx-49">6.4</a></strong></p>
+<p>除法定理 <strong><a href="/math3-zh-cn/read/s17/dividing-polynomials/pdiv-long/#thm-pdiv-division">7.2</a></strong></p>
+<p>陪域 <strong><a href="/math3-zh-cn/read/s17/function-machine/dom-machine/#idx-2">1.1</a></strong></p>
+<p>零多项式 <strong><a href="/math3-zh-cn/read/s17/remainder-factor/rft-at-most-n/#idx-66">8.3</a></strong></p>
+<p>首一 <strong><a href="/math3-zh-cn/read/s17/dividing-polynomials/pdiv-long/#idx-56">7.2</a></strong></p>
+<p><span class="idxletter">N</span></p>
+<p>至多 n 个根 <strong><a href="/math3-zh-cn/read/s17/remainder-factor/rft-at-most-n/#thm-rft-at-most-n">8.3</a></strong></p>
+<p><span class="idxletter">X</span></p>
+<p>关于 x 轴的反射 <strong><a href="/math3-zh-cn/read/s17/moving-graphs/tr-stretch/#idx-19">2.4</a></strong></p>
+<p><span class="idxletter">Y</span></p>
+<p>关于 y 轴的反射 <strong><a href="/math3-zh-cn/read/s17/moving-graphs/tr-stretch/#idx-21">2.4</a></strong></p>
+<p>关于直线 y = x 的镜像 <strong><a href="/math3-zh-cn/read/s17/inverse/finv-mirror/#thm-finv-mirror">6.3</a></strong></p>
+</div>
+
+  </main>
+  <nav class="pager" aria-label="上一页和下一页"><a class="prev" rel="prev" href="/math3-zh-cn/read/s17/s17-milestone-check/"><span class="pager-word">上一页</span> <span class="pager-title">附录 A：里程碑检查</span></a></nav>
+</div>
+<footer class="colophon">
+  <div class="wrap colophon-in">
+    <p class="wordmark small">Math&#8202;<span>3.0</span></p>
+    <p><span data-built="于 {date} 从 math3-handbook {commit} 构建。">从 <a href="https://github.com/tamnd/math3-handbook">math3-handbook</a> 构建。</span> 作者：Duc-Tam Nguyen。</p>
+    <p class="fine">正文与插图：CC BY-NC-SA 4.0。</p>
+  </div>
+</footer>
+</body>
+</html>

@@ -1,0 +1,96 @@
+<!doctype html>
+<!--
+  The template of a page of the reader. `mhb site pages` (tamnd/math3-agent)
+  fills each  field and writes the result under site/read/ (and
+  site/vi/read/ for Vietnamese). Pages under site/ are never edited by hand.
+  This file is not deployed.
+
+  Fields: lang, title, description, canonical, alternates (the hreflang
+  links), home, home_label, skip, breadcrumbs_label, breadcrumbs, languages
+  (the links to the other languages), dark, volume_code, volume_title, toc,
+  toc_label, body, pager, footer, byline, licence, edition, font (the
+  regular face to preload), page_class (vol-page on the page of a volume,
+  shelf-page on /read/, else empty).
+-->
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>给家长和教师的说明: S16 欧几里得几何: Math 3.0</title>
+<meta name="description" content="给家长和教师的说明 本书面向九、十年级的学生。它以 S12 的几何和 S15 的代数为基础，并为 S19 的三角函数、S23 的向量以及更晚的 F1 证明做准备。学生自己阅读正文。你的任务是反复地问“这一步为什么是对的？”，并且只接受书中已经证明过的理由。 本书讲授的内容 本书的主题是证明。S12 ...">
+<meta name="color-scheme" content="light">
+<meta name="theme-color" content="#ffffff">
+<script src="/math3-zh-cn/js/theme.js?v=633878c387"></script>
+<link rel="canonical" href="https://math3.tamnd.com/zh-cn/read/s16/s16-for-parents/">
+<link rel="alternate" hreflang="en" href="https://math3.tamnd.com/read/s16/s16-for-parents/">
+<link rel="alternate" hreflang="zh-CN" href="https://math3.tamnd.com/zh-cn/read/s16/s16-for-parents/">
+<link rel="alternate" hreflang="x-default" href="https://math3.tamnd.com/read/s16/s16-for-parents/">
+<link rel="icon" href="/math3-zh-cn/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="/math3-zh-cn/fonts/libertinus-serif-regular.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/math3-zh-cn/katex/katex.css?v=c3f977bb52">
+<link rel="stylesheet" href="/math3-zh-cn/css/math3.css?v=613d522e01">
+<link rel="stylesheet" href="/math3-zh-cn/css/read.css?v=b2f2d30c12">
+<link rel="stylesheet" href="/math3-zh-cn/read/code-a6d4343f.css">
+<link rel="stylesheet" href="/math3-zh-cn/read/covers-7c7a815e.css">
+<script src="/math3-zh-cn/read/build.js?v=e5d7709452" defer></script>
+<script src="/math3-zh-cn/read/nav.js?v=9a3c330c10" defer></script>
+</head>
+<body class="reading ">
+<a class="skip" href="#main">跳到正文</a>
+<header class="masthead">
+  <div class="wrap masthead-in">
+    <a class="wordmark" href="/math3-zh-cn/" aria-label="Math 3.0，首页">Math&#8202;<span>3.0</span></a>
+    <nav aria-label="面包屑导航"><ol class="crumbs"><li><a href="/math3-zh-cn/">首页</a></li><li><a href="/math3-zh-cn/read/">阅读</a></li><li><a href="/math3-zh-cn/read/s16/">S16 欧几里得几何</a></li><li><span aria-current="page">给家长和教师的说明</span></li></ol></nav>
+    <nav class="langs" aria-label="语言"><a href="https://math3.tamnd.com/read/s16/s16-for-parents/" hreflang="en" lang="en">English</a></nav>
+    <button type="button" class="theme-switch" aria-pressed="false" hidden><span class="disc" aria-hidden="true"></span>深色</button>
+  </div>
+</header>
+<div class="wrap page">
+  <nav class="toc" aria-label="目录"><p class="toc-head"><a href="/math3-zh-cn/read/s16/">S16 欧几里得几何</a></p><ol class="toc-list"><li class="toc-front"><a href="/math3-zh-cn/read/s16/s16-how-to-use/">如何使用本书</a></li><li class="toc-front"><a href="/math3-zh-cn/read/s16/s16-how-to-use/#sec-s16-are-you-ready">你准备好了吗？</a></li><li class="toc-front"><a href="/math3-zh-cn/read/s16/s16-for-parents/" aria-current="page">给家长和教师的说明</a></li><li class="toc-chapter"><a href="/math3-zh-cn/read/s16/what-is-a-proof/"><span class="num">1</span> 什么是证明？公理、定义与定理</a></li><li class="toc-chapter"><a href="/math3-zh-cn/read/s16/congruent-triangles/"><span class="num">2</span> 全等三角形：SAS、ASA 与 SSS</a></li><li class="toc-chapter"><a href="/math3-zh-cn/read/s16/parallels-and-angle-sum/"><span class="num">3</span> 平行线与内角和：这一次有了证明</a></li><li class="toc-chapter"><a href="/math3-zh-cn/read/s16/isosceles-and-bisectors/"><span class="num">4</span> 等腰三角形与垂直平分线</a></li><li class="toc-chapter"><a href="/math3-zh-cn/read/s16/parallelograms/"><span class="num">5</span> 平行四边形与中位线定理</a></li><li class="toc-chapter"><a href="/math3-zh-cn/read/s16/similar-triangles/"><span class="num">6</span> 相似三角形与截线定理</a></li><li class="toc-chapter"><a href="/math3-zh-cn/read/s16/pythagoras-three-ways/"><span class="num">7</span> 勾股定理的三种证明</a></li><li class="toc-chapter"><a href="/math3-zh-cn/read/s16/circle-theorems/"><span class="num">8</span> 圆：弦、切线与圆周角</a></li><li class="toc-chapter"><a href="/math3-zh-cn/read/s16/centres-of-a-triangle/"><span class="num">9</span> 三线为何共点？三角形的各个心</a></li><li class="toc-chapter"><a href="/math3-zh-cn/read/s16/area-of-polygons/"><span class="num">10</span> 面积：从长方形到任意多边形</a></li><li class="toc-chapter"><a href="/math3-zh-cn/read/s16/constructions/"><span class="num">11</span> 尺规能做出什么？作图问题</a></li><li class="toc-chapter"><a href="/math3-zh-cn/read/s16/coordinate-proofs/"><span class="num">12</span> 坐标也能证明</a></li><li class="toc-back"><a href="/math3-zh-cn/read/s16/s16-milestone-check/">附录 A：里程碑检查</a></li><li class="toc-back"><a href="/math3-zh-cn/read/s16/s16-how-to-use/#sec-s16-answers">附录 B：测试答案</a></li><li class="toc-index"><a href="/math3-zh-cn/read/s16/index/">索引</a></li></ol></nav>
+  <main id="main" class="prose">
+<h1 id="sec-s16-for-parents">给家长和教师的说明</h1>
+<p>本书面向九、十年级的学生。它以 S12 的几何和 S15 的代数为基础，并为 S19 的三角函数、S23 的向量以及更晚的 F1 证明做准备。学生自己阅读正文。你的任务是反复地问“这一步为什么是对的？”，并且只接受书中已经证明过的理由。</p>
+<h2>本书讲授的内容</h2>
+<p>本书的主题是证明。S12 从观察图形得到的平行线性质出发，证明了内角和与勾股定理。本书则从一份公理清单出发，按欧几里得的方式由这些公理证明其余的一切。公理分成若干小组，在需要的地方出现。第 1 章给出关于点和直线、关于距离以及关于角的度量的公理。第 2 章加上全等三角形的公理 SAS，第 3 章加上平行线公理。面积公理留到第 10 章，两圆相交的公理留到第 11 章。带数字的直尺和带度数的量角器被写进公理之中，正如乔治·伯克霍夫 [<a href="#ref-front-s16-for-parents-birkhoff1932">Birkhoff 1932</a>] 的体系那样。这一选择使证明保持简短，并贴近先前各书的内容。希尔伯特的体系 [<a href="#ref-front-s16-for-parents-hilbert1902">Hilbert 1902</a>] 和欧几里得的体系 [<a href="#ref-front-s16-for-parents-heath1908">Heath 1908</a>] 回避数字，第 1 章的注释对它们作了比较。</p>
+<p>本书的里程碑是：学生能够从公理和先前的定理出发证明一条定理，可以用两列的形式，也可以用文字叙述的形式。主要的定理有全等判定、三角形内角和、相似判定、圆周角定理以及勾股定理。两列的形式先出现，因为它让每个理由都看得见。接着是文字叙述的形式，从第 6 章起，大多数证明都用成段文字写成，理由就写在句子当中。</p>
+<h3>四个常见的难点</h3>
+<h4>把待证结论当作前提的证明</h4>
+<p>学生在证明两个角相等时，如果写下了只有在这两个角相等时才成立的一步，就会犯错。这种错误叫做循环论证，在自己写的证明里很难看出来。第 1 章在一个陷阱方框里展示了它，许多习题也要求学生找出证明中有错的那一步。请要求学生从最后一行起倒着读证明，并检查每个理由是否都来自前面的某一行或某条先前的定理。</p>
+<h4>从图形中读出的断言</h4>
+<p>在一幅图中，两条线段看起来相等，三个点看起来在一条直线上，或者一个点看起来在三角形内部。学生常把这类观察当作证明中的一步。第 2 章展示那个著名的错误证明：每个三角形都是等腰三角形，其中的错误是一个点画在了错误的位置。请学生另画一幅形状不同的图，并说出每一步背后的公理或定理。</p>
+<h4>把定理与其逆定理混淆</h4>
+<p>“如果三角形有两条边相等，那么它有两个角相等”和“如果三角形有两个角相等，那么它有两条边相等”是两个不同的命题。两者都成立，但各自需要自己的证明。另一些逆命题是假的，比如“如果四边形的两条对角线相等，那么它是长方形”。从第 1 章起，本书对每条主要定理都会陈述其逆命题，并说明它是否成立。可以这样问学生：“这条定理说的是哪个方向？你这里需要的是哪个方向？”</p>
+<h4>全等三角形的顶点顺序写错</h4>
+<p>命题 <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi mathvariant="normal">△</mi><mi>A</mi><mi>B</mi><mi>C</mi><mo>≅</mo><mi mathvariant="normal">△</mi><mi>D</mi><mi>E</mi><mi>F</mi></mrow><annotation encoding="application/x-tex">\triangle ABC \cong \triangle DEF</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.8889em;vertical-align:-0.1944em;"></span><span class="mord">△</span><span class="mord mathnormal">A</span><span class="mord mathnormal" style="margin-right:0.0502em;">B</span><span class="mord mathnormal" style="margin-right:0.0715em;">C</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">≅</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="katex-base"><span class="katex-strut" style="height:0.8889em;vertical-align:-0.1944em;"></span><span class="mord">△</span><span class="mord mathnormal" style="margin-right:0.0278em;">D</span><span class="mord mathnormal" style="margin-right:0.0576em;">E</span><span class="mord mathnormal" style="margin-right:0.1389em;">F</span></span></span></span> 表示 <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>A</mi></mrow><annotation encoding="application/x-tex">A</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.6833em;"></span><span class="mord mathnormal">A</span></span></span></span> 与 <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>D</mi></mrow><annotation encoding="application/x-tex">D</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.6833em;"></span><span class="mord mathnormal" style="margin-right:0.0278em;">D</span></span></span></span> 对应、<span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>B</mi></mrow><annotation encoding="application/x-tex">B</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.6833em;"></span><span class="mord mathnormal" style="margin-right:0.0502em;">B</span></span></span></span> 与 <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>E</mi></mrow><annotation encoding="application/x-tex">E</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.6833em;"></span><span class="mord mathnormal" style="margin-right:0.0576em;">E</span></span></span></span> 对应、<span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>C</mi></mrow><annotation encoding="application/x-tex">C</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.6833em;"></span><span class="mord mathnormal" style="margin-right:0.0715em;">C</span></span></span></span> 与 <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>F</mi></mrow><annotation encoding="application/x-tex">F</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.6833em;"></span><span class="mord mathnormal" style="margin-right:0.1389em;">F</span></span></span></span> 对应。如果把同一对三角形错写成 <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi mathvariant="normal">△</mi><mi>A</mi><mi>B</mi><mi>C</mi><mo>≅</mo><mi mathvariant="normal">△</mi><mi>E</mi><mi>D</mi><mi>F</mi></mrow><annotation encoding="application/x-tex">\triangle ABC \cong \triangle EDF</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.8889em;vertical-align:-0.1944em;"></span><span class="mord">△</span><span class="mord mathnormal">A</span><span class="mord mathnormal" style="margin-right:0.0502em;">B</span><span class="mord mathnormal" style="margin-right:0.0715em;">C</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">≅</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="katex-base"><span class="katex-strut" style="height:0.8889em;vertical-align:-0.1944em;"></span><span class="mord">△</span><span class="mord mathnormal" style="margin-right:0.0576em;">E</span><span class="mord mathnormal" style="margin-right:0.0278em;">D</span><span class="mord mathnormal" style="margin-right:0.1389em;">F</span></span></span></span>，后面就会读出错误的对应相等关系。第 2 章用顶点之间的对应来定义全等，其习题要求在得出结论之前先写出对应关系。请学生在图上用同样数目的记号标出相等的部分，并按记号的顺序写出各个顶点。</p>
+<h3>在课程中如何使用本书</h3>
+<ul>
+<li>第 1 章至第 3 章是本书的基础，后面的每一章都需要它们。请给它们足够的时间。匆忙赶完前三章的班级会觉得后面的证明很难。</li>
+<li>在学时较短的课程中，讲面积的第 10 章和讲作图问题的第 11 章可以精简。第 12 章可以在第 7 章之后的任何时候讲授。</li>
+<li>请学生互相为对方写证明，并两人一组互相检查。证明是为读者写的，而另一个学生就是一位好读者。</li>
+<li>四星习题适合较强的学生和数学社团。其中许多来自基谢廖夫 [<a href="#ref-front-s16-for-parents-kiselev2006">Kiselev 2006</a>]、阿达马 [<a href="#ref-front-s16-for-parents-hadamard2008">Hadamard 2008</a>] 和鲁什奇克 [<a href="#ref-front-s16-for-parents-rusczyk2006">Rusczyk 2006</a>]。</li>
+</ul>
+<h3>资料来源</h3>
+<p>主题的顺序沿用基谢廖夫 [<a href="#ref-front-s16-for-parents-kiselev2006">Kiselev 2006</a>] 和雅各布斯 [<a href="#ref-front-s16-for-parents-jacobs2003">Jacobs 2003</a>]。用直尺和量角器表述的公理沿用伯克霍夫 [<a href="#ref-front-s16-for-parents-birkhoff1932">Birkhoff 1932</a>]，其形式取自他的论文所衍生出的中学课程。许多证明和问题来自阿达马 [<a href="#ref-front-s16-for-parents-hadamard2008">Hadamard 2008</a>]（他的书是法国经典的平面几何教程）以及鲁什奇克 [<a href="#ref-front-s16-for-parents-rusczyk2006">Rusczyk 2006</a>]（他为优秀学生写作）。从欧几里得的《几何原本》[<a href="#ref-front-s16-for-parents-heath1908">Heath 1908</a>] 到希尔伯特 [<a href="#ref-front-s16-for-parents-hilbert1902">Hilbert 1902</a>] 的公理历史，见第 1 章和第 3 章的注释。</p>
+<h2 id="works-s16-for-parents">参考文献</h2>
+<div class="mhbrefs">
+<p><span id="ref-front-s16-for-parents-birkhoff1932"></span>George David Birkhoff. A Set of Postulates for Plane Geometry, Based on Scale and Protractor. <em>Annals of Mathematics</em> 33, 329-345, 1932. <a href="https://doi.org/10.2307/1968336">doi:10.2307/1968336</a>. 用四条公设借助直尺和量角器把实数融入几何。1950 年以后许多中学课程都从这篇论文中选取公理。.</p>
+<p><span id="ref-front-s16-for-parents-hilbert1902"></span>David Hilbert. <em>The Foundations of Geometry</em>. Open Court, 1902. <a href="https://www.gutenberg.org/ebooks/17384" class="uri">https://www.gutenberg.org/ebooks/17384</a>. E. J. Townsend 翻译了 Hilbert 1899 年的 Grundlagen der Geometrie。书中给出 Euclid 几何的一套完整公理，分为五组，并说明哪些定理需要哪些公理。.</p>
+<p><span id="ref-front-s16-for-parents-heath1908"></span>Thomas L. Heath. <em>The Thirteen Books of Euclid’s Elements</em>. Cambridge University Press, 1908. <a href="https://archive.org/details/thirteenbooksofe00eucl" class="uri">https://archive.org/details/thirteenbooksofe00eucl</a>. 《几何原本》的标准英译本，共三卷，附有长篇注释。第一卷给出定义、公设与公理，并证明全等判定、内角和定理与勾股定理。.</p>
+<p><span id="ref-front-s16-for-parents-kiselev2006"></span>A. P. Kiselev. <em>Kiselev’s Geometry, Book I: Planimetry</em>. Sumizdat, 2006. Alexander Givental 据俄文原著改编。这是俄罗斯学校多年使用的平面几何课程，每个事实都由前面的结论简短证出，并含大量作图题。.</p>
+<p><span id="ref-front-s16-for-parents-hadamard2008"></span>Jacques Hadamard. <em>Lessons in Geometry, Volume I: Plane Geometry</em>. American Mathematical Society, 2008. Mark Saul 将这部 1898 年的法文教程译成了英文。本书从零开始证明中学的平面几何，收录了许多难题；Saul 的第二本书给出了这些题目的解答。.</p>
+<p><span id="ref-front-s16-for-parents-rusczyk2006"></span>Richard Rusczyk. <em>Introduction to Geometry</em>. Art of Problem Solving, 2006. 面向优秀学生的平面几何课程，以问题为主线。内容涵盖全等三角形与相似三角形、圆、三角形的中心和面积，并收录了大量竞赛题。.</p>
+<p><span id="ref-front-s16-for-parents-jacobs2003"></span>Harold R. Jacobs. <em>Geometry: Seeing, Doing, Understanding</em>. 第 3 版。 W. H. Freeman, 2003. 面向中学生的几何入门课程。从作图与尺规实验出发，进而证明平行线、全等与相似三角形以及勾股定理的有关事实。.</p>
+</div>
+<p class="page-src"><a href="https://github.com/tamnd/math3-handbook/blob/main/i18n/zh-cn/S16-euclidean-geometry/00-front/03-s16-for-parents.md">本页源文件</a></p>
+  </main>
+  <nav class="pager" aria-label="上一页和下一页"><a class="prev" rel="prev" href="/math3-zh-cn/read/s16/s16-how-to-use/"><span class="pager-word">上一页</span> <span class="pager-title">如何使用本书</span></a><a class="next" rel="next" href="/math3-zh-cn/read/s16/what-is-a-proof/"><span class="pager-word">下一页</span> <span class="pager-title"><span class="num">1</span> 什么是证明？公理、定义与定理</span></a></nav>
+</div>
+<footer class="colophon">
+  <div class="wrap colophon-in">
+    <p class="wordmark small">Math&#8202;<span>3.0</span></p>
+    <p><span data-built="于 {date} 从 math3-handbook {commit} 构建。">从 <a href="https://github.com/tamnd/math3-handbook">math3-handbook</a> 构建。</span> 作者：Duc-Tam Nguyen。</p>
+    <p class="fine">正文与插图：CC BY-NC-SA 4.0。</p>
+  </div>
+</footer>
+</body>
+</html>

@@ -1,0 +1,83 @@
+<!doctype html>
+<!--
+  The template of a page of the reader. `mhb site pages` (tamnd/math3-agent)
+  fills each  field and writes the result under site/read/ (and
+  site/vi/read/ for Vietnamese). Pages under site/ are never edited by hand.
+  This file is not deployed.
+
+  Fields: lang, title, description, canonical, alternates (the hreflang
+  links), home, home_label, skip, breadcrumbs_label, breadcrumbs, languages
+  (the links to the other languages), dark, volume_code, volume_title, toc,
+  toc_label, body, pager, footer, byline, licence, edition, font (the
+  regular face to preload), page_class (vol-page on the page of a volume,
+  shelf-page on /read/, else empty).
+-->
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>给教师和家长的说明: S22 统计学: Math 3.0</title>
+<meta name="description" content="给教师和家长的说明 本书供高中十一年级和十二年级的学生使用，年龄约为 16 至 18 岁。它在 S21 之后。学生能用乘法公式和条件概率计算概率，并且知道二项分布。从 S13 起，他们能用图象、平均数、中位数和四分位数描述数据。他们还没有遇到这样一个思想：从样本算出的数本身是随机的。 本书教什么 ...">
+<meta name="color-scheme" content="light">
+<meta name="theme-color" content="#ffffff">
+<script src="/math3-zh-cn/js/theme.js?v=633878c387"></script>
+<link rel="canonical" href="https://math3.tamnd.com/zh-cn/read/s22/s22-for-teachers/">
+<link rel="alternate" hreflang="en" href="https://math3.tamnd.com/read/s22/s22-for-teachers/">
+<link rel="alternate" hreflang="zh-CN" href="https://math3.tamnd.com/zh-cn/read/s22/s22-for-teachers/">
+<link rel="alternate" hreflang="x-default" href="https://math3.tamnd.com/read/s22/s22-for-teachers/">
+<link rel="icon" href="/math3-zh-cn/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="/math3-zh-cn/fonts/libertinus-serif-regular.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/math3-zh-cn/katex/katex.css?v=c3f977bb52">
+<link rel="stylesheet" href="/math3-zh-cn/css/math3.css?v=613d522e01">
+<link rel="stylesheet" href="/math3-zh-cn/css/read.css?v=b2f2d30c12">
+<link rel="stylesheet" href="/math3-zh-cn/read/code-a6d4343f.css">
+<link rel="stylesheet" href="/math3-zh-cn/read/covers-53988cd2.css">
+<script src="/math3-zh-cn/read/build.js?v=e5d7709452" defer></script>
+<script src="/math3-zh-cn/read/nav.js?v=9a3c330c10" defer></script>
+</head>
+<body class="reading ">
+<a class="skip" href="#main">跳到正文</a>
+<header class="masthead">
+  <div class="wrap masthead-in">
+    <a class="wordmark" href="/math3-zh-cn/" aria-label="Math 3.0，首页">Math&#8202;<span>3.0</span></a>
+    <nav aria-label="面包屑导航"><ol class="crumbs"><li><a href="/math3-zh-cn/">首页</a></li><li><a href="/math3-zh-cn/read/">阅读</a></li><li><a href="/math3-zh-cn/read/s22/">S22 统计学</a></li><li><span aria-current="page">给教师和家长的说明</span></li></ol></nav>
+    <nav class="langs" aria-label="语言"><a href="https://math3.tamnd.com/read/s22/s22-for-teachers/" hreflang="en" lang="en">English</a></nav>
+    <button type="button" class="theme-switch" aria-pressed="false" hidden><span class="disc" aria-hidden="true"></span>深色</button>
+  </div>
+</header>
+<div class="wrap page">
+  <nav class="toc" aria-label="目录"><p class="toc-head"><a href="/math3-zh-cn/read/s22/">S22 统计学</a></p><ol class="toc-list"><li class="toc-front"><a href="/math3-zh-cn/read/s22/s22-how-to-use/">如何使用本书</a></li><li class="toc-front"><a href="/math3-zh-cn/read/s22/s22-how-to-use/#sec-s22-are-you-ready">你准备好了吗？</a></li><li class="toc-front"><a href="/math3-zh-cn/read/s22/s22-for-teachers/" aria-current="page">给教师和家长的说明</a></li><li class="toc-chapter"><a href="/math3-zh-cn/read/s22/studies-experiments/"><span class="num">1</span> 问的是谁？研究与试验</a></li><li class="toc-chapter"><a href="/math3-zh-cn/read/s22/distributions/"><span class="num">2</span> 描述一个分布</a></li><li class="toc-chapter"><a href="/math3-zh-cn/read/s22/standard-deviation/"><span class="num">3</span> 标准差</a></li><li class="toc-chapter"><a href="/math3-zh-cn/read/s22/normal-curve/"><span class="num">4</span> 正态曲线</a></li><li class="toc-chapter"><a href="/math3-zh-cn/read/s22/z-scores/"><span class="num">5</span> z 分数与百分位数</a></li><li class="toc-chapter"><a href="/math3-zh-cn/read/s22/correlation/"><span class="num">6</span> 相关</a></li><li class="toc-chapter"><a href="/math3-zh-cn/read/s22/least-squares-line/"><span class="num">7</span> 最小二乘直线</a></li><li class="toc-chapter"><a href="/math3-zh-cn/read/s22/sampling-distributions/"><span class="num">8</span> 样本在变：抽样分布</a></li><li class="toc-chapter"><a href="/math3-zh-cn/read/s22/confidence-intervals/"><span class="num">9</span> 我们有多大把握？置信区间</a></li><li class="toc-chapter"><a href="/math3-zh-cn/read/s22/significance-tests/"><span class="num">10</span> 这是偶然吗？显著性检验</a></li><li class="toc-chapter"><a href="/math3-zh-cn/read/s22/mistakes/"><span class="num">11</span> 统计中的谬误</a></li><li class="toc-back"><a href="/math3-zh-cn/read/s22/s22-milestone-check/">附录 A：里程碑检查</a></li><li class="toc-back"><a href="/math3-zh-cn/read/s22/s22-how-to-use/#sec-s22-answers">附录 B：里程碑检查的答案</a></li><li class="toc-back"><a href="/math3-zh-cn/read/s22/s22-after/">附录 C：接下来去哪里</a></li><li class="toc-notation"><a href="/math3-zh-cn/read/s22/notation/">记号</a></li><li class="toc-index"><a href="/math3-zh-cn/read/s22/notation/#index">索引</a></li></ol></nav>
+  <main id="main" class="prose">
+<h1 id="sec-s22-for-teachers">给教师和家长的说明</h1>
+<p>本书供高中十一年级和十二年级的学生使用，年龄约为 16 至 18 岁。它在 S21 之后。学生能用乘法公式和条件概率计算概率，并且知道二项分布。从 S13 起，他们能用图象、平均数、中位数和四分位数描述数据。他们还没有遇到这样一个思想：从样本算出的数本身是随机的。</p>
+<h2>本书教什么</h2>
+<p>本书分三步建立统计推理：数据是如何产生的、样本如何变化，以及效应必须多大才能表明它不是偶然造成的。第 1 章讲研究的设计，因为任何计算都无法补救来自有偏样本或缺乏对照组的数据。第 2 章到第 5 章描述一个变量：它的形状、中心、离散程度，以及作为许多分布模型的正态曲线。第 6 章和第 7 章用相关系数和最小二乘直线描述两个变量。第 8 章到第 10 章是本书的核心：抽样分布、置信区间和显著性检验。第 11 章汇集常见的错误。</p>
+<p>学完本书，学生能计算并解释比例或平均数的置信区间，检验一个简单的假设，并拟合和评判一条最小二乘直线。</p>
+<h3>这一层次的证明</h3>
+<p>本书的命题都有完整的证明，使用 S20 中的求和代数与 S21 中的概率。例如：偏差之和为 0、相关系数介于 <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo>−</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">-1</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.7278em;vertical-align:-0.0833em;"></span><span class="mord">−</span><span class="mord">1</span></span></span></span> 和 1 之间，以及最小二乘直线经过均值点这几个事实。最小二乘直线通过配方求出，不用微积分。样本比例的标准误公式来自二项分布。</p>
+<p>有三个事实不加证明地使用，正文每次都说明这一点：正态曲线的公式、其下面积为 1，以及中心极限定理。第 9 章还不加证明地使用用于小样本的 t 分布。它们的证明需要微积分和 P1 中的概率。本书用表格和模拟检验它们，让学生在应用之前看到它们成立。</p>
+<h3>四个常见的难点</h3>
+<h4>把相关读成因果</h4>
+<p>学生看到强相关，就断定一个变量导致另一个变量。第 1 章给出理由说明为什么只有随机化试验才能显示因果，第 6 章用混杂变量回到这一点。每当出现相关时，问“还有什么能解释这一点？”，并请学生说出第三个变量。</p>
+<h4>把 p 值读成假设为真的概率</h4>
+<p>p 值 0.03 并不是说原假设有 3% 的概率为真。它的意思是：如果原假设为真，像数据这样极端的结果大约每 100 次中会出现 3 次。第 10 章用一句话陈述正确的解读，并要求学生用自己的话重述。这种混淆与 S21 中把 <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>P</mi><mo stretchy="false">(</mo><mi>A</mi><mo>∣</mo><mi>B</mi><mo stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">P(A \mid B)</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mord mathnormal" style="margin-right:0.1389em;">P</span><span class="mopen">(</span><span class="mord mathnormal">A</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">∣</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="katex-base"><span class="katex-strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mord mathnormal" style="margin-right:0.0502em;">B</span><span class="mclose">)</span></span></span></span> 与 <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>P</mi><mo stretchy="false">(</mo><mi>B</mi><mo>∣</mo><mi>A</mi><mo stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">P(B \mid A)</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mord mathnormal" style="margin-right:0.1389em;">P</span><span class="mopen">(</span><span class="mord mathnormal" style="margin-right:0.0502em;">B</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">∣</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="katex-base"><span class="katex-strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mord mathnormal">A</span><span class="mclose">)</span></span></span></span> 混淆相同，第 11 章用医学检测展示这一联系。</p>
+<h4>有偏样本</h4>
+<p>学生信任大样本。但有偏的大样本会以很高的精度给出错误答案。第 1 章用一次超过两百万人的著名民意调查说明这一点。第 9 章和第 10 章的公式只对随机样本成立，而“自我检查”的题目常常先问数据是如何收集的。</p>
+<h4>两个标准差</h4>
+<p>计算器显示两个标准差按键，除数分别是 <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>n</mi></mrow><annotation encoding="application/x-tex">n</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.4306em;"></span><span class="mord mathnormal">n</span></span></span></span> 和 <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>n</mi><mo>−</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">n - 1</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.6667em;vertical-align:-0.0833em;"></span><span class="mord mathnormal">n</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">−</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="katex-base"><span class="katex-strut" style="height:0.6444em;"></span><span class="mord">1</span></span></span></span>。第 3 章用除数 <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>n</mi></mrow><annotation encoding="application/x-tex">n</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.4306em;"></span><span class="mord mathnormal">n</span></span></span></span> 定义一列数的标准差，用除数 <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>n</mi><mo>−</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">n - 1</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.6667em;vertical-align:-0.0833em;"></span><span class="mord mathnormal">n</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">−</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="katex-base"><span class="katex-strut" style="height:0.6444em;"></span><span class="mord">1</span></span></span></span> 定义样本标准差 <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>s</mi></mrow><annotation encoding="application/x-tex">s</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.4306em;"></span><span class="mord mathnormal">s</span></span></span></span>，用于估计总体。告诉学生，对于大样本这两个数很接近，而对于小样本这一选择很重要。</p>
+<h3>如何在课堂上使用本书</h3>
+<p>每章有四节或五节，每节适合两到三课时。每节末尾的“自我检查”题目可作为下一课时的简短开头。带一颗星和两颗星的习题是所有人的练习。带三颗星的习题适合小组合作。每章末尾的“讨论”题目用于两人或全班讨论。每章以一个使用真实数据的小项目结束，学生可以把它展示给他人。</p>
+<p>统计学最好用学生自己收集的数据来学习。一个班级可以为第 2 章到第 7 章测量身高和臂展，为第 8 章抛硬币，为第 9 章和第 10 章在学校做一次小型民意调查。电子表格让计算变得快捷，它的随机数让模拟变得容易。</p>
+<p class="page-src"><a href="https://github.com/tamnd/math3-handbook/blob/main/i18n/zh-cn/S22-statistics/00-front/03-s22-for-teachers.md">本页源文件</a></p>
+  </main>
+  <nav class="pager" aria-label="上一页和下一页"><a class="prev" rel="prev" href="/math3-zh-cn/read/s22/s22-how-to-use/"><span class="pager-word">上一页</span> <span class="pager-title">如何使用本书</span></a><a class="next" rel="next" href="/math3-zh-cn/read/s22/studies-experiments/"><span class="pager-word">下一页</span> <span class="pager-title"><span class="num">1</span> 问的是谁？研究与试验</span></a></nav>
+</div>
+<footer class="colophon">
+  <div class="wrap colophon-in">
+    <p class="wordmark small">Math&#8202;<span>3.0</span></p>
+    <p><span data-built="于 {date} 从 math3-handbook {commit} 构建。">从 <a href="https://github.com/tamnd/math3-handbook">math3-handbook</a> 构建。</span> 作者：Duc-Tam Nguyen。</p>
+    <p class="fine">正文与插图：CC BY-NC-SA 4.0。</p>
+  </div>
+</footer>
+</body>
+</html>

@@ -1,0 +1,348 @@
+<!doctype html>
+<!--
+  The template of a page of the reader. `mhb site pages` (tamnd/math3-agent)
+  fills each  field and writes the result under site/read/ (and
+  site/vi/read/ for Vietnamese). Pages under site/ are never edited by hand.
+  This file is not deployed.
+
+  Fields: lang, title, description, canonical, alternates (the hreflang
+  links), home, home_label, skip, breadcrumbs_label, breadcrumbs, languages
+  (the links to the other languages), dark, volume_code, volume_title, toc,
+  toc_label, body, pager, footer, byline, licence, edition, font (the
+  regular face to preload), page_class (vol-page on the page of a volume,
+  shelf-page on /read/, else empty).
+-->
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>5 小数乘法: S6 小数与百分数: Math 3.0</title>
+<meta name="description" content="5 小数乘法 小兰和本在学校操场的一角搭一个小花坛。这个花坛长 0.6 m，宽 0.4 m。他们想为它买土，所以需要知道它的面积。图 5.1 展示了位于一个 1 m 乘 1 m 正方形中的花坛。 图 5.1. 一个 1 m 乘 1 m 的正方形，被分成 100 个小正方形。角落里涂色的花坛长 0.6 m，宽 0.4 ...">
+<meta name="color-scheme" content="light">
+<meta name="theme-color" content="#ffffff">
+<script src="/math3-zh-cn/js/theme.js?v=633878c387"></script>
+<link rel="canonical" href="https://math3.tamnd.com/zh-cn/read/s6/multiplying-decimals/">
+<link rel="alternate" hreflang="en" href="https://math3.tamnd.com/read/s6/multiplying-decimals/">
+<link rel="alternate" hreflang="zh-CN" href="https://math3.tamnd.com/zh-cn/read/s6/multiplying-decimals/">
+<link rel="alternate" hreflang="x-default" href="https://math3.tamnd.com/read/s6/multiplying-decimals/">
+<link rel="icon" href="/math3-zh-cn/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="/math3-zh-cn/fonts/libertinus-serif-regular.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/math3-zh-cn/katex/katex.css?v=c3f977bb52">
+<link rel="stylesheet" href="/math3-zh-cn/css/math3.css?v=613d522e01">
+<link rel="stylesheet" href="/math3-zh-cn/css/read.css?v=b2f2d30c12">
+<link rel="stylesheet" href="/math3-zh-cn/read/code-a6d4343f.css">
+<link rel="stylesheet" href="/math3-zh-cn/read/covers-34b99f63.css">
+<script src="/math3-zh-cn/read/build.js?v=e5d7709452" defer></script>
+<script src="/math3-zh-cn/read/nav.js?v=9a3c330c10" defer></script>
+</head>
+<body class="reading ">
+<a class="skip" href="#main">跳到正文</a>
+<header class="masthead">
+  <div class="wrap masthead-in">
+    <a class="wordmark" href="/math3-zh-cn/" aria-label="Math 3.0，首页">Math&#8202;<span>3.0</span></a>
+    <nav aria-label="面包屑导航"><ol class="crumbs"><li><a href="/math3-zh-cn/">首页</a></li><li><a href="/math3-zh-cn/read/">阅读</a></li><li><a href="/math3-zh-cn/read/s6/">S6 小数与百分数</a></li><li><span aria-current="page"><span class="num">5</span> 小数乘法</span></li></ol></nav>
+    <nav class="langs" aria-label="语言"><a href="https://math3.tamnd.com/read/s6/multiplying-decimals/" hreflang="en" lang="en">English</a></nav>
+    <button type="button" class="theme-switch" aria-pressed="false" hidden><span class="disc" aria-hidden="true"></span>深色</button>
+  </div>
+</header>
+<div class="wrap page">
+  <nav class="toc" aria-label="目录"><p class="toc-head"><a href="/math3-zh-cn/read/s6/">S6 小数与百分数</a></p><ol class="toc-list"><li class="toc-front"><a href="/math3-zh-cn/read/s6/s6-how-to-use/">如何使用本书</a></li><li class="toc-front"><a href="/math3-zh-cn/read/s6/s6-how-to-use/#sec-s6-are-you-ready">准备好了吗？</a></li><li class="toc-front"><a href="/math3-zh-cn/read/s6/s6-for-parents/">给家长和教师的说明</a></li><li class="toc-chapter"><a href="/math3-zh-cn/read/s6/tenths-and-hundredths/"><span class="num">1</span> 十分位与百分位</a></li><li class="toc-chapter"><a href="/math3-zh-cn/read/s6/decimal-places/"><span class="num">2</span> 小数点在哪里？小数位</a></li><li class="toc-chapter"><a href="/math3-zh-cn/read/s6/comparing-rounding/"><span class="num">3</span> 比较小数与四舍五入</a></li><li class="toc-chapter"><a href="/math3-zh-cn/read/s6/adding-subtracting-decimals/"><span class="num">4</span> 小数加法与减法</a></li><li class="toc-chapter"><a href="/math3-zh-cn/read/s6/multiplying-decimals/" aria-current="page"><span class="num">5</span> 小数乘法</a><ol><li><a href="/math3-zh-cn/read/s6/multiplying-decimals/dmul-by-whole/"><span class="num">5.1</span> 小数乘整数</a></li><li><a href="/math3-zh-cn/read/s6/multiplying-decimals/dmul-by-whole/#sec-dmul-part-of"><span class="num">5.2</span> 乘一个小于 1 的数</a></li><li><a href="/math3-zh-cn/read/s6/multiplying-decimals/dmul-by-whole/#sec-dmul-tenths"><span class="num">5.3</span> 十分之一乘十分之一</a></li><li><a href="/math3-zh-cn/read/s6/multiplying-decimals/dmul-count-places/"><span class="num">5.4</span> 数小数点后的位数</a></li><li><a href="/math3-zh-cn/read/s6/multiplying-decimals/dmul-count-places/#sec-dmul-estimate"><span class="num">5.5</span> 先估计，再相乘</a></li><li><a href="/math3-zh-cn/read/s6/multiplying-decimals/#notes">注记</a></li><li><a href="/math3-zh-cn/read/s6/multiplying-decimals/#summary">小结</a></li><li><a href="/math3-zh-cn/read/s6/multiplying-decimals/dmul-count-places/#exercises-5">习题</a></li></ol></li><li class="toc-chapter"><a href="/math3-zh-cn/read/s6/dividing-decimals/"><span class="num">6</span> 小数除法</a></li><li class="toc-chapter"><a href="/math3-zh-cn/read/s6/repeating-decimals/"><span class="num">7</span> 1/3 为什么会除不尽？循环小数</a></li><li class="toc-chapter"><a href="/math3-zh-cn/read/s6/metric-system/"><span class="num">8</span> 米、厘米和毫米：公制</a></li><li class="toc-chapter"><a href="/math3-zh-cn/read/s6/out-of-a-hundred/"><span class="num">9</span> 每一百份中占多少：百分数</a></li><li class="toc-chapter"><a href="/math3-zh-cn/read/s6/percent-of-amount/"><span class="num">10</span> 求一个数的百分之几：折扣与成绩</a></li><li class="toc-chapter"><a href="/math3-zh-cn/read/s6/line-graphs/"><span class="num">11</span> 折线图象</a></li><li class="toc-back"><a href="/math3-zh-cn/read/s6/s6-milestone-check/">附录 A：里程碑检查</a></li><li class="toc-back"><a href="/math3-zh-cn/read/s6/s6-how-to-use/#sec-s6-answers">附录 B：测试答案</a></li><li class="toc-index"><a href="/math3-zh-cn/read/s6/index/">索引</a></li></ol></nav>
+  <main id="main" class="prose">
+<h1 id="sec-multiplying-decimals"><span class="num">5</span> 小数乘法</h1>
+<p>小兰和本在学校操场的一角搭一个小花坛。这个花坛长 0.6 m，宽 0.4 m。他们想为它买土，所以需要知道它的面积。<a href="#fig-dmul-opening">图 5.1</a> 展示了位于一个 1 m 乘 1 m 正方形中的花坛。</p>
+<figure id="fig-dmul-opening" class="fig fig-w50">
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape" version="1.1" viewBox="0 0 192.27 167.73" width="192" height="168" class="fig-img" role="img" aria-label="A square of 1 metre by 1 metre cut into 100 small squares. A shaded garden bed of 0.6 metres by 0.4 metres covers 24 small squares in the bottom left corner." data-fig="s6-dmul-opening">
+<defs>
+<path id="s6-dmul-opening--font_1_17" d="M.22799683-.009765625C.30499269-.009765625 .42199708 .068237308 .42199708 .3032837 .42199708 .40231324 .397995 .48731996 .35398866 .54533389 .32798768 .5803375 .28599549 .61035159 .23199463 .61035159 .1329956 .61035159 .038986207 .49232484 .038986207 .294281 .038986207 .18725586 .07199097 .0872345 .1269989 .032226564 .15499878 .0042266848 .18899536-.009765625 .22799683-.009765625M.23199463 .5753479C.24899292 .5753479 .2649994 .56933596 .2769928 .55833438 .30799867 .5323334 .33499146 .4563141 .33499146 .32229615 .33499146 .23027039 .33198548 .16725159 .31799317 .116241458 .29599 .034225465 .24699402 .025222779 .22898865 .025222779 .13598633 .025222779 .12599182 .19625855 .12599182 .28327943 .12599182 .5293274 .18699646 .5753479 .23199463 .5753479Z"/>
+<path id="s6-dmul-opening--font_1_15" d="M.056991579 .04322815C.056991579 .014221191 .08099365-.009765625 .10998535-.009765625 .13899231-.009765625 .16299439 .014221191 .16299439 .04322815 .16299439 .07221985 .13899231 .096221927 .10998535 .096221927 .08099365 .096221927 .056991579 .07221985 .056991579 .04322815Z"/>
+<path id="s6-dmul-opening--font_1_23" d="M.14399719 .3432312C.17098999 .43421937 .23498535 .53523257 .36799623 .58522036 .36799623 .597229 .3639984 .6062317 .35598756 .6112213 .25498963 .58122256 .19299317 .53923037 .13699341 .4742279 .07499695 .40222169 .04399109 .31123353 .04399109 .23223877 .04399109 .029251099 .15899658-.0107421879 .23599243-.0107421879 .36698915-.0107421879 .42099 .116241458 .42099 .20223999 .42099 .28823854 .375 .36523438 .23899842 .36523438 .21299744 .36523438 .17399597 .3572235 .14399719 .3432312M.1349945 .30723573C.16799927 .32922364 .20098877 .3302307 .21798706 .3302307 .31599427 .3302307 .33799745 .23423767 .33799745 .18423462 .33799745 .07424927 .29599 .024246216 .24699402 .024246216 .18399048 .024246216 .1269989 .058242799 .1269989 .22923279 .1269989 .25222779 .1289978 .27822877 .1349945 .30723573Z"/>
+<path id="s6-dmul-opening--font_2_78" d="M.16999817 .35830689C.16899109 .38833619 .16699219 .42436219 .1619873 .43437196 .1599884 .43937684 .1579895 .4423828 .1499939 .4423828 .12199402 .43136598 .09599304 .42236329 .026992798 .4133606 .024993897 .40734864 .026992798 .39134217 .0289917 .3853302 .08299255 .38032533 .09399414 .37532044 .09399414 .317276V.12213135C.09399414 .04006958 .08099365 .035064699 .025985718 .031066895 .019989014 .025054932 .019989014 .004043579 .025985718-.001953125 .055999757-.0009613037 .09399414 .000045776369 .13398743 .000045776369 .17399597 .000045776369 .20498657-.0009613037 .23498535-.001953125 .24099732 .004043579 .24099732 .025054932 .23498535 .031066895 .18399048 .036071779 .17298889 .04006958 .17298889 .12213135V.28625489C.17298889 .3073578 .18199158 .3193817 .18998719 .3283844 .22999573 .36743165 .2669983 .38745118 .2979889 .38745118 .33599855 .38745118 .3639984 .36341859 .3639984 .2963562V.122161868C.3639984 .04008484 .35598756 .035079957 .3019867 .031066895 .29699708 .02507019 .29699708 .004043579 .3019867-.001953125 .32699586-.0009613037 .3639984 .000045776369 .4039917 .000045776369 .44400025 .000045776369 .47698976-.0009613037 .5019989-.001953125 .5069885 .004043579 .5069885 .02507019 .5019989 .031066895 .45199586 .035079957 .44299317 .04008484 .44299317 .122161868V.28134156C.44299317 .29534913 .44299317 .3093567 .44198609 .32138063 .48999024 .37443543 .5349884 .38745118 .57398989 .38745118 .6119995 .38745118 .6339874 .36541749 .6339874 .2983551V.122161868C.6339874 .04008484 .6239929 .035079957 .57199099 .031066895 .5669861 .02507019 .5669861 .004043579 .57199099-.001953125 .5970001-.0009613037 .6339874 .000045776369 .673996 .000045776369 .71398928 .000045776369 .7489929-.0009613037 .7769928-.001953125 .7819977 .004043579 .7819977 .02507019 .7769928 .031066895 .7220001 .035079957 .71299746 .04008484 .71299746 .122161868V.28033448C.71299746 .36943055 .69799807 .43945313 .6100006 .43945313 .5589905 .43945313 .49699403 .42044068 .44499208 .36541749 .44198609 .36242677 .43598939 .35742188 .43399049 .36642457 .4249878 .4074402 .38598634 .43945313 .33399964 .43945313 .27598573 .43945313 .22399903 .40544129 .18199158 .3584137 .1769867 .35331727 .17098999 .34629823 .16999817 .35830689Z"/>
+<path id="s6-dmul-opening--font_1_21" d="M.42999269 .21887207H.34700013V.51123049C.34700013 .5612793 .34700013 .60032656 .34899903 .6083374L.34700013 .61035159H.31498719C.30799867 .61035159 .30299378 .6043396 .29899598 .5993347 .23599243 .52223208 .11999512 .3570404 .027999878 .21386719 .0309906 .1988678 .036987306 .171875 .066986087 .171875H.2709961V.07998657C.2709961 .03404236 .23298645 .03404236 .18998719 .031036377 .18399048 .025039673 .18399048 .004043579 .18998719-.001953125 .22200012-.0009613037 .2619934 .000045776369 .30799867 .000045776369 .34700013 .000045776369 .3849945-.0009613037 .4169922-.001953125 .4229889 .004043579 .4229889 .025039673 .4169922 .031036377 .36799623 .03503418 .34700013 .03303528 .34700013 .07998657V.171875H.41600038C.42999269 .171875 .44499208 .19087219 .44499208 .2028656 .44499208 .2128601 .44099427 .21887207 .42999269 .21887207M.2709961 .5072174V.21887207H.07998657C.1309967 .30096437 .20199585 .4131012 .2709961 .5072174Z"/>
+<path id="s6-dmul-opening--font_1_18" d="M.28799439 .12210083V.46931459C.28799439 .52934268 .2889862 .5903778 .29100038 .60339358 .29100038 .60839846 .2889862 .60839846 .2849884 .60839846 .22999573 .57437136 .1769867 .5493622 .08898926 .5083313 .09098816 .4973297 .09498596 .48731996 .10398865 .48130799 .1499939 .50032046 .17199707 .5063324 .19099427 .5063324 .20799256 .5063324 .21099854 .48231507 .21099854 .44828797V.12210083C.21099854 .03904724 .18399048 .03404236 .11399841 .031036377 .10798645 .025039673 .10798645 .004043579 .11399841-.001953125 .16299439-.0009613037 .19898987 .000045776369 .25299073 .000045776369 .30099488 .000045776369 .32499696-.0009613037 .375-.001953125 .3809967 .004043579 .3809967 .025039673 .375 .031036377 .30499269 .03404236 .28799439 .03904724 .28799439 .12210083Z"/>
+</defs>
+<path transform="matrix(1,0,0,-1,-20.825669,-5.4731447)" d="M57.82729-151.82559H70.32849V-139.32437H57.82729Z" fill="#9ab0ca"/>
+<path transform="matrix(1,0,0,-1,-20.825669,-5.4731447)" stroke-width=".49814" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#1f2328" d="M57.82729-151.82559H70.32849V-139.32437H57.82729Z"/>
+<path transform="matrix(1,0,0,-1,-20.825669,-5.4731447)" d="M57.82729-139.32437H70.32849V-126.79504H57.82729Z" fill="#9ab0ca"/>
+<path transform="matrix(1,0,0,-1,-20.825669,-5.4731447)" stroke-width=".49814" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#1f2328" d="M57.82729-139.32437H70.32849V-126.79504H57.82729Z"/>
+<path transform="matrix(1,0,0,-1,-20.825669,-5.4731447)" d="M57.82729-126.79504H70.32849V-114.29425H57.82729Z" fill="#9ab0ca"/>
+<path transform="matrix(1,0,0,-1,-20.825669,-5.4731447)" stroke-width=".49814" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#1f2328" d="M57.82729-126.79504H70.32849V-114.29425H57.82729Z"/>
+<path transform="matrix(1,0,0,-1,-20.825669,-5.4731447)" d="M57.82729-114.29425H70.32849V-101.79349H57.82729Z" fill="#9ab0ca"/>
+<path transform="matrix(1,0,0,-1,-20.825669,-5.4731447)" stroke-width=".49814" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#1f2328" d="M57.82729-114.29425H70.32849V-101.79349H57.82729Z"/>
+<path transform="matrix(1,0,0,-1,-20.825669,-5.4731447)" d="M57.82729-101.79349H70.32849V-89.26416H57.82729Z" fill="#ffffff"/>
+<path transform="matrix(1,0,0,-1,-20.825669,-5.4731447)" stroke-width=".49814" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#1f2328" d="M57.82729-101.79349H70.32849V-89.26416H57.82729Z"/>
+<path transform="matrix(1,0,0,-1,-20.825669,-5.4731447)" d="M57.82729-89.26416H70.32849V-76.76294H57.82729Z" fill="#ffffff"/>
+<path transform="matrix(1,0,0,-1,-20.825669,-5.4731447)" stroke-width=".49814" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#1f2328" d="M57.82729-89.26416H70.32849V-76.76294H57.82729Z"/>
+<path transform="matrix(1,0,0,-1,-20.825669,-5.4731447)" d="M57.82729-76.76294H70.32849V-64.26216H57.82729Z" fill="#ffffff"/>
+<path transform="matrix(1,0,0,-1,-20.825669,-5.4731447)" stroke-width=".49814" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#1f2328" d="M57.82729-76.76294H70.32849V-64.26216H57.82729Z"/>
+<path transform="matrix(1,0,0,-1,-20.825669,-5.4731447)" d="M57.82729-64.26216H70.32849V-51.73283H57.82729Z" fill="#ffffff"/>
+<path transform="matrix(1,0,0,-1,-20.825669,-5.4731447)" stroke-width=".49814" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#1f2328" d="M57.82729-64.26216H70.32849V-51.73283H57.82729Z"/>
+<path transform="matrix(1,0,0,-1,-20.825669,-5.4731447)" d="M57.82729-51.73283H70.32849V-39.23206H57.82729Z" fill="#ffffff"/>
+<path transform="matrix(1,0,0,-1,-20.825669,-5.4731447)" stroke-width=".49814" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#1f2328" d="M57.82729-51.73283H70.32849V-39.23206H57.82729Z"/>
+<path transform="matrix(1,0,0,-1,-20.825669,-5.4731447)" d="M57.82729-39.23206H70.32849V-26.73085H57.82729Z" fill="#ffffff"/>
+<path transform="matrix(1,0,0,-1,-20.825669,-5.4731447)" stroke-width=".49814" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#1f2328" d="M57.82729-39.23206H70.32849V-26.73085H57.82729Z"/>
+<path transform="matrix(1,0,0,-1,-20.825669,-5.4731447)" d="M70.32849-151.82559H82.85783V-139.32437H70.32849Z" fill="#9ab0ca"/>
+<path transform="matrix(1,0,0,-1,-20.825669,-5.4731447)" stroke-width=".49814" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#1f2328" d="M70.32849-151.82559H82.85783V-139.32437H70.32849Z"/>
+<path transform="matrix(1,0,0,-1,-20.825669,-5.4731447)" d="M70.32849-139.32437H82.85783V-126.79504H70.32849Z" fill="#9ab0ca"/>
+<path transform="matrix(1,0,0,-1,-20.825669,-5.4731447)" stroke-width=".49814" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#1f2328" d="M70.32849-139.32437H82.85783V-126.79504H70.32849Z"/>
+<path transform="matrix(1,0,0,-1,-20.825669,-5.4731447)" d="M70.32849-126.79504H82.85783V-114.29425H70.32849Z" fill="#9ab0ca"/>
+<path transform="matrix(1,0,0,-1,-20.825669,-5.4731447)" stroke-width=".49814" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#1f2328" d="M70.32849-126.79504H82.85783V-114.29425H70.32849Z"/>
+<path transform="matrix(1,0,0,-1,-20.825669,-5.4731447)" d="M70.32849-114.29425H82.85783V-101.79349H70.32849Z" fill="#9ab0ca"/>
+<path transform="matrix(1,0,0,-1,-20.825669,-5.4731447)" stroke-width=".49814" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#1f2328" d="M70.32849-114.29425H82.85783V-101.79349H70.32849Z"/>
+<path transform="matrix(1,0,0,-1,-20.825669,-5.4731447)" d="M70.32849-101.79349H82.85783V-89.26416H70.32849Z" fill="#ffffff"/>
+<path transform="matrix(1,0,0,-1,-20.825669,-5.4731447)" stroke-width=".49814" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#1f2328" d="M70.32849-101.79349H82.85783V-89.26416H70.32849Z"/>
+<path transform="matrix(1,0,0,-1,-20.825669,-5.4731447)" d="M70.32849-89.26416H82.85783V-76.76294H70.32849Z" fill="#ffffff"/>
+<path transform="matrix(1,0,0,-1,-20.825669,-5.4731447)" stroke-width=".49814" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#1f2328" d="M70.32849-89.26416H82.85783V-76.76294H70.32849Z"/>
+<path transform="matrix(1,0,0,-1,-20.825669,-5.4731447)" d="M70.32849-76.76294H82.85783V-64.26216H70.32849Z" fill="#ffffff"/>
+<path transform="matrix(1,0,0,-1,-20.825669,-5.4731447)" stroke-width=".49814" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#1f2328" d="M70.32849-76.76294H82.85783V-64.26216H70.32849Z"/>
+<path transform="matrix(1,0,0,-1,-20.825669,-5.4731447)" d="M70.32849-64.26216H82.85783V-51.73283H70.32849Z" fill="#ffffff"/>
+<path transform="matrix(1,0,0,-1,-20.825669,-5.4731447)" stroke-width=".49814" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#1f2328" d="M70.32849-64.26216H82.85783V-51.73283H70.32849Z"/>
+<path transform="matrix(1,0,0,-1,-20.825669,-5.4731447)" d="M70.32849-51.73283H82.85783V-39.23206H70.32849Z" fill="#ffffff"/>
+<path transform="matrix(1,0,0,-1,-20.825669,-5.4731447)" stroke-width=".49814" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#1f2328" d="M70.32849-51.73283H82.85783V-39.23206H70.32849Z"/>
+<path transform="matrix(1,0,0,-1,-20.825669,-5.4731447)" d="M70.32849-39.23206H82.85783V-26.73085H70.32849Z" fill="#ffffff"/>
+<path transform="matrix(1,0,0,-1,-20.825669,-5.4731447)" stroke-width=".49814" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#1f2328" d="M70.32849-39.23206H82.85783V-26.73085H70.32849Z"/>
+<path transform="matrix(1,0,0,-1,-20.825669,-5.4731447)" d="M82.85783-151.82559H95.35861V-139.32437H82.85783Z" fill="#9ab0ca"/>
+<path transform="matrix(1,0,0,-1,-20.825669,-5.4731447)" stroke-width=".49814" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#1f2328" d="M82.85783-151.82559H95.35861V-139.32437H82.85783Z"/>
+<path transform="matrix(1,0,0,-1,-20.825669,-5.4731447)" d="M82.85783-139.32437H95.35861V-126.79504H82.85783Z" fill="#9ab0ca"/>
+<path transform="matrix(1,0,0,-1,-20.825669,-5.4731447)" stroke-width=".49814" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#1f2328" d="M82.85783-139.32437H95.35861V-126.79504H82.85783Z"/>
+<path transform="matrix(1,0,0,-1,-20.825669,-5.4731447)" d="M82.85783-126.79504H95.35861V-114.29425H82.85783Z" fill="#9ab0ca"/>
+<path transform="matrix(1,0,0,-1,-20.825669,-5.4731447)" stroke-width=".49814" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#1f2328" d="M82.85783-126.79504H95.35861V-114.29425H82.85783Z"/>
+<path transform="matrix(1,0,0,-1,-20.825669,-5.4731447)" d="M82.85783-114.29425H95.35861V-101.79349H82.85783Z" fill="#9ab0ca"/>
+<path transform="matrix(1,0,0,-1,-20.825669,-5.4731447)" stroke-width=".49814" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#1f2328" d="M82.85783-114.29425H95.35861V-101.79349H82.85783Z"/>
+<path transform="matrix(1,0,0,-1,-20.825669,-5.4731447)" d="M82.85783-101.79349H95.35861V-89.26416H82.85783Z" fill="#ffffff"/>
+<path transform="matrix(1,0,0,-1,-20.825669,-5.4731447)" stroke-width=".49814" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#1f2328" d="M82.85783-101.79349H95.35861V-89.26416H82.85783Z"/>
+<path transform="matrix(1,0,0,-1,-20.825669,-5.4731447)" d="M82.85783-89.26416H95.35861V-76.76294H82.85783Z" fill="#ffffff"/>
+<path transform="matrix(1,0,0,-1,-20.825669,-5.4731447)" stroke-width=".49814" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#1f2328" d="M82.85783-89.26416H95.35861V-76.76294H82.85783Z"/>
+<path transform="matrix(1,0,0,-1,-20.825669,-5.4731447)" d="M82.85783-76.76294H95.35861V-64.26216H82.85783Z" fill="#ffffff"/>
+<path transform="matrix(1,0,0,-1,-20.825669,-5.4731447)" stroke-width=".49814" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#1f2328" d="M82.85783-76.76294H95.35861V-64.26216H82.85783Z"/>
+<path transform="matrix(1,0,0,-1,-20.825669,-5.4731447)" d="M82.85783-64.26216H95.35861V-51.73283H82.85783Z" fill="#ffffff"/>
+<path transform="matrix(1,0,0,-1,-20.825669,-5.4731447)" stroke-width=".49814" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#1f2328" d="M82.85783-64.26216H95.35861V-51.73283H82.85783Z"/>
+<path transform="matrix(1,0,0,-1,-20.825669,-5.4731447)" d="M82.85783-51.73283H95.35861V-39.23206H82.85783Z" fill="#ffffff"/>
+<path transform="matrix(1,0,0,-1,-20.825669,-5.4731447)" stroke-width=".49814" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#1f2328" d="M82.85783-51.73283H95.35861V-39.23206H82.85783Z"/>
+<path transform="matrix(1,0,0,-1,-20.825669,-5.4731447)" d="M82.85783-39.23206H95.35861V-26.73085H82.85783Z" fill="#ffffff"/>
+<path transform="matrix(1,0,0,-1,-20.825669,-5.4731447)" stroke-width=".49814" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#1f2328" d="M82.85783-39.23206H95.35861V-26.73085H82.85783Z"/>
+<path transform="matrix(1,0,0,-1,-20.825669,-5.4731447)" d="M95.35861-151.82559H107.85938V-139.32437H95.35861Z" fill="#9ab0ca"/>
+<path transform="matrix(1,0,0,-1,-20.825669,-5.4731447)" stroke-width=".49814" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#1f2328" d="M95.35861-151.82559H107.85938V-139.32437H95.35861Z"/>
+<path transform="matrix(1,0,0,-1,-20.825669,-5.4731447)" d="M95.35861-139.32437H107.85938V-126.79504H95.35861Z" fill="#9ab0ca"/>
+<path transform="matrix(1,0,0,-1,-20.825669,-5.4731447)" stroke-width=".49814" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#1f2328" d="M95.35861-139.32437H107.85938V-126.79504H95.35861Z"/>
+<path transform="matrix(1,0,0,-1,-20.825669,-5.4731447)" d="M95.35861-126.79504H107.85938V-114.29425H95.35861Z" fill="#9ab0ca"/>
+<path transform="matrix(1,0,0,-1,-20.825669,-5.4731447)" stroke-width=".49814" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#1f2328" d="M95.35861-126.79504H107.85938V-114.29425H95.35861Z"/>
+<path transform="matrix(1,0,0,-1,-20.825669,-5.4731447)" d="M95.35861-114.29425H107.85938V-101.79349H95.35861Z" fill="#9ab0ca"/>
+<path transform="matrix(1,0,0,-1,-20.825669,-5.4731447)" stroke-width=".49814" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#1f2328" d="M95.35861-114.29425H107.85938V-101.79349H95.35861Z"/>
+<path transform="matrix(1,0,0,-1,-20.825669,-5.4731447)" d="M95.35861-101.79349H107.85938V-89.26416H95.35861Z" fill="#ffffff"/>
+<path transform="matrix(1,0,0,-1,-20.825669,-5.4731447)" stroke-width=".49814" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#1f2328" d="M95.35861-101.79349H107.85938V-89.26416H95.35861Z"/>
+<path transform="matrix(1,0,0,-1,-20.825669,-5.4731447)" d="M95.35861-89.26416H107.85938V-76.76294H95.35861Z" fill="#ffffff"/>
+<path transform="matrix(1,0,0,-1,-20.825669,-5.4731447)" stroke-width=".49814" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#1f2328" d="M95.35861-89.26416H107.85938V-76.76294H95.35861Z"/>
+<path transform="matrix(1,0,0,-1,-20.825669,-5.4731447)" d="M95.35861-76.76294H107.85938V-64.26216H95.35861Z" fill="#ffffff"/>
+<path transform="matrix(1,0,0,-1,-20.825669,-5.4731447)" stroke-width=".49814" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#1f2328" d="M95.35861-76.76294H107.85938V-64.26216H95.35861Z"/>
+<path transform="matrix(1,0,0,-1,-20.825669,-5.4731447)" d="M95.35861-64.26216H107.85938V-51.73283H95.35861Z" fill="#ffffff"/>
+<path transform="matrix(1,0,0,-1,-20.825669,-5.4731447)" stroke-width=".49814" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#1f2328" d="M95.35861-64.26216H107.85938V-51.73283H95.35861Z"/>
+<path transform="matrix(1,0,0,-1,-20.825669,-5.4731447)" d="M95.35861-51.73283H107.85938V-39.23206H95.35861Z" fill="#ffffff"/>
+<path transform="matrix(1,0,0,-1,-20.825669,-5.4731447)" stroke-width=".49814" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#1f2328" d="M95.35861-51.73283H107.85938V-39.23206H95.35861Z"/>
+<path transform="matrix(1,0,0,-1,-20.825669,-5.4731447)" d="M95.35861-39.23206H107.85938V-26.73085H95.35861Z" fill="#ffffff"/>
+<path transform="matrix(1,0,0,-1,-20.825669,-5.4731447)" stroke-width=".49814" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#1f2328" d="M95.35861-39.23206H107.85938V-26.73085H95.35861Z"/>
+<path transform="matrix(1,0,0,-1,-20.825669,-5.4731447)" d="M107.85938-151.82559H120.38872V-139.32437H107.85938Z" fill="#9ab0ca"/>
+<path transform="matrix(1,0,0,-1,-20.825669,-5.4731447)" stroke-width=".49814" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#1f2328" d="M107.85938-151.82559H120.38872V-139.32437H107.85938Z"/>
+<path transform="matrix(1,0,0,-1,-20.825669,-5.4731447)" d="M107.85938-139.32437H120.38872V-126.79504H107.85938Z" fill="#9ab0ca"/>
+<path transform="matrix(1,0,0,-1,-20.825669,-5.4731447)" stroke-width=".49814" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#1f2328" d="M107.85938-139.32437H120.38872V-126.79504H107.85938Z"/>
+<path transform="matrix(1,0,0,-1,-20.825669,-5.4731447)" d="M107.85938-126.79504H120.38872V-114.29425H107.85938Z" fill="#9ab0ca"/>
+<path transform="matrix(1,0,0,-1,-20.825669,-5.4731447)" stroke-width=".49814" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#1f2328" d="M107.85938-126.79504H120.38872V-114.29425H107.85938Z"/>
+<path transform="matrix(1,0,0,-1,-20.825669,-5.4731447)" d="M107.85938-114.29425H120.38872V-101.79349H107.85938Z" fill="#9ab0ca"/>
+<path transform="matrix(1,0,0,-1,-20.825669,-5.4731447)" stroke-width=".49814" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#1f2328" d="M107.85938-114.29425H120.38872V-101.79349H107.85938Z"/>
+<path transform="matrix(1,0,0,-1,-20.825669,-5.4731447)" d="M107.85938-101.79349H120.38872V-89.26416H107.85938Z" fill="#ffffff"/>
+<path transform="matrix(1,0,0,-1,-20.825669,-5.4731447)" stroke-width=".49814" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#1f2328" d="M107.85938-101.79349H120.38872V-89.26416H107.85938Z"/>
+<path transform="matrix(1,0,0,-1,-20.825669,-5.4731447)" d="M107.85938-89.26416H120.38872V-76.76294H107.85938Z" fill="#ffffff"/>
+<path transform="matrix(1,0,0,-1,-20.825669,-5.4731447)" stroke-width=".49814" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#1f2328" d="M107.85938-89.26416H120.38872V-76.76294H107.85938Z"/>
+<path transform="matrix(1,0,0,-1,-20.825669,-5.4731447)" d="M107.85938-76.76294H120.38872V-64.26216H107.85938Z" fill="#ffffff"/>
+<path transform="matrix(1,0,0,-1,-20.825669,-5.4731447)" stroke-width=".49814" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#1f2328" d="M107.85938-76.76294H120.38872V-64.26216H107.85938Z"/>
+<path transform="matrix(1,0,0,-1,-20.825669,-5.4731447)" d="M107.85938-64.26216H120.38872V-51.73283H107.85938Z" fill="#ffffff"/>
+<path transform="matrix(1,0,0,-1,-20.825669,-5.4731447)" stroke-width=".49814" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#1f2328" d="M107.85938-64.26216H120.38872V-51.73283H107.85938Z"/>
+<path transform="matrix(1,0,0,-1,-20.825669,-5.4731447)" d="M107.85938-51.73283H120.38872V-39.23206H107.85938Z" fill="#ffffff"/>
+<path transform="matrix(1,0,0,-1,-20.825669,-5.4731447)" stroke-width=".49814" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#1f2328" d="M107.85938-51.73283H120.38872V-39.23206H107.85938Z"/>
+<path transform="matrix(1,0,0,-1,-20.825669,-5.4731447)" d="M107.85938-39.23206H120.38872V-26.73085H107.85938Z" fill="#ffffff"/>
+<path transform="matrix(1,0,0,-1,-20.825669,-5.4731447)" stroke-width=".49814" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#1f2328" d="M107.85938-39.23206H120.38872V-26.73085H107.85938Z"/>
+<path transform="matrix(1,0,0,-1,-20.825669,-5.4731447)" d="M120.38872-151.82559H132.88993V-139.32437H120.38872Z" fill="#9ab0ca"/>
+<path transform="matrix(1,0,0,-1,-20.825669,-5.4731447)" stroke-width=".49814" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#1f2328" d="M120.38872-151.82559H132.88993V-139.32437H120.38872Z"/>
+<path transform="matrix(1,0,0,-1,-20.825669,-5.4731447)" d="M120.38872-139.32437H132.88993V-126.79504H120.38872Z" fill="#9ab0ca"/>
+<path transform="matrix(1,0,0,-1,-20.825669,-5.4731447)" stroke-width=".49814" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#1f2328" d="M120.38872-139.32437H132.88993V-126.79504H120.38872Z"/>
+<path transform="matrix(1,0,0,-1,-20.825669,-5.4731447)" d="M120.38872-126.79504H132.88993V-114.29425H120.38872Z" fill="#9ab0ca"/>
+<path transform="matrix(1,0,0,-1,-20.825669,-5.4731447)" stroke-width=".49814" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#1f2328" d="M120.38872-126.79504H132.88993V-114.29425H120.38872Z"/>
+<path transform="matrix(1,0,0,-1,-20.825669,-5.4731447)" d="M120.38872-114.29425H132.88993V-101.79349H120.38872Z" fill="#9ab0ca"/>
+<path transform="matrix(1,0,0,-1,-20.825669,-5.4731447)" stroke-width=".49814" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#1f2328" d="M120.38872-114.29425H132.88993V-101.79349H120.38872Z"/>
+<path transform="matrix(1,0,0,-1,-20.825669,-5.4731447)" d="M120.38872-101.79349H132.88993V-89.26416H120.38872Z" fill="#ffffff"/>
+<path transform="matrix(1,0,0,-1,-20.825669,-5.4731447)" stroke-width=".49814" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#1f2328" d="M120.38872-101.79349H132.88993V-89.26416H120.38872Z"/>
+<path transform="matrix(1,0,0,-1,-20.825669,-5.4731447)" d="M120.38872-89.26416H132.88993V-76.76294H120.38872Z" fill="#ffffff"/>
+<path transform="matrix(1,0,0,-1,-20.825669,-5.4731447)" stroke-width=".49814" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#1f2328" d="M120.38872-89.26416H132.88993V-76.76294H120.38872Z"/>
+<path transform="matrix(1,0,0,-1,-20.825669,-5.4731447)" d="M120.38872-76.76294H132.88993V-64.26216H120.38872Z" fill="#ffffff"/>
+<path transform="matrix(1,0,0,-1,-20.825669,-5.4731447)" stroke-width=".49814" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#1f2328" d="M120.38872-76.76294H132.88993V-64.26216H120.38872Z"/>
+<path transform="matrix(1,0,0,-1,-20.825669,-5.4731447)" d="M120.38872-64.26216H132.88993V-51.73283H120.38872Z" fill="#ffffff"/>
+<path transform="matrix(1,0,0,-1,-20.825669,-5.4731447)" stroke-width=".49814" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#1f2328" d="M120.38872-64.26216H132.88993V-51.73283H120.38872Z"/>
+<path transform="matrix(1,0,0,-1,-20.825669,-5.4731447)" d="M120.38872-51.73283H132.88993V-39.23206H120.38872Z" fill="#ffffff"/>
+<path transform="matrix(1,0,0,-1,-20.825669,-5.4731447)" stroke-width=".49814" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#1f2328" d="M120.38872-51.73283H132.88993V-39.23206H120.38872Z"/>
+<path transform="matrix(1,0,0,-1,-20.825669,-5.4731447)" d="M120.38872-39.23206H132.88993V-26.73085H120.38872Z" fill="#ffffff"/>
+<path transform="matrix(1,0,0,-1,-20.825669,-5.4731447)" stroke-width=".49814" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#1f2328" d="M120.38872-39.23206H132.88993V-26.73085H120.38872Z"/>
+<path transform="matrix(1,0,0,-1,-20.825669,-5.4731447)" d="M132.88993-151.82559H145.39072V-139.32437H132.88993Z" fill="#ffffff"/>
+<path transform="matrix(1,0,0,-1,-20.825669,-5.4731447)" stroke-width=".49814" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#1f2328" d="M132.88993-151.82559H145.39072V-139.32437H132.88993Z"/>
+<path transform="matrix(1,0,0,-1,-20.825669,-5.4731447)" d="M132.88993-139.32437H145.39072V-126.79504H132.88993Z" fill="#ffffff"/>
+<path transform="matrix(1,0,0,-1,-20.825669,-5.4731447)" stroke-width=".49814" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#1f2328" d="M132.88993-139.32437H145.39072V-126.79504H132.88993Z"/>
+<path transform="matrix(1,0,0,-1,-20.825669,-5.4731447)" d="M132.88993-126.79504H145.39072V-114.29425H132.88993Z" fill="#ffffff"/>
+<path transform="matrix(1,0,0,-1,-20.825669,-5.4731447)" stroke-width=".49814" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#1f2328" d="M132.88993-126.79504H145.39072V-114.29425H132.88993Z"/>
+<path transform="matrix(1,0,0,-1,-20.825669,-5.4731447)" d="M132.88993-114.29425H145.39072V-101.79349H132.88993Z" fill="#ffffff"/>
+<path transform="matrix(1,0,0,-1,-20.825669,-5.4731447)" stroke-width=".49814" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#1f2328" d="M132.88993-114.29425H145.39072V-101.79349H132.88993Z"/>
+<path transform="matrix(1,0,0,-1,-20.825669,-5.4731447)" d="M132.88993-101.79349H145.39072V-89.26416H132.88993Z" fill="#ffffff"/>
+<path transform="matrix(1,0,0,-1,-20.825669,-5.4731447)" stroke-width=".49814" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#1f2328" d="M132.88993-101.79349H145.39072V-89.26416H132.88993Z"/>
+<path transform="matrix(1,0,0,-1,-20.825669,-5.4731447)" d="M132.88993-89.26416H145.39072V-76.76294H132.88993Z" fill="#ffffff"/>
+<path transform="matrix(1,0,0,-1,-20.825669,-5.4731447)" stroke-width=".49814" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#1f2328" d="M132.88993-89.26416H145.39072V-76.76294H132.88993Z"/>
+<path transform="matrix(1,0,0,-1,-20.825669,-5.4731447)" d="M132.88993-76.76294H145.39072V-64.26216H132.88993Z" fill="#ffffff"/>
+<path transform="matrix(1,0,0,-1,-20.825669,-5.4731447)" stroke-width=".49814" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#1f2328" d="M132.88993-76.76294H145.39072V-64.26216H132.88993Z"/>
+<path transform="matrix(1,0,0,-1,-20.825669,-5.4731447)" d="M132.88993-64.26216H145.39072V-51.73283H132.88993Z" fill="#ffffff"/>
+<path transform="matrix(1,0,0,-1,-20.825669,-5.4731447)" stroke-width=".49814" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#1f2328" d="M132.88993-64.26216H145.39072V-51.73283H132.88993Z"/>
+<path transform="matrix(1,0,0,-1,-20.825669,-5.4731447)" d="M132.88993-51.73283H145.39072V-39.23206H132.88993Z" fill="#ffffff"/>
+<path transform="matrix(1,0,0,-1,-20.825669,-5.4731447)" stroke-width=".49814" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#1f2328" d="M132.88993-51.73283H145.39072V-39.23206H132.88993Z"/>
+<path transform="matrix(1,0,0,-1,-20.825669,-5.4731447)" d="M132.88993-39.23206H145.39072V-26.73085H132.88993Z" fill="#ffffff"/>
+<path transform="matrix(1,0,0,-1,-20.825669,-5.4731447)" stroke-width=".49814" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#1f2328" d="M132.88993-39.23206H145.39072V-26.73085H132.88993Z"/>
+<path transform="matrix(1,0,0,-1,-20.825669,-5.4731447)" d="M145.39072-151.82559H157.92005V-139.32437H145.39072Z" fill="#ffffff"/>
+<path transform="matrix(1,0,0,-1,-20.825669,-5.4731447)" stroke-width=".49814" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#1f2328" d="M145.39072-151.82559H157.92005V-139.32437H145.39072Z"/>
+<path transform="matrix(1,0,0,-1,-20.825669,-5.4731447)" d="M145.39072-139.32437H157.92005V-126.79504H145.39072Z" fill="#ffffff"/>
+<path transform="matrix(1,0,0,-1,-20.825669,-5.4731447)" stroke-width=".49814" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#1f2328" d="M145.39072-139.32437H157.92005V-126.79504H145.39072Z"/>
+<path transform="matrix(1,0,0,-1,-20.825669,-5.4731447)" d="M145.39072-126.79504H157.92005V-114.29425H145.39072Z" fill="#ffffff"/>
+<path transform="matrix(1,0,0,-1,-20.825669,-5.4731447)" stroke-width=".49814" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#1f2328" d="M145.39072-126.79504H157.92005V-114.29425H145.39072Z"/>
+<path transform="matrix(1,0,0,-1,-20.825669,-5.4731447)" d="M145.39072-114.29425H157.92005V-101.79349H145.39072Z" fill="#ffffff"/>
+<path transform="matrix(1,0,0,-1,-20.825669,-5.4731447)" stroke-width=".49814" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#1f2328" d="M145.39072-114.29425H157.92005V-101.79349H145.39072Z"/>
+<path transform="matrix(1,0,0,-1,-20.825669,-5.4731447)" d="M145.39072-101.79349H157.92005V-89.26416H145.39072Z" fill="#ffffff"/>
+<path transform="matrix(1,0,0,-1,-20.825669,-5.4731447)" stroke-width=".49814" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#1f2328" d="M145.39072-101.79349H157.92005V-89.26416H145.39072Z"/>
+<path transform="matrix(1,0,0,-1,-20.825669,-5.4731447)" d="M145.39072-89.26416H157.92005V-76.76294H145.39072Z" fill="#ffffff"/>
+<path transform="matrix(1,0,0,-1,-20.825669,-5.4731447)" stroke-width=".49814" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#1f2328" d="M145.39072-89.26416H157.92005V-76.76294H145.39072Z"/>
+<path transform="matrix(1,0,0,-1,-20.825669,-5.4731447)" d="M145.39072-76.76294H157.92005V-64.26216H145.39072Z" fill="#ffffff"/>
+<path transform="matrix(1,0,0,-1,-20.825669,-5.4731447)" stroke-width=".49814" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#1f2328" d="M145.39072-76.76294H157.92005V-64.26216H145.39072Z"/>
+<path transform="matrix(1,0,0,-1,-20.825669,-5.4731447)" d="M145.39072-64.26216H157.92005V-51.73283H145.39072Z" fill="#ffffff"/>
+<path transform="matrix(1,0,0,-1,-20.825669,-5.4731447)" stroke-width=".49814" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#1f2328" d="M145.39072-64.26216H157.92005V-51.73283H145.39072Z"/>
+<path transform="matrix(1,0,0,-1,-20.825669,-5.4731447)" d="M145.39072-51.73283H157.92005V-39.23206H145.39072Z" fill="#ffffff"/>
+<path transform="matrix(1,0,0,-1,-20.825669,-5.4731447)" stroke-width=".49814" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#1f2328" d="M145.39072-51.73283H157.92005V-39.23206H145.39072Z"/>
+<path transform="matrix(1,0,0,-1,-20.825669,-5.4731447)" d="M145.39072-39.23206H157.92005V-26.73085H145.39072Z" fill="#ffffff"/>
+<path transform="matrix(1,0,0,-1,-20.825669,-5.4731447)" stroke-width=".49814" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#1f2328" d="M145.39072-39.23206H157.92005V-26.73085H145.39072Z"/>
+<path transform="matrix(1,0,0,-1,-20.825669,-5.4731447)" d="M157.92005-151.82559H170.4208V-139.32437H157.92005Z" fill="#ffffff"/>
+<path transform="matrix(1,0,0,-1,-20.825669,-5.4731447)" stroke-width=".49814" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#1f2328" d="M157.92005-151.82559H170.4208V-139.32437H157.92005Z"/>
+<path transform="matrix(1,0,0,-1,-20.825669,-5.4731447)" d="M157.92005-139.32437H170.4208V-126.79504H157.92005Z" fill="#ffffff"/>
+<path transform="matrix(1,0,0,-1,-20.825669,-5.4731447)" stroke-width=".49814" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#1f2328" d="M157.92005-139.32437H170.4208V-126.79504H157.92005Z"/>
+<path transform="matrix(1,0,0,-1,-20.825669,-5.4731447)" d="M157.92005-126.79504H170.4208V-114.29425H157.92005Z" fill="#ffffff"/>
+<path transform="matrix(1,0,0,-1,-20.825669,-5.4731447)" stroke-width=".49814" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#1f2328" d="M157.92005-126.79504H170.4208V-114.29425H157.92005Z"/>
+<path transform="matrix(1,0,0,-1,-20.825669,-5.4731447)" d="M157.92005-114.29425H170.4208V-101.79349H157.92005Z" fill="#ffffff"/>
+<path transform="matrix(1,0,0,-1,-20.825669,-5.4731447)" stroke-width=".49814" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#1f2328" d="M157.92005-114.29425H170.4208V-101.79349H157.92005Z"/>
+<path transform="matrix(1,0,0,-1,-20.825669,-5.4731447)" d="M157.92005-101.79349H170.4208V-89.26416H157.92005Z" fill="#ffffff"/>
+<path transform="matrix(1,0,0,-1,-20.825669,-5.4731447)" stroke-width=".49814" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#1f2328" d="M157.92005-101.79349H170.4208V-89.26416H157.92005Z"/>
+<path transform="matrix(1,0,0,-1,-20.825669,-5.4731447)" d="M157.92005-89.26416H170.4208V-76.76294H157.92005Z" fill="#ffffff"/>
+<path transform="matrix(1,0,0,-1,-20.825669,-5.4731447)" stroke-width=".49814" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#1f2328" d="M157.92005-89.26416H170.4208V-76.76294H157.92005Z"/>
+<path transform="matrix(1,0,0,-1,-20.825669,-5.4731447)" d="M157.92005-76.76294H170.4208V-64.26216H157.92005Z" fill="#ffffff"/>
+<path transform="matrix(1,0,0,-1,-20.825669,-5.4731447)" stroke-width=".49814" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#1f2328" d="M157.92005-76.76294H170.4208V-64.26216H157.92005Z"/>
+<path transform="matrix(1,0,0,-1,-20.825669,-5.4731447)" d="M157.92005-64.26216H170.4208V-51.73283H157.92005Z" fill="#ffffff"/>
+<path transform="matrix(1,0,0,-1,-20.825669,-5.4731447)" stroke-width=".49814" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#1f2328" d="M157.92005-64.26216H170.4208V-51.73283H157.92005Z"/>
+<path transform="matrix(1,0,0,-1,-20.825669,-5.4731447)" d="M157.92005-51.73283H170.4208V-39.23206H157.92005Z" fill="#ffffff"/>
+<path transform="matrix(1,0,0,-1,-20.825669,-5.4731447)" stroke-width=".49814" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#1f2328" d="M157.92005-51.73283H170.4208V-39.23206H157.92005Z"/>
+<path transform="matrix(1,0,0,-1,-20.825669,-5.4731447)" d="M157.92005-39.23206H170.4208V-26.73085H157.92005Z" fill="#ffffff"/>
+<path transform="matrix(1,0,0,-1,-20.825669,-5.4731447)" stroke-width=".49814" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#1f2328" d="M157.92005-39.23206H170.4208V-26.73085H157.92005Z"/>
+<path transform="matrix(1,0,0,-1,-20.825669,-5.4731447)" d="M170.4208-151.82559H182.92205V-139.32437H170.4208Z" fill="#ffffff"/>
+<path transform="matrix(1,0,0,-1,-20.825669,-5.4731447)" stroke-width=".49814" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#1f2328" d="M170.4208-151.82559H182.92205V-139.32437H170.4208Z"/>
+<path transform="matrix(1,0,0,-1,-20.825669,-5.4731447)" d="M170.4208-139.32437H182.92205V-126.79504H170.4208Z" fill="#ffffff"/>
+<path transform="matrix(1,0,0,-1,-20.825669,-5.4731447)" stroke-width=".49814" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#1f2328" d="M170.4208-139.32437H182.92205V-126.79504H170.4208Z"/>
+<path transform="matrix(1,0,0,-1,-20.825669,-5.4731447)" d="M170.4208-126.79504H182.92205V-114.29425H170.4208Z" fill="#ffffff"/>
+<path transform="matrix(1,0,0,-1,-20.825669,-5.4731447)" stroke-width=".49814" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#1f2328" d="M170.4208-126.79504H182.92205V-114.29425H170.4208Z"/>
+<path transform="matrix(1,0,0,-1,-20.825669,-5.4731447)" d="M170.4208-114.29425H182.92205V-101.79349H170.4208Z" fill="#ffffff"/>
+<path transform="matrix(1,0,0,-1,-20.825669,-5.4731447)" stroke-width=".49814" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#1f2328" d="M170.4208-114.29425H182.92205V-101.79349H170.4208Z"/>
+<path transform="matrix(1,0,0,-1,-20.825669,-5.4731447)" d="M170.4208-101.79349H182.92205V-89.26416H170.4208Z" fill="#ffffff"/>
+<path transform="matrix(1,0,0,-1,-20.825669,-5.4731447)" stroke-width=".49814" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#1f2328" d="M170.4208-101.79349H182.92205V-89.26416H170.4208Z"/>
+<path transform="matrix(1,0,0,-1,-20.825669,-5.4731447)" d="M170.4208-89.26416H182.92205V-76.76294H170.4208Z" fill="#ffffff"/>
+<path transform="matrix(1,0,0,-1,-20.825669,-5.4731447)" stroke-width=".49814" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#1f2328" d="M170.4208-89.26416H182.92205V-76.76294H170.4208Z"/>
+<path transform="matrix(1,0,0,-1,-20.825669,-5.4731447)" d="M170.4208-76.76294H182.92205V-64.26216H170.4208Z" fill="#ffffff"/>
+<path transform="matrix(1,0,0,-1,-20.825669,-5.4731447)" stroke-width=".49814" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#1f2328" d="M170.4208-76.76294H182.92205V-64.26216H170.4208Z"/>
+<path transform="matrix(1,0,0,-1,-20.825669,-5.4731447)" d="M170.4208-64.26216H182.92205V-51.73283H170.4208Z" fill="#ffffff"/>
+<path transform="matrix(1,0,0,-1,-20.825669,-5.4731447)" stroke-width=".49814" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#1f2328" d="M170.4208-64.26216H182.92205V-51.73283H170.4208Z"/>
+<path transform="matrix(1,0,0,-1,-20.825669,-5.4731447)" d="M170.4208-51.73283H182.92205V-39.23206H170.4208Z" fill="#ffffff"/>
+<path transform="matrix(1,0,0,-1,-20.825669,-5.4731447)" stroke-width=".49814" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#1f2328" d="M170.4208-51.73283H182.92205V-39.23206H170.4208Z"/>
+<path transform="matrix(1,0,0,-1,-20.825669,-5.4731447)" d="M170.4208-39.23206H182.92205V-26.73085H170.4208Z" fill="#ffffff"/>
+<path transform="matrix(1,0,0,-1,-20.825669,-5.4731447)" stroke-width=".49814" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#1f2328" d="M170.4208-39.23206H182.92205V-26.73085H170.4208Z"/>
+<path transform="matrix(1,0,0,-1,-20.825669,-5.4731447)" stroke-width="1.0959" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#1f2328" d="M57.82729-151.82559H182.92205V-26.73085H57.82729Z"/>
+<use data-text="0" xlink:href="#s6-dmul-opening--font_1_17" transform="matrix(9.96264,0,0,-9.96264,63.623735,164.63379)"/>
+<use data-text="." xlink:href="#s6-dmul-opening--font_1_15" transform="matrix(9.96264,0,0,-9.96264,68.25636,164.63379)"/>
+<use data-text="6" xlink:href="#s6-dmul-opening--font_1_23" transform="matrix(9.96264,0,0,-9.96264,70.44814,164.63379)"/>
+<use data-text="m" xlink:href="#s6-dmul-opening--font_2_78" transform="matrix(9.96264,0,0,-9.96264,77.57141,164.63379)"/>
+<path transform="matrix(1,0,0,-1,-20.825669,-5.4731447)" stroke-width=".59776" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#1f2328" d="M132.88993-156.64449C132.29219-157.84004 130.89737-158.63704 128.90482-158.63704H99.34372C97.35117-158.63704 95.95636-159.43405 95.35861-160.6296 94.76086-159.43405 93.36606-158.63704 91.3735-158.63704H61.8124C59.81984-158.63704 58.42503-157.84004 57.82729-156.64449"/>
+<use data-text="0" xlink:href="#s6-dmul-opening--font_1_17" transform="matrix(9.96264,0,0,-9.96264,2.98909,124.31073)"/>
+<use data-text="." xlink:href="#s6-dmul-opening--font_1_15" transform="matrix(9.96264,0,0,-9.96264,7.6217195,124.31073)"/>
+<use data-text="4" xlink:href="#s6-dmul-opening--font_1_21" transform="matrix(9.96264,0,0,-9.96264,9.813499,124.31073)"/>
+<use data-text="m" xlink:href="#s6-dmul-opening--font_2_78" transform="matrix(9.96264,0,0,-9.96264,16.936768,124.31073)"/>
+<path transform="matrix(1,0,0,-1,-20.825669,-5.4731447)" stroke-width=".59776" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#1f2328" d="M53.00838-151.82559C51.81284-151.22785 51.01582-149.83304 51.01582-147.84049V-130.79465C51.01582-128.8021 50.21881-127.40729 49.02327-126.80954 50.21881-126.2118 51.01582-124.81699 51.01582-122.82443V-105.7786C51.01582-103.78604 51.81284-102.39124 53.00838-101.79349"/>
+<use data-text="1" xlink:href="#s6-dmul-opening--font_1_18" transform="matrix(9.96264,0,0,-9.96264,92.06607,9.043655)"/>
+<use data-text="m" xlink:href="#s6-dmul-opening--font_2_78" transform="matrix(9.96264,0,0,-9.96264,99.189357,9.043655)"/>
+<path transform="matrix(1,0,0,-1,-20.825669,-5.4731447)" stroke-width=".59776" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#1f2328" d="M57.82729-21.91194C58.42503-20.7164 59.81984-19.91939 61.8124-19.91939H116.38954C118.3821-19.91939 119.77692-19.12238 120.37465-17.92683 120.9724-19.12238 122.3672-19.91939 124.35976-19.91939H178.93694C180.92949-19.91939 182.3243-20.7164 182.92205-21.91194"/>
+<use data-text="1" xlink:href="#s6-dmul-opening--font_1_18" transform="matrix(9.96264,0,0,-9.96264,174.29048,86.80972)"/>
+<use data-text="m" xlink:href="#s6-dmul-opening--font_2_78" transform="matrix(9.96264,0,0,-9.96264,181.41376,86.80972)"/>
+<path transform="matrix(1,0,0,-1,-20.825669,-5.4731447)" stroke-width=".59776" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#1f2328" d="M187.74095-26.73085C188.9365-27.32858 189.7335-28.7234 189.7335-30.71596V-85.2931C189.7335-87.28566 190.5305-88.68048 191.72606-89.27821 190.5305-89.87596 189.7335-91.27077 189.7335-93.26332V-147.84049C189.7335-149.83304 188.9365-151.22785 187.74095-151.82559"/>
+</svg>
+<figcaption><span class="fig-n">图 5.1.</span> 一个 1 m 乘 1 m 的正方形，被分成 100 个小正方形。角落里涂色的花坛长 0.6 m，宽 0.4 m。 <a class="fig-src" href="https://github.com/tamnd/math3-handbook/blob/main/figs/S6/s6-dmul-opening.py">源文件</a></figcaption>
+</figure>
+<p>本把两个长度相乘。“<span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>6</mn><mo>×</mo><mn>4</mn><mo>=</mo><mn>24</mn></mrow><annotation encoding="application/x-tex">6 \times 4 = 24</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.7278em;vertical-align:-0.0833em;"></span><span class="mord">6</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">×</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="katex-base"><span class="katex-strut" style="height:0.6444em;"></span><span class="mord">4</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="katex-base"><span class="katex-strut" style="height:0.6444em;"></span><span class="mord">24</span></span></span></span>，”他说，“所以面积是 2.4 平方米。”小兰看着图。“那不可能对。花坛比 1 m 乘 1 m 的正方形小，而那个正方形的面积是 1 平方米。所以花坛的面积小于 1 平方米。”</p>
+<p>小兰数了数花坛里的小正方形：6 列，每列 4 个，共 24 个小正方形。每个小正方形是大正方形的百分之一。所以面积是 24 个百分之一平方米，即 <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>0.24</mn><mtext> </mtext><msup><mtext>m</mtext><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">0.24\ \text{m}^2</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.8141em;"></span><span class="mord">0.24</span><span class="mspace"> </span><span class="mord"><span class="mord text"><span class="mord">m</span></span><span class="msupsub"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:0.8141em;"><span style="top:-3.063em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mtight">2</span></span></span></span></span></span></span></span></span></span></span>。本的数字是对的，但他把小数点放错了位置。在本章你将学到小数相乘时小数点放在哪里，以及为什么。</p>
+<h2>目标</h2>
+<p>在本章你将学会：</p>
+<ul>
+<li>用数线上的跳跃和竖式，把小数乘整数；</li>
+<li>看到积可以小于你相乘的那个数，例如 <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>0.5</mn><mo>×</mo><mn>8</mn><mo>=</mo><mn>4</mn></mrow><annotation encoding="application/x-tex">0.5 \times 8 = 4</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.7278em;vertical-align:-0.0833em;"></span><span class="mord">0.5</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">×</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="katex-base"><span class="katex-strut" style="height:0.6444em;"></span><span class="mord">8</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="katex-base"><span class="katex-strut" style="height:0.6444em;"></span><span class="mord">4</span></span></span></span>；</li>
+<li>在百格图上把十分之一乘十分之一，并看到积是百分之一；</li>
+<li>把任意两个小数相乘：先按整数相乘，再数小数点后的位数；</li>
+<li>写出积需要补的零，例如 <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>0.2</mn><mo>×</mo><mn>0.4</mn><mo>=</mo><mn>0.08</mn></mrow><annotation encoding="application/x-tex">0.2 \times 0.4 = 0.08</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.7278em;vertical-align:-0.0833em;"></span><span class="mord">0.2</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">×</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="katex-base"><span class="katex-strut" style="height:0.6444em;"></span><span class="mord">0.4</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="katex-base"><span class="katex-strut" style="height:0.6444em;"></span><span class="mord">0.08</span></span></span></span>；</li>
+<li>先估计积，这样小数点放错了位置立刻就能看出来。</li>
+</ul>
+<h3>开始之前</h3>
+<p>你会用竖式计算整数乘法，也会乘二位数。你知道长方形的面积等于长乘宽。从本书第 1 章到第 4 章，你会读十分之一、百分之一和千分之一，会把小数四舍五入到整数，也会做小数加法。</p>
+<div class="box note">
+<p><span class="box-title">致家长</span></p>
+<p>这一章里有两个想法对大多数孩子来说是新的。第一个是积可以小于它的一个因数：<span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>0.5</mn><mo>×</mo><mn>8</mn></mrow><annotation encoding="application/x-tex">0.5 \times 8</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.7278em;vertical-align:-0.0833em;"></span><span class="mord">0.5</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">×</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="katex-base"><span class="katex-strut" style="height:0.6444em;"></span><span class="mord">8</span></span></span></span> 是 8 的一半。许多孩子相信“乘法把数变大”，因为这对整数确实成立。第二个是小数点的位置。“数小数点后的位数”这条规则很容易用，但看不出它为什么成立的孩子很快就会把它和加法的规则弄混。百格图上的面积模型说明了原因：十分之一的十分之一是百分之一。在每个积之前，先让孩子估计一下。</p>
+</div>
+<nav class="in-chapter" aria-label="本章内容">
+<p class="label">本章内容</p>
+<ol>
+<li><a href="/math3-zh-cn/read/s6/multiplying-decimals/dmul-by-whole/"><span class="num">5.1</span> 小数乘整数</a></li>
+<li><a href="/math3-zh-cn/read/s6/multiplying-decimals/dmul-by-whole/#sec-dmul-part-of"><span class="num">5.2</span> 乘一个小于 1 的数</a></li>
+<li><a href="/math3-zh-cn/read/s6/multiplying-decimals/dmul-by-whole/#sec-dmul-tenths"><span class="num">5.3</span> 十分之一乘十分之一</a></li>
+<li><a href="/math3-zh-cn/read/s6/multiplying-decimals/dmul-count-places/"><span class="num">5.4</span> 数小数点后的位数</a></li>
+<li><a href="/math3-zh-cn/read/s6/multiplying-decimals/dmul-count-places/#sec-dmul-estimate"><span class="num">5.5</span> 先估计，再相乘</a></li>
+<li><a href="/math3-zh-cn/read/s6/multiplying-decimals/#notes">注记</a></li>
+<li><a href="/math3-zh-cn/read/s6/multiplying-decimals/#summary">小结</a></li>
+<li><a href="/math3-zh-cn/read/s6/multiplying-decimals/dmul-count-places/#exercises-5">习题</a></li>
+</ol>
+</nav>
+<section class="chapter-part" id="notes">
+<h2 id="notes-5">注记</h2>
+<div class="box note">
+<p><span class="box-title">你知道吗？</span></p>
+<p>西蒙·斯蒂芬 1585 年的小册子 <em>De Thiende</em> 展示了怎样处理小数分数 [<a href="/math3-zh-cn/read/s6/multiplying-decimals/dmul-count-places/#ref-5-oconnor2004st">O’Connor 和 Robertson 2004</a>]。罗伯特·诺顿在 1608 年把它译成英文，书名是 <em>Disme, The Arts of Tenths or Decimal Arithmetike</em>。斯蒂芬没有写小数点。后来的作者，其中有克拉维乌斯和纳皮尔，采用了他的记法，这种记法慢慢变成了我们今天写的小数。有了小数点，本章的规则就很简短：按整数相乘，然后数小数点后的位数。</p>
+</div>
+<h3>这一章通向哪里</h3>
+<p>在第 6 章你会做小数除法，并看到商可以大于你除的那个数。在第 8 章你会用小数乘积求公制单位下的面积和质量。在第 9 章和第 10 章，一个量的百分数就是与小于 1 的数相乘，例如 <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>0.25</mn><mo>×</mo><mn>80</mn></mrow><annotation encoding="application/x-tex">0.25 \times 80</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.7278em;vertical-align:-0.0833em;"></span><span class="mord">0.25</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">×</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="katex-base"><span class="katex-strut" style="height:0.6444em;"></span><span class="mord">80</span></span></span></span>。以后你会做分数和负数的乘法，本章的面积模型还会回来。</p>
+<h3>与孩子一起读的成人</h3>
+<p>“数小数点后的位数”这条规则来自一个事实：十分之一的十分之一是百分之一。把小数看作分母是 10 的幂的分数，[<a href="/math3-zh-cn/read/s6/multiplying-decimals/dmul-count-places/#ref-5-wu2011">Wu 2011</a>] 中有细致的论述。在百格图上使用面积模型的教学见 [<a href="/math3-zh-cn/read/s6/multiplying-decimals/dmul-count-places/#ref-5-vandewalle2019">de Walle 等 2019</a>]。许多孩子把乘法想成重复相加，所以他们以为积比两个因数都大。[<a href="/math3-zh-cn/read/s6/multiplying-decimals/dmul-count-places/#ref-5-fischbein1985">Fischbein 等 1985</a>] 说明了这种想法如何使孩子在与小于 1 的数有关的应用题中选错运算。在每个积之前，请让孩子说出“更多”或“更少”。</p>
+</section>
+<section class="chapter-part" id="summary">
+<h2 id="summary-5">小结</h2>
+<ul>
+<li>本章开头的花坛面积是 <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>0.6</mn><mo>×</mo><mn>0.4</mn><mo>=</mo><mn>0.24</mn><mtext> </mtext><msup><mtext>m</mtext><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">0.6 \times 0.4 = 0.24\ \text{m}^2</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.7278em;vertical-align:-0.0833em;"></span><span class="mord">0.6</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">×</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="katex-base"><span class="katex-strut" style="height:0.6444em;"></span><span class="mord">0.4</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="katex-base"><span class="katex-strut" style="height:0.8141em;"></span><span class="mord">0.24</span><span class="mspace"> </span><span class="mord"><span class="mord text"><span class="mord">m</span></span><span class="msupsub"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:0.8141em;"><span style="top:-3.063em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mtight">2</span></span></span></span></span></span></span></span></span></span></span>。本给出的答案 2.4 数字是对的，但小数点放错了位置。</li>
+<li>小数乘整数是重复相加：<span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>4</mn><mo>×</mo><mn>0.3</mn><mo>=</mo><mn>1.2</mn></mrow><annotation encoding="application/x-tex">4 \times 0.3 = 1.2</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.7278em;vertical-align:-0.0833em;"></span><span class="mord">4</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">×</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="katex-base"><span class="katex-strut" style="height:0.6444em;"></span><span class="mord">0.3</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="katex-base"><span class="katex-strut" style="height:0.6444em;"></span><span class="mord">1.2</span></span></span></span>。按整数相乘，再保留相同的小数位数（<a href="/math3-zh-cn/read/s6/multiplying-decimals/dmul-by-whole/#prop-dmul-by-whole">命题 5.1</a>）。</li>
+<li><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>0.5</mn><mo>×</mo><mn>8</mn></mrow><annotation encoding="application/x-tex">0.5 \times 8</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.7278em;vertical-align:-0.0833em;"></span><span class="mord">0.5</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">×</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="katex-base"><span class="katex-strut" style="height:0.6444em;"></span><span class="mord">8</span></span></span></span> 是 8 的一半。当一个数乘小于 1 的数时，积比它小；乘大于 1 的数时，积比它大（<a href="/math3-zh-cn/read/s6/multiplying-decimals/dmul-by-whole/#prop-dmul-more-less">命题 5.4</a>）。</li>
+<li>在百格图上，十分之一乘十分之一是百分之一：<span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>0.3</mn><mo>×</mo><mn>0.7</mn><mo>=</mo><mn>0.21</mn></mrow><annotation encoding="application/x-tex">0.3 \times 0.7 = 0.21</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.7278em;vertical-align:-0.0833em;"></span><span class="mord">0.3</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">×</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="katex-base"><span class="katex-strut" style="height:0.6444em;"></span><span class="mord">0.7</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="katex-base"><span class="katex-strut" style="height:0.6444em;"></span><span class="mord">0.21</span></span></span></span>。</li>
+<li>要把两个小数相乘，按整数相乘。积的小数位数等于两个因数的小数位数之和（<a href="/math3-zh-cn/read/s6/multiplying-decimals/dmul-count-places/#prop-dmul-count-places">命题 5.6</a>）。积需要时补零：<span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>0.2</mn><mo>×</mo><mn>0.4</mn><mo>=</mo><mn>0.08</mn></mrow><annotation encoding="application/x-tex">0.2 \times 0.4 = 0.08</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.7278em;vertical-align:-0.0833em;"></span><span class="mord">0.2</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">×</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="katex-base"><span class="katex-strut" style="height:0.6444em;"></span><span class="mord">0.4</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="katex-base"><span class="katex-strut" style="height:0.6444em;"></span><span class="mord">0.08</span></span></span></span>。</li>
+<li>先估计。介于 <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>3</mn><mo>×</mo><mn>4</mn></mrow><annotation encoding="application/x-tex">3 \times 4</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.7278em;vertical-align:-0.0833em;"></span><span class="mord">3</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">×</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="katex-base"><span class="katex-strut" style="height:0.6444em;"></span><span class="mord">4</span></span></span></span> 和 <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>4</mn><mo>×</mo><mn>5</mn></mrow><annotation encoding="application/x-tex">4 \times 5</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.7278em;vertical-align:-0.0833em;"></span><span class="mord">4</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">×</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="katex-base"><span class="katex-strut" style="height:0.6444em;"></span><span class="mord">5</span></span></span></span> 之间的积不可能是 1.44 或 144。</li>
+</ul>
+</section>
+<p class="page-src"><a href="https://github.com/tamnd/math3-handbook/blob/main/i18n/zh-cn/S6-decimals-and-percent/05-multiplying-decimals/index.md">本页源文件</a></p>
+  </main>
+  <nav class="pager" aria-label="上一页和下一页"><a class="prev" rel="prev" href="/math3-zh-cn/read/s6/adding-subtracting-decimals/dadd-subtracting/"><span class="pager-word">上一页</span> <span class="pager-title"><span class="num">4.4</span> 小数减法</span></a><a class="next" rel="next" href="/math3-zh-cn/read/s6/multiplying-decimals/dmul-by-whole/"><span class="pager-word">下一页</span> <span class="pager-title"><span class="num">5.1</span> 小数乘整数</span></a></nav>
+</div>
+<footer class="colophon">
+  <div class="wrap colophon-in">
+    <p class="wordmark small">Math&#8202;<span>3.0</span></p>
+    <p><span data-built="于 {date} 从 math3-handbook {commit} 构建。">从 <a href="https://github.com/tamnd/math3-handbook">math3-handbook</a> 构建。</span> 作者：Duc-Tam Nguyen。</p>
+    <p class="fine">正文与插图：CC BY-NC-SA 4.0。</p>
+  </div>
+</footer>
+</body>
+</html>

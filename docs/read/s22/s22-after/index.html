@@ -1,0 +1,75 @@
+<!doctype html>
+<!--
+  The template of a page of the reader. `mhb site pages` (tamnd/math3-agent)
+  fills each  field and writes the result under site/read/ (and
+  site/vi/read/ for Vietnamese). Pages under site/ are never edited by hand.
+  This file is not deployed.
+
+  Fields: lang, title, description, canonical, alternates (the hreflang
+  links), home, home_label, skip, breadcrumbs_label, breadcrumbs, languages
+  (the links to the other languages), dark, volume_code, volume_title, toc,
+  toc_label, body, pager, footer, byline, licence, edition, font (the
+  regular face to preload), page_class (vol-page on the page of a volume,
+  shelf-page on /read/, else empty).
+-->
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>附录 C：接下来去哪里: S22 统计学: Math 3.0</title>
+<meta name="description" content="附录 C：接下来去哪里 你现在能够问一项研究中有谁、他们是如何被选出的，能用一列数据的中心和离散程度描述它，并能使用正态曲线。你能为散点图拟合一条直线，并说出它拟合得有多好。你能给出带有误差范围的估计，并判断一个结果是否可能是偶然效应。本书中有一些事实是不加证明使用的：正态曲线的公式、其下面积 ...">
+<meta name="color-scheme" content="light">
+<meta name="theme-color" content="#ffffff">
+<script src="/math3-zh-cn/js/theme.js?v=633878c387"></script>
+<link rel="canonical" href="https://math3.tamnd.com/zh-cn/read/s22/s22-after/">
+<link rel="alternate" hreflang="en" href="https://math3.tamnd.com/read/s22/s22-after/">
+<link rel="alternate" hreflang="zh-CN" href="https://math3.tamnd.com/zh-cn/read/s22/s22-after/">
+<link rel="alternate" hreflang="x-default" href="https://math3.tamnd.com/read/s22/s22-after/">
+<link rel="icon" href="/math3-zh-cn/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="/math3-zh-cn/fonts/libertinus-serif-regular.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/math3-zh-cn/katex/katex.css?v=c3f977bb52">
+<link rel="stylesheet" href="/math3-zh-cn/css/math3.css?v=613d522e01">
+<link rel="stylesheet" href="/math3-zh-cn/css/read.css?v=b2f2d30c12">
+<link rel="stylesheet" href="/math3-zh-cn/read/code-a6d4343f.css">
+<link rel="stylesheet" href="/math3-zh-cn/read/covers-53988cd2.css">
+<script src="/math3-zh-cn/read/build.js?v=e5d7709452" defer></script>
+<script src="/math3-zh-cn/read/nav.js?v=9a3c330c10" defer></script>
+</head>
+<body class="reading ">
+<a class="skip" href="#main">跳到正文</a>
+<header class="masthead">
+  <div class="wrap masthead-in">
+    <a class="wordmark" href="/math3-zh-cn/" aria-label="Math 3.0，首页">Math&#8202;<span>3.0</span></a>
+    <nav aria-label="面包屑导航"><ol class="crumbs"><li><a href="/math3-zh-cn/">首页</a></li><li><a href="/math3-zh-cn/read/">阅读</a></li><li><a href="/math3-zh-cn/read/s22/">S22 统计学</a></li><li><span aria-current="page">附录 C：接下来去哪里</span></li></ol></nav>
+    <nav class="langs" aria-label="语言"><a href="https://math3.tamnd.com/read/s22/s22-after/" hreflang="en" lang="en">English</a></nav>
+    <button type="button" class="theme-switch" aria-pressed="false" hidden><span class="disc" aria-hidden="true"></span>深色</button>
+  </div>
+</header>
+<div class="wrap page">
+  <nav class="toc" aria-label="目录"><p class="toc-head"><a href="/math3-zh-cn/read/s22/">S22 统计学</a></p><ol class="toc-list"><li class="toc-front"><a href="/math3-zh-cn/read/s22/s22-how-to-use/">如何使用本书</a></li><li class="toc-front"><a href="/math3-zh-cn/read/s22/s22-how-to-use/#sec-s22-are-you-ready">你准备好了吗？</a></li><li class="toc-front"><a href="/math3-zh-cn/read/s22/s22-for-teachers/">给教师和家长的说明</a></li><li class="toc-chapter"><a href="/math3-zh-cn/read/s22/studies-experiments/"><span class="num">1</span> 问的是谁？研究与试验</a></li><li class="toc-chapter"><a href="/math3-zh-cn/read/s22/distributions/"><span class="num">2</span> 描述一个分布</a></li><li class="toc-chapter"><a href="/math3-zh-cn/read/s22/standard-deviation/"><span class="num">3</span> 标准差</a></li><li class="toc-chapter"><a href="/math3-zh-cn/read/s22/normal-curve/"><span class="num">4</span> 正态曲线</a></li><li class="toc-chapter"><a href="/math3-zh-cn/read/s22/z-scores/"><span class="num">5</span> z 分数与百分位数</a></li><li class="toc-chapter"><a href="/math3-zh-cn/read/s22/correlation/"><span class="num">6</span> 相关</a></li><li class="toc-chapter"><a href="/math3-zh-cn/read/s22/least-squares-line/"><span class="num">7</span> 最小二乘直线</a></li><li class="toc-chapter"><a href="/math3-zh-cn/read/s22/sampling-distributions/"><span class="num">8</span> 样本在变：抽样分布</a></li><li class="toc-chapter"><a href="/math3-zh-cn/read/s22/confidence-intervals/"><span class="num">9</span> 我们有多大把握？置信区间</a></li><li class="toc-chapter"><a href="/math3-zh-cn/read/s22/significance-tests/"><span class="num">10</span> 这是偶然吗？显著性检验</a></li><li class="toc-chapter"><a href="/math3-zh-cn/read/s22/mistakes/"><span class="num">11</span> 统计中的谬误</a></li><li class="toc-back"><a href="/math3-zh-cn/read/s22/s22-milestone-check/">附录 A：里程碑检查</a></li><li class="toc-back"><a href="/math3-zh-cn/read/s22/s22-how-to-use/#sec-s22-answers">附录 B：里程碑检查的答案</a></li><li class="toc-back"><a href="/math3-zh-cn/read/s22/s22-after/" aria-current="page">附录 C：接下来去哪里</a></li><li class="toc-notation"><a href="/math3-zh-cn/read/s22/notation/">记号</a></li><li class="toc-index"><a href="/math3-zh-cn/read/s22/notation/#index">索引</a></li></ol></nav>
+  <main id="main" class="prose">
+<h1 id="sec-s22-after">附录 C：接下来去哪里</h1>
+<p>你现在能够问一项研究中有谁、他们是如何被选出的，能用一列数据的中心和离散程度描述它，并能使用正态曲线。你能为散点图拟合一条直线，并说出它拟合得有多好。你能给出带有误差范围的估计，并判断一个结果是否可能是偶然效应。本书中有一些事实是不加证明使用的：正态曲线的公式、其下面积 1，以及中心极限定理。接下来的书将证明它们。</p>
+<h2>P1 概率</h2>
+<p>P1 从微积分第一年之后开始。它用积分求正态曲线下的面积，并证明这个面积为 1。它证明大数定律，该定律说明当样本很大时样本比例接近 <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>p</mi></mrow><annotation encoding="application/x-tex">p</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.625em;vertical-align:-0.1944em;"></span><span class="mord mathnormal">p</span></span></span></span>。然后它证明第 8 章的中心极限定理，本书曾不加证明地使用它。有了它，第 9 章的 95% 和第 10 章的 p 值就建立在证明之上。</p>
+<h3>P2 统计学</h3>
+<p>P2 建立在 P1 和线性代数之上。它问什么样的估计是好的，并用最大似然求估计。它给出用于小样本的 Student <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>t</mi></mrow><annotation encoding="application/x-tex">t</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.6151em;"></span><span class="mord mathnormal">t</span></span></span></span> 分布的精确分布，这是第 9 章提到的。它用最小二乘为多变量的数据拟合一条直线或一个平面，并证明这种拟合在精确意义下是最好的。它还介绍自助法，一种在没有公式时用计算机求标准误的方法。</p>
+<h3>A1 线性代数与 C5 数据分析</h3>
+<p>第 7 章的最小二乘直线在线性代数中（A1）有第二个证明。<span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>y</mi></mrow><annotation encoding="application/x-tex">y</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.625em;vertical-align:-0.1944em;"></span><span class="mord mathnormal" style="margin-right:0.0359em;">y</span></span></span></span> 值组成的列表是一个向量，最佳直线给出平面上离它最近的点。同样的思想用于拟合曲线和曲面，C5 用它处理数据，其中数据表是一个矩阵。</p>
+<h3>后续</h3>
+<p>第 1 章说过，只有随机化试验才能显示因果。因果推断，即 P16 的主题，问一项观察性研究在哪些假设下仍然能对因果说些什么。临床试验、民意调查和工厂的质量控制每天都在使用本书的方法，它们更关心研究的设计而不是公式。</p>
+<h3>给重新开始学习的成年人</h3>
+<p>如果你是为了重新开始学习数学而来到这本书，你现在能谨慎地阅读新闻中的数字。当你看到一个百分比时，问是谁被询问了、他们是如何被选出的。当你看到一项民意调查时，寻找误差范围，并记住它不计入偏倚。当两件事一起发生时，问还有什么与它们两者都相伴。当你读到某个结果显著时，问效应有多大。</p>
+<p class="page-src"><a href="https://github.com/tamnd/math3-handbook/blob/main/i18n/zh-cn/S22-statistics/99-back/03-s22-after.md">本页源文件</a></p>
+  </main>
+  <nav class="pager" aria-label="上一页和下一页"><a class="prev" rel="prev" href="/math3-zh-cn/read/s22/s22-milestone-check/"><span class="pager-word">上一页</span> <span class="pager-title">附录 A：里程碑检查</span></a><a class="next" rel="next" href="/math3-zh-cn/read/s22/notation/"><span class="pager-word">下一页</span> <span class="pager-title">记号</span></a></nav>
+</div>
+<footer class="colophon">
+  <div class="wrap colophon-in">
+    <p class="wordmark small">Math&#8202;<span>3.0</span></p>
+    <p><span data-built="于 {date} 从 math3-handbook {commit} 构建。">从 <a href="https://github.com/tamnd/math3-handbook">math3-handbook</a> 构建。</span> 作者：Duc-Tam Nguyen。</p>
+    <p class="fine">正文与插图：CC BY-NC-SA 4.0。</p>
+  </div>
+</footer>
+</body>
+</html>

@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 1000" width="700" height="1000">
+<!-- The cover of A7 Commutative Algebra, drawn by mhb/cover.py of tamnd/math3-agent from content/A7-commutative-algebra/volume.yaml. -->
+<rect width="700" height="1000" fill="#0C4E4A"/>
+<g stroke-linecap="round" stroke-linejoin="round">
+<polyline points="553.8,610 640,589.2" fill="none" stroke="#497872" stroke-width="1.6"/>
+<polyline points="60,542 128.4,130" fill="none" stroke="#497872" stroke-width="1.6"/>
+<polyline points="252.5,610 640,516.5" fill="none" stroke="#497872" stroke-width="1.6"/>
+<polyline points="127.7,610 207.4,130" fill="none" stroke="#497872" stroke-width="1.6"/>
+<polyline points="60,583.7 640,443.8" fill="none" stroke="#497872" stroke-width="1.6"/>
+<polyline points="206.8,610 286.4,130" fill="none" stroke="#9DB3A9" stroke-width="2.6"/>
+<polyline points="60,511 640,371" fill="none" stroke="#9DB3A9" stroke-width="2.6"/>
+<polyline points="285.8,610 365.5,130" fill="none" stroke="#497872" stroke-width="1.6"/>
+<polyline points="60,438.3 640,298.3" fill="none" stroke="#497872" stroke-width="1.6"/>
+<polyline points="364.8,610 444.5,130" fill="none" stroke="#497872" stroke-width="1.6"/>
+<polyline points="60,365.6 640,225.6" fill="none" stroke="#497872" stroke-width="1.6"/>
+<polyline points="443.8,610 523.5,130" fill="none" stroke="#497872" stroke-width="1.6"/>
+<polyline points="60,292.9 640,152.9" fill="none" stroke="#497872" stroke-width="1.6"/>
+<polyline points="522.9,610 602.5,130" fill="none" stroke="#497872" stroke-width="1.6"/>
+<polyline points="60,220.2 433.6,130" fill="none" stroke="#497872" stroke-width="1.6"/>
+<polyline points="601.9,610 640,380.4" fill="none" stroke="#497872" stroke-width="1.6"/>
+<polyline points="60,147.4 132.3,130" fill="none" stroke="#497872" stroke-width="1.6"/>
+<polygon points="230,470 312.3,450.1 324.9,374.4 242.6,394.2" fill="#28625C" stroke="#E9C46A" stroke-width="2.4"/>
+<polyline points="230,470 312.3,450.1" fill="none" stroke="#E9C46A" stroke-width="5"/>
+<circle cx="312.3" cy="450.1" r="8" fill="#E9C46A"/>
+<polyline points="230,470 242.6,394.2" fill="none" stroke="#E9C46A" stroke-width="5"/>
+<circle cx="242.6" cy="394.2" r="8" fill="#E9C46A"/>
+<circle cx="230" cy="470" r="7" fill="#F6F1E4"/>
+</g>
+</svg>

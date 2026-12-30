@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 1000" width="700" height="1000">
+<!-- The cover of A4 Rings, drawn by mhb/cover.py of tamnd/math3-agent from content/A4-rings/volume.yaml. -->
+<rect width="700" height="1000" fill="#0B4A46"/>
+<g stroke-linecap="round" stroke-linejoin="round">
+<polyline points="60,324.5 90,130" fill="none" stroke="#48756F" stroke-width="1.6"/>
+<polyline points="366.6,610 640,558.1" fill="none" stroke="#48756F" stroke-width="1.6"/>
+<polyline points="112.2,610 186.2,130" fill="none" stroke="#48756F" stroke-width="1.6"/>
+<polyline points="60,585.3 640,475.1" fill="none" stroke="#48756F" stroke-width="1.6"/>
+<polyline points="208.4,610 282.4,130" fill="none" stroke="#9DB2A8" stroke-width="2.6"/>
+<polyline points="60,502.3 640,392.1" fill="none" stroke="#9DB2A8" stroke-width="2.6"/>
+<polyline points="304.6,610 378.6,130" fill="none" stroke="#48756F" stroke-width="1.6"/>
+<polyline points="60,419.3 640,309.1" fill="none" stroke="#48756F" stroke-width="1.6"/>
+<polyline points="400.8,610 474.8,130" fill="none" stroke="#48756F" stroke-width="1.6"/>
+<polyline points="60,336.3 640,226.2" fill="none" stroke="#48756F" stroke-width="1.6"/>
+<polyline points="497.1,610 571,130" fill="none" stroke="#48756F" stroke-width="1.6"/>
+<polyline points="60,253.4 640,143.2" fill="none" stroke="#48756F" stroke-width="1.6"/>
+<polyline points="593.3,610 640,306.8" fill="none" stroke="#48756F" stroke-width="1.6"/>
+<polyline points="60,170.4 272.6,130" fill="none" stroke="#48756F" stroke-width="1.6"/>
+<polygon points="230,470 329.1,451.2 342.3,365.7 243.2,384.5" fill="#275E59" stroke="#E9C46A" stroke-width="2.4"/>
+<polyline points="230,470 329.1,451.2" fill="none" stroke="#E9C46A" stroke-width="5"/>
+<circle cx="329.1" cy="451.2" r="8" fill="#E9C46A"/>
+<polyline points="230,470 243.2,384.5" fill="none" stroke="#E9C46A" stroke-width="5"/>
+<circle cx="243.2" cy="384.5" r="8" fill="#E9C46A"/>
+<circle cx="230" cy="470" r="7" fill="#F6F1E4"/>
+</g>
+</svg>

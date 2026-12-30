@@ -1,0 +1,320 @@
+<!doctype html>
+<!--
+  The template of a page of the reader. `mhb site pages` (tamnd/math3-agent)
+  fills each  field and writes the result under site/read/ (and
+  site/vi/read/ for Vietnamese). Pages under site/ are never edited by hand.
+  This file is not deployed.
+
+  Fields: lang, title, description, canonical, alternates (the hreflang
+  links), home, home_label, skip, breadcrumbs_label, breadcrumbs, languages
+  (the links to the other languages), dark, volume_code, volume_title, toc,
+  toc_label, body, pager, footer, byline, licence, edition, font (the
+  regular face to preload), page_class (vol-page on the page of a volume,
+  shelf-page on /read/, else empty).
+-->
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>记号: S21 计数与概率: Math 3.0</title>
+<meta name="description" content="记号 本附录列出本卷的符号、含义以及每个符号首次出现的节。 拉丁字母 符号 含义 章 Aᶜ A 的补集：U 中不在 A 中的元素 6 Aᶜ 补集，事件“非 A” 7 A ∩ B A 与 B 的交集 6 A ∩ B 事件“A 且 B” 7 A ∪ B A 与 B 的并集 6 A ∪ B 事件“A 或 B” 7 ...">
+<meta name="color-scheme" content="light">
+<meta name="theme-color" content="#ffffff">
+<script src="/math3-zh-cn/js/theme.js?v=633878c387"></script>
+<link rel="canonical" href="https://math3.tamnd.com/zh-cn/read/s21/notation/">
+<link rel="alternate" hreflang="en" href="https://math3.tamnd.com/read/s21/notation/">
+<link rel="alternate" hreflang="zh-CN" href="https://math3.tamnd.com/zh-cn/read/s21/notation/">
+<link rel="alternate" hreflang="x-default" href="https://math3.tamnd.com/read/s21/notation/">
+<link rel="icon" href="/math3-zh-cn/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="/math3-zh-cn/fonts/libertinus-serif-regular.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/math3-zh-cn/katex/katex.css?v=c3f977bb52">
+<link rel="stylesheet" href="/math3-zh-cn/css/math3.css?v=613d522e01">
+<link rel="stylesheet" href="/math3-zh-cn/css/read.css?v=b2f2d30c12">
+<link rel="stylesheet" href="/math3-zh-cn/read/code-a6d4343f.css">
+<link rel="stylesheet" href="/math3-zh-cn/read/covers-6ed7e07b.css">
+<script src="/math3-zh-cn/read/build.js?v=e5d7709452" defer></script>
+<script src="/math3-zh-cn/read/nav.js?v=9a3c330c10" defer></script>
+</head>
+<body class="reading ">
+<a class="skip" href="#main">跳到正文</a>
+<header class="masthead">
+  <div class="wrap masthead-in">
+    <a class="wordmark" href="/math3-zh-cn/" aria-label="Math 3.0，首页">Math&#8202;<span>3.0</span></a>
+    <nav aria-label="面包屑导航"><ol class="crumbs"><li><a href="/math3-zh-cn/">首页</a></li><li><a href="/math3-zh-cn/read/">阅读</a></li><li><a href="/math3-zh-cn/read/s21/">S21 计数与概率</a></li><li><span aria-current="page">记号</span></li></ol></nav>
+    <nav class="langs" aria-label="语言"><a href="https://math3.tamnd.com/read/s21/notation/" hreflang="en" lang="en">English</a></nav>
+    <button type="button" class="theme-switch" aria-pressed="false" hidden><span class="disc" aria-hidden="true"></span>深色</button>
+  </div>
+</header>
+<div class="wrap page">
+  <nav class="toc" aria-label="目录"><p class="toc-head"><a href="/math3-zh-cn/read/s21/">S21 计数与概率</a></p><ol class="toc-list"><li class="toc-front"><a href="/math3-zh-cn/read/s21/s21-how-to-use/">如何使用本书</a></li><li class="toc-front"><a href="/math3-zh-cn/read/s21/s21-how-to-use/#sec-s21-are-you-ready">你准备好了吗？</a></li><li class="toc-front"><a href="/math3-zh-cn/read/s21/s21-for-teachers/">给教师和家长的说明</a></li><li class="toc-chapter"><a href="/math3-zh-cn/read/s21/multiplication-principle/"><span class="num">1</span> 先列清单，再相乘：乘法原理</a></li><li class="toc-chapter"><a href="/math3-zh-cn/read/s21/lining-up/"><span class="num">2</span> 排成一列：排列与 n!</a></li><li class="toc-chapter"><a href="/math3-zh-cn/read/s21/choosing-subsets/"><span class="num">3</span> 选择：组合</a></li><li class="toc-chapter"><a href="/math3-zh-cn/read/s21/pascals-triangle/"><span class="num">4</span> 帕斯卡三角形</a></li><li class="toc-chapter"><a href="/math3-zh-cn/read/s21/binomial-expansion/"><span class="num">5</span> 二项式定理</a></li><li class="toc-chapter"><a href="/math3-zh-cn/read/s21/complements-inclusion-exclusion/"><span class="num">6</span> 数你不想要的：补集与容斥原理</a></li><li class="toc-chapter"><a href="/math3-zh-cn/read/s21/equally-likely/"><span class="num">7</span> 等可能结果的概率</a></li><li class="toc-chapter"><a href="/math3-zh-cn/read/s21/given-information/"><span class="num">8</span> 当一个事件透露另一个事件的信息：条件概率</a></li><li class="toc-chapter"><a href="/math3-zh-cn/read/s21/independent-events/"><span class="num">9</span> 独立事件</a></li><li class="toc-chapter"><a href="/math3-zh-cn/read/s21/bayes-rule/"><span class="num">10</span> 贝叶斯公式与医学检测</a></li><li class="toc-chapter"><a href="/math3-zh-cn/read/s21/numbers-from-chance/"><span class="num">11</span> 随机变量与期望值</a></li><li class="toc-chapter"><a href="/math3-zh-cn/read/s21/binomial-distribution/"><span class="num">12</span> 二项分布</a></li><li class="toc-back"><a href="/math3-zh-cn/read/s21/s21-milestone-check/">附录 A：里程碑检查</a></li><li class="toc-back"><a href="/math3-zh-cn/read/s21/s21-how-to-use/#sec-s21-answers">附录 B：里程碑检查的答案</a></li><li class="toc-back"><a href="/math3-zh-cn/read/s21/s21-after/">附录 C：接下来去哪里</a></li><li class="toc-notation"><a href="/math3-zh-cn/read/s21/notation/" aria-current="page">记号</a></li><li class="toc-index"><a href="/math3-zh-cn/read/s21/notation/#index">索引</a></li></ol></nav>
+  <main id="main" class="prose">
+<h1 id="notation">记号</h1>
+<p>本附录列出本卷的符号、含义以及每个符号首次出现的节。</p>
+<h2 id="notation-latin">拉丁字母</h2>
+<table>
+<thead>
+<tr>
+<th class="al-l">符号</th>
+<th class="al-l">含义</th>
+<th class="al-l">章</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td class="al-l"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mi>A</mi><mi>c</mi></msup></mrow><annotation encoding="application/x-tex">A^{c}</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.6833em;"></span><span class="mord"><span class="mord mathnormal">A</span><span class="msupsub"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:0.6644em;"><span style="top:-3.063em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mathnormal mtight">c</span></span></span></span></span></span></span></span></span></span></span></span></td>
+<td class="al-l"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>A</mi></mrow><annotation encoding="application/x-tex">A</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.6833em;"></span><span class="mord mathnormal">A</span></span></span></span> 的补集：<span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>U</mi></mrow><annotation encoding="application/x-tex">U</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.6833em;"></span><span class="mord mathnormal" style="margin-right:0.109em;">U</span></span></span></span> 中不在 <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>A</mi></mrow><annotation encoding="application/x-tex">A</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.6833em;"></span><span class="mord mathnormal">A</span></span></span></span> 中的元素</td>
+<td class="al-l"><a href="/math3-zh-cn/read/s21/complements-inclusion-exclusion/inx-complement/#sec-inx-complement">6</a></td>
+</tr>
+<tr>
+<td class="al-l"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mi>A</mi><mi>c</mi></msup></mrow><annotation encoding="application/x-tex">A^{c}</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.6833em;"></span><span class="mord"><span class="mord mathnormal">A</span><span class="msupsub"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:0.6644em;"><span style="top:-3.063em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mathnormal mtight">c</span></span></span></span></span></span></span></span></span></span></span></span></td>
+<td class="al-l">补集，事件“非 <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>A</mi></mrow><annotation encoding="application/x-tex">A</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.6833em;"></span><span class="mord mathnormal">A</span></span></span></span>”</td>
+<td class="al-l"><a href="/math3-zh-cn/read/s21/equally-likely/eql-space/#sec-eql-space">7</a></td>
+</tr>
+<tr>
+<td class="al-l"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>A</mi><mo>∩</mo><mi>B</mi></mrow><annotation encoding="application/x-tex">A \cap B</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.6833em;"></span><span class="mord mathnormal">A</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">∩</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="katex-base"><span class="katex-strut" style="height:0.6833em;"></span><span class="mord mathnormal" style="margin-right:0.0502em;">B</span></span></span></span></td>
+<td class="al-l"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>A</mi></mrow><annotation encoding="application/x-tex">A</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.6833em;"></span><span class="mord mathnormal">A</span></span></span></span> 与 <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>B</mi></mrow><annotation encoding="application/x-tex">B</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.6833em;"></span><span class="mord mathnormal" style="margin-right:0.0502em;">B</span></span></span></span> 的交集</td>
+<td class="al-l"><a href="/math3-zh-cn/read/s21/complements-inclusion-exclusion/inx-complement/#sec-inx-two">6</a></td>
+</tr>
+<tr>
+<td class="al-l"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>A</mi><mo>∩</mo><mi>B</mi></mrow><annotation encoding="application/x-tex">A \cap B</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.6833em;"></span><span class="mord mathnormal">A</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">∩</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="katex-base"><span class="katex-strut" style="height:0.6833em;"></span><span class="mord mathnormal" style="margin-right:0.0502em;">B</span></span></span></span></td>
+<td class="al-l">事件“<span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>A</mi></mrow><annotation encoding="application/x-tex">A</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.6833em;"></span><span class="mord mathnormal">A</span></span></span></span> 且 <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>B</mi></mrow><annotation encoding="application/x-tex">B</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.6833em;"></span><span class="mord mathnormal" style="margin-right:0.0502em;">B</span></span></span></span>”</td>
+<td class="al-l"><a href="/math3-zh-cn/read/s21/equally-likely/eql-space/#sec-eql-space">7</a></td>
+</tr>
+<tr>
+<td class="al-l"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>A</mi><mo>∪</mo><mi>B</mi></mrow><annotation encoding="application/x-tex">A \cup B</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.6833em;"></span><span class="mord mathnormal">A</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">∪</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="katex-base"><span class="katex-strut" style="height:0.6833em;"></span><span class="mord mathnormal" style="margin-right:0.0502em;">B</span></span></span></span></td>
+<td class="al-l"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>A</mi></mrow><annotation encoding="application/x-tex">A</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.6833em;"></span><span class="mord mathnormal">A</span></span></span></span> 与 <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>B</mi></mrow><annotation encoding="application/x-tex">B</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.6833em;"></span><span class="mord mathnormal" style="margin-right:0.0502em;">B</span></span></span></span> 的并集</td>
+<td class="al-l"><a href="/math3-zh-cn/read/s21/complements-inclusion-exclusion/inx-complement/#sec-inx-two">6</a></td>
+</tr>
+<tr>
+<td class="al-l"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>A</mi><mo>∪</mo><mi>B</mi></mrow><annotation encoding="application/x-tex">A \cup B</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.6833em;"></span><span class="mord mathnormal">A</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">∪</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="katex-base"><span class="katex-strut" style="height:0.6833em;"></span><span class="mord mathnormal" style="margin-right:0.0502em;">B</span></span></span></span></td>
+<td class="al-l">事件“<span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>A</mi></mrow><annotation encoding="application/x-tex">A</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.6833em;"></span><span class="mord mathnormal">A</span></span></span></span> 或 <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>B</mi></mrow><annotation encoding="application/x-tex">B</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.6833em;"></span><span class="mord mathnormal" style="margin-right:0.0502em;">B</span></span></span></span>”</td>
+<td class="al-l"><a href="/math3-zh-cn/read/s21/equally-likely/eql-space/#sec-eql-space">7</a></td>
+</tr>
+<tr>
+<td class="al-l"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi mathvariant="normal">Bin</mi><mo>⁡</mo><mo stretchy="false">(</mo><mi mathvariant="normal">.</mi><mo stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">\operatorname{Bin}(.)</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mop"><span class="mord mathrm">Bin</span></span><span class="mopen">(</span><span class="mord">.</span><span class="mclose">)</span></span></span></span></td>
+<td class="al-l">二项分布 <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi mathvariant="normal">Bin</mi><mo>⁡</mo><mo stretchy="false">(</mo><mi>n</mi><mo separator="true">,</mo><mi>p</mi><mo stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">\operatorname{Bin}(n, p)</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mop"><span class="mord mathrm">Bin</span></span><span class="mopen">(</span><span class="mord mathnormal">n</span><span class="mpunct">,</span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mord mathnormal">p</span><span class="mclose">)</span></span></span></span></td>
+<td class="al-l"><a href="/math3-zh-cn/read/s21/binomial-distribution/bdi-trials/#sec-bdi-formula">12</a></td>
+</tr>
+<tr>
+<td class="al-l"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>D</mi><mi>n</mi></msub></mrow><annotation encoding="application/x-tex">D_n</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.8333em;vertical-align:-0.15em;"></span><span class="mord"><span class="mord mathnormal" style="margin-right:0.0278em;">D</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.1514em;"><span style="top:-2.55em;margin-left:-0.0278em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mathnormal mtight">n</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span></span></span></span></td>
+<td class="al-l"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>n</mi></mrow><annotation encoding="application/x-tex">n</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.4306em;"></span><span class="mord mathnormal">n</span></span></span></span> 个对象的错排个数</td>
+<td class="al-l"><a href="/math3-zh-cn/read/s21/complements-inclusion-exclusion/inx-derange/#sec-inx-derange">6</a></td>
+</tr>
+<tr>
+<td class="al-l"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>E</mi><mo stretchy="false">(</mo><mi mathvariant="normal">.</mi><mo stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">E(.)</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mord mathnormal" style="margin-right:0.0576em;">E</span><span class="mopen">(</span><span class="mord">.</span><span class="mclose">)</span></span></span></span></td>
+<td class="al-l">随机变量的期望值</td>
+<td class="al-l"><a href="/math3-zh-cn/read/s21/numbers-from-chance/rvr-numbers/#sec-rvr-expected">11</a></td>
+</tr>
+<tr>
+<td class="al-l"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>n</mi><mo stretchy="false">!</mo></mrow><annotation encoding="application/x-tex">n!</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.6944em;"></span><span class="mord mathnormal">n</span><span class="mclose">!</span></span></span></span></td>
+<td class="al-l"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>n</mi></mrow><annotation encoding="application/x-tex">n</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.4306em;"></span><span class="mord mathnormal">n</span></span></span></span> 的阶乘，即乘积 <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>n</mi><mo stretchy="false">(</mo><mi>n</mi><mo>−</mo><mn>1</mn><mo stretchy="false">)</mo><mo>⋯</mo><mn>2</mn><mo>⋅</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">n (n - 1) \cdots 2 \cdot 1</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mord mathnormal">n</span><span class="mopen">(</span><span class="mord mathnormal">n</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">−</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="katex-base"><span class="katex-strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mord">1</span><span class="mclose">)</span><span class="mspace" style="margin-right:0.1667em;"></span><span class="minner">⋯</span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mord">2</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">⋅</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="katex-base"><span class="katex-strut" style="height:0.6444em;"></span><span class="mord">1</span></span></span></span>，其中 <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>0</mn><mo stretchy="false">!</mo><mo>=</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">0! = 1</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.6944em;"></span><span class="mord">0</span><span class="mclose">!</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="katex-base"><span class="katex-strut" style="height:0.6444em;"></span><span class="mord">1</span></span></span></span></td>
+<td class="al-l"><a href="/math3-zh-cn/read/s21/lining-up/pmn-orders/#sec-pmn-factorial">2</a></td>
+</tr>
+<tr>
+<td class="al-l"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>P</mi><mo stretchy="false">(</mo><mi>A</mi><mo stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">P(A)</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mord mathnormal" style="margin-right:0.1389em;">P</span><span class="mopen">(</span><span class="mord mathnormal">A</span><span class="mclose">)</span></span></span></span></td>
+<td class="al-l">事件 <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>A</mi></mrow><annotation encoding="application/x-tex">A</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.6833em;"></span><span class="mord mathnormal">A</span></span></span></span> 的概率</td>
+<td class="al-l"><a href="/math3-zh-cn/read/s21/equally-likely/eql-space/#sec-eql-space">7</a></td>
+</tr>
+<tr>
+<td class="al-l"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>P</mi><mo stretchy="false">(</mo><mi>A</mi><mo>∣</mo><mi>B</mi><mo stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">P(A \mid B)</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mord mathnormal" style="margin-right:0.1389em;">P</span><span class="mopen">(</span><span class="mord mathnormal">A</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">∣</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="katex-base"><span class="katex-strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mord mathnormal" style="margin-right:0.0502em;">B</span><span class="mclose">)</span></span></span></span></td>
+<td class="al-l">在给定 <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>B</mi></mrow><annotation encoding="application/x-tex">B</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.6833em;"></span><span class="mord mathnormal" style="margin-right:0.0502em;">B</span></span></span></span> 的条件下 <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>A</mi></mrow><annotation encoding="application/x-tex">A</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.6833em;"></span><span class="mord mathnormal">A</span></span></span></span> 的条件概率</td>
+<td class="al-l"><a href="/math3-zh-cn/read/s21/given-information/cnd-restrict/#sec-cnd-definition">8</a></td>
+</tr>
+<tr>
+<td class="al-l"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>P</mi><mo stretchy="false">(</mo><mi mathvariant="normal">.</mi><mo stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">P(.)</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mord mathnormal" style="margin-right:0.1389em;">P</span><span class="mopen">(</span><span class="mord">.</span><span class="mclose">)</span></span></span></span></td>
+<td class="al-l">事件的概率，如 <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>P</mi><mo stretchy="false">(</mo><mi>X</mi><mo>=</mo><mn>2</mn><mo stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">P(X = 2)</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mord mathnormal" style="margin-right:0.1389em;">P</span><span class="mopen">(</span><span class="mord mathnormal" style="margin-right:0.0785em;">X</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="katex-base"><span class="katex-strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mord">2</span><span class="mclose">)</span></span></span></span></td>
+<td class="al-l"><a href="/math3-zh-cn/read/s21/numbers-from-chance/rvr-numbers/#sec-rvr-numbers">11</a></td>
+</tr>
+<tr>
+<td class="al-l"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi mathvariant="normal">Var</mi><mo>⁡</mo><mo stretchy="false">(</mo><mi mathvariant="normal">.</mi><mo stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">\operatorname{Var}(.)</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mop"><span class="mord mathrm">Var</span></span><span class="mopen">(</span><span class="mord">.</span><span class="mclose">)</span></span></span></span></td>
+<td class="al-l">随机变量的方差</td>
+<td class="al-l"><a href="/math3-zh-cn/read/s21/numbers-from-chance/rvr-spread/#sec-rvr-spread">11</a></td>
+</tr>
+<tr>
+<td class="al-l"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi mathvariant="normal">Var</mi><mo>⁡</mo><mo stretchy="false">(</mo><mi mathvariant="normal">.</mi><mo stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">\operatorname{Var}(.)</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mop"><span class="mord mathrm">Var</span></span><span class="mopen">(</span><span class="mord">.</span><span class="mclose">)</span></span></span></span></td>
+<td class="al-l">方差，此处为 <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>n</mi><mi>p</mi><mo stretchy="false">(</mo><mn>1</mn><mo>−</mo><mi>p</mi><mo stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">np(1 - p)</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mord mathnormal">n</span><span class="mord mathnormal">p</span><span class="mopen">(</span><span class="mord">1</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">−</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="katex-base"><span class="katex-strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mord mathnormal">p</span><span class="mclose">)</span></span></span></span></td>
+<td class="al-l"><a href="/math3-zh-cn/read/s21/binomial-distribution/bdi-mean/#sec-bdi-mean">12</a></td>
+</tr>
+</tbody>
+</table>
+<h2 id="notation-greek">希腊字母</h2>
+<table>
+<thead>
+<tr>
+<th class="al-l">符号</th>
+<th class="al-l">含义</th>
+<th class="al-l">章</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td class="al-l"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>σ</mi></mrow><annotation encoding="application/x-tex">\sigma</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.4306em;"></span><span class="mord mathnormal" style="margin-right:0.0359em;">σ</span></span></span></span></td>
+<td class="al-l">随机变量的标准差</td>
+<td class="al-l"><a href="/math3-zh-cn/read/s21/numbers-from-chance/rvr-spread/#sec-rvr-spread">11</a></td>
+</tr>
+<tr>
+<td class="al-l"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi mathvariant="normal">Ω</mi></mrow><annotation encoding="application/x-tex">\Omega</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.6833em;"></span><span class="mord">Ω</span></span></span></span></td>
+<td class="al-l">样本空间，所有结果的集合</td>
+<td class="al-l"><a href="/math3-zh-cn/read/s21/equally-likely/eql-space/#sec-eql-space">7</a></td>
+</tr>
+</tbody>
+</table>
+<h2 id="notation-other">其他符号</h2>
+<table>
+<thead>
+<tr>
+<th class="al-l">符号</th>
+<th class="al-l">含义</th>
+<th class="al-l">章</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td class="al-l"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="false">(</mo><mi>a</mi><mo separator="true">,</mo><mi>b</mi><mo stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">(a, b)</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mopen">(</span><span class="mord mathnormal">a</span><span class="mpunct">,</span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mord mathnormal">b</span><span class="mclose">)</span></span></span></span></td>
+<td class="al-l">网格中 <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>x</mi><mo>=</mo><mi>a</mi></mrow><annotation encoding="application/x-tex">x = a</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.4306em;"></span><span class="mord mathnormal">x</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="katex-base"><span class="katex-strut" style="height:0.4306em;"></span><span class="mord mathnormal">a</span></span></span></span> 且 <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>y</mi><mo>=</mo><mi>b</mi></mrow><annotation encoding="application/x-tex">y = b</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.625em;vertical-align:-0.1944em;"></span><span class="mord mathnormal" style="margin-right:0.0359em;">y</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="katex-base"><span class="katex-strut" style="height:0.6944em;"></span><span class="mord mathnormal">b</span></span></span></span> 的点</td>
+<td class="al-l"><a href="/math3-zh-cn/read/s21/pascals-triangle/pas-rows/#sec-pas-paths">4</a></td>
+</tr>
+<tr>
+<td class="al-l"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo fence="true">(</mo><mfrac linethickness="0px"><mi mathvariant="normal">.</mi><mi mathvariant="normal">.</mi></mfrac><mo fence="true">)</mo></mrow><annotation encoding="application/x-tex">\binom{.}{.}</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:1.2em;vertical-align:-0.35em;"></span><span class="mord"><span class="mopen delimcenter" style="top:0em;"><span class="delimsizing size1">(</span></span><span class="mfrac"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.5179em;"><span style="top:-2.355em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mtight">.</span></span></span></span><span style="top:-3.144em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mtight">.</span></span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.345em;"><span></span></span></span></span></span><span class="mclose delimcenter" style="top:0em;"><span class="delimsizing size1">)</span></span></span></span></span></span></td>
+<td class="al-l">二项式系数，恰有 <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>k</mi></mrow><annotation encoding="application/x-tex">k</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.6944em;"></span><span class="mord mathnormal" style="margin-right:0.0315em;">k</span></span></span></span> 次成功的结果序列数</td>
+<td class="al-l"><a href="/math3-zh-cn/read/s21/binomial-distribution/bdi-trials/#sec-bdi-formula">12</a></td>
+</tr>
+<tr>
+<td class="al-l"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo fence="true">(</mo><mfrac linethickness="0px"><mi>n</mi><mi>k</mi></mfrac><mo fence="true">)</mo></mrow><annotation encoding="application/x-tex">\binom{n}{k}</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:1.2em;vertical-align:-0.35em;"></span><span class="mord"><span class="mopen delimcenter" style="top:0em;"><span class="delimsizing size1">(</span></span><span class="mfrac"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.7454em;"><span style="top:-2.355em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mathnormal mtight" style="margin-right:0.0315em;">k</span></span></span></span><span style="top:-3.144em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mathnormal mtight">n</span></span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.345em;"><span></span></span></span></span></span><span class="mclose delimcenter" style="top:0em;"><span class="delimsizing size1">)</span></span></span></span></span></span></td>
+<td class="al-l">二项式系数“<span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>n</mi></mrow><annotation encoding="application/x-tex">n</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.4306em;"></span><span class="mord mathnormal">n</span></span></span></span> 选 <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>k</mi></mrow><annotation encoding="application/x-tex">k</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.6944em;"></span><span class="mord mathnormal" style="margin-right:0.0315em;">k</span></span></span></span>”，即 <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>n</mi></mrow><annotation encoding="application/x-tex">n</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.4306em;"></span><span class="mord mathnormal">n</span></span></span></span> 个元素的集合中含 <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>k</mi></mrow><annotation encoding="application/x-tex">k</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.6944em;"></span><span class="mord mathnormal" style="margin-right:0.0315em;">k</span></span></span></span> 个元素的子集的个数</td>
+<td class="al-l"><a href="/math3-zh-cn/read/s21/choosing-subsets/cmb-order/#sec-cmb-formula">3</a></td>
+</tr>
+<tr>
+<td class="al-l"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo fence="true">(</mo><mfrac linethickness="0px"><mi>n</mi><mi>k</mi></mfrac><mo fence="true">)</mo></mrow><annotation encoding="application/x-tex">\binom{n}{k}</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:1.2em;vertical-align:-0.35em;"></span><span class="mord"><span class="mopen delimcenter" style="top:0em;"><span class="delimsizing size1">(</span></span><span class="mfrac"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.7454em;"><span style="top:-2.355em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mathnormal mtight" style="margin-right:0.0315em;">k</span></span></span></span><span style="top:-3.144em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mathnormal mtight">n</span></span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.345em;"><span></span></span></span></span></span><span class="mclose delimcenter" style="top:0em;"><span class="delimsizing size1">)</span></span></span></span></span></span></td>
+<td class="al-l">帕斯卡三角形第 <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>n</mi></mrow><annotation encoding="application/x-tex">n</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.4306em;"></span><span class="mord mathnormal">n</span></span></span></span> 行第 <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>k</mi></mrow><annotation encoding="application/x-tex">k</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.6944em;"></span><span class="mord mathnormal" style="margin-right:0.0315em;">k</span></span></span></span> 个位置上的数</td>
+<td class="al-l"><a href="/math3-zh-cn/read/s21/pascals-triangle/pas-rows/#sec-pas-rows">4</a></td>
+</tr>
+<tr>
+<td class="al-l"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="false">⌊</mo><mi mathvariant="normal">.</mi><mo stretchy="false">⌋</mo></mrow><annotation encoding="application/x-tex">\lfloor . \rfloor</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mopen">⌊</span><span class="mord">.</span><span class="mclose">⌋</span></span></span></span></td>
+<td class="al-l">不超过一个数的最大整数</td>
+<td class="al-l"><a href="/math3-zh-cn/read/s21/binomial-distribution/bdi-trials/#sec-bdi-shape">12</a></td>
+</tr>
+<tr>
+<td class="al-l"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi mathvariant="normal">∅</mi></mrow><annotation encoding="application/x-tex">\varnothing</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.6633em;vertical-align:-0.0817em;"></span><span class="mord amsrm">∅</span></span></span></span></td>
+<td class="al-l">空集，不含任何元素的集合</td>
+<td class="al-l"><a href="/math3-zh-cn/read/s21/equally-likely/eql-space/#sec-eql-space">7</a></td>
+</tr>
+<tr>
+<td class="al-l"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="false">∣</mo><mi>A</mi><mo stretchy="false">∣</mo></mrow><annotation encoding="application/x-tex">\lvert A \rvert</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mopen">∣</span><span class="mord mathnormal">A</span><span class="mclose">∣</span></span></span></span></td>
+<td class="al-l">有限集合 <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>A</mi></mrow><annotation encoding="application/x-tex">A</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.6833em;"></span><span class="mord mathnormal">A</span></span></span></span> 的元素个数</td>
+<td class="al-l"><a href="/math3-zh-cn/read/s21/multiplication-principle/mpr-lists/#sec-mpr-words">1</a></td>
+</tr>
+<tr>
+<td class="al-l"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="false">∣</mo><mi>A</mi><mo stretchy="false">∣</mo></mrow><annotation encoding="application/x-tex">\lvert A \rvert</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mopen">∣</span><span class="mord mathnormal">A</span><span class="mclose">∣</span></span></span></span></td>
+<td class="al-l">有限集 <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>A</mi></mrow><annotation encoding="application/x-tex">A</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.6833em;"></span><span class="mord mathnormal">A</span></span></span></span> 的元素个数</td>
+<td class="al-l"><a href="/math3-zh-cn/read/s21/complements-inclusion-exclusion/inx-complement/#sec-inx-complement">6</a></td>
+</tr>
+<tr>
+<td class="al-l"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="false">∣</mo><mi>A</mi><mo stretchy="false">∣</mo></mrow><annotation encoding="application/x-tex">\lvert A \rvert</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mopen">∣</span><span class="mord mathnormal">A</span><span class="mclose">∣</span></span></span></span></td>
+<td class="al-l">事件 <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>A</mi></mrow><annotation encoding="application/x-tex">A</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.6833em;"></span><span class="mord mathnormal">A</span></span></span></span> 中结果的个数</td>
+<td class="al-l"><a href="/math3-zh-cn/read/s21/equally-likely/eql-space/#sec-eql-space">7</a></td>
+</tr>
+</tbody>
+</table>
+<h2 id="index">索引</h2>
+<div class="index">
+<p>每个术语链接到其出现的节。粗体节是术语定义所在处。</p>
+<p><span class="idxletter">符号</span></p>
+<p><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>n</mi></mrow><annotation encoding="application/x-tex">n</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.4306em;"></span><span class="mord mathnormal">n</span></span></span></span> 个集合的容斥原理 <strong><a href="/math3-zh-cn/read/s21/complements-inclusion-exclusion/inx-complement/#thm-inx-principle">6.3</a></strong></p>
+<p>三个集合的容斥原理 <strong><a href="/math3-zh-cn/read/s21/complements-inclusion-exclusion/inx-complement/#thm-inx-three">6.3</a></strong></p>
+<p>两个集合的容斥原理 <strong><a href="/math3-zh-cn/read/s21/complements-inclusion-exclusion/inx-complement/#thm-inx-two">6.2</a></strong></p>
+<p>串联与并联 <strong><a href="/math3-zh-cn/read/s21/independent-events/idp-systems/#thm-idp-systems">9.4</a></strong></p>
+<p>乘法公式 <strong><a href="/math3-zh-cn/read/s21/given-information/cnd-restrict/#thm-cnd-product">8.3</a></strong></p>
+<p>乘法原理 <strong><a href="/math3-zh-cn/read/s21/multiplication-principle/mpr-lists/#thm-mpr-product">1.2</a></strong></p>
+<p>事件 <strong><a href="/math3-zh-cn/read/s21/equally-likely/eql-space/#idx-42">7.1</a></strong></p>
+<p>二项分布 <strong><a href="/math3-zh-cn/read/s21/binomial-distribution/bdi-trials/#idx-89">12.2</a></strong></p>
+<p>二项分布的均值与方差 <strong><a href="/math3-zh-cn/read/s21/binomial-distribution/bdi-mean/#thm-bdi-mean">12.4</a></strong></p>
+<p>二项式公式 <strong><a href="/math3-zh-cn/read/s21/binomial-distribution/bdi-trials/#thm-bdi-formula">12.2</a></strong></p>
+<p>二项式定理 <strong><a href="/math3-zh-cn/read/s21/binomial-expansion/bnt-expand/#thm-bnt-binomial">5.2</a></strong></p>
+<p>二项式系数 <strong><a href="/math3-zh-cn/read/s21/choosing-subsets/cmb-order/#idx-16">3.2</a></strong></p>
+<p>互斥 <strong><a href="/math3-zh-cn/read/s21/equally-likely/eql-space/#idx-44">7.2</a></strong></p>
+<p>互斥事件是相依的 <strong><a href="/math3-zh-cn/read/s21/independent-events/idp-definition/#thm-idp-disjoint">9.2</a></strong></p>
+<p>交集 <strong><a href="/math3-zh-cn/read/s21/complements-inclusion-exclusion/inx-complement/#idx-33">6.2</a></strong></p>
+<p>优势 <strong><a href="/math3-zh-cn/read/s21/bayes-rule/bay-update/#idx-72">10.4</a></strong></p>
+<p>伯努利试验 <strong><a href="/math3-zh-cn/read/s21/binomial-distribution/bdi-trials/#idx-86">12.1</a></strong></p>
+<p>似然比 <strong><a href="/math3-zh-cn/read/s21/bayes-rule/bay-update/#idx-73">10.4</a></strong></p>
+<p>假阳性 <strong><a href="/math3-zh-cn/read/s21/bayes-rule/bay-test/#idx-68">10.1</a></strong></p>
+<p>全排列 <strong><a href="/math3-zh-cn/read/s21/lining-up/pmn-orders/#idx-8">2.1</a></strong></p>
+<p>全排列的个数 <strong><a href="/math3-zh-cn/read/s21/lining-up/pmn-orders/#thm-pmn-orders">2.1</a></strong></p>
+<p>全概率公式 <strong><a href="/math3-zh-cn/read/s21/given-information/cnd-restrict/#thm-cnd-total">8.4</a></strong></p>
+<p>分配相同物体 <strong><a href="/math3-zh-cn/read/s21/choosing-subsets/cmb-order/#thm-cmb-stars">3.5</a></strong></p>
+<p>划分的贝叶斯公式 <strong><a href="/math3-zh-cn/read/s21/bayes-rule/bay-test/#thm-bay-general">10.3</a></strong></p>
+<p>加法公式 <strong><a href="/math3-zh-cn/read/s21/equally-likely/eql-space/#thm-eql-addition">7.2</a></strong></p>
+<p>加法原理 <strong><a href="/math3-zh-cn/read/s21/multiplication-principle/mpr-lists/#thm-mpr-addition">1.3</a></strong></p>
+<p>含重复对象的排列 <strong><a href="/math3-zh-cn/read/s21/lining-up/pmn-orders/#thm-pmn-repeats">2.4</a></strong></p>
+<p>和的均值 <strong><a href="/math3-zh-cn/read/s21/numbers-from-chance/rvr-numbers/#thm-rvr-linearity">11.4</a></strong></p>
+<p>圆桌旁的座位安排 <strong><a href="/math3-zh-cn/read/s21/lining-up/pmn-orders/#thm-pmn-circle">2.5</a></strong></p>
+<p>基础率 <strong><a href="/math3-zh-cn/read/s21/bayes-rule/bay-test/#idx-65">10.1</a></strong></p>
+<p>子集 <strong><a href="/math3-zh-cn/read/s21/multiplication-principle/mpr-lists/#idx-6">1.4</a></strong></p>
+<p>子集的个数 <strong><a href="/math3-zh-cn/read/s21/multiplication-principle/mpr-lists/#thm-mpr-subsets">1.4</a></strong></p>
+<p>字符串 <strong><a href="/math3-zh-cn/read/s21/multiplication-principle/mpr-lists/#idx-4">1.4</a></strong></p>
+<p>字符串的个数 <strong><a href="/math3-zh-cn/read/s21/multiplication-principle/mpr-lists/#thm-mpr-strings">1.4</a></strong></p>
+<p>容斥原理 <strong><a href="/math3-zh-cn/read/s21/complements-inclusion-exclusion/inx-complement/#idx-38">6.3</a></strong></p>
+<p>对称性 <strong><a href="/math3-zh-cn/read/s21/choosing-subsets/cmb-order/#thm-cmb-symmetry">3.3</a></strong></p>
+<p>对立事件的法则 <strong><a href="/math3-zh-cn/read/s21/equally-likely/eql-space/#thm-eql-complement">7.2</a></strong></p>
+<p>对结果的期望值 <strong><a href="/math3-zh-cn/read/s21/numbers-from-chance/rvr-numbers/#thm-rvr-outcomes">11.3</a></strong></p>
+<p>帕斯卡三角形 <strong><a href="/math3-zh-cn/read/s21/pascals-triangle/pas-rows/#idx-21">4.1</a></strong></p>
+<p>帕斯卡法则 <strong><a href="/math3-zh-cn/read/s21/pascals-triangle/pas-rows/#idx-22">4.2</a></strong></p>
+<p>并集 <strong><a href="/math3-zh-cn/read/s21/complements-inclusion-exclusion/inx-complement/#idx-32">6.2</a></strong></p>
+<p>并集的概率 <strong><a href="/math3-zh-cn/read/s21/equally-likely/eql-space/#thm-eql-union">7.2</a></strong></p>
+<p>把条件反过来 <strong><a href="/math3-zh-cn/read/s21/given-information/cnd-reverse/#thm-cnd-swap">8.5</a></strong></p>
+<p>排列 <strong><a href="/math3-zh-cn/read/s21/lining-up/pmn-orders/#idx-11">2.3</a></strong></p>
+<p>排列的数目 <strong><a href="/math3-zh-cn/read/s21/lining-up/pmn-orders/#thm-pmn-some">2.3</a></strong></p>
+<p>方差 <strong><a href="/math3-zh-cn/read/s21/numbers-from-chance/rvr-spread/#idx-82">11.5</a></strong></p>
+<p>曲棍球棒恒等式 <strong><a href="/math3-zh-cn/read/s21/pascals-triangle/pas-patterns/#idx-26">4.4</a></strong></p>
+<p>期望的线性性 <strong><a href="/math3-zh-cn/read/s21/numbers-from-chance/rvr-numbers/#idx-80">11.4</a></strong></p>
+<p>条件概率 <strong><a href="/math3-zh-cn/read/s21/given-information/cnd-restrict/#idx-51">8.2</a></strong></p>
+<p>标准差 <strong><a href="/math3-zh-cn/read/s21/numbers-from-chance/rvr-spread/#idx-83">11.5</a></strong></p>
+<p>样本空间 <strong><a href="/math3-zh-cn/read/s21/equally-likely/eql-space/#idx-41">7.1</a></strong></p>
+<p>格路径 <strong><a href="/math3-zh-cn/read/s21/pascals-triangle/pas-rows/#idx-24">4.3</a></strong></p>
+<p>格路径的数目 <strong><a href="/math3-zh-cn/read/s21/pascals-triangle/pas-rows/#thm-pas-paths">4.3</a></strong></p>
+<p>概率分布 <strong><a href="/math3-zh-cn/read/s21/numbers-from-chance/rvr-numbers/#idx-76">11.2</a></strong></p>
+<p>概率的取值范围 <strong><a href="/math3-zh-cn/read/s21/equally-likely/eql-space/#thm-eql-range">7.1</a></strong></p>
+<p>每个模型中的规则 <strong><a href="/math3-zh-cn/read/s21/equally-likely/eql-model/#thm-eql-model-rules">7.4</a></strong></p>
+<p>灵敏度 <strong><a href="/math3-zh-cn/read/s21/bayes-rule/bay-test/#idx-66">10.1</a></strong></p>
+<p>特异度 <strong><a href="/math3-zh-cn/read/s21/bayes-rule/bay-test/#idx-67">10.1</a></strong></p>
+<p>独立 <strong><a href="/math3-zh-cn/read/s21/independent-events/idp-definition/#idx-58">9.1</a></strong></p>
+<p>独立性与对立事件 <strong><a href="/math3-zh-cn/read/s21/independent-events/idp-definition/#thm-idp-complement">9.1</a></strong></p>
+<p>独立性与消息 <strong><a href="/math3-zh-cn/read/s21/independent-events/idp-definition/#thm-idp-news">9.1</a></strong></p>
+<p>独立试验 <strong><a href="/math3-zh-cn/read/s21/independent-events/idp-definition/#idx-62">9.3</a></strong></p>
+<p>独立随机变量的乘积与和 <strong><a href="/math3-zh-cn/read/s21/numbers-from-chance/rvr-spread/#thm-rvr-independent">11.5</a></strong></p>
+<p>用优势表示的贝叶斯公式 <strong><a href="/math3-zh-cn/read/s21/bayes-rule/bay-update/#thm-bay-odds">10.4</a></strong></p>
+<p>由平方的均值求方差 <strong><a href="/math3-zh-cn/read/s21/numbers-from-chance/rvr-spread/#thm-rvr-shortcut">11.5</a></strong></p>
+<p>相同的生日 <strong><a href="/math3-zh-cn/read/s21/equally-likely/eql-space/#thm-eql-birthday">7.3</a></strong></p>
+<p>示性变量 <strong><a href="/math3-zh-cn/read/s21/numbers-from-chance/rvr-numbers/#idx-81">11.4</a></strong></p>
+<p>组合 <strong><a href="/math3-zh-cn/read/s21/choosing-subsets/cmb-order/#idx-15">3.2</a></strong></p>
+<p>组合数 <strong><a href="/math3-zh-cn/read/s21/choosing-subsets/cmb-order/#thm-cmb-formula">3.2</a></strong></p>
+<p>结果的一个序列 <strong><a href="/math3-zh-cn/read/s21/binomial-distribution/bdi-trials/#thm-bdi-sequence">12.1</a></strong></p>
+<p>维恩图 <strong><a href="/math3-zh-cn/read/s21/complements-inclusion-exclusion/inx-complement/#idx-34">6.2</a></strong></p>
+<p>至少成功一次 <strong><a href="/math3-zh-cn/read/s21/independent-events/idp-definition/#thm-idp-at-least-one">9.3</a></strong></p>
+<p>补集计数 <strong><a href="/math3-zh-cn/read/s21/complements-inclusion-exclusion/inx-complement/#idx-31">6.1</a></strong></p>
+<p>贝叶斯公式 <strong><a href="/math3-zh-cn/read/s21/bayes-rule/bay-test/#thm-bay-rule">10.2</a></strong></p>
+<p>通项 <strong><a href="/math3-zh-cn/read/s21/binomial-expansion/bnt-expand/#idx-30">5.3</a></strong></p>
+<p>错排 <strong><a href="/math3-zh-cn/read/s21/complements-inclusion-exclusion/inx-derange/#idx-39">6.4</a></strong></p>
+<p>错排数 <strong><a href="/math3-zh-cn/read/s21/complements-inclusion-exclusion/inx-derange/#thm-inx-derange">6.4</a></strong></p>
+<p>阶乘 <strong><a href="/math3-zh-cn/read/s21/lining-up/pmn-orders/#idx-10">2.2</a></strong></p>
+<p>随机变量 <strong><a href="/math3-zh-cn/read/s21/numbers-from-chance/rvr-numbers/#idx-75">11.1</a></strong></p>
+<p>隔板法 <strong><a href="/math3-zh-cn/read/s21/choosing-subsets/cmb-order/#idx-19">3.5</a></strong></p>
+<p>总和为 1 <strong><a href="/math3-zh-cn/read/s21/binomial-distribution/bdi-trials/#thm-bdi-sum-one">12.2</a></strong></p>
+<p>概率之和为 1 <strong><a href="/math3-zh-cn/read/s21/numbers-from-chance/rvr-numbers/#thm-rvr-sum-one">11.2</a></strong></p>
+<p><span class="idxletter">B</span></p>
+<p>给定 B 时的规则 <strong><a href="/math3-zh-cn/read/s21/given-information/cnd-restrict/#thm-cnd-rules">8.2</a></strong></p>
+</div>
+
+  </main>
+  <nav class="pager" aria-label="上一页和下一页"><a class="prev" rel="prev" href="/math3-zh-cn/read/s21/s21-after/"><span class="pager-word">上一页</span> <span class="pager-title">附录 C：接下来去哪里</span></a></nav>
+</div>
+<footer class="colophon">
+  <div class="wrap colophon-in">
+    <p class="wordmark small">Math&#8202;<span>3.0</span></p>
+    <p><span data-built="于 {date} 从 math3-handbook {commit} 构建。">从 <a href="https://github.com/tamnd/math3-handbook">math3-handbook</a> 构建。</span> 作者：Duc-Tam Nguyen。</p>
+    <p class="fine">正文与插图：CC BY-NC-SA 4.0。</p>
+  </div>
+</footer>
+</body>
+</html>

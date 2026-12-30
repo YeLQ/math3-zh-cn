@@ -1,0 +1,278 @@
+<!doctype html>
+<!--
+  The template of a page of the reader. `mhb site pages` (tamnd/math3-agent)
+  fills each  field and writes the result under site/read/ (and
+  site/vi/read/ for Vietnamese). Pages under site/ are never edited by hand.
+  This file is not deployed.
+
+  Fields: lang, title, description, canonical, alternates (the hreflang
+  links), home, home_label, skip, breadcrumbs_label, breadcrumbs, languages
+  (the links to the other languages), dark, volume_code, volume_title, toc,
+  toc_label, body, pager, footer, byline, licence, edition, font (the
+  regular face to preload), page_class (vol-page on the page of a volume,
+  shelf-page on /read/, else empty).
+-->
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>索引: N4 常微分方程: Math 3.0</title>
+<meta name="description" content="索引 每个术语链接到其出现的节。粗体节是术语定义所在处。 符号 2 × 2 矩阵的指数 2.3 x&#x27; = Ax 的解 2.2, 2.6 ω-极限集 12.2 上栅栏 1.2 下栅栏 1.2 不变集 3.6 不稳定平衡 10.1 不稳定流形 9.5 严格李雅普诺夫函数 10.3 中心 2.4 临界阻尼 2.6 主矩阵解 ...">
+<meta name="color-scheme" content="light">
+<meta name="theme-color" content="#ffffff">
+<script src="/math3-zh-cn/js/theme.js?v=633878c387"></script>
+<link rel="canonical" href="https://math3.tamnd.com/zh-cn/read/n4/index/">
+<link rel="alternate" hreflang="en" href="https://math3.tamnd.com/read/n4/index/">
+<link rel="alternate" hreflang="zh-CN" href="https://math3.tamnd.com/zh-cn/read/n4/index/">
+<link rel="alternate" hreflang="x-default" href="https://math3.tamnd.com/read/n4/index/">
+<link rel="icon" href="/math3-zh-cn/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="/math3-zh-cn/fonts/libertinus-serif-regular.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/math3-zh-cn/katex/katex.css?v=c3f977bb52">
+<link rel="stylesheet" href="/math3-zh-cn/css/math3.css?v=613d522e01">
+<link rel="stylesheet" href="/math3-zh-cn/css/read.css?v=b2f2d30c12">
+<link rel="stylesheet" href="/math3-zh-cn/read/code-a6d4343f.css">
+<link rel="stylesheet" href="/math3-zh-cn/read/covers-2a51a9ba.css">
+<script src="/math3-zh-cn/read/build.js?v=e5d7709452" defer></script>
+<script src="/math3-zh-cn/read/nav.js?v=9a3c330c10" defer></script>
+</head>
+<body class="reading ">
+<a class="skip" href="#main">跳到正文</a>
+<header class="masthead">
+  <div class="wrap masthead-in">
+    <a class="wordmark" href="/math3-zh-cn/" aria-label="Math 3.0，首页">Math&#8202;<span>3.0</span></a>
+    <nav aria-label="面包屑导航"><ol class="crumbs"><li><a href="/math3-zh-cn/">首页</a></li><li><a href="/math3-zh-cn/read/">阅读</a></li><li><a href="/math3-zh-cn/read/n4/">N4 常微分方程</a></li><li><span aria-current="page">索引</span></li></ol></nav>
+    <nav class="langs" aria-label="语言"><a href="https://math3.tamnd.com/read/n4/index/" hreflang="en" lang="en">English</a></nav>
+    <button type="button" class="theme-switch" aria-pressed="false" hidden><span class="disc" aria-hidden="true"></span>深色</button>
+  </div>
+</header>
+<div class="wrap page">
+  <nav class="toc" aria-label="目录"><p class="toc-head"><a href="/math3-zh-cn/read/n4/">N4 常微分方程</a></p><ol class="toc-list"><li class="toc-front"><a href="/math3-zh-cn/read/n4/n4-how-to-use/">如何使用本书</a></li><li class="toc-front"><a href="/math3-zh-cn/read/n4/n4-how-to-use/#sec-n4-are-you-ready">你准备好了吗？</a></li><li class="toc-chapter"><a href="/math3-zh-cn/read/n4/first-order/"><span class="num">1</span> 一阶方程及其解法</a></li><li class="toc-chapter"><a href="/math3-zh-cn/read/n4/linear-systems/"><span class="num">2</span> 常系数线性方程组与矩阵指数</a></li><li class="toc-chapter"><a href="/math3-zh-cn/read/n4/existence-uniqueness/"><span class="num">3</span> 存在性与唯一性：皮卡-林德勒夫定理</a></li><li class="toc-chapter"><a href="/math3-zh-cn/read/n4/dependence/"><span class="num">4</span> 对初值的依赖与格朗沃尔不等式</a></li><li class="toc-chapter"><a href="/math3-zh-cn/read/n4/variable-coefficients/"><span class="num">5</span> 变系数线性方程与朗斯基行列式</a></li><li class="toc-chapter"><a href="/math3-zh-cn/read/n4/series-solutions/"><span class="num">6</span> 级数解、正则奇点与贝塞尔方程</a></li><li class="toc-chapter"><a href="/math3-zh-cn/read/n4/boundary-value/"><span class="num">7</span> 边值问题与格林函数</a></li><li class="toc-chapter"><a href="/math3-zh-cn/read/n4/sturm-liouville/"><span class="num">8</span> 施图姆-刘维尔理论与振荡</a></li><li class="toc-chapter"><a href="/math3-zh-cn/read/n4/linearization/"><span class="num">9</span> 平衡点与线性化</a></li><li class="toc-chapter"><a href="/math3-zh-cn/read/n4/lyapunov/"><span class="num">10</span> 稳定性与李雅普诺夫函数</a></li><li class="toc-chapter"><a href="/math3-zh-cn/read/n4/phase-plane/"><span class="num">11</span> 相平面</a></li><li class="toc-chapter"><a href="/math3-zh-cn/read/n4/poincare-bendixson/"><span class="num">12</span> 周期轨道与庞加莱-本迪克松定理</a></li><li class="toc-back"><a href="/math3-zh-cn/read/n4/n4-how-to-use/#sec-n4-answers">附录 A：测试答案</a></li><li class="toc-index"><a href="/math3-zh-cn/read/n4/index/" aria-current="page">索引</a></li></ol></nav>
+  <main id="main" class="prose">
+<h1 id="index">索引</h1>
+<div class="index">
+<p>每个术语链接到其出现的节。粗体节是术语定义所在处。</p>
+<p><span class="idxletter">符号</span></p>
+<p><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>2</mn><mo>×</mo><mn>2</mn></mrow><annotation encoding="application/x-tex">2 \times 2</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.7278em;vertical-align:-0.0833em;"></span><span class="mord">2</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">×</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="katex-base"><span class="katex-strut" style="height:0.6444em;"></span><span class="mord">2</span></span></span></span> 矩阵的指数 <strong><a href="/math3-zh-cn/read/n4/linear-systems/lsys-computing/#alg-lsys-expm2">2.3</a></strong></p>
+<p><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mi mathvariant="bold">x</mi><mo mathvariant="normal" lspace="0em" rspace="0em">′</mo></msup><mo>=</mo><mi>A</mi><mi mathvariant="bold">x</mi></mrow><annotation encoding="application/x-tex">\mathbf{x}&#x27; = A\mathbf{x}</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.7519em;"></span><span class="mord"><span class="mord mathbf">x</span><span class="msupsub"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:0.7519em;"><span style="top:-3.063em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mtight">′</span></span></span></span></span></span></span></span></span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="katex-base"><span class="katex-strut" style="height:0.6833em;"></span><span class="mord mathnormal">A</span><span class="mord mathbf">x</span></span></span></span> 的解 <strong><a href="/math3-zh-cn/read/n4/linear-systems/lsys-systems/#thm-lsys-exp-solution">2.2</a></strong>, <strong><a href="/math3-zh-cn/read/n4/linear-systems/lsys-order-n/#thm-lsys-order-n-basis">2.6</a></strong></p>
+<p><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>ω</mi></mrow><annotation encoding="application/x-tex">\omega</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.4306em;"></span><span class="mord mathnormal" style="margin-right:0.0359em;">ω</span></span></span></span>-极限集 <strong><a href="/math3-zh-cn/read/n4/poincare-bendixson/pbt-cycles/#idx-208">12.2</a></strong></p>
+<p>上栅栏 <a href="/math3-zh-cn/read/n4/first-order/foe-models/#idx-7">1.2</a></p>
+<p>下栅栏 <a href="/math3-zh-cn/read/n4/first-order/foe-models/#idx-6">1.2</a></p>
+<p>不变集 <strong><a href="/math3-zh-cn/read/n4/existence-uniqueness/exu-flow/#idx-82">3.6</a></strong></p>
+<p>不稳定平衡 <strong><a href="/math3-zh-cn/read/n4/lyapunov/lyap-stability/#idx-174">10.1</a></strong></p>
+<p>不稳定流形 <strong><a href="/math3-zh-cn/read/n4/linearization/lzn-stable-manifold/#idx-169">9.5</a></strong></p>
+<p>严格李雅普诺夫函数 <strong><a href="/math3-zh-cn/read/n4/lyapunov/lyap-asymptotic/#idx-178">10.3</a></strong></p>
+<p>中心 <strong><a href="/math3-zh-cn/read/n4/linear-systems/lsys-planar/#idx-47">2.4</a></strong></p>
+<p>临界阻尼 <a href="/math3-zh-cn/read/n4/linear-systems/lsys-order-n/#idx-58">2.6</a></p>
+<p>主矩阵解 <strong><a href="/math3-zh-cn/read/n4/variable-coefficients/lvar-global/#idx-100">5.2</a></strong></p>
+<p>亚临界 <a href="/math3-zh-cn/read/n4/first-order/foe-bifurcations/#idx-32">1.6</a></p>
+<p>传递函数 <a href="/math3-zh-cn/read/n4/linear-systems/lsys-laplace/#idx-66">2.7</a></p>
+<p>伯努利方程 <strong><a href="/math3-zh-cn/read/n4/first-order/foe-substitutions/#idx-13">1.4</a></strong></p>
+<p>保守系统 <strong><a href="/math3-zh-cn/read/n4/phase-plane/phpl-conservative/#idx-192">11.3</a></strong></p>
+<p>共振 <strong><a href="/math3-zh-cn/read/n4/linear-systems/lsys-order-n/#idx-61">2.6</a></strong></p>
+<p>冲激响应 <a href="/math3-zh-cn/read/n4/linear-systems/lsys-laplace/#idx-67">2.7</a></p>
+<p>分岔 <strong><a href="/math3-zh-cn/read/n4/first-order/foe-bifurcations/#idx-25">1.6</a></strong></p>
+<p>分岔图 <strong><a href="/math3-zh-cn/read/n4/first-order/foe-bifurcations/#idx-26">1.6</a></strong></p>
+<p>分界线 <strong><a href="/math3-zh-cn/read/n4/phase-plane/phpl-portraits/#idx-189">11.1</a></strong></p>
+<p>分离型边界条件 <strong><a href="/math3-zh-cn/read/n4/boundary-value/bvp-problems/#idx-133">7.1</a></strong></p>
+<p>分离型问题的格林函数 <strong><a href="/math3-zh-cn/read/n4/boundary-value/bvp-green/#thm-bvp-green">7.3</a></strong></p>
+<p>切分岔 <a href="/math3-zh-cn/read/n4/first-order/foe-bifurcations/#idx-29">1.6</a></p>
+<p>切塔耶夫不稳定性定理 <strong><a href="/math3-zh-cn/read/n4/lyapunov/lyap-instability/#thm-lyap-chetaev">10.7</a></strong></p>
+<p>刘维尔公式 <strong><a href="/math3-zh-cn/read/n4/dependence/dep-liouville/#thm-dep-liouville">4.5</a></strong></p>
+<p>加权内积 <strong><a href="/math3-zh-cn/read/n4/sturm-liouville/strm-problems/#idx-149">8.2</a></strong></p>
+<p>势能 <strong><a href="/math3-zh-cn/read/n4/phase-plane/phpl-conservative/#idx-193">11.3</a></strong></p>
+<p>勒让德多项式 <strong><a href="/math3-zh-cn/read/n4/series-solutions/frob-ordinary/#idx-119">6.2</a></strong></p>
+<p>勒让德多项式的正交性 <strong><a href="/math3-zh-cn/read/n4/series-solutions/frob-ordinary/#thm-frob-legendre-orthogonal">6.2</a></strong></p>
+<p>勒让德方程 <strong><a href="/math3-zh-cn/read/n4/series-solutions/frob-ordinary/#idx-118">6.2</a></strong></p>
+<p>半稳定 <a href="/math3-zh-cn/read/n4/first-order/foe-phase-line/#idx-23">1.5</a></p>
+<p>单位阶跃 <a href="/math3-zh-cn/read/n4/linear-systems/lsys-laplace/#idx-68">2.7</a></p>
+<p>单值矩阵 <strong><a href="/math3-zh-cn/read/n4/variable-coefficients/lvar-floquet/#idx-106">5.6</a></strong></p>
+<p>单步法的全局误差 <strong><a href="/math3-zh-cn/read/n4/dependence/dep-liouville/#thm-dep-global-error">4.6</a></strong></p>
+<p>单调穿越 <strong><a href="/math3-zh-cn/read/n4/poincare-bendixson/pbt-transversals/#thm-pbt-monotone">12.3</a></strong></p>
+<p>叉式分岔 <strong><a href="/math3-zh-cn/read/n4/first-order/foe-bifurcations/#idx-30">1.6</a></strong></p>
+<p>友矩阵 <a href="/math3-zh-cn/read/n4/linear-systems/lsys-systems/#idx-37">2.1</a></p>
+<p>双曲平衡点 <strong><a href="/math3-zh-cn/read/n4/linearization/lzn-hartman-grobman/#idx-164">9.4</a></strong></p>
+<p>反漏斗 <a href="/math3-zh-cn/read/n4/first-order/foe-models/#idx-9">1.2</a></p>
+<p>变分方程 <strong><a href="/math3-zh-cn/read/n4/dependence/dep-variational/#idx-87">4.3</a></strong></p>
+<p>吸引域 <strong><a href="/math3-zh-cn/read/n4/lyapunov/lyap-asymptotic/#idx-180">10.3</a></strong></p>
+<p>吸引域的网格估计 <strong><a href="/math3-zh-cn/read/n4/lyapunov/lyap-asymptotic/#alg-lyap-basin">10.3</a></strong></p>
+<p>吸引的平衡点 <strong><a href="/math3-zh-cn/read/n4/linearization/lzn-attracting/#thm-lzn-attracting">9.3</a></strong></p>
+<p>周期轨道 <strong><a href="/math3-zh-cn/read/n4/poincare-bendixson/pbt-cycles/#idx-205">12.1</a></strong></p>
+<p>哈密顿系统 <strong><a href="/math3-zh-cn/read/n4/lyapunov/lyap-gradient-hamiltonian/#idx-187">10.6</a></strong></p>
+<p>哈特曼-格罗布曼定理 <strong><a href="/math3-zh-cn/read/n4/linearization/lzn-hartman-grobman/#thm-lzn-hartman-grobman">9.4</a></strong></p>
+<p>回到截面一次 <strong><a href="/math3-zh-cn/read/n4/poincare-bendixson/pbt-poincare-map/#alg-pbt-poincare-map">12.6</a></strong></p>
+<p>埃尔米特方程 <strong><a href="/math3-zh-cn/read/n4/series-solutions/frob-hermite-airy/#idx-121">6.3</a></strong></p>
+<p>基本解矩阵 <strong><a href="/math3-zh-cn/read/n4/variable-coefficients/lvar-global/#idx-99">5.2</a></strong></p>
+<p>基本解组 <strong><a href="/math3-zh-cn/read/n4/variable-coefficients/lvar-global/#idx-98">5.2</a></strong></p>
+<p>多边形的指数 <strong><a href="/math3-zh-cn/read/n4/phase-plane/phpl-lotka-volterra/#alg-phpl-index">11.5</a></strong></p>
+<p>奥斯古德唯一性定理 <strong><a href="/math3-zh-cn/read/n4/existence-uniqueness/exu-peano/#thm-exu-osgood">3.5</a></strong></p>
+<p>奥斯古德条件 <strong><a href="/math3-zh-cn/read/n4/existence-uniqueness/exu-peano/#idx-76">3.5</a></strong></p>
+<p>对初值的可微依赖 <strong><a href="/math3-zh-cn/read/n4/dependence/dep-variational/#thm-dep-differentiable">4.4</a></strong></p>
+<p>对初值的敏感依赖 <strong><a href="/math3-zh-cn/read/n4/dependence/dep-step-control/#idx-95">4.8</a></strong></p>
+<p>对数据的连续依赖性 <strong><a href="/math3-zh-cn/read/n4/dependence/dep-continuous/#thm-dep-continuous">4.2</a></strong></p>
+<p>导数的变换 <strong><a href="/math3-zh-cn/read/n4/linear-systems/lsys-laplace/#thm-lsys-laplace-derivative">2.7</a></strong></p>
+<p>局部利普希茨 <strong><a href="/math3-zh-cn/read/n4/existence-uniqueness/exu-ivp/#idx-69">3.1</a></strong></p>
+<p>希尔方程 <strong><a href="/math3-zh-cn/read/n4/variable-coefficients/lvar-hill/#idx-111">5.7</a></strong></p>
+<p>希尔方程的稳定性 <strong><a href="/math3-zh-cn/read/n4/variable-coefficients/lvar-hill/#thm-lvar-hill">5.7</a></strong></p>
+<p>带自适应步长的求解器 <strong><a href="/math3-zh-cn/read/n4/dependence/dep-step-control/#alg-dep-adaptive">4.7</a></strong></p>
+<p>常数变易法 <strong><a href="/math3-zh-cn/read/n4/linear-systems/lsys-forced/#thm-lsys-variation-constants">2.5</a></strong>, <strong><a href="/math3-zh-cn/read/n4/variable-coefficients/lvar-wronskian/#thm-lvar-variation">5.4</a></strong></p>
+<p>常点 <strong><a href="/math3-zh-cn/read/n4/series-solutions/frob-ordinary/#idx-115">6.1</a></strong></p>
+<p>常点处的解 <strong><a href="/math3-zh-cn/read/n4/series-solutions/frob-ordinary/#thm-frob-analytic">6.1</a></strong></p>
+<p>常系数线性方程组 <strong><a href="/math3-zh-cn/read/n4/linear-systems/lsys-systems/#idx-36">2.1</a></strong></p>
+<p>平衡点 <strong><a href="/math3-zh-cn/read/n4/first-order/foe-phase-line/#idx-18">1.5</a></strong></p>
+<p>平衡点的指数 <strong><a href="/math3-zh-cn/read/n4/phase-plane/phpl-equilibrium-index/#idx-200">11.6</a></strong></p>
+<p>平面方程组的分类 <strong><a href="/math3-zh-cn/read/n4/linear-systems/lsys-planar/#thm-lsys-classification">2.4</a></strong></p>
+<p>平面方程组的类型 <strong><a href="/math3-zh-cn/read/n4/linear-systems/lsys-planar/#alg-lsys-classify">2.4</a></strong></p>
+<p>平面鞍点流形的分支 <strong><a href="/math3-zh-cn/read/n4/linearization/lzn-stable-manifold/#alg-lzn-unstable-manifold">9.5</a></strong></p>
+<p>庞加莱-本迪克松定理 <strong><a href="/math3-zh-cn/read/n4/poincare-bendixson/pbt-transversals/#thm-pbt-poincare-bendixson">12.4</a></strong></p>
+<p>庞加莱映射 <strong><a href="/math3-zh-cn/read/n4/poincare-bendixson/pbt-poincare-map/#idx-217">12.6</a></strong></p>
+<p>弗洛凯乘子 <strong><a href="/math3-zh-cn/read/n4/variable-coefficients/lvar-floquet/#idx-108">5.6</a></strong></p>
+<p>弗洛凯定理 <strong><a href="/math3-zh-cn/read/n4/variable-coefficients/lvar-floquet/#thm-lvar-floquet">5.6</a></strong></p>
+<p>弗洛凯指数 <strong><a href="/math3-zh-cn/read/n4/variable-coefficients/lvar-floquet/#idx-109">5.6</a></strong></p>
+<p>弗罗贝尼乌斯定理 <strong><a href="/math3-zh-cn/read/n4/series-solutions/frob-regular-singular/#thm-frob-frobenius">6.5</a></strong></p>
+<p>弗罗贝尼乌斯级数 <strong><a href="/math3-zh-cn/read/n4/series-solutions/frob-regular-singular/#idx-126">6.5</a></strong></p>
+<p>强极大值原理 <strong><a href="/math3-zh-cn/read/n4/boundary-value/bvp-maximum/#thm-bvp-maximum">7.4</a></strong></p>
+<p>待定系数法 <strong><a href="/math3-zh-cn/read/n4/linear-systems/lsys-order-n/#idx-60">2.6</a></strong></p>
+<p>恰当性的判别法 <strong><a href="/math3-zh-cn/read/n4/first-order/foe-exact/#thm-foe-exact-test">1.3</a></strong></p>
+<p>恰当方程 <strong><a href="/math3-zh-cn/read/n4/first-order/foe-exact/#idx-10">1.3</a></strong></p>
+<p>打靶法 <strong><a href="/math3-zh-cn/read/n4/boundary-value/bvp-numerics/#idx-142">7.7</a></strong></p>
+<p>把李雅普诺夫方程化为线性方程组 <strong><a href="/math3-zh-cn/read/n4/lyapunov/lyap-linear/#alg-lyap-solve">10.4</a></strong></p>
+<p>折叠分岔 <a href="/math3-zh-cn/read/n4/first-order/foe-bifurcations/#idx-28">1.6</a></p>
+<p>拉普拉斯变换 <strong><a href="/math3-zh-cn/read/n4/linear-systems/lsys-laplace/#idx-64">2.7</a></strong></p>
+<p>拉格朗日恒等式 <strong><a href="/math3-zh-cn/read/n4/sturm-liouville/strm-problems/#idx-150">8.2</a></strong></p>
+<p>拉萨尔不变性原理 <strong><a href="/math3-zh-cn/read/n4/lyapunov/lyap-lasalle/#thm-lyap-lasalle">10.5</a></strong></p>
+<p>拍 <a href="/math3-zh-cn/read/n4/linear-systems/lsys-order-n/#idx-62">2.6</a></p>
+<p>指数在形变下不变 <strong><a href="/math3-zh-cn/read/n4/phase-plane/phpl-lotka-volterra/#thm-phpl-index-homotopy">11.5</a></strong></p>
+<p>指数阶 <a href="/math3-zh-cn/read/n4/linear-systems/lsys-laplace/#idx-63">2.7</a></p>
+<p>指标方程 <strong><a href="/math3-zh-cn/read/n4/series-solutions/frob-regular-singular/#idx-125">6.4</a></strong></p>
+<p>按特征函数展开 <strong><a href="/math3-zh-cn/read/n4/sturm-liouville/strm-expansion/#thm-strm-expansion">8.6</a></strong></p>
+<p>振荡方程 <strong><a href="/math3-zh-cn/read/n4/sturm-liouville/strm-sturm/#idx-154">8.3</a></strong></p>
+<p>方程组的皮卡与林德勒夫定理 <strong><a href="/math3-zh-cn/read/n4/existence-uniqueness/exu-ivp/#thm-exu-picard-lindelof">3.2</a></strong></p>
+<p>施图姆-刘维尔问题 <strong><a href="/math3-zh-cn/read/n4/sturm-liouville/strm-problems/#idx-147">8.1</a></strong></p>
+<p>施图姆分离定理 <strong><a href="/math3-zh-cn/read/n4/sturm-liouville/strm-sturm/#thm-strm-separation">8.3</a></strong></p>
+<p>施图姆振荡定理 <strong><a href="/math3-zh-cn/read/n4/sturm-liouville/strm-oscillation/#thm-strm-oscillation">8.5</a></strong></p>
+<p>施图姆比较定理 <strong><a href="/math3-zh-cn/read/n4/sturm-liouville/strm-sturm/#thm-strm-comparison">8.3</a></strong></p>
+<p>星形结点 <a href="/math3-zh-cn/read/n4/linear-systems/lsys-planar/#idx-44">2.4</a></p>
+<p>普吕弗变换 <strong><a href="/math3-zh-cn/read/n4/sturm-liouville/strm-pruefer/#idx-155">8.4</a></strong></p>
+<p>曲线的指数 <strong><a href="/math3-zh-cn/read/n4/phase-plane/phpl-lotka-volterra/#idx-197">11.5</a></strong></p>
+<p>曲线的指数是内部指数之和 <strong><a href="/math3-zh-cn/read/n4/phase-plane/phpl-equilibrium-index/#thm-phpl-index-sum">11.6</a></strong></p>
+<p>最大持续产量 <a href="/math3-zh-cn/read/n4/first-order/foe-phase-line/#idx-24">1.5</a></p>
+<p>有限差分法 <strong><a href="/math3-zh-cn/read/n4/boundary-value/bvp-numerics/#idx-144">7.7</a></strong></p>
+<p>有限差分法的误差 <strong><a href="/math3-zh-cn/read/n4/boundary-value/bvp-numerics/#thm-bvp-finite-difference">7.7</a></strong></p>
+<p>有限时间爆破 <strong><a href="/math3-zh-cn/read/n4/existence-uniqueness/exu-maximal/#idx-75">3.4</a></strong></p>
+<p>朗斯基行列式 <strong><a href="/math3-zh-cn/read/n4/variable-coefficients/lvar-wronskian/#idx-101">5.3</a></strong></p>
+<p>本迪克松-杜拉克判别法 <strong><a href="/math3-zh-cn/read/n4/phase-plane/phpl-dulac/#thm-phpl-dulac">11.7</a></strong></p>
+<p>李纳尔方程 <strong><a href="/math3-zh-cn/read/n4/poincare-bendixson/pbt-trapping/#idx-216">12.5</a></strong></p>
+<p>李雅普诺夫函数 <strong><a href="/math3-zh-cn/read/n4/lyapunov/lyap-stability/#idx-176">10.2</a></strong></p>
+<p>李雅普诺夫方程 <strong><a href="/math3-zh-cn/read/n4/lyapunov/lyap-linear/#idx-182">10.4</a></strong></p>
+<p>李雅普诺夫渐近稳定性定理 <strong><a href="/math3-zh-cn/read/n4/lyapunov/lyap-asymptotic/#thm-lyap-asymptotic">10.3</a></strong></p>
+<p>李雅普诺夫稳定性定理 <strong><a href="/math3-zh-cn/read/n4/lyapunov/lyap-stability/#thm-lyap-stability">10.2</a></strong></p>
+<p>杜拉克函数 <strong><a href="/math3-zh-cn/read/n4/phase-plane/phpl-dulac/#idx-203">11.7</a></strong></p>
+<p>极大区间 <strong><a href="/math3-zh-cn/read/n4/existence-uniqueness/exu-maximal/#idx-72">3.3</a></strong></p>
+<p>极大解 <strong><a href="/math3-zh-cn/read/n4/existence-uniqueness/exu-maximal/#idx-71">3.3</a></strong></p>
+<p>极大解离开每个紧集 <strong><a href="/math3-zh-cn/read/n4/existence-uniqueness/exu-maximal/#thm-exu-blowup">3.4</a></strong></p>
+<p>极限环 <strong><a href="/math3-zh-cn/read/n4/poincare-bendixson/pbt-cycles/#idx-206">12.1</a></strong></p>
+<p>极限集是连通的 <strong><a href="/math3-zh-cn/read/n4/poincare-bendixson/pbt-cycles/#thm-pbt-limit-set">12.2</a></strong></p>
+<p>格朗沃尔不等式 <strong><a href="/math3-zh-cn/read/n4/dependence/dep-gronwall/#thm-dep-gronwall">4.1</a></strong></p>
+<p>格林函数 <strong><a href="/math3-zh-cn/read/n4/boundary-value/bvp-green/#idx-136">7.3</a></strong></p>
+<p>梯度系统 <strong><a href="/math3-zh-cn/read/n4/lyapunov/lyap-gradient-hamiltonian/#idx-186">10.6</a></strong></p>
+<p>横截线 <strong><a href="/math3-zh-cn/read/n4/poincare-bendixson/pbt-transversals/#idx-211">12.3</a></strong></p>
+<p>欠阻尼 <a href="/math3-zh-cn/read/n4/linear-systems/lsys-order-n/#idx-59">2.6</a></p>
+<p>欧拉-柯西方程 <strong><a href="/math3-zh-cn/read/n4/variable-coefficients/lvar-second-order/#idx-105">5.5</a></strong></p>
+<p>正则奇点 <strong><a href="/math3-zh-cn/read/n4/series-solutions/frob-regular-singular/#idx-123">6.4</a></strong></p>
+<p>正则施图姆-刘维尔问题 <strong><a href="/math3-zh-cn/read/n4/sturm-liouville/strm-problems/#idx-148">8.1</a></strong></p>
+<p>汇 <a href="/math3-zh-cn/read/n4/first-order/foe-phase-line/#idx-21">1.5</a></p>
+<p>洛特卡-沃尔泰拉系统 <strong><a href="/math3-zh-cn/read/n4/phase-plane/phpl-lotka-volterra/#idx-195">11.4</a></strong></p>
+<p>洛特卡-沃尔泰拉系统的周期轨道 <strong><a href="/math3-zh-cn/read/n4/phase-plane/phpl-lotka-volterra/#thm-phpl-lotka-volterra">11.4</a></strong></p>
+<p>流 <strong><a href="/math3-zh-cn/read/n4/existence-uniqueness/exu-flow/#idx-78">3.6</a></strong></p>
+<p>流性质 <strong><a href="/math3-zh-cn/read/n4/existence-uniqueness/exu-flow/#thm-exu-flow">3.6</a></strong></p>
+<p>测量阶 <strong><a href="/math3-zh-cn/read/n4/dependence/dep-liouville/#alg-dep-order">4.6</a></strong></p>
+<p>渐近稳定平衡 <strong><a href="/math3-zh-cn/read/n4/lyapunov/lyap-stability/#idx-175">10.1</a></strong></p>
+<p>源 <a href="/math3-zh-cn/read/n4/first-order/foe-phase-line/#idx-22">1.5</a></p>
+<p>滞后 <a href="/math3-zh-cn/read/n4/first-order/foe-bifurcations/#idx-34">1.6</a></p>
+<p>漏斗 <a href="/math3-zh-cn/read/n4/first-order/foe-models/#idx-8">1.2</a></p>
+<p>焦点 <strong><a href="/math3-zh-cn/read/n4/linear-systems/lsys-planar/#idx-46">2.4</a></strong></p>
+<p>特征值为实数，特征函数正交 <strong><a href="/math3-zh-cn/read/n4/sturm-liouville/strm-problems/#thm-strm-real-orthogonal">8.2</a></strong></p>
+<p>特征值问题 <strong><a href="/math3-zh-cn/read/n4/boundary-value/bvp-maximum/#idx-140">7.5</a></strong></p>
+<p>特征函数展开 <strong><a href="/math3-zh-cn/read/n4/sturm-liouville/strm-expansion/#idx-159">8.6</a></strong></p>
+<p>特征方程 <strong><a href="/math3-zh-cn/read/n4/linear-systems/lsys-order-n/#idx-55">2.6</a></strong></p>
+<p>特解 <a href="/math3-zh-cn/read/n4/first-order/foe-models/#idx-2">1.1</a></p>
+<p>环的稳定性 <strong><a href="/math3-zh-cn/read/n4/poincare-bendixson/pbt-poincare-map/#thm-pbt-cycle-stability">12.6</a></strong></p>
+<p>瑞利原理 <strong><a href="/math3-zh-cn/read/n4/sturm-liouville/strm-expansion/#thm-strm-rayleigh">8.7</a></strong></p>
+<p>用割线法打靶 <strong><a href="/math3-zh-cn/read/n4/boundary-value/bvp-numerics/#alg-bvp-shooting">7.7</a></strong></p>
+<p>用向下递推计算贝塞尔函数 <strong><a href="/math3-zh-cn/read/n4/series-solutions/frob-bessel/#alg-frob-bessel">6.6</a></strong></p>
+<p>用托马斯算法的有限差分法 <strong><a href="/math3-zh-cn/read/n4/boundary-value/bvp-numerics/#alg-bvp-tridiagonal">7.7</a></strong></p>
+<p>用普吕弗角求特征值 <strong><a href="/math3-zh-cn/read/n4/sturm-liouville/strm-pruefer/#alg-strm-pruefer-shoot">8.4</a></strong></p>
+<p>由网格画出相图 <strong><a href="/math3-zh-cn/read/n4/phase-plane/phpl-portraits/#alg-phpl-portrait">11.1</a></strong></p>
+<p>相图 <strong><a href="/math3-zh-cn/read/n4/linear-systems/lsys-planar/#idx-41">2.4</a></strong></p>
+<p>相线 <strong><a href="/math3-zh-cn/read/n4/first-order/foe-phase-line/#idx-20">1.5</a></strong></p>
+<p>瞬态 <a href="/math3-zh-cn/read/n4/linear-systems/lsys-forced/#idx-53">2.5</a></p>
+<p>短区间上的唯一解 <strong><a href="/math3-zh-cn/read/n4/boundary-value/bvp-nonlinear/#thm-bvp-nonlinear">7.6</a></strong></p>
+<p>稳定平衡 <strong><a href="/math3-zh-cn/read/n4/lyapunov/lyap-stability/#idx-173">10.1</a></strong></p>
+<p>稳定流形 <strong><a href="/math3-zh-cn/read/n4/linearization/lzn-stable-manifold/#idx-168">9.5</a></strong></p>
+<p>稳定流形定理 <strong><a href="/math3-zh-cn/read/n4/linearization/lzn-stable-manifold/#thm-lzn-stable-manifold">9.5</a></strong></p>
+<p>稳定集 <strong><a href="/math3-zh-cn/read/n4/linearization/lzn-stable-manifold/#idx-166">9.5</a></strong></p>
+<p>稳态 <a href="/math3-zh-cn/read/n4/linear-systems/lsys-forced/#idx-54">2.5</a></p>
+<p>等倾线 <strong><a href="/math3-zh-cn/read/n4/first-order/foe-models/#idx-4">1.2</a></strong></p>
+<p>简正模 <a href="/math3-zh-cn/read/n4/linear-systems/lsys-systems/#idx-38">2.1</a></p>
+<p>级数解的系数 <strong><a href="/math3-zh-cn/read/n4/series-solutions/frob-ordinary/#alg-frob-recurrence">6.1</a></strong></p>
+<p>线性化 <strong><a href="/math3-zh-cn/read/n4/linearization/lzn-equilibria/#idx-162">9.2</a></strong></p>
+<p>线性系统在整个区间上有解 <strong><a href="/math3-zh-cn/read/n4/variable-coefficients/lvar-global/#thm-lvar-global">5.1</a></strong></p>
+<p>终端速度 <a href="/math3-zh-cn/read/n4/first-order/foe-models/#idx-3">1.1</a></p>
+<p>经典龙格-库塔法 <strong><a href="/math3-zh-cn/read/n4/first-order/foe-bifurcations/#alg-foe-rk4">1.7</a></strong></p>
+<p>结点 <strong><a href="/math3-zh-cn/read/n4/linear-systems/lsys-planar/#idx-43">2.4</a></strong></p>
+<p>网格上的时间-<span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>t</mi></mrow><annotation encoding="application/x-tex">t</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.6151em;"></span><span class="mord mathnormal">t</span></span></span></span> 映射 <strong><a href="/math3-zh-cn/read/n4/existence-uniqueness/exu-flow/#alg-exu-flow-grid">3.6</a></strong></p>
+<p>能量守恒 <strong><a href="/math3-zh-cn/read/n4/phase-plane/phpl-conservative/#thm-phpl-energy">11.3</a></strong></p>
+<p>自治方程 <strong><a href="/math3-zh-cn/read/n4/first-order/foe-phase-line/#idx-17">1.5</a></strong></p>
+<p>自治方程的解 <strong><a href="/math3-zh-cn/read/n4/first-order/foe-phase-line/#thm-foe-phase-line">1.5</a></strong></p>
+<p>自适应步长 <strong><a href="/math3-zh-cn/read/n4/dependence/dep-step-control/#idx-93">4.7</a></strong></p>
+<p>艾里方程 <a href="/math3-zh-cn/read/n4/first-order/foe-substitutions/#idx-16">1.4</a>, <strong><a href="/math3-zh-cn/read/n4/series-solutions/frob-hermite-airy/#idx-122">6.3</a></strong></p>
+<p>范德波尔方程 <strong><a href="/math3-zh-cn/read/n4/poincare-bendixson/pbt-cycles/#idx-207">12.1</a></strong></p>
+<p>贝塞尔函数 <strong><a href="/math3-zh-cn/read/n4/series-solutions/frob-bessel/#idx-129">6.6</a></strong></p>
+<p>贝塞尔函数的级数 <strong><a href="/math3-zh-cn/read/n4/series-solutions/frob-bessel/#thm-frob-bessel-series">6.6</a></strong></p>
+<p>贝塞尔方程 <strong><a href="/math3-zh-cn/read/n4/series-solutions/frob-bessel/#idx-128">6.6</a></strong></p>
+<p>超临界 <a href="/math3-zh-cn/read/n4/first-order/foe-bifurcations/#idx-31">1.6</a></p>
+<p>跨临界分岔 <a href="/math3-zh-cn/read/n4/first-order/foe-bifurcations/#idx-33">1.6</a></p>
+<p>轨道 <strong><a href="/math3-zh-cn/read/n4/existence-uniqueness/exu-flow/#idx-81">3.6</a></strong></p>
+<p>边值问题 <strong><a href="/math3-zh-cn/read/n4/boundary-value/bvp-problems/#idx-132">7.1</a></strong></p>
+<p>边值问题的二择一 <strong><a href="/math3-zh-cn/read/n4/boundary-value/bvp-problems/#thm-bvp-alternative">7.2</a></strong></p>
+<p>边值问题的弗雷德霍姆二择一 <strong><a href="/math3-zh-cn/read/n4/boundary-value/bvp-problems/#idx-135">7.2</a></strong></p>
+<p>过阻尼 <a href="/math3-zh-cn/read/n4/linear-systems/lsys-order-n/#idx-57">2.6</a></p>
+<p>迹-行列式平面 <strong><a href="/math3-zh-cn/read/n4/linear-systems/lsys-planar/#idx-48">2.4</a></strong></p>
+<p>退化结点 <a href="/math3-zh-cn/read/n4/linear-systems/lsys-planar/#idx-45">2.4</a></p>
+<p>通解 <a href="/math3-zh-cn/read/n4/first-order/foe-models/#idx-1">1.1</a></p>
+<p>里卡蒂方程 <strong><a href="/math3-zh-cn/read/n4/first-order/foe-substitutions/#idx-14">1.4</a></strong></p>
+<p>里卡蒂方程化为线性方程 <strong><a href="/math3-zh-cn/read/n4/first-order/foe-substitutions/#thm-foe-riccati-linear">1.4</a></strong></p>
+<p>闭轨道围绕平衡点 <strong><a href="/math3-zh-cn/read/n4/phase-plane/phpl-equilibrium-index/#thm-phpl-orbit-encloses">11.6</a></strong></p>
+<p>阶 <a href="/math3-zh-cn/read/n4/first-order/foe-models/#idx-0">1.1</a></p>
+<p>阿贝尔公式 <strong><a href="/math3-zh-cn/read/n4/variable-coefficients/lvar-wronskian/#thm-lvar-abel">5.3</a></strong></p>
+<p>降阶法 <strong><a href="/math3-zh-cn/read/n4/variable-coefficients/lvar-second-order/#idx-104">5.5</a></strong></p>
+<p>陷阱区域 <strong><a href="/math3-zh-cn/read/n4/poincare-bendixson/pbt-trapping/#idx-214">12.5</a></strong></p>
+<p>陷阱区域中的环 <strong><a href="/math3-zh-cn/read/n4/poincare-bendixson/pbt-trapping/#thm-pbt-trapping">12.5</a></strong></p>
+<p>零斜线 <a href="/math3-zh-cn/read/n4/first-order/foe-models/#idx-5">1.2</a>, <strong><a href="/math3-zh-cn/read/n4/phase-plane/phpl-portraits/#idx-191">11.2</a></strong></p>
+<p>霍普夫分岔 <strong><a href="/math3-zh-cn/read/n4/linearization/lzn-nonhyperbolic/#idx-171">9.7</a></strong></p>
+<p>霍普夫分岔定理 <strong><a href="/math3-zh-cn/read/n4/linearization/lzn-nonhyperbolic/#thm-lzn-hopf">9.7</a></strong></p>
+<p>非正则奇点 <strong><a href="/math3-zh-cn/read/n4/series-solutions/frob-regular-singular/#idx-124">6.4</a></strong></p>
+<p>鞍点 <strong><a href="/math3-zh-cn/read/n4/linear-systems/lsys-planar/#idx-42">2.4</a></strong></p>
+<p>鞍结分岔 <strong><a href="/math3-zh-cn/read/n4/first-order/foe-bifurcations/#idx-27">1.6</a></strong></p>
+<p>首次积分 <strong><a href="/math3-zh-cn/read/n4/existence-uniqueness/exu-flow/#idx-83">3.7</a></strong></p>
+<p>马蒂厄方程 <strong><a href="/math3-zh-cn/read/n4/variable-coefficients/lvar-hill/#idx-113">5.7</a></strong></p>
+<p>马蒂厄方程的稳定性图 <strong><a href="/math3-zh-cn/read/n4/variable-coefficients/lvar-hill/#alg-lvar-mathieu-chart">5.7</a></strong></p>
+<p>齐次方程 <strong><a href="/math3-zh-cn/read/n4/first-order/foe-substitutions/#idx-12">1.4</a></strong></p>
+<p><span class="idxletter">N</span></p>
+<p>解构成 n 维空间 <strong><a href="/math3-zh-cn/read/n4/variable-coefficients/lvar-global/#thm-lvar-dimension">5.2</a></strong></p>
+<p><span class="idxletter">S</span></p>
+<p>SIR 模型 <strong><a href="/math3-zh-cn/read/n4/linearization/lzn-equilibria/#idx-161">9.1</a></strong></p>
+</div>
+
+  </main>
+  <nav class="pager" aria-label="上一页和下一页"><a class="prev" rel="prev" href="/math3-zh-cn/read/n4/poincare-bendixson/exercises/"><span class="pager-word">上一页</span> <span class="pager-title">第 12 章的习题</span></a></nav>
+</div>
+<footer class="colophon">
+  <div class="wrap colophon-in">
+    <p class="wordmark small">Math&#8202;<span>3.0</span></p>
+    <p><span data-built="于 {date} 从 math3-handbook {commit} 构建。">从 <a href="https://github.com/tamnd/math3-handbook">math3-handbook</a> 构建。</span> 作者：Duc-Tam Nguyen。</p>
+    <p class="fine">正文与插图：CC BY-NC-SA 4.0。</p>
+  </div>
+</footer>
+</body>
+</html>

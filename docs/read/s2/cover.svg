@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 1000" width="700" height="1000">
+<!-- The cover of S2 Adding and Subtracting, drawn by mhb/cover.py of tamnd/math3-agent from content/S2-adding-and-subtracting/volume.yaml. -->
+<rect width="700" height="1000" fill="#9A3927"/>
+<g stroke-linecap="round" stroke-linejoin="round">
+<polyline points="60,380 640,380" fill="none" stroke="#D3AB9C" stroke-width="2.6"/>
+<polyline points="70,364 70,396" fill="none" stroke="#D3AB9C" stroke-width="2"/>
+<polyline points="98,371 98,389" fill="none" stroke="#B26958" stroke-width="2"/>
+<polyline points="126,371 126,389" fill="none" stroke="#B26958" stroke-width="2"/>
+<polyline points="154,371 154,389" fill="none" stroke="#B26958" stroke-width="2"/>
+<polyline points="182,371 182,389" fill="none" stroke="#B26958" stroke-width="2"/>
+<polyline points="210,364 210,396" fill="none" stroke="#D3AB9C" stroke-width="2"/>
+<polyline points="238,371 238,389" fill="none" stroke="#B26958" stroke-width="2"/>
+<polyline points="266,371 266,389" fill="none" stroke="#B26958" stroke-width="2"/>
+<polyline points="294,371 294,389" fill="none" stroke="#B26958" stroke-width="2"/>
+<polyline points="322,371 322,389" fill="none" stroke="#B26958" stroke-width="2"/>
+<polyline points="350,364 350,396" fill="none" stroke="#D3AB9C" stroke-width="2"/>
+<polyline points="378,371 378,389" fill="none" stroke="#B26958" stroke-width="2"/>
+<polyline points="406,371 406,389" fill="none" stroke="#B26958" stroke-width="2"/>
+<polyline points="434,371 434,389" fill="none" stroke="#B26958" stroke-width="2"/>
+<polyline points="462,371 462,389" fill="none" stroke="#B26958" stroke-width="2"/>
+<polyline points="490,364 490,396" fill="none" stroke="#D3AB9C" stroke-width="2"/>
+<polyline points="518,371 518,389" fill="none" stroke="#B26958" stroke-width="2"/>
+<polyline points="546,371 546,389" fill="none" stroke="#B26958" stroke-width="2"/>
+<polyline points="574,371 574,389" fill="none" stroke="#B26958" stroke-width="2"/>
+<polyline points="602,371 602,389" fill="none" stroke="#B26958" stroke-width="2"/>
+<polyline points="630,364 630,396" fill="none" stroke="#D3AB9C" stroke-width="2"/>
+<polyline points="70,366 70.5,350.3 71.9,334.9 74.3,320.1 77.5,306 81.6,292.9 86.4,281.1 91.9,270.8 98,262.1 104.6,255.1 111.5,250.1 118.7,247 126,246 133.3,247 140.5,250.1 147.4,255.1 154,262.1 160.1,270.8 165.6,281.1 170.4,292.9 174.5,306 177.7,320.1 180.1,334.9 181.5,350.3 182,366" fill="none" stroke="#D3AB9C" stroke-width="2.6"/>
+<polyline points="182,366 182.5,350.3 183.9,334.9 186.3,320.1 189.5,306 193.6,292.9 198.4,281.1 203.9,270.8 210,262.1 216.6,255.1 223.5,250.1 230.7,247 238,246 245.3,247 252.5,250.1 259.4,255.1 266,262.1 272.1,270.8 277.6,281.1 282.4,292.9 286.5,306 289.7,320.1 292.1,334.9 293.5,350.3 294,366" fill="none" stroke="#D3AB9C" stroke-width="2.6"/>
+<polyline points="294,366 294.5,350.3 295.9,334.9 298.3,320.1 301.5,306 305.6,292.9 310.4,281.1 315.9,270.8 322,262.1 328.6,255.1 335.5,250.1 342.7,247 350,246 357.3,247 364.5,250.1 371.4,255.1 378,262.1 384.1,270.8 389.6,281.1 394.4,292.9 398.5,306 401.7,320.1 404.1,334.9 405.5,350.3 406,366" fill="none" stroke="#D3AB9C" stroke-width="2.6"/>
+<polyline points="406,366 406.5,350.3 407.9,334.9 410.3,320.1 413.5,306 417.6,292.9 422.4,281.1 427.9,270.8 434,262.1 440.6,255.1 447.5,250.1 454.7,247 462,246 469.3,247 476.5,250.1 483.4,255.1 490,262.1 496.1,270.8 501.6,281.1 506.4,292.9 510.5,306 513.7,320.1 516.1,334.9 517.5,350.3 518,366" fill="none" stroke="#D3AB9C" stroke-width="2.6"/>
+<polyline points="518,366 518.5,350.3 519.9,334.9 522.3,320.1 525.5,306 529.6,292.9 534.4,281.1 539.9,270.8 546,262.1 552.6,255.1 559.5,250.1 566.7,247 574,246 581.3,247 588.5,250.1 595.4,255.1 602,262.1 608.1,270.8 613.6,281.1 618.4,292.9 622.5,306 625.7,320.1 628.1,334.9 629.5,350.3 630,366" fill="none" stroke="#E9C46A" stroke-width="2.6"/>
+<polyline points="70,394 70.6,408.4 72.4,422.5 75.3,436.1 79.4,449 84.5,461 90.5,471.8 97.4,481.3 105,489.3 113.2,495.6 121.9,500.3 130.9,503.1 140,504 149.1,503.1 158.1,500.3 166.8,495.6 175,489.3 182.6,481.3 189.5,471.8 195.5,461 200.6,449 204.7,436.1 207.6,422.5 209.4,408.4 210,394" fill="none" stroke="#B26958" stroke-width="2.4"/>
+<polyline points="210,394 210.6,408.4 212.4,422.5 215.3,436.1 219.4,449 224.5,461 230.5,471.8 237.4,481.3 245,489.3 253.2,495.6 261.9,500.3 270.9,503.1 280,504 289.1,503.1 298.1,500.3 306.8,495.6 315,489.3 322.6,481.3 329.5,471.8 335.5,461 340.6,449 344.7,436.1 347.6,422.5 349.4,408.4 350,394" fill="none" stroke="#B26958" stroke-width="2.4"/>
+<polyline points="350,394 350.6,408.4 352.4,422.5 355.3,436.1 359.4,449 364.5,461 370.5,471.8 377.4,481.3 385,489.3 393.2,495.6 401.9,500.3 410.9,503.1 420,504 429.1,503.1 438.1,500.3 446.8,495.6 455,489.3 462.6,481.3 469.5,471.8 475.5,461 480.6,449 484.7,436.1 487.6,422.5 489.4,408.4 490,394" fill="none" stroke="#B26958" stroke-width="2.4"/>
+<polyline points="490,394 490.6,408.4 492.4,422.5 495.3,436.1 499.4,449 504.5,461 510.5,471.8 517.4,481.3 525,489.3 533.2,495.6 541.9,500.3 550.9,503.1 560,504 569.1,503.1 578.1,500.3 586.8,495.6 595,489.3 602.6,481.3 609.5,471.8 615.5,461 620.6,449 624.7,436.1 627.6,422.5 629.4,408.4 630,394" fill="none" stroke="#B26958" stroke-width="2.4"/>
+<circle cx="70" cy="380" r="9" fill="#F6F1E4"/>
+<circle cx="630" cy="380" r="11" fill="#E9C46A"/>
+</g>
+</svg>

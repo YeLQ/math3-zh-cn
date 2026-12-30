@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 1000" width="700" height="1000">
+<!-- The cover of S23 Vectors and Complex Numbers, drawn by mhb/cover.py of tamnd/math3-agent from content/S23-vectors-and-complex-numbers/volume.yaml. -->
+<rect width="700" height="1000" fill="#9B3927"/>
+<g stroke-linecap="round" stroke-linejoin="round">
+<polyline points="60,370 640,370" fill="none" stroke="#D3AB9C" stroke-width="2.4"/>
+<polyline points="350,130 350,610" fill="none" stroke="#D3AB9C" stroke-width="2.4"/>
+<circle cx="350" cy="370" r="130" fill="none" stroke="#D3AB9C" stroke-width="2.4"/>
+<polyline points="480,370 481.6,363.1 483,356 483.9,348.8 484.5,341.4 484.7,333.9 484.5,326.3 483.8,318.6 482.8,310.9 481.4,303.1 479.5,295.2 477.1,287.4 474.4,279.6 471.2,271.9 467.5,264.2 463.4,256.6 458.8,249.2 453.8,241.9 448.3,234.7 442.3,227.8 436,221.1 429.2,214.7 421.9,208.5 414.3,202.6 406.2,197.1 397.7,191.9 388.9,187.1 379.7,182.7 370.1,178.8 360.2,175.3 350,172.3 339.5,169.8 328.7,167.8 317.7,166.4 306.5,165.5 295.1,165.2 283.6,165.5 271.9,166.4 260.1,168 248.2,170.2 236.3,173.1" fill="none" stroke="#B36958" stroke-width="1.8"/>
+<circle cx="436" cy="221.1" r="7" fill="#F6F1E4"/>
+<circle cx="350" cy="172.3" r="7" fill="#F6F1E4"/>
+<circle cx="236.3" cy="173.1" r="7" fill="#F6F1E4"/>
+<polyline points="350,370 470.8,300.2" fill="none" stroke="#E9C46A" stroke-width="4"/>
+<polygon points="479.5,295.2 463.8,316 453.7,298.5" fill="#E9C46A"/>
+<circle cx="480" cy="370" r="8" fill="#F6F1E4"/>
+<circle cx="350" cy="370" r="7" fill="#F6F1E4"/>
+</g>
+</svg>

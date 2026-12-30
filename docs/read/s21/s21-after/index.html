@@ -1,0 +1,77 @@
+<!doctype html>
+<!--
+  The template of a page of the reader. `mhb site pages` (tamnd/math3-agent)
+  fills each  field and writes the result under site/read/ (and
+  site/vi/read/ for Vietnamese). Pages under site/ are never edited by hand.
+  This file is not deployed.
+
+  Fields: lang, title, description, canonical, alternates (the hreflang
+  links), home, home_label, skip, breadcrumbs_label, breadcrumbs, languages
+  (the links to the other languages), dark, volume_code, volume_title, toc,
+  toc_label, body, pager, footer, byline, licence, edition, font (the
+  regular face to preload), page_class (vol-page on the page of a volume,
+  shelf-page on /read/, else empty).
+-->
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>附录 C：接下来去哪里: S21 计数与概率: Math 3.0</title>
+<meta name="description" content="附录 C：接下来去哪里 你现在已经能够计算对象的排法与选法，并知道何时需要考虑顺序。你能够展开和的幂，并计算有重叠的集合的并集。你能够在已知另一事件发生的条件下计算概率，用贝叶斯公式反转条件概率，并求出随机变量的期望值与离散程度。这些技能打开了四条道路。 S22 统计学 第 12 章计算了抛掷硬币 n 次出现 k ...">
+<meta name="color-scheme" content="light">
+<meta name="theme-color" content="#ffffff">
+<script src="/math3-zh-cn/js/theme.js?v=633878c387"></script>
+<link rel="canonical" href="https://math3.tamnd.com/zh-cn/read/s21/s21-after/">
+<link rel="alternate" hreflang="en" href="https://math3.tamnd.com/read/s21/s21-after/">
+<link rel="alternate" hreflang="zh-CN" href="https://math3.tamnd.com/zh-cn/read/s21/s21-after/">
+<link rel="alternate" hreflang="x-default" href="https://math3.tamnd.com/read/s21/s21-after/">
+<link rel="icon" href="/math3-zh-cn/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="/math3-zh-cn/fonts/libertinus-serif-regular.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/math3-zh-cn/katex/katex.css?v=c3f977bb52">
+<link rel="stylesheet" href="/math3-zh-cn/css/math3.css?v=613d522e01">
+<link rel="stylesheet" href="/math3-zh-cn/css/read.css?v=b2f2d30c12">
+<link rel="stylesheet" href="/math3-zh-cn/read/code-a6d4343f.css">
+<link rel="stylesheet" href="/math3-zh-cn/read/covers-6ed7e07b.css">
+<script src="/math3-zh-cn/read/build.js?v=e5d7709452" defer></script>
+<script src="/math3-zh-cn/read/nav.js?v=9a3c330c10" defer></script>
+</head>
+<body class="reading ">
+<a class="skip" href="#main">跳到正文</a>
+<header class="masthead">
+  <div class="wrap masthead-in">
+    <a class="wordmark" href="/math3-zh-cn/" aria-label="Math 3.0，首页">Math&#8202;<span>3.0</span></a>
+    <nav aria-label="面包屑导航"><ol class="crumbs"><li><a href="/math3-zh-cn/">首页</a></li><li><a href="/math3-zh-cn/read/">阅读</a></li><li><a href="/math3-zh-cn/read/s21/">S21 计数与概率</a></li><li><span aria-current="page">附录 C：接下来去哪里</span></li></ol></nav>
+    <nav class="langs" aria-label="语言"><a href="https://math3.tamnd.com/read/s21/s21-after/" hreflang="en" lang="en">English</a></nav>
+    <button type="button" class="theme-switch" aria-pressed="false" hidden><span class="disc" aria-hidden="true"></span>深色</button>
+  </div>
+</header>
+<div class="wrap page">
+  <nav class="toc" aria-label="目录"><p class="toc-head"><a href="/math3-zh-cn/read/s21/">S21 计数与概率</a></p><ol class="toc-list"><li class="toc-front"><a href="/math3-zh-cn/read/s21/s21-how-to-use/">如何使用本书</a></li><li class="toc-front"><a href="/math3-zh-cn/read/s21/s21-how-to-use/#sec-s21-are-you-ready">你准备好了吗？</a></li><li class="toc-front"><a href="/math3-zh-cn/read/s21/s21-for-teachers/">给教师和家长的说明</a></li><li class="toc-chapter"><a href="/math3-zh-cn/read/s21/multiplication-principle/"><span class="num">1</span> 先列清单，再相乘：乘法原理</a></li><li class="toc-chapter"><a href="/math3-zh-cn/read/s21/lining-up/"><span class="num">2</span> 排成一列：排列与 n!</a></li><li class="toc-chapter"><a href="/math3-zh-cn/read/s21/choosing-subsets/"><span class="num">3</span> 选择：组合</a></li><li class="toc-chapter"><a href="/math3-zh-cn/read/s21/pascals-triangle/"><span class="num">4</span> 帕斯卡三角形</a></li><li class="toc-chapter"><a href="/math3-zh-cn/read/s21/binomial-expansion/"><span class="num">5</span> 二项式定理</a></li><li class="toc-chapter"><a href="/math3-zh-cn/read/s21/complements-inclusion-exclusion/"><span class="num">6</span> 数你不想要的：补集与容斥原理</a></li><li class="toc-chapter"><a href="/math3-zh-cn/read/s21/equally-likely/"><span class="num">7</span> 等可能结果的概率</a></li><li class="toc-chapter"><a href="/math3-zh-cn/read/s21/given-information/"><span class="num">8</span> 当一个事件透露另一个事件的信息：条件概率</a></li><li class="toc-chapter"><a href="/math3-zh-cn/read/s21/independent-events/"><span class="num">9</span> 独立事件</a></li><li class="toc-chapter"><a href="/math3-zh-cn/read/s21/bayes-rule/"><span class="num">10</span> 贝叶斯公式与医学检测</a></li><li class="toc-chapter"><a href="/math3-zh-cn/read/s21/numbers-from-chance/"><span class="num">11</span> 随机变量与期望值</a></li><li class="toc-chapter"><a href="/math3-zh-cn/read/s21/binomial-distribution/"><span class="num">12</span> 二项分布</a></li><li class="toc-back"><a href="/math3-zh-cn/read/s21/s21-milestone-check/">附录 A：里程碑检查</a></li><li class="toc-back"><a href="/math3-zh-cn/read/s21/s21-how-to-use/#sec-s21-answers">附录 B：里程碑检查的答案</a></li><li class="toc-back"><a href="/math3-zh-cn/read/s21/s21-after/" aria-current="page">附录 C：接下来去哪里</a></li><li class="toc-notation"><a href="/math3-zh-cn/read/s21/notation/">记号</a></li><li class="toc-index"><a href="/math3-zh-cn/read/s21/notation/#index">索引</a></li></ol></nav>
+  <main id="main" class="prose">
+<h1 id="sec-s21-after">附录 C：接下来去哪里</h1>
+<p>你现在已经能够计算对象的排法与选法，并知道何时需要考虑顺序。你能够展开和的幂，并计算有重叠的集合的并集。你能够在已知另一事件发生的条件下计算概率，用贝叶斯公式反转条件概率，并求出随机变量的期望值与离散程度。这些技能打开了四条道路。</p>
+<h2>S22 统计学</h2>
+<p>第 12 章计算了抛掷硬币 <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>n</mi></mrow><annotation encoding="application/x-tex">n</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.4306em;"></span><span class="mord mathnormal">n</span></span></span></span> 次出现 <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>k</mi></mrow><annotation encoding="application/x-tex">k</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.6944em;"></span><span class="mord mathnormal" style="margin-right:0.0315em;">k</span></span></span></span> 次正面的概率。当 <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>n</mi></mrow><annotation encoding="application/x-tex">n</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.4306em;"></span><span class="mord mathnormal">n</span></span></span></span> 很大时，二项分布的条形呈现钟形，即正态曲线。S22 用这条曲线来处理民意调查或医学试验中的问题。样本结果的变化有多大？两组之间的差异是否大于偶然所能解释的范围？第 11 章的期望值与标准差正是确定这条钟形曲线的两个数。</p>
+<h3>S24 预备微积分</h3>
+<p>S24 问的是曲线在某一点有多陡。对于曲线 <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>y</mi><mo>=</mo><msup><mi>x</mi><mi>n</mi></msup></mrow><annotation encoding="application/x-tex">y = x^n</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.625em;vertical-align:-0.1944em;"></span><span class="mord mathnormal" style="margin-right:0.0359em;">y</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="katex-base"><span class="katex-strut" style="height:0.6644em;"></span><span class="mord"><span class="mord mathnormal">x</span><span class="msupsub"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:0.6644em;"><span style="top:-3.063em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mathnormal mtight">n</span></span></span></span></span></span></span></span></span></span></span>，答案需要 <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="false">(</mo><mi>x</mi><mo>+</mo><mi>h</mi><msup><mo stretchy="false">)</mo><mi>n</mi></msup></mrow><annotation encoding="application/x-tex">(x + h)^n</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mopen">(</span><span class="mord mathnormal">x</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">+</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="katex-base"><span class="katex-strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mord mathnormal">h</span><span class="mclose"><span class="mclose">)</span><span class="msupsub"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:0.6644em;"><span style="top:-3.063em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mathnormal mtight">n</span></span></span></span></span></span></span></span></span></span></span> 的展开式，而第 5 章的二项式定理立刻给出了它。当 S24 把许多细矩形的面积相加时，第 4 章和第 5 章的求和会再次出现。</p>
+<h3>D1 离散数学</h3>
+<p>D1 用更强的工具来计数。生成函数把一整列计数，例如帕斯卡三角形的一行，打包成一个多项式或一个幂级数，而第 5 章的二项式定理就是它的第一个例子。D1 还计算把一个集合划分成若干块的方法数，证明抽屉原理，并求解递推关系，例如第 6 章错排的递推关系。然后它转向图，其中许多计数问题问的是一个网络有多少条路径或多少种着色。</p>
+<h3>P1 概率</h3>
+<p>本书只限于有限个结果。P1 允许结果有无穷多个，例如在线段上随机选取一个点，或一个灯泡失效前的时间。第 7 章到第 9 章的规则保持不变，而求和变成积分。P1 还证明两条伟大的定律：许多独立试验的平均值接近期望值，并且许多独立试验的和的分布接近正态曲线。</p>
+<h3>后续</h3>
+<p>F1 证明使本书的两种方法变得精确。两个集合之间的一一对应是一个双射，而用两种方式计数是一种组合证明。在竞赛题中，用巧妙的双射计数以及第 11 章的期望的线性性可以解决许多看似困难的问题；D11 收集了这类问题。第 10 章的贝叶斯公式是许多从数据中学习的方法的基础，从垃圾邮件过滤器到医学诊断。</p>
+<h3>给重新开始学习的成年人</h3>
+<p>如果你是为了重新开始学习数学而阅读这本书，你现在已经能够判断新闻中的许多数字。当给出一个风险时，问“在多少个当中？”。当一项检测呈阳性时，在相信结果之前先问这种状况有多常见：对一种罕见疾病来说，一项好的检测给出的假警报可能比真阳性还多。当两个事件同时发生时，问其中一个是否告诉你关于另一个的任何信息。而当有人向你提供一个游戏或赌局时，在付钱之前先计算期望值。</p>
+<p class="page-src"><a href="https://github.com/tamnd/math3-handbook/blob/main/i18n/zh-cn/S21-counting-and-probability/99-back/03-s21-after.md">本页源文件</a></p>
+  </main>
+  <nav class="pager" aria-label="上一页和下一页"><a class="prev" rel="prev" href="/math3-zh-cn/read/s21/s21-milestone-check/"><span class="pager-word">上一页</span> <span class="pager-title">附录 A：里程碑检查</span></a><a class="next" rel="next" href="/math3-zh-cn/read/s21/notation/"><span class="pager-word">下一页</span> <span class="pager-title">记号</span></a></nav>
+</div>
+<footer class="colophon">
+  <div class="wrap colophon-in">
+    <p class="wordmark small">Math&#8202;<span>3.0</span></p>
+    <p><span data-built="于 {date} 从 math3-handbook {commit} 构建。">从 <a href="https://github.com/tamnd/math3-handbook">math3-handbook</a> 构建。</span> 作者：Duc-Tam Nguyen。</p>
+    <p class="fine">正文与插图：CC BY-NC-SA 4.0。</p>
+  </div>
+</footer>
+</body>
+</html>

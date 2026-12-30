@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 1000" width="700" height="1000">
+<!-- The cover of S8 Patterns, Rules and Data, drawn by mhb/cover.py of tamnd/math3-agent from content/S8-patterns-rules-and-data/volume.yaml. -->
+<rect width="700" height="1000" fill="#772C1E"/>
+<g stroke-linecap="round" stroke-linejoin="round">
+<circle cx="178.6" cy="541.4" r="24" fill="#C6A699"/>
+<circle cx="178.6" cy="455.7" r="24" fill="#985F51"/>
+<circle cx="178.6" cy="370" r="24" fill="#C6A699"/>
+<circle cx="178.6" cy="284.3" r="24" fill="#985F51"/>
+<circle cx="178.6" cy="198.6" r="24" fill="#E9C46A"/>
+<circle cx="264.3" cy="541.4" r="24" fill="#985F51"/>
+<circle cx="264.3" cy="455.7" r="24" fill="#985F51"/>
+<circle cx="264.3" cy="370" r="24" fill="#C6A699"/>
+<circle cx="264.3" cy="284.3" r="24" fill="#985F51"/>
+<circle cx="264.3" cy="198.6" r="24" fill="#E9C46A"/>
+<circle cx="350" cy="541.4" r="24" fill="#C6A699"/>
+<circle cx="350" cy="455.7" r="24" fill="#C6A699"/>
+<circle cx="350" cy="370" r="24" fill="#C6A699"/>
+<circle cx="350" cy="284.3" r="24" fill="#985F51"/>
+<circle cx="350" cy="198.6" r="24" fill="#E9C46A"/>
+<circle cx="435.7" cy="541.4" r="24" fill="#985F51"/>
+<circle cx="435.7" cy="455.7" r="24" fill="#985F51"/>
+<circle cx="435.7" cy="370" r="24" fill="#985F51"/>
+<circle cx="435.7" cy="284.3" r="24" fill="#985F51"/>
+<circle cx="435.7" cy="198.6" r="24" fill="#E9C46A"/>
+<circle cx="521.4" cy="541.4" r="24" fill="#E9C46A"/>
+<circle cx="521.4" cy="455.7" r="24" fill="#E9C46A"/>
+<circle cx="521.4" cy="370" r="24" fill="#E9C46A"/>
+<circle cx="521.4" cy="284.3" r="24" fill="#E9C46A"/>
+<circle cx="521.4" cy="198.6" r="24" fill="#E9C46A"/>
+</g>
+</svg>

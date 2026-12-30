@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 1000" width="700" height="1000">
+<!-- The cover of N2 Multivariable Calculus, drawn by mhb/cover.py of tamnd/math3-agent from content/N2-multivariable-calculus/volume.yaml. -->
+<rect width="700" height="1000" fill="#631D2A"/>
+<g stroke-linecap="round" stroke-linejoin="round">
+<polyline points="70,590 630,590" fill="none" stroke="#BEA09D" stroke-width="2"/>
+<polygon points="80,590 147.5,590 147.5,589.2 80,589.2" fill="none" stroke="#89545A" stroke-width="1.8"/>
+<polygon points="147.5,590 215,590 215,583.3 147.5,583.3" fill="none" stroke="#89545A" stroke-width="1.8"/>
+<polygon points="147.5,590 215,590 215,589.2 147.5,589.2" fill="#753640" stroke="#BEA09D" stroke-width="1.8"/>
+<polygon points="215,590 282.5,590 282.5,567.3 215,567.3" fill="none" stroke="#89545A" stroke-width="1.8"/>
+<polygon points="215,590 282.5,590 282.5,583.3 215,583.3" fill="#753640" stroke="#BEA09D" stroke-width="1.8"/>
+<polygon points="282.5,590 350,590 350,536.2 282.5,536.2" fill="none" stroke="#89545A" stroke-width="1.8"/>
+<polygon points="282.5,590 350,590 350,567.3 282.5,567.3" fill="#753640" stroke="#BEA09D" stroke-width="1.8"/>
+<polygon points="350,590 417.5,590 417.5,485 350,485" fill="none" stroke="#89545A" stroke-width="1.8"/>
+<polygon points="350,590 417.5,590 417.5,536.2 350,536.2" fill="#753640" stroke="#BEA09D" stroke-width="1.8"/>
+<polygon points="417.5,590 485,590 485,408.6 417.5,408.6" fill="none" stroke="#89545A" stroke-width="1.8"/>
+<polygon points="417.5,590 485,590 485,485 417.5,485" fill="#753640" stroke="#BEA09D" stroke-width="1.8"/>
+<polygon points="485,590 552.5,590 552.5,301.9 485,301.9" fill="none" stroke="#89545A" stroke-width="1.8"/>
+<polygon points="485,590 552.5,590 552.5,408.6 485,408.6" fill="#753640" stroke="#BEA09D" stroke-width="1.8"/>
+<polygon points="552.5,590 620,590 620,160 552.5,160" fill="none" stroke="#89545A" stroke-width="1.8"/>
+<polygon points="552.5,590 620,590 620,301.9 552.5,301.9" fill="#753640" stroke="#BEA09D" stroke-width="1.8"/>
+<polyline points="80,590 86.8,590 93.5,590 100.2,590 107,589.9 113.8,589.9 120.5,589.8 127.2,589.7 134,589.6 140.8,589.4 147.5,589.2 154.2,588.9 161,588.5 167.8,588.2 174.5,587.7 181.2,587.2 188,586.6 194.8,585.9 201.5,585.1 208.2,584.2 215,583.3 221.8,582.2 228.5,581.1 235.2,579.8 242,578.4 248.8,576.9 255.5,575.2 262.2,573.5 269,571.6 275.8,569.5 282.5,567.3 289.2,565 296,562.5 302.8,559.8 309.5,557 316.2,554 323,550.8 329.8,547.5 336.5,543.9 343.2,540.2 350,536.2 356.8,532.1 363.5,527.8 370.2,523.2 377,518.5 383.8,513.5 390.5,508.3 397.2,502.8 404,497.1 410.8,491.2 417.5,485 424.2,478.6 431,471.9 437.8,465 444.5,457.8 451.2,450.3 458,442.5 464.8,434.5 471.5,426.1 478.2,417.5 485,408.6 491.8,399.4 498.5,389.8 505.2,380 512,369.8 518.8,359.4 525.5,348.5 532.2,337.4 539,325.9 545.8,314.1 552.5,301.9 559.2,289.4 566,276.5 572.8,263.3 579.5,249.7 586.2,235.7 593,221.3 599.8,206.6 606.5,191.5 613.2,175.9 620,160" fill="none" stroke="#F6F1E4" stroke-width="3.4"/>
+<polyline points="252.8,636.3 576.8,338.8" fill="none" stroke="#E9C46A" stroke-width="3.4"/>
+<circle cx="414.8" cy="487.5" r="9" fill="#E9C46A"/>
+</g>
+</svg>

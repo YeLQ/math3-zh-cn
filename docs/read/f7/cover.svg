@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 1000" width="700" height="1000">
+<!-- The cover of F7 Type Theory, drawn by mhb/cover.py of tamnd/math3-agent from content/F7-type-theory/volume.yaml. -->
+<rect width="700" height="1000" fill="#1C314C"/>
+<g stroke-linecap="round" stroke-linejoin="round">
+<circle cx="350" cy="370" r="238" fill="none" stroke="#556374" stroke-width="2"/>
+<circle cx="350" cy="280" r="145" fill="none" stroke="#A3A8AA" stroke-width="2.4"/>
+<circle cx="427.9" cy="415" r="145" fill="none" stroke="#A3A8AA" stroke-width="2.4"/>
+<circle cx="272.1" cy="415" r="145" fill="none" stroke="#A3A8AA" stroke-width="2.4"/>
+<circle cx="350" cy="370" r="11" fill="#E9C46A"/>
+</g>
+</svg>

@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 1000" width="700" height="1000">
+<!-- The cover of A5 Galois Theory, drawn by mhb/cover.py of tamnd/math3-agent from content/A5-galois-theory/volume.yaml. -->
+<rect width="700" height="1000" fill="#0D5450"/>
+<g stroke-linecap="round" stroke-linejoin="round">
+<polyline points="60,160.9 71.1,130" fill="none" stroke="#4A7D76" stroke-width="1.6"/>
+<polyline points="530.7,610 640,580" fill="none" stroke="#4A7D76" stroke-width="1.6"/>
+<polyline points="60,421.9 164.7,130" fill="none" stroke="#4A7D76" stroke-width="1.6"/>
+<polyline points="260.2,610 640,505.9" fill="none" stroke="#4A7D76" stroke-width="1.6"/>
+<polyline points="86.1,610 258.4,130" fill="none" stroke="#4A7D76" stroke-width="1.6"/>
+<polyline points="60,590.8 640,431.7" fill="none" stroke="#4A7D76" stroke-width="1.6"/>
+<polyline points="179.8,610 352,130" fill="none" stroke="#9DB5AC" stroke-width="2.6"/>
+<polyline points="60,516.6 640,357.6" fill="none" stroke="#9DB5AC" stroke-width="2.6"/>
+<polyline points="273.4,610 445.6,130" fill="none" stroke="#4A7D76" stroke-width="1.6"/>
+<polyline points="60,442.5 640,283.4" fill="none" stroke="#4A7D76" stroke-width="1.6"/>
+<polyline points="367,610 539.3,130" fill="none" stroke="#4A7D76" stroke-width="1.6"/>
+<polyline points="60,368.3 640,209.3" fill="none" stroke="#4A7D76" stroke-width="1.6"/>
+<polyline points="460.7,610 632.9,130" fill="none" stroke="#4A7D76" stroke-width="1.6"/>
+<polyline points="60,294.2 640,135.1" fill="none" stroke="#4A7D76" stroke-width="1.6"/>
+<polyline points="554.3,610 640,371.1" fill="none" stroke="#4A7D76" stroke-width="1.6"/>
+<polyline points="60,220 388.3,130" fill="none" stroke="#4A7D76" stroke-width="1.6"/>
+<polyline points="60,145.9 117.9,130" fill="none" stroke="#4A7D76" stroke-width="1.6"/>
+<polygon points="230,470 333.8,441.5 363.4,359.3 259.5,387.8" fill="#296762" stroke="#E9C46A" stroke-width="2.4"/>
+<polyline points="230,470 333.8,441.5" fill="none" stroke="#E9C46A" stroke-width="5"/>
+<circle cx="333.8" cy="441.5" r="8" fill="#E9C46A"/>
+<polyline points="230,470 259.5,387.8" fill="none" stroke="#E9C46A" stroke-width="5"/>
+<circle cx="259.5" cy="387.8" r="8" fill="#E9C46A"/>
+<circle cx="230" cy="470" r="7" fill="#F6F1E4"/>
+</g>
+</svg>

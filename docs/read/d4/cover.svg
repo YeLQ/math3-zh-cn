@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 1000" width="700" height="1000">
+<!-- The cover of D4 Probabilistic Method, drawn by mhb/cover.py of tamnd/math3-agent from content/D4-probabilistic-method/volume.yaml. -->
+<rect width="700" height="1000" fill="#40244D"/>
+<g stroke-linecap="round" stroke-linejoin="round">
+<polyline points="350,138 514,206" fill="none" stroke="#B1A3AB" stroke-width="2.6"/>
+<polyline points="350,258 462,370" fill="none" stroke="#B1A3AB" stroke-width="2.6"/>
+<polyline points="350,138 350,258" fill="none" stroke="#E9C46A" stroke-width="3.4"/>
+<polyline points="514,206 582,370" fill="none" stroke="#B1A3AB" stroke-width="2.6"/>
+<polyline points="429.2,290.8 429.2,449.2" fill="none" stroke="#B1A3AB" stroke-width="2.6"/>
+<polyline points="514,206 429.2,290.8" fill="none" stroke="#6F5974" stroke-width="2.6"/>
+<polyline points="582,370 514,534" fill="none" stroke="#B1A3AB" stroke-width="2.6"/>
+<polyline points="462,370 350,482" fill="none" stroke="#B1A3AB" stroke-width="2.6"/>
+<polyline points="582,370 462,370" fill="none" stroke="#6F5974" stroke-width="2.6"/>
+<polyline points="514,534 350,602" fill="none" stroke="#B1A3AB" stroke-width="2.6"/>
+<polyline points="429.2,449.2 270.8,449.2" fill="none" stroke="#B1A3AB" stroke-width="2.6"/>
+<polyline points="514,534 429.2,449.2" fill="none" stroke="#6F5974" stroke-width="2.6"/>
+<polyline points="350,602 186,534" fill="none" stroke="#B1A3AB" stroke-width="2.6"/>
+<polyline points="350,482 238,370" fill="none" stroke="#B1A3AB" stroke-width="2.6"/>
+<polyline points="350,602 350,482" fill="none" stroke="#6F5974" stroke-width="2.6"/>
+<polyline points="186,534 118,370" fill="none" stroke="#B1A3AB" stroke-width="2.6"/>
+<polyline points="270.8,449.2 270.8,290.8" fill="none" stroke="#B1A3AB" stroke-width="2.6"/>
+<polyline points="186,534 270.8,449.2" fill="none" stroke="#6F5974" stroke-width="2.6"/>
+<polyline points="118,370 186,206" fill="none" stroke="#B1A3AB" stroke-width="2.6"/>
+<polyline points="238,370 350,258" fill="none" stroke="#B1A3AB" stroke-width="2.6"/>
+<polyline points="118,370 238,370" fill="none" stroke="#6F5974" stroke-width="2.6"/>
+<polyline points="186,206 350,138" fill="none" stroke="#B1A3AB" stroke-width="2.6"/>
+<polyline points="270.8,290.8 429.2,290.8" fill="none" stroke="#B1A3AB" stroke-width="2.6"/>
+<polyline points="186,206 270.8,290.8" fill="none" stroke="#6F5974" stroke-width="2.6"/>
+<circle cx="350" cy="138" r="13" fill="#E9C46A"/>
+<circle cx="514" cy="206" r="13" fill="#40244D" stroke="#F6F1E4" stroke-width="2.6"/>
+<circle cx="582" cy="370" r="13" fill="#40244D" stroke="#F6F1E4" stroke-width="2.6"/>
+<circle cx="514" cy="534" r="13" fill="#40244D" stroke="#F6F1E4" stroke-width="2.6"/>
+<circle cx="350" cy="602" r="13" fill="#40244D" stroke="#F6F1E4" stroke-width="2.6"/>
+<circle cx="186" cy="534" r="13" fill="#40244D" stroke="#F6F1E4" stroke-width="2.6"/>
+<circle cx="118" cy="370" r="13" fill="#40244D" stroke="#F6F1E4" stroke-width="2.6"/>
+<circle cx="186" cy="206" r="13" fill="#40244D" stroke="#F6F1E4" stroke-width="2.6"/>
+<circle cx="350" cy="258" r="13" fill="#E9C46A"/>
+<circle cx="429.2" cy="290.8" r="13" fill="#40244D" stroke="#F6F1E4" stroke-width="2.6"/>
+<circle cx="462" cy="370" r="13" fill="#40244D" stroke="#F6F1E4" stroke-width="2.6"/>
+<circle cx="429.2" cy="449.2" r="13" fill="#40244D" stroke="#F6F1E4" stroke-width="2.6"/>
+<circle cx="350" cy="482" r="13" fill="#40244D" stroke="#F6F1E4" stroke-width="2.6"/>
+<circle cx="270.8" cy="449.2" r="13" fill="#40244D" stroke="#F6F1E4" stroke-width="2.6"/>
+<circle cx="238" cy="370" r="13" fill="#40244D" stroke="#F6F1E4" stroke-width="2.6"/>
+<circle cx="270.8" cy="290.8" r="13" fill="#40244D" stroke="#F6F1E4" stroke-width="2.6"/>
+</g>
+</svg>

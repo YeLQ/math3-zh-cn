@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 1000" width="700" height="1000">
+<!-- The cover of S9 Ratio and Rate, drawn by mhb/cover.py of tamnd/math3-agent from content/S9-ratio-and-rate/volume.yaml. -->
+<rect width="700" height="1000" fill="#8A3323"/>
+<g stroke-linecap="round" stroke-linejoin="round">
+<polyline points="60,200 640,200" fill="none" stroke="#CDA99B" stroke-width="3"/>
+<polyline points="60,540 640,540" fill="none" stroke="#CDA99B" stroke-width="3"/>
+<polyline points="70,178 70,200" fill="none" stroke="#CDA99B" stroke-width="2.4"/>
+<polyline points="107.3,189 107.3,200" fill="none" stroke="#A66455" stroke-width="2.4"/>
+<polyline points="144.7,189 144.7,200" fill="none" stroke="#A66455" stroke-width="2.4"/>
+<polyline points="182,178 182,200" fill="none" stroke="#CDA99B" stroke-width="2.4"/>
+<polyline points="219.3,189 219.3,200" fill="none" stroke="#A66455" stroke-width="2.4"/>
+<polyline points="256.7,189 256.7,200" fill="none" stroke="#A66455" stroke-width="2.4"/>
+<polyline points="294,178 294,200" fill="none" stroke="#CDA99B" stroke-width="2.4"/>
+<polyline points="331.3,189 331.3,200" fill="none" stroke="#A66455" stroke-width="2.4"/>
+<polyline points="368.7,189 368.7,200" fill="none" stroke="#A66455" stroke-width="2.4"/>
+<polyline points="406,178 406,200" fill="none" stroke="#CDA99B" stroke-width="2.4"/>
+<polyline points="443.3,189 443.3,200" fill="none" stroke="#A66455" stroke-width="2.4"/>
+<polyline points="480.7,189 480.7,200" fill="none" stroke="#A66455" stroke-width="2.4"/>
+<polyline points="518,178 518,200" fill="none" stroke="#CDA99B" stroke-width="2.4"/>
+<polyline points="555.3,189 555.3,200" fill="none" stroke="#A66455" stroke-width="2.4"/>
+<polyline points="592.7,189 592.7,200" fill="none" stroke="#A66455" stroke-width="2.4"/>
+<polyline points="630,178 630,200" fill="none" stroke="#CDA99B" stroke-width="2.4"/>
+<polyline points="70,540 70,562" fill="none" stroke="#CDA99B" stroke-width="2.4"/>
+<polyline points="92.4,540 92.4,551" fill="none" stroke="#A66455" stroke-width="2.4"/>
+<polyline points="114.8,540 114.8,551" fill="none" stroke="#A66455" stroke-width="2.4"/>
+<polyline points="137.2,540 137.2,551" fill="none" stroke="#A66455" stroke-width="2.4"/>
+<polyline points="159.6,540 159.6,551" fill="none" stroke="#A66455" stroke-width="2.4"/>
+<polyline points="182,540 182,562" fill="none" stroke="#CDA99B" stroke-width="2.4"/>
+<polyline points="204.4,540 204.4,551" fill="none" stroke="#A66455" stroke-width="2.4"/>
+<polyline points="226.8,540 226.8,551" fill="none" stroke="#A66455" stroke-width="2.4"/>
+<polyline points="249.2,540 249.2,551" fill="none" stroke="#A66455" stroke-width="2.4"/>
+<polyline points="271.6,540 271.6,551" fill="none" stroke="#A66455" stroke-width="2.4"/>
+<polyline points="294,540 294,562" fill="none" stroke="#CDA99B" stroke-width="2.4"/>
+<polyline points="316.4,540 316.4,551" fill="none" stroke="#A66455" stroke-width="2.4"/>
+<polyline points="338.8,540 338.8,551" fill="none" stroke="#A66455" stroke-width="2.4"/>
+<polyline points="361.2,540 361.2,551" fill="none" stroke="#A66455" stroke-width="2.4"/>
+<polyline points="383.6,540 383.6,551" fill="none" stroke="#A66455" stroke-width="2.4"/>
+<polyline points="406,540 406,562" fill="none" stroke="#CDA99B" stroke-width="2.4"/>
+<polyline points="428.4,540 428.4,551" fill="none" stroke="#A66455" stroke-width="2.4"/>
+<polyline points="450.8,540 450.8,551" fill="none" stroke="#A66455" stroke-width="2.4"/>
+<polyline points="473.2,540 473.2,551" fill="none" stroke="#A66455" stroke-width="2.4"/>
+<polyline points="495.6,540 495.6,551" fill="none" stroke="#A66455" stroke-width="2.4"/>
+<polyline points="518,540 518,562" fill="none" stroke="#CDA99B" stroke-width="2.4"/>
+<polyline points="540.4,540 540.4,551" fill="none" stroke="#A66455" stroke-width="2.4"/>
+<polyline points="562.8,540 562.8,551" fill="none" stroke="#A66455" stroke-width="2.4"/>
+<polyline points="585.2,540 585.2,551" fill="none" stroke="#A66455" stroke-width="2.4"/>
+<polyline points="607.6,540 607.6,551" fill="none" stroke="#A66455" stroke-width="2.4"/>
+<polyline points="630,540 630,562" fill="none" stroke="#CDA99B" stroke-width="2.4"/>
+<polygon points="166,510 198,510 198,462 166,462" fill="#974A3A" stroke="#A66455" stroke-width="2"/>
+<polygon points="278,510 310,510 310,414 278,414" fill="#974A3A" stroke="#A66455" stroke-width="2"/>
+<polygon points="390,510 422,510 422,366 390,366" fill="#974A3A" stroke="#A66455" stroke-width="2"/>
+<polygon points="502,510 534,510 534,318 502,318" fill="#E9C46A"/>
+<polygon points="614,510 646,510 646,270 614,270" fill="#974A3A" stroke="#A66455" stroke-width="2"/>
+<circle cx="70" cy="200" r="8" fill="#F6F1E4"/>
+<circle cx="70" cy="540" r="8" fill="#F6F1E4"/>
+<circle cx="182" cy="200" r="8" fill="#F6F1E4"/>
+<circle cx="182" cy="540" r="8" fill="#F6F1E4"/>
+<circle cx="294" cy="200" r="8" fill="#F6F1E4"/>
+<circle cx="294" cy="540" r="8" fill="#F6F1E4"/>
+<circle cx="406" cy="200" r="8" fill="#F6F1E4"/>
+<circle cx="406" cy="540" r="8" fill="#F6F1E4"/>
+<circle cx="518" cy="200" r="12" fill="#E9C46A"/>
+<circle cx="518" cy="540" r="12" fill="#E9C46A"/>
+<circle cx="630" cy="200" r="8" fill="#F6F1E4"/>
+<circle cx="630" cy="540" r="8" fill="#F6F1E4"/>
+</g>
+</svg>

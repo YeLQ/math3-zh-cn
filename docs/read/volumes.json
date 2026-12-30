@@ -1,0 +1,3291 @@
+{
+ "commit": "",
+ "date": "2026-12-28",
+ "lang": "zh-CN",
+ "css": "/math3-zh-cn/read/covers-278518b9.css",
+ "volumes": [
+  {
+   "code": "S1",
+   "title": "认识 100 以内的数",
+   "slug": "numbers-to-100",
+   "url": "/math3-zh-cn/read/s1/",
+   "chapters": 11,
+   "complete": true,
+   "status": "已完成，共 11 章",
+   "level": "elementary",
+   "level_name": "小学",
+   "shelf": "S",
+   "shelf_name": "学校数学",
+   "pages_planned": 150,
+   "needs": [],
+   "cover": "/math3-zh-cn/read/s1/cover.svg",
+   "cover_html": "<span class=\"cover shelf-S cloth-S1\" aria-hidden=\"true\" lang=\"zh-CN\"><img src=\"/math3-zh-cn/read/s1/cover.svg\" alt=\"\" width=\"700\" height=\"1000\" decoding=\"async\"><span class=\"cover-top\"><span>Math 3.0</span><span>小学</span></span><span class=\"cover-code\">S1</span><span class=\"cover-title\">认识 100 以内的数</span><span class=\"cover-author\">Duc-Tam Nguyen</span></span>",
+   "blurb": "你将学会数清看到的任何东西，学会读写 100 以内的数，还会在头脑中口算较小数的加法和减法。本系列后面的每一册都会建立在这些本领的基础之上。",
+   "first": "/math3-zh-cn/read/s1/how-to-use/",
+   "written": [
+    {
+     "num": 1,
+     "title": "1 一共有多少个？",
+     "url": "/math3-zh-cn/read/s1/how-many/"
+    },
+    {
+     "num": 2,
+     "title": "2 零、一、二，一直到十",
+     "url": "/math3-zh-cn/read/s1/up-to-ten/"
+    },
+    {
+     "num": 3,
+     "title": "3 哪一组更多？",
+     "url": "/math3-zh-cn/read/s1/which-has-more/"
+    },
+    {
+     "num": 4,
+     "title": "4 凑成十的方法",
+     "url": "/math3-zh-cn/read/s1/make-ten/"
+    },
+    {
+     "num": 5,
+     "title": "5 合起来：加法",
+     "url": "/math3-zh-cn/read/s1/adding/"
+    },
+    {
+     "num": 6,
+     "title": "6 拿走：减法",
+     "url": "/math3-zh-cn/read/s1/subtracting/"
+    },
+    {
+     "num": 7,
+     "title": "7 十再多一些：20 以内的数",
+     "url": "/math3-zh-cn/read/s1/numbers-to-20/"
+    },
+    {
+     "num": 8,
+     "title": "8 十和一",
+     "url": "/math3-zh-cn/read/s1/tens-and-ones/"
+    },
+    {
+     "num": 9,
+     "title": "9 一百是多少？",
+     "url": "/math3-zh-cn/read/s1/a-hundred/"
+    },
+    {
+     "num": 10,
+     "title": "10 我们身边的图形",
+     "url": "/math3-zh-cn/read/s1/shapes/"
+    },
+    {
+     "num": 11,
+     "title": "11 更长、更短、更早、更晚",
+     "url": "/math3-zh-cn/read/s1/longer-later/"
+    }
+   ],
+   "files": {},
+   "figures": 127,
+   "pages": 16,
+   "translated": [
+    117,
+    117
+   ]
+  },
+  {
+   "code": "S2",
+   "title": "加法与减法",
+   "slug": "adding-and-subtracting",
+   "url": "/math3-zh-cn/read/s2/",
+   "chapters": 12,
+   "complete": true,
+   "status": "已完成，共 12 章",
+   "level": "elementary",
+   "level_name": "小学",
+   "shelf": "S",
+   "shelf_name": "学校数学",
+   "pages_planned": 170,
+   "needs": [
+    "S1"
+   ],
+   "cover": "/math3-zh-cn/read/s2/cover.svg",
+   "cover_html": "<span class=\"cover shelf-S cloth-S2\" aria-hidden=\"true\" lang=\"zh-CN\"><img src=\"/math3-zh-cn/read/s2/cover.svg\" alt=\"\" width=\"700\" height=\"1000\" decoding=\"async\"><span class=\"cover-top\"><span>Math 3.0</span><span>小学</span></span><span class=\"cover-code\">S2</span><span class=\"cover-title\">加法与减法</span><span class=\"cover-author\">Duc-Tam Nguyen</span></span>",
+   "blurb": "你将在纸上一步一步地做大数的加法和减法，并检验自己的答案是否正确。你还会测量长度、认读钟表上的时间、数钱。",
+   "first": "/math3-zh-cn/read/s2/reading-this-book/",
+   "written": [
+    {
+     "num": 1,
+     "title": "1 百位、十位和个位",
+     "url": "/math3-zh-cn/read/s2/hundreds-tens-ones/"
+    },
+    {
+     "num": 2,
+     "title": "2 一个一个、十个十个、一百一百地数到 1000",
+     "url": "/math3-zh-cn/read/s2/count-to-1000/"
+    },
+    {
+     "num": 3,
+     "title": "3 心算加法：再凑成十",
+     "url": "/math3-zh-cn/read/s2/add-in-your-head/"
+    },
+    {
+     "num": 4,
+     "title": "4 个位上的数超过九怎么办？进位",
+     "url": "/math3-zh-cn/read/s2/carrying/"
+    },
+    {
+     "num": 5,
+     "title": "5 退位减法：拆开一个十",
+     "url": "/math3-zh-cn/read/s2/break-a-ten/"
+    },
+    {
+     "num": 6,
+     "title": "6 用竖式做加法和减法",
+     "url": "/math3-zh-cn/read/s2/columns/"
+    },
+    {
+     "num": 7,
+     "title": "7 我的答案对吗？检验与估计",
+     "url": "/math3-zh-cn/read/s2/check-and-estimate/"
+    },
+    {
+     "num": 8,
+     "title": "8 用数讲故事：条形模型",
+     "url": "/math3-zh-cn/read/s2/bar-model/"
+    },
+    {
+     "num": 9,
+     "title": "9 厘米和米",
+     "url": "/math3-zh-cn/read/s2/centimetres-and-metres/"
+    },
+    {
+     "num": 10,
+     "title": "10 硬币和纸币",
+     "url": "/math3-zh-cn/read/s2/coins-and-notes/"
+    },
+    {
+     "num": 11,
+     "title": "11 现在几点了？",
+     "url": "/math3-zh-cn/read/s2/what-time/"
+    },
+    {
+     "num": 12,
+     "title": "12 会数数的图片：象形统计图",
+     "url": "/math3-zh-cn/read/s2/picture-graphs/"
+    }
+   ],
+   "files": {},
+   "figures": 118,
+   "pages": 21,
+   "translated": [
+    135,
+    135
+   ]
+  },
+  {
+   "code": "S3",
+   "title": "乘法与除法",
+   "slug": "multiplying-and-dividing",
+   "url": "/math3-zh-cn/read/s3/",
+   "chapters": 11,
+   "complete": true,
+   "status": "已完成，共 11 章",
+   "level": "elementary",
+   "level_name": "小学",
+   "shelf": "S",
+   "shelf_name": "学校数学",
+   "pages_planned": 200,
+   "needs": [
+    "S2"
+   ],
+   "cover": "/math3-zh-cn/read/s3/cover.svg",
+   "cover_html": "<span class=\"cover shelf-S cloth-S3\" aria-hidden=\"true\" lang=\"zh-CN\"><img src=\"/math3-zh-cn/read/s3/cover.svg\" alt=\"\" width=\"700\" height=\"1000\" decoding=\"async\"><span class=\"cover-top\"><span>Math 3.0</span><span>小学</span></span><span class=\"cover-code\">S3</span><span class=\"cover-title\">乘法与除法</span><span class=\"cover-author\">Duc-Tam Nguyen</span></span>",
+   "blurb": "乘法是计算若干等组相加的快捷方法。你将学习乘法表的规律，学会平均分物品，并能用加、减、乘、除四则运算解决两步小故事。",
+   "first": "/math3-zh-cn/read/s3/s3-how-to-use/",
+   "written": [
+    {
+     "num": 1,
+     "title": "1 等组",
+     "url": "/math3-zh-cn/read/s3/equal-groups/"
+    },
+    {
+     "num": 2,
+     "title": "2 行与列：阵列",
+     "url": "/math3-zh-cn/read/s3/arrays/"
+    },
+    {
+     "num": 3,
+     "title": "3 2、5 和 10 的乘法表",
+     "url": "/math3-zh-cn/read/s3/tables-of-2-5-10/"
+    },
+    {
+     "num": 4,
+     "title": "4 为什么 3 × 7 等于 7 × 3？",
+     "url": "/math3-zh-cn/read/s3/turn-around/"
+    },
+    {
+     "num": 5,
+     "title": "5 3、4、6、7、8 和 9 的乘法表",
+     "url": "/math3-zh-cn/read/s3/more-tables/"
+    },
+    {
+     "num": 6,
+     "title": "6 平均分：除法",
+     "url": "/math3-zh-cn/read/s3/sharing-fairly/"
+    },
+    {
+     "num": 7,
+     "title": "7 剩下的是什么？余数",
+     "url": "/math3-zh-cn/read/s3/remainders/"
+    },
+    {
+     "num": 8,
+     "title": "8 大数乘小数",
+     "url": "/math3-zh-cn/read/s3/big-times-small/"
+    },
+    {
+     "num": 9,
+     "title": "9 数方格：面积",
+     "url": "/math3-zh-cn/read/s3/counting-squares/"
+    },
+    {
+     "num": 10,
+     "title": "10 条形统计图",
+     "url": "/math3-zh-cn/read/s3/bar-graphs/"
+    },
+    {
+     "num": 11,
+     "title": "11 两步小故事",
+     "url": "/math3-zh-cn/read/s3/stories-in-two-steps/"
+    }
+   ],
+   "files": {},
+   "figures": 92,
+   "pages": 16,
+   "translated": [
+    125,
+    125
+   ]
+  },
+  {
+   "code": "S4",
+   "title": "大数",
+   "slug": "big-numbers",
+   "url": "/math3-zh-cn/read/s4/",
+   "chapters": 11,
+   "complete": true,
+   "status": "已完成，共 11 章",
+   "level": "elementary",
+   "level_name": "小学",
+   "shelf": "S",
+   "shelf_name": "学校数学",
+   "pages_planned": 200,
+   "needs": [
+    "S3"
+   ],
+   "cover": "/math3-zh-cn/read/s4/cover.svg",
+   "cover_html": "<span class=\"cover shelf-S cloth-S4\" aria-hidden=\"true\" lang=\"zh-CN\"><img src=\"/math3-zh-cn/read/s4/cover.svg\" alt=\"\" width=\"700\" height=\"1000\" decoding=\"async\"><span class=\"cover-top\"><span>Math 3.0</span><span>小学</span></span><span class=\"cover-code\">S4</span><span class=\"cover-title\">大数</span><span class=\"cover-author\">Duc-Tam Nguyen</span></span>",
+   "blurb": "你所在的城市里住着多少人？月球离我们有多远？你将学习读写这么大的数，还会在纸上计算任意整数的乘法和除法。",
+   "first": "/math3-zh-cn/read/s4/s4-how-to-use/",
+   "written": [
+    {
+     "num": 1,
+     "title": "1 一千有多大？一百万有多大？",
+     "url": "/math3-zh-cn/read/s4/thousand-and-million/"
+    },
+    {
+     "num": 2,
+     "title": "2 分级读写大数",
+     "url": "/math3-zh-cn/read/s4/reading-big-numbers/"
+    },
+    {
+     "num": 3,
+     "title": "3 大约有多少？四舍五入",
+     "url": "/math3-zh-cn/read/s4/rounding-big-numbers/"
+    },
+    {
+     "num": 4,
+     "title": "4 乘 10、100 和 1000",
+     "url": "/math3-zh-cn/read/s4/multiply-by-ten/"
+    },
+    {
+     "num": 5,
+     "title": "5 竖式乘法",
+     "url": "/math3-zh-cn/read/s4/long-multiplication/"
+    },
+    {
+     "num": 6,
+     "title": "6 竖式除法",
+     "url": "/math3-zh-cn/read/s4/long-division/"
+    },
+    {
+     "num": 7,
+     "title": "7 先算什么？运算顺序",
+     "url": "/math3-zh-cn/read/s4/which-comes-first/"
+    },
+    {
+     "num": 8,
+     "title": "8 因数和倍数",
+     "url": "/math3-zh-cn/read/s4/factors-and-multiples/"
+    },
+    {
+     "num": 9,
+     "title": "9 质数：无法分解的数",
+     "url": "/math3-zh-cn/read/s4/prime-numbers/"
+    },
+    {
+     "num": 10,
+     "title": "10 千克、升和千米",
+     "url": "/math3-zh-cn/read/s4/kilograms-litres-kilometres/"
+    },
+    {
+     "num": 11,
+     "title": "11 先估计，再计算",
+     "url": "/math3-zh-cn/read/s4/estimate-then-compute/"
+    }
+   ],
+   "files": {},
+   "figures": 140,
+   "pages": 31,
+   "translated": [
+    128,
+    128
+   ]
+  },
+  {
+   "code": "S5",
+   "title": "分数",
+   "slug": "fractions",
+   "url": "/math3-zh-cn/read/s5/",
+   "chapters": 11,
+   "complete": true,
+   "status": "已完成，共 11 章",
+   "level": "elementary",
+   "level_name": "小学",
+   "shelf": "S",
+   "shelf_name": "学校数学",
+   "pages_planned": 220,
+   "needs": [
+    "S4"
+   ],
+   "cover": "/math3-zh-cn/read/s5/cover.svg",
+   "cover_html": "<span class=\"cover shelf-S cloth-S5\" aria-hidden=\"true\" lang=\"zh-CN\"><img src=\"/math3-zh-cn/read/s5/cover.svg\" alt=\"\" width=\"700\" height=\"1000\" decoding=\"async\"><span class=\"cover-top\"><span>Math 3.0</span><span>小学</span></span><span class=\"cover-code\">S5</span><span class=\"cover-title\">分数</span><span class=\"cover-author\">Duc-Tam Nguyen</span></span>",
+   "blurb": "半块蛋糕、四分之三小时、全班的三分之二：分数也是数，它们就位于整数之间。你将学会用分数进行计算，并弄清每一条法则为什么成立。",
+   "first": "/math3-zh-cn/read/s5/using-this-book/",
+   "written": [
+    {
+     "num": 1,
+     "title": "1 整体的等份",
+     "url": "/math3-zh-cn/read/s5/equal-parts/"
+    },
+    {
+     "num": 2,
+     "title": "2 数线上的分数",
+     "url": "/math3-zh-cn/read/s5/number-line/"
+    },
+    {
+     "num": 3,
+     "title": "3 数量相同，名称不同：等价分数",
+     "url": "/math3-zh-cn/read/s5/equivalent/"
+    },
+    {
+     "num": 4,
+     "title": "4 哪个更大，3/4 还是 5/7？",
+     "url": "/math3-zh-cn/read/s5/comparing/"
+    },
+    {
+     "num": 5,
+     "title": "5 同分母分数的加法与减法",
+     "url": "/math3-zh-cn/read/s5/same-denominator/"
+    },
+    {
+     "num": 6,
+     "title": "6 分母不同：寻找公分母",
+     "url": "/math3-zh-cn/read/s5/different-denominators/"
+    },
+    {
+     "num": 7,
+     "title": "7 不止一个整体：带分数",
+     "url": "/math3-zh-cn/read/s5/mixed-numbers/"
+    },
+    {
+     "num": 8,
+     "title": "8 一个数的几分之几",
+     "url": "/math3-zh-cn/read/s5/fraction-of-number/"
+    },
+    {
+     "num": 9,
+     "title": "9 一部分的一部分：分数乘法",
+     "url": "/math3-zh-cn/read/s5/multiplying/"
+    },
+    {
+     "num": 10,
+     "title": "10 三里面有几个一半？分数除法",
+     "url": "/math3-zh-cn/read/s5/dividing/"
+    },
+    {
+     "num": 11,
+     "title": "11 用条形模型解分数故事",
+     "url": "/math3-zh-cn/read/s5/fraction-stories/"
+    }
+   ],
+   "files": {},
+   "figures": 148,
+   "pages": 30,
+   "translated": [
+    127,
+    127
+   ]
+  },
+  {
+   "code": "S6",
+   "title": "小数与百分数",
+   "slug": "decimals-and-percent",
+   "url": "/math3-zh-cn/read/s6/",
+   "chapters": 11,
+   "complete": true,
+   "status": "已完成，共 11 章",
+   "level": "elementary",
+   "level_name": "小学",
+   "shelf": "S",
+   "shelf_name": "学校数学",
+   "pages_planned": 200,
+   "needs": [
+    "S5"
+   ],
+   "cover": "/math3-zh-cn/read/s6/cover.svg",
+   "cover_html": "<span class=\"cover shelf-S cloth-S6\" aria-hidden=\"true\" lang=\"zh-CN\"><img src=\"/math3-zh-cn/read/s6/cover.svg\" alt=\"\" width=\"700\" height=\"1000\" decoding=\"async\"><span class=\"cover-top\"><span>Math 3.0</span><span>小学</span></span><span class=\"cover-code\">S6</span><span class=\"cover-title\">小数与百分数</span><span class=\"cover-author\">Duc-Tam Nguyen</span></span>",
+   "blurb": "身高、赛跑用时和商店里的价格都会用到小数，促销活动和考试成绩会用到百分数。你将学会用这两种数进行计算，并在小数与百分数之间相互转化。",
+   "first": "/math3-zh-cn/read/s6/s6-how-to-use/",
+   "written": [
+    {
+     "num": 1,
+     "title": "1 十分位与百分位",
+     "url": "/math3-zh-cn/read/s6/tenths-and-hundredths/"
+    },
+    {
+     "num": 2,
+     "title": "2 小数点在哪里？小数位",
+     "url": "/math3-zh-cn/read/s6/decimal-places/"
+    },
+    {
+     "num": 3,
+     "title": "3 比较小数与四舍五入",
+     "url": "/math3-zh-cn/read/s6/comparing-rounding/"
+    },
+    {
+     "num": 4,
+     "title": "4 小数加法与减法",
+     "url": "/math3-zh-cn/read/s6/adding-subtracting-decimals/"
+    },
+    {
+     "num": 5,
+     "title": "5 小数乘法",
+     "url": "/math3-zh-cn/read/s6/multiplying-decimals/"
+    },
+    {
+     "num": 6,
+     "title": "6 小数除法",
+     "url": "/math3-zh-cn/read/s6/dividing-decimals/"
+    },
+    {
+     "num": 7,
+     "title": "7 1/3 为什么会除不尽？循环小数",
+     "url": "/math3-zh-cn/read/s6/repeating-decimals/"
+    },
+    {
+     "num": 8,
+     "title": "8 米、厘米和毫米：公制",
+     "url": "/math3-zh-cn/read/s6/metric-system/"
+    },
+    {
+     "num": 9,
+     "title": "9 每一百份中占多少：百分数",
+     "url": "/math3-zh-cn/read/s6/out-of-a-hundred/"
+    },
+    {
+     "num": 10,
+     "title": "10 求一个数的百分之几：折扣与成绩",
+     "url": "/math3-zh-cn/read/s6/percent-of-amount/"
+    },
+    {
+     "num": 11,
+     "title": "11 折线图象",
+     "url": "/math3-zh-cn/read/s6/line-graphs/"
+    }
+   ],
+   "files": {},
+   "figures": 134,
+   "pages": 34,
+   "translated": [
+    124,
+    124
+   ]
+  },
+  {
+   "code": "S7",
+   "title": "图形、面积与体积",
+   "slug": "shapes-area-and-volume",
+   "url": "/math3-zh-cn/read/s7/",
+   "chapters": 11,
+   "complete": true,
+   "status": "已完成，共 11 章",
+   "level": "elementary",
+   "level_name": "小学",
+   "shelf": "S",
+   "shelf_name": "学校数学",
+   "pages_planned": 226,
+   "needs": [
+    "S6"
+   ],
+   "cover": "/math3-zh-cn/read/s7/cover.svg",
+   "cover_html": "<span class=\"cover shelf-S cloth-S7\" aria-hidden=\"true\" lang=\"zh-CN\"><img src=\"/math3-zh-cn/read/s7/cover.svg\" alt=\"\" width=\"700\" height=\"1000\" decoding=\"async\"><span class=\"cover-top\"><span>Math 3.0</span><span>小学</span></span><span class=\"cover-code\">S7</span><span class=\"cover-title\">图形、面积与体积</span><span class=\"cover-author\">Duc-Tam Nguyen</span></span>",
+   "blurb": "围一个花园需要多长的篱笆？刷一面墙需要多少涂料？装满一个水箱需要多少水？你将学习测量角，并求出平面图形和盒子的大小。",
+   "first": "/math3-zh-cn/read/s7/s7-how-to-use/",
+   "written": [
+    {
+     "num": 1,
+     "title": "1 点、线与角",
+     "url": "/math3-zh-cn/read/s7/points-lines-angles/"
+    },
+    {
+     "num": 2,
+     "title": "2 测量角：度与量角器",
+     "url": "/math3-zh-cn/read/s7/measuring-angles/"
+    },
+    {
+     "num": 3,
+     "title": "3 三角形和四边形：图形的家族树",
+     "url": "/math3-zh-cn/read/s7/family-of-shapes/"
+    },
+    {
+     "num": 4,
+     "title": "4 折叠与旋转：对称",
+     "url": "/math3-zh-cn/read/s7/folding-and-turning/"
+    },
+    {
+     "num": 5,
+     "title": "5 周长：绕一周的长度",
+     "url": "/math3-zh-cn/read/s7/perimeter/"
+    },
+    {
+     "num": 6,
+     "title": "6 需要多少个方格才能铺满？长方形的面积",
+     "url": "/math3-zh-cn/read/s7/area-of-rectangles/"
+    },
+    {
+     "num": 7,
+     "title": "7 剪拼与移动：平行四边形、三角形和梯形",
+     "url": "/math3-zh-cn/read/s7/cut-and-move/"
+    },
+    {
+     "num": 8,
+     "title": "8 绕圆一周有多长？",
+     "url": "/math3-zh-cn/read/s7/around-a-circle/"
+    },
+    {
+     "num": 9,
+     "title": "9 给圆涂色需要多少涂料？",
+     "url": "/math3-zh-cn/read/s7/area-of-a-circle/"
+    },
+    {
+     "num": 10,
+     "title": "10 正方体与盒子：体积",
+     "url": "/math3-zh-cn/read/s7/volume-of-boxes/"
+    },
+    {
+     "num": 11,
+     "title": "11 展开盒子：展开图与表面积",
+     "url": "/math3-zh-cn/read/s7/nets-and-surface-area/"
+    }
+   ],
+   "files": {},
+   "figures": 192,
+   "pages": 35,
+   "translated": [
+    127,
+    127
+   ]
+  },
+  {
+   "code": "S8",
+   "title": "规律、规则与数据",
+   "slug": "patterns-rules-and-data",
+   "url": "/math3-zh-cn/read/s8/",
+   "chapters": 11,
+   "complete": true,
+   "status": "已完成，共 11 章",
+   "level": "elementary",
+   "level_name": "小学",
+   "shelf": "S",
+   "shelf_name": "学校数学",
+   "pages_planned": 180,
+   "needs": [
+    "S7"
+   ],
+   "cover": "/math3-zh-cn/read/s8/cover.svg",
+   "cover_html": "<span class=\"cover shelf-S cloth-S8\" aria-hidden=\"true\" lang=\"zh-CN\"><img src=\"/math3-zh-cn/read/s8/cover.svg\" alt=\"\" width=\"700\" height=\"1000\" decoding=\"async\"><span class=\"cover-top\"><span>Math 3.0</span><span>小学</span></span><span class=\"cover-code\">S8</span><span class=\"cover-title\">规律、规则与数据</span><span class=\"cover-author\">Duc-Tam Nguyen</span></span>",
+   "blurb": "许多事物都遵循着隐藏的规律。你会找出这个规律，用一个字母把它写下来（这就是代数的开始），并把它画在方格纸上。你还会用数据讲故事，说出某件事发生的可能性有多大。",
+   "first": "/math3-zh-cn/read/s8/s8-how-to-use/",
+   "written": [
+    {
+     "num": 1,
+     "title": "1 接下来是什么？",
+     "url": "/math3-zh-cn/read/s8/what-comes-next/"
+    },
+    {
+     "num": 2,
+     "title": "2 由点和方块组成的递增规律",
+     "url": "/math3-zh-cn/read/s8/growing-patterns/"
+    },
+    {
+     "num": 3,
+     "title": "3 用字母表示数",
+     "url": "/math3-zh-cn/read/s8/a-letter-for-a-number/"
+    },
+    {
+     "num": 4,
+     "title": "4 输入、规则、输出：表格",
+     "url": "/math3-zh-cn/read/s8/input-rule-output/"
+    },
+    {
+     "num": 5,
+     "title": "5 网格上的点",
+     "url": "/math3-zh-cn/read/s8/points-on-a-grid/"
+    },
+    {
+     "num": 6,
+     "title": "6 画出规则",
+     "url": "/math3-zh-cn/read/s8/drawing-a-rule/"
+    },
+    {
+     "num": 7,
+     "title": "7 找出缺失的数：带方框的方程",
+     "url": "/math3-zh-cn/read/s8/missing-number/"
+    },
+    {
+     "num": 8,
+     "title": "8 什么是公平份额？平均数",
+     "url": "/math3-zh-cn/read/s8/the-mean/"
+    },
+    {
+     "num": 9,
+     "title": "9 哪幅统计图在讲故事？",
+     "url": "/math3-zh-cn/read/s8/which-graph/"
+    },
+    {
+     "num": 10,
+     "title": "10 很可能还是不太可能？",
+     "url": "/math3-zh-cn/read/s8/likely-or-unlikely/"
+    },
+    {
+     "num": 11,
+     "title": "11 有规则的谜题",
+     "url": "/math3-zh-cn/read/s8/puzzles-with-rules/"
+    }
+   ],
+   "files": {},
+   "figures": 110,
+   "pages": 16,
+   "translated": [
+    127,
+    127
+   ]
+  },
+  {
+   "code": "S9",
+   "title": "比与比率",
+   "slug": "ratio-and-rate",
+   "url": "/math3-zh-cn/read/s9/",
+   "chapters": 11,
+   "complete": true,
+   "status": "已完成，共 11 章",
+   "level": "middle",
+   "level_name": "初中",
+   "shelf": "S",
+   "shelf_name": "学校数学",
+   "pages_planned": 260,
+   "needs": [
+    "S8"
+   ],
+   "cover": "/math3-zh-cn/read/s9/cover.svg",
+   "cover_html": "<span class=\"cover shelf-S cloth-S9\" aria-hidden=\"true\" lang=\"zh-CN\"><img src=\"/math3-zh-cn/read/s9/cover.svg\" alt=\"\" width=\"700\" height=\"1000\" decoding=\"async\"><span class=\"cover-top\"><span>Math 3.0</span><span>初中</span></span><span class=\"cover-code\">S9</span><span class=\"cover-title\">比与比率</span><span class=\"cover-author\">Duc-Tam Nguyen</span></span>",
+   "blurb": "食谱、地图、速率、每千克的价格以及价格变化都用到了比。这是成年人在日常生活中最常用到的数学，也是从算术通往代数的桥梁。",
+   "first": "/math3-zh-cn/read/s9/about-ratio-and-rate/",
+   "written": [
+    {
+     "num": 1,
+     "title": "1 每两个鸡蛋配三杯面粉：比",
+     "url": "/math3-zh-cn/read/s9/ratio/"
+    },
+    {
+     "num": 2,
+     "title": "2 相等比与比值表",
+     "url": "/math3-zh-cn/read/s9/equal-ratios/"
+    },
+    {
+     "num": 3,
+     "title": "3 买哪个更划算？单位比率",
+     "url": "/math3-zh-cn/read/s9/unit-rates/"
+    },
+    {
+     "num": 4,
+     "title": "4 有多快？速率、路程与时间",
+     "url": "/math3-zh-cn/read/s9/speed/"
+    },
+    {
+     "num": 5,
+     "title": "5 双数轴",
+     "url": "/math3-zh-cn/read/s9/double-number-lines/"
+    },
+    {
+     "num": 6,
+     "title": "6 百分数：一种特殊的比",
+     "url": "/math3-zh-cn/read/s9/percent/"
+    },
+    {
+     "num": 7,
+     "title": "7 涨与跌：百分比增加与减少",
+     "url": "/math3-zh-cn/read/s9/percent-change/"
+    },
+    {
+     "num": 8,
+     "title": "8 不断增长的钱：单利",
+     "url": "/math3-zh-cn/read/s9/simple-interest/"
+    },
+    {
+     "num": 9,
+     "title": "9 正比例关系：y = kx",
+     "url": "/math3-zh-cn/read/s9/proportional/"
+    },
+    {
+     "num": 10,
+     "title": "10 地图与模型：比例图",
+     "url": "/math3-zh-cn/read/s9/scale-drawings/"
+    },
+    {
+     "num": 11,
+     "title": "11 人越多，时间越少：反比例",
+     "url": "/math3-zh-cn/read/s9/inverse-proportion/"
+    }
+   ],
+   "files": {},
+   "figures": 118,
+   "pages": 38,
+   "translated": [
+    124,
+    124
+   ]
+  },
+  {
+   "code": "S10",
+   "title": "整数与有理数",
+   "slug": "integers-and-rational-numbers",
+   "url": "/math3-zh-cn/read/s10/",
+   "chapters": 11,
+   "complete": true,
+   "status": "已完成，共 11 章",
+   "level": "middle",
+   "level_name": "初中",
+   "shelf": "S",
+   "shelf_name": "学校数学",
+   "pages_planned": 240,
+   "needs": [
+    "S8"
+   ],
+   "cover": "/math3-zh-cn/read/s10/cover.svg",
+   "cover_html": "<span class=\"cover shelf-S cloth-S10\" aria-hidden=\"true\" lang=\"zh-CN\"><img src=\"/math3-zh-cn/read/s10/cover.svg\" alt=\"\" width=\"700\" height=\"1000\" decoding=\"async\"><span class=\"cover-top\"><span>Math 3.0</span><span>初中</span></span><span class=\"cover-code\">S10</span><span class=\"cover-title\">整数与有理数</span><span class=\"cover-author\">Duc-Tam Nguyen</span></span>",
+   "blurb": "零下的温度、欠债和海底的深度，都需要比零小的数。你将学习负数的运算规则，并第一次明白这些规则为什么必须如此。",
+   "first": "/math3-zh-cn/read/s10/about-integers/",
+   "written": [
+    {
+     "num": 1,
+     "title": "1 零下四度：负数",
+     "url": "/math3-zh-cn/read/s10/below-zero/"
+    },
+    {
+     "num": 2,
+     "title": "2 镜像：相反数与绝对值",
+     "url": "/math3-zh-cn/read/s10/opposites-absolute-value/"
+    },
+    {
+     "num": 3,
+     "title": "3 在数轴上做加法",
+     "url": "/math3-zh-cn/read/s10/adding-integers/"
+    },
+    {
+     "num": 4,
+     "title": "4 减法就是加上相反数",
+     "url": "/math3-zh-cn/read/s10/subtracting-integers/"
+    },
+    {
+     "num": 5,
+     "title": "5 为什么负负得正？",
+     "url": "/math3-zh-cn/read/s10/multiplying-integers/"
+    },
+    {
+     "num": 6,
+     "title": "6 有符号数的除法",
+     "url": "/math3-zh-cn/read/s10/dividing-integers/"
+    },
+    {
+     "num": 7,
+     "title": "7 每个数都是质数的乘积",
+     "url": "/math3-zh-cn/read/s10/prime-factorization/"
+    },
+    {
+     "num": 8,
+     "title": "8 最大公因数与最小公倍数",
+     "url": "/math3-zh-cn/read/s10/gcd-lcm/"
+    },
+    {
+     "num": 9,
+     "title": "9 负分数与负小数：有理数",
+     "url": "/math3-zh-cn/read/s10/rational-numbers/"
+    },
+    {
+     "num": 10,
+     "title": "10 幂与运算顺序",
+     "url": "/math3-zh-cn/read/s10/powers-order/"
+    },
+    {
+     "num": 11,
+     "title": "11 四个象限：完整的坐标平面",
+     "url": "/math3-zh-cn/read/s10/coordinate-plane/"
+    }
+   ],
+   "files": {},
+   "figures": 77,
+   "pages": 38,
+   "translated": [
+    117,
+    117
+   ]
+  },
+  {
+   "code": "S11",
+   "title": "代数式与方程",
+   "slug": "expressions-and-equations",
+   "url": "/math3-zh-cn/read/s11/",
+   "chapters": 12,
+   "complete": true,
+   "status": "已完成，共 12 章",
+   "level": "middle",
+   "level_name": "初中",
+   "shelf": "S",
+   "shelf_name": "学校数学",
+   "pages_planned": 300,
+   "needs": [
+    "S9",
+    "S10"
+   ],
+   "cover": "/math3-zh-cn/read/s11/cover.svg",
+   "cover_html": "<span class=\"cover shelf-S cloth-S11\" aria-hidden=\"true\" lang=\"zh-CN\"><img src=\"/math3-zh-cn/read/s11/cover.svg\" alt=\"\" width=\"700\" height=\"1000\" decoding=\"async\"><span class=\"cover-top\"><span>Math 3.0</span><span>初中</span></span><span class=\"cover-code\">S11</span><span class=\"cover-title\">代数式与方程</span><span class=\"cover-author\">Duc-Tam Nguyen</span></span>",
+   "blurb": "你将学会把应用题列成方程，并用每一步都可靠有效的方法解方程。学完这一册，原本要花一整页反复试错的问题，三行就能解决。",
+   "first": "/math3-zh-cn/read/s11/s11-how-to-use/",
+   "written": [
+    {
+     "num": 1,
+     "title": "1 用字母表示数",
+     "url": "/math3-zh-cn/read/s11/letters/"
+    },
+    {
+     "num": 2,
+     "title": "2 根据文字列代数式",
+     "url": "/math3-zh-cn/read/s11/writing-expressions/"
+    },
+    {
+     "num": 3,
+     "title": "3 同类项与分配律",
+     "url": "/math3-zh-cn/read/s11/like-terms/"
+    },
+    {
+     "num": 4,
+     "title": "4 什么时候两个代数式相同？",
+     "url": "/math3-zh-cn/read/s11/same-expressions/"
+    },
+    {
+     "num": 5,
+     "title": "5 天平：什么是方程？",
+     "url": "/math3-zh-cn/read/s11/balance/"
+    },
+    {
+     "num": 6,
+     "title": "6 逆运算：一步方程和两步方程",
+     "url": "/math3-zh-cn/read/s11/undo-it/"
+    },
+    {
+     "num": 7,
+     "title": "7 两边都有未知数",
+     "url": "/math3-zh-cn/read/s11/both-sides/"
+    },
+    {
+     "num": 8,
+     "title": "8 含分数和括号的方程",
+     "url": "/math3-zh-cn/read/s11/fractions-brackets/"
+    },
+    {
+     "num": 9,
+     "title": "9 把应用题转化为方程",
+     "url": "/math3-zh-cn/read/s11/word-problems/"
+    },
+    {
+     "num": 10,
+     "title": "10 什么时候更大？不等式",
+     "url": "/math3-zh-cn/read/s11/inequalities/"
+    },
+    {
+     "num": 11,
+     "title": "11 公式：解出其中一个字母",
+     "url": "/math3-zh-cn/read/s11/formulas/"
+    },
+    {
+     "num": 12,
+     "title": "12 无解、一个解、所有数",
+     "url": "/math3-zh-cn/read/s11/how-many-solutions/"
+    }
+   ],
+   "files": {},
+   "figures": 160,
+   "pages": 42,
+   "translated": [
+    130,
+    130
+   ]
+  },
+  {
+   "code": "S12",
+   "title": "几何与变换",
+   "slug": "geometry-and-transformations",
+   "url": "/math3-zh-cn/read/s12/",
+   "chapters": 12,
+   "complete": true,
+   "status": "已完成，共 12 章",
+   "level": "middle",
+   "level_name": "初中",
+   "shelf": "S",
+   "shelf_name": "学校数学",
+   "pages_planned": 300,
+   "needs": [
+    "S11"
+   ],
+   "cover": "/math3-zh-cn/read/s12/cover.svg",
+   "cover_html": "<span class=\"cover shelf-S cloth-S12\" aria-hidden=\"true\" lang=\"zh-CN\"><img src=\"/math3-zh-cn/read/s12/cover.svg\" alt=\"\" width=\"700\" height=\"1000\" decoding=\"async\"><span class=\"cover-top\"><span>Math 3.0</span><span>初中</span></span><span class=\"cover-code\">S12</span><span class=\"cover-title\">几何与变换</span><span class=\"cover-author\">Duc-Tam Nguyen</span></span>",
+   "blurb": "你将把图形滑移、翻折、旋转和拉伸，弄清三角形的内角为什么加起来是 180°，用一幅图证明勾股定理，并测量那些你无法一步步走过的距离。",
+   "first": "/math3-zh-cn/read/s12/s12-how-to-use/",
+   "written": [
+    {
+     "num": 1,
+     "title": "1 相交处与平行线上的角",
+     "url": "/math3-zh-cn/read/s12/angles-and-parallels/"
+    },
+    {
+     "num": 2,
+     "title": "2 三角形的内角和为什么等于 180°？",
+     "url": "/math3-zh-cn/read/s12/triangle-angle-sum/"
+    },
+    {
+     "num": 3,
+     "title": "3 用直尺和圆规作三角形",
+     "url": "/math3-zh-cn/read/s12/ruler-and-compass/"
+    },
+    {
+     "num": 4,
+     "title": "4 滑移、翻折与旋转",
+     "url": "/math3-zh-cn/read/s12/slides-flips-turns/"
+    },
+    {
+     "num": 5,
+     "title": "5 形状相同、大小相同：全等",
+     "url": "/math3-zh-cn/read/s12/congruent-shapes/"
+    },
+    {
+     "num": 6,
+     "title": "6 形状相同、大小不同：相似与比例",
+     "url": "/math3-zh-cn/read/s12/similar-shapes/"
+    },
+    {
+     "num": 7,
+     "title": "7 平方与平方根",
+     "url": "/math3-zh-cn/read/s12/squares-and-roots/"
+    },
+    {
+     "num": 8,
+     "title": "8 √2 是分数吗？",
+     "url": "/math3-zh-cn/read/s12/root-two/"
+    },
+    {
+     "num": 9,
+     "title": "9 勾股定理",
+     "url": "/math3-zh-cn/read/s12/pythagoras/"
+    },
+    {
+     "num": 10,
+     "title": "10 坐标平面上的距离",
+     "url": "/math3-zh-cn/read/s12/distance-in-the-plane/"
+    },
+    {
+     "num": 11,
+     "title": "11 棱柱与圆柱",
+     "url": "/math3-zh-cn/read/s12/prisms-and-cylinders/"
+    },
+    {
+     "num": 12,
+     "title": "12 圆锥与球",
+     "url": "/math3-zh-cn/read/s12/cones-and-spheres/"
+    }
+   ],
+   "files": {},
+   "figures": 175,
+   "pages": 42,
+   "translated": [
+    138,
+    138
+   ]
+  },
+  {
+   "code": "S13",
+   "title": "数据与机会",
+   "slug": "data-and-chance",
+   "url": "/math3-zh-cn/read/s13/",
+   "chapters": 10,
+   "complete": true,
+   "status": "已完成，共 10 章",
+   "level": "middle",
+   "level_name": "初中",
+   "shelf": "S",
+   "shelf_name": "学校数学",
+   "pages_planned": 240,
+   "needs": [
+    "S9"
+   ],
+   "cover": "/math3-zh-cn/read/s13/cover.svg",
+   "cover_html": "<span class=\"cover shelf-S cloth-S13\" aria-hidden=\"true\" lang=\"zh-CN\"><img src=\"/math3-zh-cn/read/s13/cover.svg\" alt=\"\" width=\"700\" height=\"1000\" decoding=\"async\"><span class=\"cover-top\"><span>Math 3.0</span><span>初中</span></span><span class=\"cover-code\">S13</span><span class=\"cover-title\">数据与机会</span><span class=\"cover-author\">Duc-Tam Nguyen</span></span>",
+   "blurb": "你将提出问题、收集数据，并发现数字背后的故事。你还将学习一个事件发生的可能性有多大，并用实验检验你的答案。",
+   "first": "/math3-zh-cn/read/s13/s13-how-to-use/",
+   "written": [
+    {
+     "num": 1,
+     "title": "1 提出一个数据能回答的问题",
+     "url": "/math3-zh-cn/read/s13/asking-questions/"
+    },
+    {
+     "num": 2,
+     "title": "2 点图与直方图",
+     "url": "/math3-zh-cn/read/s13/dot-plots-histograms/"
+    },
+    {
+     "num": 3,
+     "title": "3 数据的中间：平均数、中位数与众数",
+     "url": "/math3-zh-cn/read/s13/mean-median-mode/"
+    },
+    {
+     "num": 4,
+     "title": "4 数据有多分散？极差与四分位数",
+     "url": "/math3-zh-cn/read/s13/range-quartiles/"
+    },
+    {
+     "num": 5,
+     "title": "5 箱线图：比较两组数据",
+     "url": "/math3-zh-cn/read/s13/box-plots/"
+    },
+    {
+     "num": 6,
+     "title": "6 小样本能告诉我们大总体的什么信息？",
+     "url": "/math3-zh-cn/read/s13/samples/"
+    },
+    {
+     "num": 7,
+     "title": "7 可能性有多大？从 0 到 1 的概率",
+     "url": "/math3-zh-cn/read/s13/how-likely/"
+    },
+    {
+     "num": 8,
+     "title": "8 实验：频率何时稳定下来？",
+     "url": "/math3-zh-cn/read/s13/experiments/"
+    },
+    {
+     "num": 9,
+     "title": "9 树状图与表格：两个阶段",
+     "url": "/math3-zh-cn/read/s13/trees-tables/"
+    },
+    {
+     "num": 10,
+     "title": "10 公平游戏与不公平游戏",
+     "url": "/math3-zh-cn/read/s13/fair-games/"
+    }
+   ],
+   "files": {},
+   "figures": 55,
+   "pages": 27,
+   "translated": [
+    107,
+    107
+   ]
+  },
+  {
+   "code": "S14",
+   "title": "一次函数",
+   "slug": "linear-functions",
+   "url": "/math3-zh-cn/read/s14/",
+   "chapters": 11,
+   "complete": true,
+   "status": "已完成，共 11 章",
+   "level": "middle",
+   "level_name": "初中",
+   "shelf": "S",
+   "shelf_name": "学校数学",
+   "pages_planned": 300,
+   "needs": [
+    "S9",
+    "S10",
+    "S11",
+    "S12",
+    "S13"
+   ],
+   "cover": "/math3-zh-cn/read/s14/cover.svg",
+   "cover_html": "<span class=\"cover shelf-S cloth-S14\" aria-hidden=\"true\" lang=\"zh-CN\"><img src=\"/math3-zh-cn/read/s14/cover.svg\" alt=\"\" width=\"700\" height=\"1000\" decoding=\"async\"><span class=\"cover-top\"><span>Math 3.0</span><span>初中</span></span><span class=\"cover-code\">S14</span><span class=\"cover-title\">一次函数</span><span class=\"cover-author\">Duc-Tam Nguyen</span></span>",
+   "blurb": "出租车费、手机套餐和一支燃烧的蜡烛都遵循直线的规律。你会读懂并写出这些规律，把它们画出来，并同时解两个方程，找出两条规律在何处一致。",
+   "first": "/math3-zh-cn/read/s14/s14-how-to-use/",
+   "written": [
+    {
+     "num": 1,
+     "title": "1 什么是函数？规则、表格与图象",
+     "url": "/math3-zh-cn/read/s14/rules-tables-graphs/"
+    },
+    {
+     "num": 2,
+     "title": "2 有多陡？从相似三角形求斜率",
+     "url": "/math3-zh-cn/read/s14/how-steep/"
+    },
+    {
+     "num": 3,
+     "title": "3 方程 y = mx + b",
+     "url": "/math3-zh-cn/read/s14/slope-intercept/"
+    },
+    {
+     "num": 4,
+     "title": "4 过两点的直线",
+     "url": "/math3-zh-cn/read/s14/two-points/"
+    },
+    {
+     "num": 5,
+     "title": "5 平行线与垂线",
+     "url": "/math3-zh-cn/read/s14/parallel-perpendicular/"
+    },
+    {
+     "num": 6,
+     "title": "6 同时满足两个条件：方程组",
+     "url": "/math3-zh-cn/read/s14/two-conditions/"
+    },
+    {
+     "num": 7,
+     "title": "7 用代入法求解",
+     "url": "/math3-zh-cn/read/s14/substitution-method/"
+    },
+    {
+     "num": 8,
+     "title": "8 用加减消元法求解",
+     "url": "/math3-zh-cn/read/s14/elimination-method/"
+    },
+    {
+     "num": 9,
+     "title": "9 穿过数据的直线：散点图与趋势线",
+     "url": "/math3-zh-cn/read/s14/trend-lines/"
+    },
+    {
+     "num": 10,
+     "title": "10 哪种方案更便宜？用直线建模",
+     "url": "/math3-zh-cn/read/s14/cheaper-plan/"
+    },
+    {
+     "num": 11,
+     "title": "11 平面上的区域：一次不等式",
+     "url": "/math3-zh-cn/read/s14/half-planes/"
+    }
+   ],
+   "files": {},
+   "figures": 69,
+   "pages": 40,
+   "translated": [
+    117,
+    117
+   ]
+  },
+  {
+   "code": "S15",
+   "title": "多项式与一元二次方程",
+   "slug": "polynomials-and-quadratic-equations",
+   "url": "/math3-zh-cn/read/s15/",
+   "chapters": 12,
+   "complete": true,
+   "status": "已完成，共 12 章",
+   "level": "high",
+   "level_name": "高中",
+   "shelf": "S",
+   "shelf_name": "学校数学",
+   "pages_planned": 360,
+   "needs": [
+    "S14"
+   ],
+   "cover": "/math3-zh-cn/read/s15/cover.svg",
+   "cover_html": "<span class=\"cover shelf-S cloth-S15\" aria-hidden=\"true\" lang=\"zh-CN\"><img src=\"/math3-zh-cn/read/s15/cover.svg\" alt=\"\" width=\"700\" height=\"1000\" decoding=\"async\"><span class=\"cover-top\"><span>Math 3.0</span><span>高中</span></span><span class=\"cover-code\">S15</span><span class=\"cover-title\">多项式与一元二次方程</span><span class=\"cover-author\">Duc-Tam Nguyen</span></span>",
+   "blurb": "抛出一个球，它的轨迹是一条抛物线。一次方程回答不了的问题，一元二次方程能回答：已知面积求田地边长，求投掷物到达的最高点，求最合适的定价。本册完成代数入门课程。",
+   "first": "/math3-zh-cn/read/s15/s15-how-to-use/",
+   "written": [
+    {
+     "num": 1,
+     "title": "1 从 2³ 到 2⁰ 与 2⁻³：指数运算法则",
+     "url": "/math3-zh-cn/read/s15/exponents/"
+    },
+    {
+     "num": 2,
+     "title": "2 平方根与根式",
+     "url": "/math3-zh-cn/read/s15/square-roots/"
+    },
+    {
+     "num": 3,
+     "title": "3 多项式的加法与乘法",
+     "url": "/math3-zh-cn/read/s15/polynomial-arithmetic/"
+    },
+    {
+     "num": 4,
+     "title": "4 乘法公式：(a + b)² 与 (a + b)(a - b)",
+     "url": "/math3-zh-cn/read/s15/special-products/"
+    },
+    {
+     "num": 5,
+     "title": "5 因式分解：乘法的逆运算",
+     "url": "/math3-zh-cn/read/s15/factoring/"
+    },
+    {
+     "num": 6,
+     "title": "6 乘积何时为零？用因式分解解方程",
+     "url": "/math3-zh-cn/read/s15/zero-product/"
+    },
+    {
+     "num": 7,
+     "title": "7 配方法",
+     "url": "/math3-zh-cn/read/s15/completing-square/"
+    },
+    {
+     "num": 8,
+     "title": "8 求根公式与判别式",
+     "url": "/math3-zh-cn/read/s15/quadratic-formula/"
+    },
+    {
+     "num": 9,
+     "title": "9 抛物线：y = ax² + bx + c 的图象",
+     "url": "/math3-zh-cn/read/s15/parabolas/"
+    },
+    {
+     "num": 10,
+     "title": "10 最高与最低：最大值与最小值问题",
+     "url": "/math3-zh-cn/read/s15/max-min/"
+    },
+    {
+     "num": 11,
+     "title": "11 两根之和与两根之积",
+     "url": "/math3-zh-cn/read/s15/sum-product/"
+    },
+    {
+     "num": 12,
+     "title": "12 直线与抛物线相交：含有二次方程的方程组",
+     "url": "/math3-zh-cn/read/s15/line-meets-parabola/"
+    }
+   ],
+   "files": {},
+   "figures": 122,
+   "pages": 55,
+   "translated": [
+    136,
+    136
+   ]
+  },
+  {
+   "code": "S16",
+   "title": "欧几里得几何",
+   "slug": "euclidean-geometry",
+   "url": "/math3-zh-cn/read/s16/",
+   "chapters": 12,
+   "complete": true,
+   "status": "已完成，共 12 章",
+   "level": "high",
+   "level_name": "高中",
+   "shelf": "S",
+   "shelf_name": "学校数学",
+   "pages_planned": 380,
+   "needs": [
+    "S15"
+   ],
+   "cover": "/math3-zh-cn/read/s16/cover.svg",
+   "cover_html": "<span class=\"cover shelf-S cloth-S16\" aria-hidden=\"true\" lang=\"zh-CN\"><img src=\"/math3-zh-cn/read/s16/cover.svg\" alt=\"\" width=\"700\" height=\"1000\" decoding=\"async\"><span class=\"cover-top\"><span>Math 3.0</span><span>高中</span></span><span class=\"cover-code\">S16</span><span class=\"cover-title\">欧几里得几何</span><span class=\"cover-author\">Duc-Tam Nguyen</span></span>",
+   "blurb": "几何学是人们最早学会证明的地方。你将学会从少数几条公理出发，一步步搭建推理的链条，最终得到令你惊讶的定理，比如任意三角形的三条高都交于一点。",
+   "first": "/math3-zh-cn/read/s16/s16-how-to-use/",
+   "written": [
+    {
+     "num": 1,
+     "title": "1 什么是证明？公理、定义与定理",
+     "url": "/math3-zh-cn/read/s16/what-is-a-proof/"
+    },
+    {
+     "num": 2,
+     "title": "2 全等三角形：SAS、ASA 与 SSS",
+     "url": "/math3-zh-cn/read/s16/congruent-triangles/"
+    },
+    {
+     "num": 3,
+     "title": "3 平行线与内角和：这一次有了证明",
+     "url": "/math3-zh-cn/read/s16/parallels-and-angle-sum/"
+    },
+    {
+     "num": 4,
+     "title": "4 等腰三角形与垂直平分线",
+     "url": "/math3-zh-cn/read/s16/isosceles-and-bisectors/"
+    },
+    {
+     "num": 5,
+     "title": "5 平行四边形与中位线定理",
+     "url": "/math3-zh-cn/read/s16/parallelograms/"
+    },
+    {
+     "num": 6,
+     "title": "6 相似三角形与截线定理",
+     "url": "/math3-zh-cn/read/s16/similar-triangles/"
+    },
+    {
+     "num": 7,
+     "title": "7 勾股定理的三种证明",
+     "url": "/math3-zh-cn/read/s16/pythagoras-three-ways/"
+    },
+    {
+     "num": 8,
+     "title": "8 圆：弦、切线与圆周角",
+     "url": "/math3-zh-cn/read/s16/circle-theorems/"
+    },
+    {
+     "num": 9,
+     "title": "9 三线为何共点？三角形的各个心",
+     "url": "/math3-zh-cn/read/s16/centres-of-a-triangle/"
+    },
+    {
+     "num": 10,
+     "title": "10 面积：从长方形到任意多边形",
+     "url": "/math3-zh-cn/read/s16/area-of-polygons/"
+    },
+    {
+     "num": 11,
+     "title": "11 尺规能做出什么？作图问题",
+     "url": "/math3-zh-cn/read/s16/constructions/"
+    },
+    {
+     "num": 12,
+     "title": "12 坐标也能证明",
+     "url": "/math3-zh-cn/read/s16/coordinate-proofs/"
+    }
+   ],
+   "files": {},
+   "figures": 126,
+   "pages": 51,
+   "translated": [
+    147,
+    147
+   ]
+  },
+  {
+   "code": "S17",
+   "title": "函数与图象",
+   "slug": "functions-and-graphs",
+   "url": "/math3-zh-cn/read/s17/",
+   "chapters": 12,
+   "complete": true,
+   "status": "已完成，共 12 章",
+   "level": "high",
+   "level_name": "高中",
+   "shelf": "S",
+   "shelf_name": "学校数学",
+   "pages_planned": 340,
+   "needs": [
+    "S15"
+   ],
+   "cover": "/math3-zh-cn/read/s17/cover.svg",
+   "cover_html": "<span class=\"cover shelf-S cloth-S17\" aria-hidden=\"true\" lang=\"zh-CN\"><img src=\"/math3-zh-cn/read/s17/cover.svg\" alt=\"\" width=\"700\" height=\"1000\" decoding=\"async\"><span class=\"cover-top\"><span>Math 3.0</span><span>高中</span></span><span class=\"cover-code\">S17</span><span class=\"cover-title\">函数与图象</span><span class=\"cover-author\">Duc-Tam Nguyen</span></span>",
+   "blurb": "函数是科学的语言。你将看到一个公式如何成为一幅图象，通过改变公式来改变图象，并从公式读出图象的根与形状。",
+   "first": "/math3-zh-cn/read/s17/s17-how-to-use/",
+   "written": [
+    {
+     "num": 1,
+     "title": "1 函数是一台机器：定义域与值域",
+     "url": "/math3-zh-cn/read/s17/function-machine/"
+    },
+    {
+     "num": 2,
+     "title": "2 移动图象：平移、拉伸与反射",
+     "url": "/math3-zh-cn/read/s17/moving-graphs/"
+    },
+    {
+     "num": 3,
+     "title": "3 对称性：偶函数与奇函数",
+     "url": "/math3-zh-cn/read/s17/symmetry/"
+    },
+    {
+     "num": 4,
+     "title": "4 绝对值与分段函数",
+     "url": "/math3-zh-cn/read/s17/absolute-value-functions/"
+    },
+    {
+     "num": 5,
+     "title": "5 复合函数：机器连成一排",
+     "url": "/math3-zh-cn/read/s17/composite-functions/"
+    },
+    {
+     "num": 6,
+     "title": "6 反函数：倒着运转的机器",
+     "url": "/math3-zh-cn/read/s17/inverse/"
+    },
+    {
+     "num": 7,
+     "title": "7 多项式的除法",
+     "url": "/math3-zh-cn/read/s17/dividing-polynomials/"
+    },
+    {
+     "num": 8,
+     "title": "8 余数定理与因式定理",
+     "url": "/math3-zh-cn/read/s17/remainder-factor/"
+    },
+    {
+     "num": 9,
+     "title": "9 哪些分数可以是根？",
+     "url": "/math3-zh-cn/read/s17/rational-roots/"
+    },
+    {
+     "num": 10,
+     "title": "10 多项式的图象：两端、根与符号",
+     "url": "/math3-zh-cn/read/s17/polynomial-graphs/"
+    },
+    {
+     "num": 11,
+     "title": "11 有理函数与渐近线",
+     "url": "/math3-zh-cn/read/s17/rational-functions/"
+    },
+    {
+     "num": 12,
+     "title": "12 符号表：解不等式",
+     "url": "/math3-zh-cn/read/s17/sign-charts/"
+    }
+   ],
+   "files": {},
+   "figures": 120,
+   "pages": 60,
+   "translated": [
+    138,
+    138
+   ]
+  },
+  {
+   "code": "S18",
+   "title": "指数与对数",
+   "slug": "exponentials-and-logarithms",
+   "url": "/math3-zh-cn/read/s18/",
+   "chapters": 11,
+   "complete": true,
+   "status": "已完成，共 11 章",
+   "level": "high",
+   "level_name": "高中",
+   "shelf": "S",
+   "shelf_name": "学校数学",
+   "pages_planned": 280,
+   "needs": [
+    "S17"
+   ],
+   "cover": "/math3-zh-cn/read/s18/cover.svg",
+   "cover_html": "<span class=\"cover shelf-S cloth-S18\" aria-hidden=\"true\" lang=\"zh-CN\"><img src=\"/math3-zh-cn/read/s18/cover.svg\" alt=\"\" width=\"700\" height=\"1000\" decoding=\"async\"><span class=\"cover-top\"><span>Math 3.0</span><span>高中</span></span><span class=\"cover-code\">S18</span><span class=\"cover-title\">指数与对数</span><span class=\"cover-author\">Duc-Tam Nguyen</span></span>",
+   "blurb": "细菌、储蓄、放射性原子和病毒视频通过相乘而增长或缩小。对数把乘法变成加法，并回答了“要多久才会翻倍？”这个问题。",
+   "first": "/math3-zh-cn/read/s18/s18-how-to-use/",
+   "written": [
+    {
+     "num": 1,
+     "title": "1 棋盘上的麦粒：倍增",
+     "url": "/math3-zh-cn/read/s18/doubling/"
+    },
+    {
+     "num": 2,
+     "title": "2 方根与分数指数",
+     "url": "/math3-zh-cn/read/s18/fractional-exponents/"
+    },
+    {
+     "num": 3,
+     "title": "3 2 的 √2 次方是多少？实数指数",
+     "url": "/math3-zh-cn/read/s18/real-exponents/"
+    },
+    {
+     "num": 4,
+     "title": "4 指数函数及其图象",
+     "url": "/math3-zh-cn/read/s18/exponential-functions/"
+    },
+    {
+     "num": 5,
+     "title": "5 钱生钱：复利",
+     "url": "/math3-zh-cn/read/s18/compound-interest/"
+    },
+    {
+     "num": 6,
+     "title": "6 自然常数 e",
+     "url": "/math3-zh-cn/read/s18/number-e/"
+    },
+    {
+     "num": 7,
+     "title": "7 几次幂？对数",
+     "url": "/math3-zh-cn/read/s18/logarithms/"
+    },
+    {
+     "num": 8,
+     "title": "8 对数运算法则",
+     "url": "/math3-zh-cn/read/s18/laws-of-logarithms/"
+    },
+    {
+     "num": 9,
+     "title": "9 解指数方程",
+     "url": "/math3-zh-cn/read/s18/exponential-equations/"
+    },
+    {
+     "num": 10,
+     "title": "10 半衰期与倍增时间",
+     "url": "/math3-zh-cn/read/s18/half-lives/"
+    },
+    {
+     "num": 11,
+     "title": "11 成倍增长的刻度：分贝、pH 与地震震级",
+     "url": "/math3-zh-cn/read/s18/log-scales/"
+    }
+   ],
+   "files": {},
+   "figures": 152,
+   "pages": 47,
+   "translated": [
+    126,
+    126
+   ]
+  },
+  {
+   "code": "S19",
+   "title": "三角函数",
+   "slug": "trigonometry",
+   "url": "/math3-zh-cn/read/s19/",
+   "chapters": 12,
+   "complete": true,
+   "status": "已完成，共 12 章",
+   "level": "high",
+   "level_name": "高中",
+   "shelf": "S",
+   "shelf_name": "学校数学",
+   "pages_planned": 340,
+   "needs": [
+    "S16",
+    "S17"
+   ],
+   "cover": "/math3-zh-cn/read/s19/cover.svg",
+   "cover_html": "<span class=\"cover shelf-S cloth-S19\" aria-hidden=\"true\" lang=\"zh-CN\"><img src=\"/math3-zh-cn/read/s19/cover.svg\" alt=\"\" width=\"700\" height=\"1000\" decoding=\"async\"><span class=\"cover-top\"><span>Math 3.0</span><span>高中</span></span><span class=\"cover-code\">S19</span><span class=\"cover-title\">三角函数</span><span class=\"cover-author\">Duc-Tam Nguyen</span></span>",
+   "blurb": "你不用亲临山脚，就能测出山的高度；不用亲自出海，就能量出到船的距离；还能用正弦和余弦这两个函数，描述每一列波、每一次旋转。",
+   "first": "/math3-zh-cn/read/s19/s19-how-to-use/",
+   "written": [
+    {
+     "num": 1,
+     "title": "1 相似的直角三角形：正弦、余弦与正切",
+     "url": "/math3-zh-cn/read/s19/right-triangles/"
+    },
+    {
+     "num": 2,
+     "title": "2 特殊角与精确值",
+     "url": "/math3-zh-cn/read/s19/special-angles/"
+    },
+    {
+     "num": 3,
+     "title": "3 高度与距离",
+     "url": "/math3-zh-cn/read/s19/heights-distances/"
+    },
+    {
+     "num": 4,
+     "title": "4 正弦定理与余弦定理",
+     "url": "/math3-zh-cn/read/s19/sine-cosine-laws/"
+    },
+    {
+     "num": 5,
+     "title": "5 绕圆一周：任意大小的角",
+     "url": "/math3-zh-cn/read/s19/any-angle/"
+    },
+    {
+     "num": 6,
+     "title": "6 弧度：用弧度量角",
+     "url": "/math3-zh-cn/read/s19/radians/"
+    },
+    {
+     "num": 7,
+     "title": "7 波：正弦与余弦的图象",
+     "url": "/math3-zh-cn/read/s19/waves/"
+    },
+    {
+     "num": 8,
+     "title": "8 sin ² x + cos ² x = 1 与其他恒等式",
+     "url": "/math3-zh-cn/read/s19/identities/"
+    },
+    {
+     "num": 9,
+     "title": "9 和角公式",
+     "url": "/math3-zh-cn/read/s19/addition-formulas/"
+    },
+    {
+     "num": 10,
+     "title": "10 二倍角与半角",
+     "url": "/math3-zh-cn/read/s19/double-half-angles/"
+    },
+    {
+     "num": 11,
+     "title": "11 反三角函数",
+     "url": "/math3-zh-cn/read/s19/inverse-trig/"
+    },
+    {
+     "num": 12,
+     "title": "12 解三角方程",
+     "url": "/math3-zh-cn/read/s19/trig-equations/"
+    }
+   ],
+   "files": {},
+   "figures": 73,
+   "pages": 42,
+   "translated": [
+    128,
+    128
+   ]
+  },
+  {
+   "code": "S20",
+   "title": "数列与级数",
+   "slug": "sequences-and-series",
+   "url": "/math3-zh-cn/read/s20/",
+   "chapters": 11,
+   "complete": true,
+   "status": "已完成，共 11 章",
+   "level": "high",
+   "level_name": "高中",
+   "shelf": "S",
+   "shelf_name": "学校数学",
+   "pages_planned": 280,
+   "needs": [
+    "S18"
+   ],
+   "cover": "/math3-zh-cn/read/s20/cover.svg",
+   "cover_html": "<span class=\"cover shelf-S cloth-S20\" aria-hidden=\"true\" lang=\"zh-CN\"><img src=\"/math3-zh-cn/read/s20/cover.svg\" alt=\"\" width=\"700\" height=\"1000\" decoding=\"async\"><span class=\"cover-top\"><span>Math 3.0</span><span>高中</span></span><span class=\"cover-code\">S20</span><span class=\"cover-title\">数列与级数</span><span class=\"cover-author\">Duc-Tam Nguyen</span></span>",
+   "blurb": "储蓄计划、贷款和人口增长都遵循数列。你还将首次接触无穷：无穷多个数相加能得到一个有限数吗？",
+   "first": "/math3-zh-cn/read/s20/s20-how-to-use/",
+   "written": [
+    {
+     "num": 1,
+     "title": "1 数字规律及其规则",
+     "url": "/math3-zh-cn/read/s20/number-patterns/"
+    },
+    {
+     "num": 2,
+     "title": "2 相同的步长：等差数列",
+     "url": "/math3-zh-cn/read/s20/arithmetic-sequences/"
+    },
+    {
+     "num": 3,
+     "title": "3 高斯如何计算 1 + 2 + … + 100？",
+     "url": "/math3-zh-cn/read/s20/gauss-sum/"
+    },
+    {
+     "num": 4,
+     "title": "4 相同的倍数：等比数列",
+     "url": "/math3-zh-cn/read/s20/geometric-sequences/"
+    },
+    {
+     "num": 5,
+     "title": "5 等比数列的求和：储蓄与贷款",
+     "url": "/math3-zh-cn/read/s20/geometric-sums/"
+    },
+    {
+     "num": 6,
+     "title": "6 求和记号",
+     "url": "/math3-zh-cn/read/s20/sigma-notation/"
+    },
+    {
+     "num": 7,
+     "title": "7 由前一项得到后一项：递归与斐波那契数列",
+     "url": "/math3-zh-cn/read/s20/recursion-fibonacci/"
+    },
+    {
+     "num": 8,
+     "title": "8 多米诺骨牌原理：数学归纳法",
+     "url": "/math3-zh-cn/read/s20/proof-by-induction/"
+    },
+    {
+     "num": 9,
+     "title": "9 平方和与立方和",
+     "url": "/math3-zh-cn/read/s20/squares-and-cubes/"
+    },
+    {
+     "num": 10,
+     "title": "10 无穷和可以是有限的吗？",
+     "url": "/math3-zh-cn/read/s20/infinite-sums/"
+    },
+    {
+     "num": 11,
+     "title": "11 无穷等比级数",
+     "url": "/math3-zh-cn/read/s20/infinite-geometric-series/"
+    }
+   ],
+   "files": {},
+   "figures": 132,
+   "pages": 45,
+   "translated": [
+    127,
+    127
+   ]
+  },
+  {
+   "code": "S21",
+   "title": "计数与概率",
+   "slug": "counting-and-probability",
+   "url": "/math3-zh-cn/read/s21/",
+   "chapters": 12,
+   "complete": true,
+   "status": "已完成，共 12 章",
+   "level": "high",
+   "level_name": "高中",
+   "shelf": "S",
+   "shelf_name": "学校数学",
+   "pages_planned": 320,
+   "needs": [
+    "S20"
+   ],
+   "cover": "/math3-zh-cn/read/s21/cover.svg",
+   "cover_html": "<span class=\"cover shelf-S cloth-S21\" aria-hidden=\"true\" lang=\"zh-CN\"><img src=\"/math3-zh-cn/read/s21/cover.svg\" alt=\"\" width=\"700\" height=\"1000\" decoding=\"async\"><span class=\"cover-top\"><span>Math 3.0</span><span>高中</span></span><span class=\"cover-code\">S21</span><span class=\"cover-title\">计数与概率</span><span class=\"cover-author\">Duc-Tam Nguyen</span></span>",
+   "blurb": "八个字符的密码有多少个？十位客人有多少种就座方式？一项阳性的医学检测告诉了你什么？计数回答了前两个问题，概率回答了最后一个。",
+   "first": "/math3-zh-cn/read/s21/s21-how-to-use/",
+   "written": [
+    {
+     "num": 1,
+     "title": "1 先列清单，再相乘：乘法原理",
+     "url": "/math3-zh-cn/read/s21/multiplication-principle/"
+    },
+    {
+     "num": 2,
+     "title": "2 排成一列：排列与 n!",
+     "url": "/math3-zh-cn/read/s21/lining-up/"
+    },
+    {
+     "num": 3,
+     "title": "3 选择：组合",
+     "url": "/math3-zh-cn/read/s21/choosing-subsets/"
+    },
+    {
+     "num": 4,
+     "title": "4 帕斯卡三角形",
+     "url": "/math3-zh-cn/read/s21/pascals-triangle/"
+    },
+    {
+     "num": 5,
+     "title": "5 二项式定理",
+     "url": "/math3-zh-cn/read/s21/binomial-expansion/"
+    },
+    {
+     "num": 6,
+     "title": "6 数你不想要的：补集与容斥原理",
+     "url": "/math3-zh-cn/read/s21/complements-inclusion-exclusion/"
+    },
+    {
+     "num": 7,
+     "title": "7 等可能结果的概率",
+     "url": "/math3-zh-cn/read/s21/equally-likely/"
+    },
+    {
+     "num": 8,
+     "title": "8 当一个事件透露另一个事件的信息：条件概率",
+     "url": "/math3-zh-cn/read/s21/given-information/"
+    },
+    {
+     "num": 9,
+     "title": "9 独立事件",
+     "url": "/math3-zh-cn/read/s21/independent-events/"
+    },
+    {
+     "num": 10,
+     "title": "10 贝叶斯公式与医学检测",
+     "url": "/math3-zh-cn/read/s21/bayes-rule/"
+    },
+    {
+     "num": 11,
+     "title": "11 随机变量与期望值",
+     "url": "/math3-zh-cn/read/s21/numbers-from-chance/"
+    },
+    {
+     "num": 12,
+     "title": "12 二项分布",
+     "url": "/math3-zh-cn/read/s21/binomial-distribution/"
+    }
+   ],
+   "files": {},
+   "figures": 51,
+   "pages": 39,
+   "translated": [
+    132,
+    132
+   ]
+  },
+  {
+   "code": "S22",
+   "title": "统计学",
+   "slug": "statistics",
+   "url": "/math3-zh-cn/read/s22/",
+   "chapters": 11,
+   "complete": true,
+   "status": "已完成，共 11 章",
+   "level": "high",
+   "level_name": "高中",
+   "shelf": "S",
+   "shelf_name": "学校数学",
+   "pages_planned": 300,
+   "needs": [
+    "S21"
+   ],
+   "cover": "/math3-zh-cn/read/s22/cover.svg",
+   "cover_html": "<span class=\"cover shelf-S cloth-S22\" aria-hidden=\"true\" lang=\"zh-CN\"><img src=\"/math3-zh-cn/read/s22/cover.svg\" alt=\"\" width=\"700\" height=\"1000\" decoding=\"async\"><span class=\"cover-top\"><span>Math 3.0</span><span>高中</span></span><span class=\"cover-code\">S22</span><span class=\"cover-title\">统计学</span><span class=\"cover-author\">Duc-Tam Nguyen</span></span>",
+   "blurb": "民意调查、医学试验、体育和科学都依据数据提出主张。你将学会判断：数据什么时候支持一个主张、什么时候不支持，以及你能有多确定。",
+   "first": "/math3-zh-cn/read/s22/s22-how-to-use/",
+   "written": [
+    {
+     "num": 1,
+     "title": "1 问的是谁？研究与试验",
+     "url": "/math3-zh-cn/read/s22/studies-experiments/"
+    },
+    {
+     "num": 2,
+     "title": "2 描述一个分布",
+     "url": "/math3-zh-cn/read/s22/distributions/"
+    },
+    {
+     "num": 3,
+     "title": "3 标准差",
+     "url": "/math3-zh-cn/read/s22/standard-deviation/"
+    },
+    {
+     "num": 4,
+     "title": "4 正态曲线",
+     "url": "/math3-zh-cn/read/s22/normal-curve/"
+    },
+    {
+     "num": 5,
+     "title": "5 z 分数与百分位数",
+     "url": "/math3-zh-cn/read/s22/z-scores/"
+    },
+    {
+     "num": 6,
+     "title": "6 相关",
+     "url": "/math3-zh-cn/read/s22/correlation/"
+    },
+    {
+     "num": 7,
+     "title": "7 最小二乘直线",
+     "url": "/math3-zh-cn/read/s22/least-squares-line/"
+    },
+    {
+     "num": 8,
+     "title": "8 样本在变：抽样分布",
+     "url": "/math3-zh-cn/read/s22/sampling-distributions/"
+    },
+    {
+     "num": 9,
+     "title": "9 我们有多大把握？置信区间",
+     "url": "/math3-zh-cn/read/s22/confidence-intervals/"
+    },
+    {
+     "num": 10,
+     "title": "10 这是偶然吗？显著性检验",
+     "url": "/math3-zh-cn/read/s22/significance-tests/"
+    },
+    {
+     "num": 11,
+     "title": "11 统计中的谬误",
+     "url": "/math3-zh-cn/read/s22/mistakes/"
+    }
+   ],
+   "files": {},
+   "figures": 76,
+   "pages": 39,
+   "translated": [
+    130,
+    130
+   ]
+  },
+  {
+   "code": "S23",
+   "title": "向量与复数",
+   "slug": "vectors-and-complex-numbers",
+   "url": "/math3-zh-cn/read/s23/",
+   "chapters": 11,
+   "complete": true,
+   "status": "已完成，共 11 章",
+   "level": "high",
+   "level_name": "高中",
+   "shelf": "S",
+   "shelf_name": "学校数学",
+   "pages_planned": 320,
+   "needs": [
+    "S19",
+    "S20"
+   ],
+   "cover": "/math3-zh-cn/read/s23/cover.svg",
+   "cover_html": "<span class=\"cover shelf-S cloth-S23\" aria-hidden=\"true\" lang=\"zh-CN\"><img src=\"/math3-zh-cn/read/s23/cover.svg\" alt=\"\" width=\"700\" height=\"1000\" decoding=\"async\"><span class=\"cover-top\"><span>Math 3.0</span><span>高中</span></span><span class=\"cover-code\">S23</span><span class=\"cover-title\">向量与复数</span><span class=\"cover-author\">Duc-Tam Nguyen</span></span>",
+   "blurb": "本卷从平面和空间中的箭头出发，引出坐标、点积与直线，再走向复数、极坐标形式、棣莫弗公式、单位根与代数基本定理。",
+   "first": "/math3-zh-cn/read/s23/s23-how-to-use/",
+   "written": [
+    {
+     "num": 1,
+     "title": "1 箭头相加：平面上的向量",
+     "url": "/math3-zh-cn/read/s23/arrows-that-add/"
+    },
+    {
+     "num": 2,
+     "title": "2 坐标中的向量",
+     "url": "/math3-zh-cn/read/s23/coordinates/"
+    },
+    {
+     "num": 3,
+     "title": "3 点积与两向量之间的夹角",
+     "url": "/math3-zh-cn/read/s23/dot-product/"
+    },
+    {
+     "num": 4,
+     "title": "4 向量形式的直线",
+     "url": "/math3-zh-cn/read/s23/lines/"
+    },
+    {
+     "num": 5,
+     "title": "5 空间中的向量",
+     "url": "/math3-zh-cn/read/s23/space/"
+    },
+    {
+     "num": 6,
+     "title": "6 平方为 -1 的数",
+     "url": "/math3-zh-cn/read/s23/square-minus-one/"
+    },
+    {
+     "num": 7,
+     "title": "7 复平面",
+     "url": "/math3-zh-cn/read/s23/complex-plane/"
+    },
+    {
+     "num": 8,
+     "title": "8 旋转与伸缩：极坐标形式",
+     "url": "/math3-zh-cn/read/s23/polar-form/"
+    },
+    {
+     "num": 9,
+     "title": "9 棣莫弗公式",
+     "url": "/math3-zh-cn/read/s23/de-moivre/"
+    },
+    {
+     "num": 10,
+     "title": "10 单位根与正多边形",
+     "url": "/math3-zh-cn/read/s23/roots-of-unity/"
+    },
+    {
+     "num": 11,
+     "title": "11 每个多项式都有根",
+     "url": "/math3-zh-cn/read/s23/every-polynomial/"
+    }
+   ],
+   "files": {},
+   "figures": 129,
+   "pages": 45,
+   "translated": [
+    117,
+    117
+   ]
+  },
+  {
+   "code": "S24",
+   "title": "预备微积分",
+   "slug": "precalculus",
+   "url": "/math3-zh-cn/read/s24/",
+   "chapters": 12,
+   "complete": true,
+   "status": "已完成，共 12 章",
+   "level": "high",
+   "level_name": "高中",
+   "shelf": "S",
+   "shelf_name": "学校数学",
+   "pages_planned": 340,
+   "needs": [
+    "S21",
+    "S23"
+   ],
+   "cover": "/math3-zh-cn/read/s24/cover.svg",
+   "cover_html": "<span class=\"cover shelf-S cloth-S24\" aria-hidden=\"true\" lang=\"zh-CN\"><img src=\"/math3-zh-cn/read/s24/cover.svg\" alt=\"\" width=\"700\" height=\"1000\" decoding=\"async\"><span class=\"cover-top\"><span>Math 3.0</span><span>高中</span></span><span class=\"cover-code\">S24</span><span class=\"cover-title\">预备微积分</span><span class=\"cover-author\">Duc-Tam Nguyen</span></span>",
+   "blurb": "本卷把整个中学阶段学过的工具汇聚到一起，为你学习微积分做好准备。你将认识圆锥曲线和极坐标曲线，还会借助数字与图形，看到微积分所回答的两个问题：曲线有多陡？曲线下方的面积有多大？",
+   "first": "/math3-zh-cn/read/s24/s24-how-to-use/",
+   "written": [
+    {
+     "num": 1,
+     "title": "1 十二个要能一眼认出的函数",
+     "url": "/math3-zh-cn/read/s24/twelve-functions/"
+    },
+    {
+     "num": 2,
+     "title": "2 从旧函数得到新函数：和、积、商与复合",
+     "url": "/math3-zh-cn/read/s24/new-from-old/"
+    },
+    {
+     "num": 3,
+     "title": "3 不等式：绝对值与均值不等式",
+     "url": "/math3-zh-cn/read/s24/inequalities-and-means/"
+    },
+    {
+     "num": 4,
+     "title": "4 截圆锥：圆、椭圆、抛物线与双曲线",
+     "url": "/math3-zh-cn/read/s24/conic-sections/"
+    },
+    {
+     "num": 5,
+     "title": "5 焦点与准线：为什么碟形天线会把信号反射到一点",
+     "url": "/math3-zh-cn/read/s24/focus-directrix/"
+    },
+    {
+     "num": 6,
+     "title": "6 在时间中画出的曲线：参数方程",
+     "url": "/math3-zh-cn/read/s24/parametric-curves/"
+    },
+    {
+     "num": 7,
+     "title": "7 极坐标与极坐标曲线",
+     "url": "/math3-zh-cn/read/s24/polar-curves/"
+    },
+    {
+     "num": 8,
+     "title": "8 数列去向何方？数列的极限",
+     "url": "/math3-zh-cn/read/s24/sequence-limits/"
+    },
+    {
+     "num": 9,
+     "title": "9 曲线有多陡？割线的斜率",
+     "url": "/math3-zh-cn/read/s24/secant-slopes/"
+    },
+    {
+     "num": 10,
+     "title": "10 曲线下方有多少面积？用长方形相加",
+     "url": "/math3-zh-cn/read/s24/area-rectangles/"
+    },
+    {
+     "num": 11,
+     "title": "11 哪个函数更贴合？来自数据与定律的模型",
+     "url": "/math3-zh-cn/read/s24/fitting-models/"
+    },
+    {
+     "num": 12,
+     "title": "12 为微积分做好准备",
+     "url": "/math3-zh-cn/read/s24/ready-for-calculus/"
+    }
+   ],
+   "files": {},
+   "figures": 131,
+   "pages": 57,
+   "translated": [
+    139,
+    139
+   ]
+  },
+  {
+   "code": "F1",
+   "title": "证明",
+   "slug": "proofs",
+   "url": "/math3-zh-cn/read/f1/",
+   "chapters": 12,
+   "complete": true,
+   "status": "已完成，共 12 章",
+   "level": "undergraduate",
+   "level_name": "本科",
+   "shelf": "F",
+   "shelf_name": "基础",
+   "pages_planned": 363,
+   "needs": [
+    "S24"
+   ],
+   "cover": "/math3-zh-cn/read/f1/cover.svg",
+   "cover_html": "<span class=\"cover shelf-F cloth-F1\" aria-hidden=\"true\" lang=\"zh-CN\"><img src=\"/math3-zh-cn/read/f1/cover.svg\" alt=\"\" width=\"700\" height=\"1000\" decoding=\"async\"><span class=\"cover-top\"><span>Math 3.0</span><span>本科</span></span><span class=\"cover-code\">F1</span><span class=\"cover-title\">证明</span><span class=\"cover-author\">Duc-Tam Nguyen</span></span>",
+   "blurb": "《Math 3.0》后续各卷都以证明为语言，本卷教你逐行读懂证明并写出自己的证明，还会用 Lean 写出第一批可由计算机检验的简短证明。",
+   "first": "/math3-zh-cn/read/f1/f1-how-to-use/",
+   "written": [
+    {
+     "num": 1,
+     "title": "1 命题与联结词",
+     "url": "/math3-zh-cn/read/f1/statements/"
+    },
+    {
+     "num": 2,
+     "title": "2 量词",
+     "url": "/math3-zh-cn/read/f1/quantifiers/"
+    },
+    {
+     "num": 3,
+     "title": "3 证明",
+     "url": "/math3-zh-cn/read/f1/proofs/"
+    },
+    {
+     "num": 4,
+     "title": "4 集合",
+     "url": "/math3-zh-cn/read/f1/sets/"
+    },
+    {
+     "num": 5,
+     "title": "5 函数",
+     "url": "/math3-zh-cn/read/f1/functions/"
+    },
+    {
+     "num": 6,
+     "title": "6 关系、等价与序",
+     "url": "/math3-zh-cn/read/f1/relations/"
+    },
+    {
+     "num": 7,
+     "title": "7 归纳与递归",
+     "url": "/math3-zh-cn/read/f1/induction/"
+    },
+    {
+     "num": 8,
+     "title": "8 整数与除法",
+     "url": "/math3-zh-cn/read/f1/integers/"
+    },
+    {
+     "num": 9,
+     "title": "9 质数与同余",
+     "url": "/math3-zh-cn/read/f1/primes-congruences/"
+    },
+    {
+     "num": 10,
+     "title": "10 基数",
+     "url": "/math3-zh-cn/read/f1/cardinality/"
+    },
+    {
+     "num": 11,
+     "title": "11 从 ℕ 到 ℚ",
+     "url": "/math3-zh-cn/read/f1/n-to-q/"
+    },
+    {
+     "num": 12,
+     "title": "12 用 Lean 读写证明",
+     "url": "/math3-zh-cn/read/f1/lean-proofs/"
+    }
+   ],
+   "files": {},
+   "figures": 102,
+   "pages": 52,
+   "translated": [
+    159,
+    159
+   ]
+  },
+  {
+   "code": "A1",
+   "title": "线性代数",
+   "slug": "linear-algebra",
+   "url": "/math3-zh-cn/read/a1/",
+   "chapters": 14,
+   "complete": true,
+   "status": "已完成，共 14 章",
+   "level": "undergraduate",
+   "level_name": "本科",
+   "shelf": "A",
+   "shelf_name": "代数",
+   "pages_planned": 560,
+   "needs": [
+    "S24"
+   ],
+   "cover": "/math3-zh-cn/read/a1/cover.svg",
+   "cover_html": "<span class=\"cover shelf-A cloth-A1\" aria-hidden=\"true\" lang=\"zh-CN\"><img src=\"/math3-zh-cn/read/a1/cover.svg\" alt=\"\" width=\"700\" height=\"1000\" decoding=\"async\"><span class=\"cover-top\"><span>Math 3.0</span><span>本科</span></span><span class=\"cover-code\">A1</span><span class=\"cover-title\">线性代数</span><span class=\"cover-author\">Duc-Tam Nguyen</span></span>",
+   "blurb": "线性代数是后续所有领域的语言：微分方程、统计学、机器学习、量子力学和几何学。学完本卷后，你将能求解任意线性方程组、计算特征值、用最小二乘法拟合数据，并用奇异值分解压缩图像或数据集。",
+   "first": "/math3-zh-cn/read/a1/a1-how-to-use/",
+   "written": [
+    {
+     "num": 1,
+     "title": "1 向量",
+     "url": "/math3-zh-cn/read/a1/vectors/"
+    },
+    {
+     "num": 2,
+     "title": "2 线性方程组",
+     "url": "/math3-zh-cn/read/a1/systems/"
+    },
+    {
+     "num": 3,
+     "title": "3 矩阵",
+     "url": "/math3-zh-cn/read/a1/matrices/"
+    },
+    {
+     "num": 4,
+     "title": "4 向量空间与子空间",
+     "url": "/math3-zh-cn/read/a1/spaces/"
+    },
+    {
+     "num": 5,
+     "title": "5 线性无关、基与维数",
+     "url": "/math3-zh-cn/read/a1/dimension/"
+    },
+    {
+     "num": 6,
+     "title": "6 线性映射",
+     "url": "/math3-zh-cn/read/a1/linear-maps/"
+    },
+    {
+     "num": 7,
+     "title": "7 行列式",
+     "url": "/math3-zh-cn/read/a1/determinants/"
+    },
+    {
+     "num": 8,
+     "title": "8 特征值与特征向量",
+     "url": "/math3-zh-cn/read/a1/eigenvalues/"
+    },
+    {
+     "num": 9,
+     "title": "9 马尔可夫链、图与微分方程",
+     "url": "/math3-zh-cn/read/a1/markov-graphs-odes/"
+    },
+    {
+     "num": 10,
+     "title": "10 内积与正交性",
+     "url": "/math3-zh-cn/read/a1/orthogonality/"
+    },
+    {
+     "num": 11,
+     "title": "11 最小二乘法",
+     "url": "/math3-zh-cn/read/a1/least-squares/"
+    },
+    {
+     "num": 12,
+     "title": "12 对称矩阵与谱定理",
+     "url": "/math3-zh-cn/read/a1/symmetric/"
+    },
+    {
+     "num": 13,
+     "title": "13 奇异值分解",
+     "url": "/math3-zh-cn/read/a1/svd/"
+    },
+    {
+     "num": 14,
+     "title": "14 数据与主成分",
+     "url": "/math3-zh-cn/read/a1/data-pca/"
+    }
+   ],
+   "files": {},
+   "figures": 169,
+   "pages": 90,
+   "translated": [
+    186,
+    186
+   ]
+  },
+  {
+   "code": "N1",
+   "title": "微积分",
+   "slug": "calculus",
+   "url": "/math3-zh-cn/read/n1/",
+   "chapters": 17,
+   "complete": true,
+   "status": "已完成，共 17 章",
+   "level": "undergraduate",
+   "level_name": "本科",
+   "shelf": "N",
+   "shelf_name": "分析",
+   "pages_planned": 550,
+   "needs": [
+    "F1"
+   ],
+   "cover": "/math3-zh-cn/read/n1/cover.svg",
+   "cover_html": "<span class=\"cover shelf-N cloth-N1\" aria-hidden=\"true\" lang=\"zh-CN\"><img src=\"/math3-zh-cn/read/n1/cover.svg\" alt=\"\" width=\"700\" height=\"1000\" decoding=\"async\"><span class=\"cover-top\"><span>Math 3.0</span><span>本科</span></span><span class=\"cover-code\">N1</span><span class=\"cover-title\">微积分</span><span class=\"cover-author\">Duc-Tam Nguyen</span></span>",
+   "blurb": "中学阶段，你把导数和积分当作规则来用。在这里，你将学习这些规则为何成立：从作为完备有序域的实数出发，证明一元微积分的每一条定理，并学会读写整个分析学所使用的 ε 与 δ 论证。",
+   "first": "/math3-zh-cn/read/n1/n1-how-to-use/",
+   "written": [
+    {
+     "num": 1,
+     "title": "1 实数",
+     "url": "/math3-zh-cn/read/n1/real-numbers/"
+    },
+    {
+     "num": 2,
+     "title": "2 数列与极限",
+     "url": "/math3-zh-cn/read/n1/sequences/"
+    },
+    {
+     "num": 3,
+     "title": "3 完备性的应用",
+     "url": "/math3-zh-cn/read/n1/completeness/"
+    },
+    {
+     "num": 4,
+     "title": "4 数项级数",
+     "url": "/math3-zh-cn/read/n1/series/"
+    },
+    {
+     "num": 5,
+     "title": "5 函数的极限与连续性",
+     "url": "/math3-zh-cn/read/n1/continuity/"
+    },
+    {
+     "num": 6,
+     "title": "6 区间上的连续函数",
+     "url": "/math3-zh-cn/read/n1/intervals/"
+    },
+    {
+     "num": 7,
+     "title": "7 导数",
+     "url": "/math3-zh-cn/read/n1/derivative/"
+    },
+    {
+     "num": 8,
+     "title": "8 中值定理",
+     "url": "/math3-zh-cn/read/n1/mean-value/"
+    },
+    {
+     "num": 9,
+     "title": "9 泰勒定理",
+     "url": "/math3-zh-cn/read/n1/taylor/"
+    },
+    {
+     "num": 10,
+     "title": "10 黎曼积分",
+     "url": "/math3-zh-cn/read/n1/riemann-integral/"
+    },
+    {
+     "num": 11,
+     "title": "11 微积分基本定理",
+     "url": "/math3-zh-cn/read/n1/fundamental-theorem-calculus/"
+    },
+    {
+     "num": 12,
+     "title": "12 积分技巧与反常积分",
+     "url": "/math3-zh-cn/read/n1/techniques/"
+    },
+    {
+     "num": 13,
+     "title": "13 数值方法",
+     "url": "/math3-zh-cn/read/n1/numerical/"
+    },
+    {
+     "num": 14,
+     "title": "14 函数列与函数项级数",
+     "url": "/math3-zh-cn/read/n1/function-series/"
+    },
+    {
+     "num": 15,
+     "title": "15 幂级数",
+     "url": "/math3-zh-cn/read/n1/power-series/"
+    },
+    {
+     "num": 16,
+     "title": "16 初等函数",
+     "url": "/math3-zh-cn/read/n1/elementary-functions/"
+    },
+    {
+     "num": 17,
+     "title": "17 微分方程初步",
+     "url": "/math3-zh-cn/read/n1/differential-equations/"
+    }
+   ],
+   "files": {},
+   "figures": 156,
+   "pages": 95,
+   "translated": [
+    222,
+    222
+   ]
+  },
+  {
+   "code": "A2",
+   "title": "高等线性代数",
+   "slug": "advanced-linear-algebra",
+   "url": "/math3-zh-cn/read/a2/",
+   "chapters": 14,
+   "complete": true,
+   "status": "已完成，共 14 章",
+   "level": "undergraduate",
+   "level_name": "本科",
+   "shelf": "A",
+   "shelf_name": "代数",
+   "pages_planned": 450,
+   "needs": [
+    "A1",
+    "N1"
+   ],
+   "cover": "/math3-zh-cn/read/a2/cover.svg",
+   "cover_html": "<span class=\"cover shelf-A cloth-A2\" aria-hidden=\"true\" lang=\"zh-CN\"><img src=\"/math3-zh-cn/read/a2/cover.svg\" alt=\"\" width=\"700\" height=\"1000\" decoding=\"async\"><span class=\"cover-top\"><span>Math 3.0</span><span>本科</span></span><span class=\"cover-code\">A2</span><span class=\"cover-title\">高等线性代数</span><span class=\"cover-author\">Duc-Tam Nguyen</span></span>",
+   "blurb": "A1 讨论的是实数矩阵。本卷在任意域上的向量空间中展开，追问线性映射在合适的基下具有怎样的形状。你将学习各种标准形、度量长度与角度的形式，以及在数值计算中控制特征值的不等式。",
+   "first": "/math3-zh-cn/read/a2/a2-how-to-use/",
+   "written": [
+    {
+     "num": 1,
+     "title": "1 域上的向量空间",
+     "url": "/math3-zh-cn/read/a2/vector-spaces/"
+    },
+    {
+     "num": 2,
+     "title": "2 商",
+     "url": "/math3-zh-cn/read/a2/quotients/"
+    },
+    {
+     "num": 3,
+     "title": "3 对偶",
+     "url": "/math3-zh-cn/read/a2/duality/"
+    },
+    {
+     "num": 4,
+     "title": "4 直和与不变子空间",
+     "url": "/math3-zh-cn/read/a2/invariant-subspaces/"
+    },
+    {
+     "num": 5,
+     "title": "5 算子的多项式",
+     "url": "/math3-zh-cn/read/a2/polynomials-of-operators/"
+    },
+    {
+     "num": 6,
+     "title": "6 若尔当标准形",
+     "url": "/math3-zh-cn/read/a2/jordan-form/"
+    },
+    {
+     "num": 7,
+     "title": "7 F[x] 上的模与有理标准形",
+     "url": "/math3-zh-cn/read/a2/rational-form/"
+    },
+    {
+     "num": 8,
+     "title": "8 复内积空间",
+     "url": "/math3-zh-cn/read/a2/complex-inner-products/"
+    },
+    {
+     "num": 9,
+     "title": "9 正规算子与谱定理",
+     "url": "/math3-zh-cn/read/a2/spectral/"
+    },
+    {
+     "num": 10,
+     "title": "10 双线性型与二次型",
+     "url": "/math3-zh-cn/read/a2/forms/"
+    },
+    {
+     "num": 11,
+     "title": "11 张量积",
+     "url": "/math3-zh-cn/read/a2/tensor-products/"
+    },
+    {
+     "num": 12,
+     "title": "12 多重线性代数与外代数",
+     "url": "/math3-zh-cn/read/a2/exterior-algebra/"
+    },
+    {
+     "num": 13,
+     "title": "13 矩阵分析",
+     "url": "/math3-zh-cn/read/a2/matrix-analysis/"
+    },
+    {
+     "num": 14,
+     "title": "14 数值线性代数与前路",
+     "url": "/math3-zh-cn/read/a2/numerical-linear-algebra/"
+    }
+   ],
+   "files": {},
+   "figures": 132,
+   "pages": 72,
+   "translated": [
+    184,
+    184
+   ]
+  },
+  {
+   "code": "A3",
+   "title": "群",
+   "slug": "groups",
+   "url": "/math3-zh-cn/read/a3/",
+   "chapters": 12,
+   "complete": true,
+   "status": "已完成，共 12 章",
+   "level": "undergraduate",
+   "level_name": "本科",
+   "shelf": "A",
+   "shelf_name": "代数",
+   "pages_planned": 400,
+   "needs": [
+    "F1",
+    "A1"
+   ],
+   "cover": "/math3-zh-cn/read/a3/cover.svg",
+   "cover_html": "<span class=\"cover shelf-A cloth-A3\" aria-hidden=\"true\" lang=\"zh-CN\"><img src=\"/math3-zh-cn/read/a3/cover.svg\" alt=\"\" width=\"700\" height=\"1000\" decoding=\"async\"><span class=\"cover-top\"><span>Math 3.0</span><span>本科</span></span><span class=\"cover-code\">A3</span><span class=\"cover-title\">群</span><span class=\"cover-author\">Duc-Tam Nguyen</span></span>",
+   "blurb": "群刻画对称性：正方形的、晶体的、方程的、谜题的。本卷教你如何把一个有限群分解成能叫出名字的部件，并判定给定阶的群有哪些存在。后面每一卷代数都从这里出发。",
+   "first": "/math3-zh-cn/read/a3/a3-how-to-use/",
+   "written": [
+    {
+     "num": 1,
+     "title": "1 对称性与群的公理",
+     "url": "/math3-zh-cn/read/a3/symmetries/"
+    },
+    {
+     "num": 2,
+     "title": "2 子群、陪集与拉格朗日定理",
+     "url": "/math3-zh-cn/read/a3/subgroups-cosets/"
+    },
+    {
+     "num": 3,
+     "title": "3 同态、正规子群与商群",
+     "url": "/math3-zh-cn/read/a3/homomorphisms-quotients/"
+    },
+    {
+     "num": 4,
+     "title": "4 群作用、轨道与类方程",
+     "url": "/math3-zh-cn/read/a3/group-actions/"
+    },
+    {
+     "num": 5,
+     "title": "5 Sylow 定理",
+     "url": "/math3-zh-cn/read/a3/sylow/"
+    },
+    {
+     "num": 6,
+     "title": "6 对称群与交错群，及 Aₙ 的单性",
+     "url": "/math3-zh-cn/read/a3/symmetric-alternating/"
+    },
+    {
+     "num": 7,
+     "title": "7 直积与半直积",
+     "url": "/math3-zh-cn/read/a3/products/"
+    },
+    {
+     "num": 8,
+     "title": "8 有限生成交换群",
+     "url": "/math3-zh-cn/read/a3/abelian-groups/"
+    },
+    {
+     "num": 9,
+     "title": "9 合成列与若尔当-赫尔德定理",
+     "url": "/math3-zh-cn/read/a3/composition-series/"
+    },
+    {
+     "num": 10,
+     "title": "10 可解群与幂零群",
+     "url": "/math3-zh-cn/read/a3/solvable-nilpotent/"
+    },
+    {
+     "num": 11,
+     "title": "11 自由群与表现",
+     "url": "/math3-zh-cn/read/a3/free-groups/"
+    },
+    {
+     "num": 12,
+     "title": "12 阶不超过 15 的群",
+     "url": "/math3-zh-cn/read/a3/small-groups/"
+    }
+   ],
+   "files": {},
+   "figures": 112,
+   "pages": 59,
+   "translated": [
+    156,
+    156
+   ]
+  },
+  {
+   "code": "N2",
+   "title": "多元微积分",
+   "slug": "multivariable-calculus",
+   "url": "/math3-zh-cn/read/n2/",
+   "chapters": 16,
+   "complete": true,
+   "status": "已完成，共 16 章",
+   "level": "undergraduate",
+   "level_name": "本科",
+   "shelf": "N",
+   "shelf_name": "分析",
+   "pages_planned": 500,
+   "needs": [
+    "N1",
+    "A1"
+   ],
+   "cover": "/math3-zh-cn/read/n2/cover.svg",
+   "cover_html": "<span class=\"cover shelf-N cloth-N2\" aria-hidden=\"true\" lang=\"zh-CN\"><img src=\"/math3-zh-cn/read/n2/cover.svg\" alt=\"\" width=\"700\" height=\"1000\" decoding=\"async\"><span class=\"cover-top\"><span>Math 3.0</span><span>本科</span></span><span class=\"cover-code\">N2</span><span class=\"cover-title\">多元微积分</span><span class=\"cover-author\">Duc-Tam Nguyen</span></span>",
+   "blurb": "世界不止一个变量。本卷将微积分与线性代数结合起来：导数变成矩阵，带约束的极值问题变成拉格朗日乘子，而格林、斯托克斯和高斯这三条积分定理则给出了物理与工程的语言。",
+   "first": "/math3-zh-cn/read/n2/n2-how-to-use/",
+   "written": [
+    {
+     "num": 1,
+     "title": "1 空间 ℝⁿ",
+     "url": "/math3-zh-cn/read/n2/rn/"
+    },
+    {
+     "num": 2,
+     "title": "2 开集、极限与连续性",
+     "url": "/math3-zh-cn/read/n2/open-sets-continuity/"
+    },
+    {
+     "num": 3,
+     "title": "3 曲线",
+     "url": "/math3-zh-cn/read/n2/curves/"
+    },
+    {
+     "num": 4,
+     "title": "4 偏导数与全导数",
+     "url": "/math3-zh-cn/read/n2/total-derivative/"
+    },
+    {
+     "num": 5,
+     "title": "5 链式法则",
+     "url": "/math3-zh-cn/read/n2/chain-rule/"
+    },
+    {
+     "num": 6,
+     "title": "6 高阶导数与泰勒公式",
+     "url": "/math3-zh-cn/read/n2/higher-derivatives/"
+    },
+    {
+     "num": 7,
+     "title": "7 极值",
+     "url": "/math3-zh-cn/read/n2/extrema/"
+    },
+    {
+     "num": 8,
+     "title": "8 反函数定理与隐函数定理",
+     "url": "/math3-zh-cn/read/n2/inverse-implicit/"
+    },
+    {
+     "num": 9,
+     "title": "9 拉格朗日乘子",
+     "url": "/math3-zh-cn/read/n2/lagrange/"
+    },
+    {
+     "num": 10,
+     "title": "10 重积分",
+     "url": "/math3-zh-cn/read/n2/multiple-integrals/"
+    },
+    {
+     "num": 11,
+     "title": "11 变量代换",
+     "url": "/math3-zh-cn/read/n2/change-of-variables/"
+    },
+    {
+     "num": 12,
+     "title": "12 线积分与向量场",
+     "url": "/math3-zh-cn/read/n2/line-integrals/"
+    },
+    {
+     "num": 13,
+     "title": "13 格林定理",
+     "url": "/math3-zh-cn/read/n2/green/"
+    },
+    {
+     "num": 14,
+     "title": "14 曲面与曲面积分",
+     "url": "/math3-zh-cn/read/n2/surfaces/"
+    },
+    {
+     "num": 15,
+     "title": "15 斯托克斯定理与高斯定理",
+     "url": "/math3-zh-cn/read/n2/stokes-gauss/"
+    },
+    {
+     "num": 16,
+     "title": "16 微分形式初探",
+     "url": "/math3-zh-cn/read/n2/differential-forms/"
+    }
+   ],
+   "files": {},
+   "figures": 140,
+   "pages": 87,
+   "translated": [
+    201,
+    201
+   ]
+  },
+  {
+   "code": "N4",
+   "title": "常微分方程",
+   "slug": "ordinary-differential-equations",
+   "url": "/math3-zh-cn/read/n4/",
+   "chapters": 12,
+   "complete": true,
+   "status": "已完成，共 12 章",
+   "level": "undergraduate",
+   "level_name": "本科",
+   "shelf": "N",
+   "shelf_name": "分析",
+   "pages_planned": 427,
+   "needs": [
+    "N2",
+    "N3",
+    "A2"
+   ],
+   "cover": "/math3-zh-cn/read/n4/cover.svg",
+   "cover_html": "<span class=\"cover shelf-N cloth-N4\" aria-hidden=\"true\" lang=\"zh-CN\"><img src=\"/math3-zh-cn/read/n4/cover.svg\" alt=\"\" width=\"700\" height=\"1000\" decoding=\"async\"><span class=\"cover-top\"><span>Math 3.0</span><span>本科</span></span><span class=\"cover-code\">N4</span><span class=\"cover-title\">常微分方程</span><span class=\"cover-author\">Duc-Tam Nguyen</span></span>",
+   "blurb": "大多数科学定律都是微分方程，而其中大多数无法用公式求解。本卷讲授解何时存在且唯一、解如何依赖于其数据，以及如何不解方程，仅凭相平面的一幅图读出其长期行为。",
+   "first": "/math3-zh-cn/read/n4/n4-how-to-use/",
+   "written": [
+    {
+     "num": 1,
+     "title": "1 一阶方程及其解法",
+     "url": "/math3-zh-cn/read/n4/first-order/"
+    },
+    {
+     "num": 2,
+     "title": "2 常系数线性方程组与矩阵指数",
+     "url": "/math3-zh-cn/read/n4/linear-systems/"
+    },
+    {
+     "num": 3,
+     "title": "3 存在性与唯一性：皮卡-林德勒夫定理",
+     "url": "/math3-zh-cn/read/n4/existence-uniqueness/"
+    },
+    {
+     "num": 4,
+     "title": "4 对初值的依赖与格朗沃尔不等式",
+     "url": "/math3-zh-cn/read/n4/dependence/"
+    },
+    {
+     "num": 5,
+     "title": "5 变系数线性方程与朗斯基行列式",
+     "url": "/math3-zh-cn/read/n4/variable-coefficients/"
+    },
+    {
+     "num": 6,
+     "title": "6 级数解、正则奇点与贝塞尔方程",
+     "url": "/math3-zh-cn/read/n4/series-solutions/"
+    },
+    {
+     "num": 7,
+     "title": "7 边值问题与格林函数",
+     "url": "/math3-zh-cn/read/n4/boundary-value/"
+    },
+    {
+     "num": 8,
+     "title": "8 施图姆-刘维尔理论与振荡",
+     "url": "/math3-zh-cn/read/n4/sturm-liouville/"
+    },
+    {
+     "num": 9,
+     "title": "9 平衡点与线性化",
+     "url": "/math3-zh-cn/read/n4/linearization/"
+    },
+    {
+     "num": 10,
+     "title": "10 稳定性与李雅普诺夫函数",
+     "url": "/math3-zh-cn/read/n4/lyapunov/"
+    },
+    {
+     "num": 11,
+     "title": "11 相平面",
+     "url": "/math3-zh-cn/read/n4/phase-plane/"
+    },
+    {
+     "num": 12,
+     "title": "12 周期轨道与庞加莱-本迪克松定理",
+     "url": "/math3-zh-cn/read/n4/poincare-bendixson/"
+    }
+   ],
+   "files": {},
+   "figures": 118,
+   "pages": 87,
+   "translated": [
+    161,
+    161
+   ]
+  },
+  {
+   "code": "T1",
+   "title": "初等数论",
+   "slug": "elementary-number-theory",
+   "url": "/math3-zh-cn/read/t1/",
+   "chapters": 12,
+   "complete": true,
+   "status": "已完成，共 12 章",
+   "level": "undergraduate",
+   "level_name": "本科",
+   "shelf": "T",
+   "shelf_name": "数论",
+   "pages_planned": 350,
+   "needs": [
+    "F1"
+   ],
+   "cover": "/math3-zh-cn/read/t1/cover.svg",
+   "cover_html": "<span class=\"cover shelf-T cloth-T1\" aria-hidden=\"true\" lang=\"zh-CN\"><img src=\"/math3-zh-cn/read/t1/cover.svg\" alt=\"\" width=\"700\" height=\"1000\" decoding=\"async\"><span class=\"cover-top\"><span>Math 3.0</span><span>本科</span></span><span class=\"cover-code\">T1</span><span class=\"cover-title\">初等数论</span><span class=\"cover-author\">Duc-Tam Nguyen</span></span>",
+   "blurb": "F1 讲授同余、费马小定理与中国剩余定理。本卷接着追问：哪些素数是两个平方数之和，哪些数是模素数的平方，哪些方程有整数解，以及计算机如何检验一个 600 位的数是否为素数。本卷只需 F1 的基础，基础扎实的高中生也能读懂，最后一章介绍数学奥林匹克数论的方法。",
+   "first": "/math3-zh-cn/read/t1/t1-how-to-use/",
+   "written": [
+    {
+     "num": 1,
+     "title": "1 环 ℤ/nℤ 及其可逆元群",
+     "url": "/math3-zh-cn/read/t1/integers-mod-n/"
+    },
+    {
+     "num": 2,
+     "title": "2 阶与原根",
+     "url": "/math3-zh-cn/read/t1/primitive-roots/"
+    },
+    {
+     "num": 3,
+     "title": "3 二次剩余与勒让德符号",
+     "url": "/math3-zh-cn/read/t1/quadratic-residues/"
+    },
+    {
+     "num": 4,
+     "title": "4 二次互反律",
+     "url": "/math3-zh-cn/read/t1/reciprocity/"
+    },
+    {
+     "num": 5,
+     "title": "5 算术函数",
+     "url": "/math3-zh-cn/read/t1/arithmetic-functions/"
+    },
+    {
+     "num": 6,
+     "title": "6 两平方和与四平方和",
+     "url": "/math3-zh-cn/read/t1/sums-of-squares/"
+    },
+    {
+     "num": 7,
+     "title": "7 连分数",
+     "url": "/math3-zh-cn/read/t1/continued-fractions/"
+    },
+    {
+     "num": 8,
+     "title": "8 佩尔方程",
+     "url": "/math3-zh-cn/read/t1/pell/"
+    },
+    {
+     "num": 9,
+     "title": "9 丢番图方程",
+     "url": "/math3-zh-cn/read/t1/diophantine/"
+    },
+    {
+     "num": 10,
+     "title": "10 切比雪夫界与伯特兰公设",
+     "url": "/math3-zh-cn/read/t1/chebyshev-bertrand/"
+    },
+    {
+     "num": 11,
+     "title": "11 素性检验与因数分解",
+     "url": "/math3-zh-cn/read/t1/primality-factoring/"
+    },
+    {
+     "num": 12,
+     "title": "12 竞赛数学问题的方法",
+     "url": "/math3-zh-cn/read/t1/olympiad-methods/"
+    }
+   ],
+   "files": {},
+   "figures": 107,
+   "pages": 56,
+   "translated": [
+    159,
+    159
+   ]
+  },
+  {
+   "code": "D1",
+   "title": "离散数学",
+   "slug": "discrete-mathematics",
+   "url": "/math3-zh-cn/read/d1/",
+   "chapters": 16,
+   "complete": true,
+   "status": "已完成，共 16 章",
+   "level": "undergraduate",
+   "level_name": "本科",
+   "shelf": "D",
+   "shelf_name": "离散数学",
+   "pages_planned": 450,
+   "needs": [
+    "F1"
+   ],
+   "cover": "/math3-zh-cn/read/d1/cover.svg",
+   "cover_html": "<span class=\"cover shelf-D cloth-D1\" aria-hidden=\"true\" lang=\"zh-CN\"><img src=\"/math3-zh-cn/read/d1/cover.svg\" alt=\"\" width=\"700\" height=\"1000\" decoding=\"async\"><span class=\"cover-top\"><span>Math 3.0</span><span>本科</span></span><span class=\"cover-code\">D1</span><span class=\"cover-title\">离散数学</span><span class=\"cover-author\">Duc-Tam Nguyen</span></span>",
+   "blurb": "计算机处理的大多数对象都是有限的：列表、网络、日程表、编码。本卷教你对它们计数，求解它们给出的递推关系，证明关于图、树、匹配与着色的第一批定理，用有限概率进行计算，并说明处理这些对象的算法需要运行多久。本系列后续各卷以及 P 系列的每一卷都要用到这些工具。",
+   "first": "/math3-zh-cn/read/d1/d1-how-to-use/",
+   "written": [
+    {
+     "num": 1,
+     "title": "1 计数原理",
+     "url": "/math3-zh-cn/read/d1/counting/"
+    },
+    {
+     "num": 2,
+     "title": "2 排列与组合",
+     "url": "/math3-zh-cn/read/d1/permutations-combinations/"
+    },
+    {
+     "num": 3,
+     "title": "3 二项式系数",
+     "url": "/math3-zh-cn/read/d1/binomial/"
+    },
+    {
+     "num": 4,
+     "title": "4 鸽巢原理",
+     "url": "/math3-zh-cn/read/d1/pigeonhole/"
+    },
+    {
+     "num": 5,
+     "title": "5 容斥原理",
+     "url": "/math3-zh-cn/read/d1/inclusion-exclusion/"
+    },
+    {
+     "num": 6,
+     "title": "6 递推关系",
+     "url": "/math3-zh-cn/read/d1/recurrence-relations/"
+    },
+    {
+     "num": 7,
+     "title": "7 生成函数",
+     "url": "/math3-zh-cn/read/d1/generating-functions/"
+    },
+    {
+     "num": 8,
+     "title": "8 集合分拆、整数分拆与斯特林数",
+     "url": "/math3-zh-cn/read/d1/partitions-stirling/"
+    },
+    {
+     "num": 9,
+     "title": "9 图",
+     "url": "/math3-zh-cn/read/d1/graphs/"
+    },
+    {
+     "num": 10,
+     "title": "10 途径、路与连通性",
+     "url": "/math3-zh-cn/read/d1/connectivity/"
+    },
+    {
+     "num": 11,
+     "title": "11 树",
+     "url": "/math3-zh-cn/read/d1/trees/"
+    },
+    {
+     "num": 12,
+     "title": "12 匹配",
+     "url": "/math3-zh-cn/read/d1/matchings/"
+    },
+    {
+     "num": 13,
+     "title": "13 着色与平面图",
+     "url": "/math3-zh-cn/read/d1/colorings-planar/"
+    },
+    {
+     "num": 14,
+     "title": "14 拉姆齐理论初步",
+     "url": "/math3-zh-cn/read/d1/ramsey/"
+    },
+    {
+     "num": 15,
+     "title": "15 离散概率",
+     "url": "/math3-zh-cn/read/d1/probability/"
+    },
+    {
+     "num": 16,
+     "title": "16 渐近分析与算法",
+     "url": "/math3-zh-cn/read/d1/asymptotics/"
+    }
+   ],
+   "files": {},
+   "figures": 124,
+   "pages": 71,
+   "translated": [
+    206,
+    206
+   ]
+  },
+  {
+   "code": "D2",
+   "title": "组合学",
+   "slug": "combinatorics",
+   "url": "/math3-zh-cn/read/d2/",
+   "chapters": 12,
+   "complete": true,
+   "status": "已完成，共 12 章",
+   "level": "undergraduate",
+   "level_name": "本科",
+   "shelf": "D",
+   "shelf_name": "离散数学",
+   "pages_planned": 400,
+   "needs": [
+    "D1",
+    "A1"
+   ],
+   "cover": "/math3-zh-cn/read/d2/cover.svg",
+   "cover_html": "<span class=\"cover shelf-D cloth-D2\" aria-hidden=\"true\" lang=\"zh-CN\"><img src=\"/math3-zh-cn/read/d2/cover.svg\" alt=\"\" width=\"700\" height=\"1000\" decoding=\"async\"><span class=\"cover-top\"><span>Math 3.0</span><span>本科</span></span><span class=\"cover-code\">D2</span><span class=\"cover-title\">组合学</span><span class=\"cover-author\">Duc-Tam Nguyen</span></span>",
+   "blurb": "D1 教你用双射、递推和简单的生成函数来计数。本卷把这些工具提升为一套系统方法：把计数问题转化为幂级数方程，然后求解该方程、求其复合逆，或分析其奇点。学完本卷，你将能对树、整数分拆、按统计量分类的排列、互不相交的路径以及对称意义下的项链进行计数，并估计这些计数的增长速度。",
+   "first": "/math3-zh-cn/read/d2/d2-how-to-use/",
+   "written": [
+    {
+     "num": 1,
+     "title": "1 双射与变号对合",
+     "url": "/math3-zh-cn/read/d2/involutions/"
+    },
+    {
+     "num": 2,
+     "title": "2 不相交格路与林德斯特伦-盖塞尔-维耶诺引理",
+     "url": "/math3-zh-cn/read/d2/lgv/"
+    },
+    {
+     "num": 3,
+     "title": "3 排列统计量：逆序、下降与欧拉数",
+     "url": "/math3-zh-cn/read/d2/permutation-statistics/"
+    },
+    {
+     "num": 4,
+     "title": "4 q-模拟与高斯二项式系数",
+     "url": "/math3-zh-cn/read/d2/q-analogues/"
+    },
+    {
+     "num": 5,
+     "title": "5 分拆恒等式：欧拉五边形数定理与雅可比三重积",
+     "url": "/math3-zh-cn/read/d2/partition-identities/"
+    },
+    {
+     "num": 6,
+     "title": "6 有理生成函数与转移矩阵法",
+     "url": "/math3-zh-cn/read/d2/transfer-matrix/"
+    },
+    {
+     "num": 7,
+     "title": "7 无标号结构的符号方法",
+     "url": "/math3-zh-cn/read/d2/symbolic-method/"
+    },
+    {
+     "num": 8,
+     "title": "8 有标号结构与指数公式",
+     "url": "/math3-zh-cn/read/d2/labelled-structures/"
+    },
+    {
+     "num": 9,
+     "title": "9 偏序集、关联代数与莫比乌斯反演",
+     "url": "/math3-zh-cn/read/d2/mobius-inversion/"
+    },
+    {
+     "num": 10,
+     "title": "10 对称意义下的计数：伯恩赛德引理与波利亚定理",
+     "url": "/math3-zh-cn/read/d2/polya/"
+    },
+    {
+     "num": 11,
+     "title": "11 系数的渐近：极点、鞍点与奇点分析初探",
+     "url": "/math3-zh-cn/read/d2/coefficient-asymptotics/"
+    },
+    {
+     "num": 12,
+     "title": "12 拉格朗日反演与树的计数",
+     "url": "/math3-zh-cn/read/d2/lagrange-inversion/"
+    }
+   ],
+   "files": {},
+   "figures": 116,
+   "pages": 64,
+   "translated": [
+    152,
+    152
+   ]
+  },
+  {
+   "code": "P1",
+   "title": "概率论",
+   "slug": "probability",
+   "url": "/math3-zh-cn/read/p1/",
+   "chapters": 13,
+   "complete": true,
+   "status": "已完成，共 13 章",
+   "level": "undergraduate",
+   "level_name": "本科",
+   "shelf": "P",
+   "shelf_name": "概率与统计",
+   "pages_planned": 450,
+   "needs": [
+    "N1",
+    "D1"
+   ],
+   "cover": "/math3-zh-cn/read/p1/cover.svg",
+   "cover_html": "<span class=\"cover shelf-P cloth-P1\" aria-hidden=\"true\" lang=\"zh-CN\"><img src=\"/math3-zh-cn/read/p1/cover.svg\" alt=\"\" width=\"700\" height=\"1000\" decoding=\"async\"><span class=\"cover-top\"><span>Math 3.0</span><span>本科</span></span><span class=\"cover-code\">P1</span><span class=\"cover-title\">概率论</span><span class=\"cover-author\">Duc-Tam Nguyen</span></span>",
+   "blurb": "概率论是研究不确定性的数学，每一门科学都在使用它。本卷教你建立概率模型，用随机变量、分布与期望进行计算，并证明使平均结果变得可预测的两条定律：大数定律与中心极限定理。本卷还介绍马尔可夫链与模拟方法，使你能够在计算机上检验每个答案。",
+   "first": "/math3-zh-cn/read/p1/p1-how-to-use/",
+   "written": [
+    {
+     "num": 1,
+     "title": "1 概率空间",
+     "url": "/math3-zh-cn/read/p1/probability-spaces/"
+    },
+    {
+     "num": 2,
+     "title": "2 条件概率与独立性",
+     "url": "/math3-zh-cn/read/p1/conditional-probability/"
+    },
+    {
+     "num": 3,
+     "title": "3 随机变量与分布",
+     "url": "/math3-zh-cn/read/p1/random-variables/"
+    },
+    {
+     "num": 4,
+     "title": "4 期望",
+     "url": "/math3-zh-cn/read/p1/expectation/"
+    },
+    {
+     "num": 5,
+     "title": "5 经典离散分布",
+     "url": "/math3-zh-cn/read/p1/discrete-distributions/"
+    },
+    {
+     "num": 6,
+     "title": "6 经典连续分布",
+     "url": "/math3-zh-cn/read/p1/continuous-distributions/"
+    },
+    {
+     "num": 7,
+     "title": "7 联合分布",
+     "url": "/math3-zh-cn/read/p1/joint-distributions/"
+    },
+    {
+     "num": 8,
+     "title": "8 条件分布与条件期望",
+     "url": "/math3-zh-cn/read/p1/conditional-expectation/"
+    },
+    {
+     "num": 9,
+     "title": "9 生成函数与变换",
+     "url": "/math3-zh-cn/read/p1/generating-functions-and-transforms/"
+    },
+    {
+     "num": 10,
+     "title": "10 不等式与大数定律",
+     "url": "/math3-zh-cn/read/p1/laws-of-large-numbers/"
+    },
+    {
+     "num": 11,
+     "title": "11 中心极限定理",
+     "url": "/math3-zh-cn/read/p1/central-limit-theorem/"
+    },
+    {
+     "num": 12,
+     "title": "12 马尔可夫链",
+     "url": "/math3-zh-cn/read/p1/markov/"
+    },
+    {
+     "num": 13,
+     "title": "13 模拟",
+     "url": "/math3-zh-cn/read/p1/simulation/"
+    }
+   ],
+   "files": {},
+   "figures": 122,
+   "pages": 81,
+   "translated": [
+    174,
+    174
+   ]
+  }
+ ],
+ "next": [
+  {
+   "code": "P6",
+   "title": "Stochastic Calculus",
+   "shelf": "P",
+   "cloth": "21376D",
+   "shelf_name": "概率与统计",
+   "level": "graduate",
+   "level_name": "研究生"
+  },
+  {
+   "code": "G24",
+   "title": "Olympiad Geometry",
+   "shelf": "G",
+   "cloth": "21412A",
+   "shelf_name": "几何与拓扑",
+   "level": "high",
+   "level_name": "高中"
+  },
+  {
+   "code": "P5",
+   "title": "Information Theory",
+   "shelf": "P",
+   "cloth": "294486",
+   "shelf_name": "概率与统计",
+   "level": "graduate",
+   "level_name": "研究生"
+  },
+  {
+   "code": "P7",
+   "title": "Mathematical Statistics",
+   "shelf": "P",
+   "cloth": "263F7C",
+   "shelf_name": "概率与统计",
+   "level": "graduate",
+   "level_name": "研究生"
+  },
+  {
+   "code": "F14",
+   "title": "Monoidal Categories",
+   "shelf": "F",
+   "cloth": "192B44",
+   "shelf_name": "基础",
+   "level": "graduate",
+   "level_name": "研究生"
+  },
+  {
+   "code": "N23",
+   "title": "Special Functions, Asymptotics and Approximation",
+   "shelf": "N",
+   "cloth": "641D2A",
+   "shelf_name": "分析",
+   "level": "graduate",
+   "level_name": "研究生"
+  },
+  {
+   "code": "N24",
+   "title": "Integral Equations",
+   "shelf": "N",
+   "cloth": "501722",
+   "shelf_name": "分析",
+   "level": "graduate",
+   "level_name": "研究生"
+  },
+  {
+   "code": "G16",
+   "title": "Symplectic Geometry",
+   "shelf": "G",
+   "cloth": "203F29",
+   "shelf_name": "几何与拓扑",
+   "level": "graduate",
+   "level_name": "研究生"
+  },
+  {
+   "code": "C7",
+   "title": "Combinatorial Optimization",
+   "shelf": "C",
+   "cloth": "293338",
+   "shelf_name": "计算与应用",
+   "level": "graduate",
+   "level_name": "研究生"
+  },
+  {
+   "code": "F8",
+   "title": "Model Theory",
+   "shelf": "F",
+   "cloth": "16273C",
+   "shelf_name": "基础",
+   "level": "graduate",
+   "level_name": "研究生"
+  },
+  {
+   "code": "F13",
+   "title": "Proof Theory",
+   "shelf": "F",
+   "cloth": "1F3553",
+   "shelf_name": "基础",
+   "level": "graduate",
+   "level_name": "研究生"
+  },
+  {
+   "code": "A15",
+   "title": "Finite Group Theory",
+   "shelf": "A",
+   "cloth": "0C4F4B",
+   "shelf_name": "代数",
+   "level": "graduate",
+   "level_name": "研究生"
+  }
+ ]
+}

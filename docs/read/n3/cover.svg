@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 1000" width="700" height="1000">
+<!-- The cover of N3 Real Analysis, drawn by mhb/cover.py of tamnd/math3-agent from content/N3-real-analysis/volume.yaml. -->
+<rect width="700" height="1000" fill="#501721"/>
+<g stroke-linecap="round" stroke-linejoin="round">
+<polyline points="70,590 630,590" fill="none" stroke="#B79E9A" stroke-width="2"/>
+<polygon points="80,590 140,590 140,584.7 80,584.7" fill="none" stroke="#7B5054" stroke-width="1.8"/>
+<polygon points="140,590 200,590 200,568.8 140,568.8" fill="none" stroke="#7B5054" stroke-width="1.8"/>
+<polygon points="140,590 200,590 200,584.7 140,584.7" fill="#643138" stroke="#B79E9A" stroke-width="1.8"/>
+<polygon points="200,590 260,590 260,542.2 200,542.2" fill="none" stroke="#7B5054" stroke-width="1.8"/>
+<polygon points="200,590 260,590 260,568.8 200,568.8" fill="#643138" stroke="#B79E9A" stroke-width="1.8"/>
+<polygon points="260,590 320,590 320,505.1 260,505.1" fill="none" stroke="#7B5054" stroke-width="1.8"/>
+<polygon points="260,590 320,590 320,542.2 260,542.2" fill="#643138" stroke="#B79E9A" stroke-width="1.8"/>
+<polygon points="320,590 380,590 380,457.3 320,457.3" fill="none" stroke="#7B5054" stroke-width="1.8"/>
+<polygon points="320,590 380,590 380,505.1 320,505.1" fill="#643138" stroke="#B79E9A" stroke-width="1.8"/>
+<polygon points="380,590 440,590 440,398.9 380,398.9" fill="none" stroke="#7B5054" stroke-width="1.8"/>
+<polygon points="380,590 440,590 440,457.3 380,457.3" fill="#643138" stroke="#B79E9A" stroke-width="1.8"/>
+<polygon points="440,590 500,590 500,329.9 440,329.9" fill="none" stroke="#7B5054" stroke-width="1.8"/>
+<polygon points="440,590 500,590 500,398.9 440,398.9" fill="#643138" stroke="#B79E9A" stroke-width="1.8"/>
+<polygon points="500,590 560,590 560,250.2 500,250.2" fill="none" stroke="#7B5054" stroke-width="1.8"/>
+<polygon points="500,590 560,590 560,329.9 500,329.9" fill="#643138" stroke="#B79E9A" stroke-width="1.8"/>
+<polygon points="560,590 620,590 620,160 560,160" fill="none" stroke="#7B5054" stroke-width="1.8"/>
+<polygon points="560,590 620,590 620,250.2 560,250.2" fill="#643138" stroke="#B79E9A" stroke-width="1.8"/>
+<polyline points="80,590 86.8,589.9 93.5,589.7 100.2,589.4 107,588.9 113.8,588.3 120.5,587.6 127.2,586.7 134,585.7 140.8,584.6 147.5,583.3 154.2,581.9 161,580.3 167.8,578.6 174.5,576.8 181.2,574.9 188,572.8 194.8,570.6 201.5,568.2 208.2,565.7 215,563.1 221.8,560.4 228.5,557.5 235.2,554.5 242,551.3 248.8,548 255.5,544.6 262.2,541 269,537.3 275.8,533.5 282.5,529.5 289.2,525.4 296,521.2 302.8,516.8 309.5,512.3 316.2,507.7 323,502.9 329.8,498 336.5,493 343.2,487.8 350,482.5 356.8,477.1 363.5,471.5 370.2,465.8 377,459.9 383.8,453.9 390.5,447.8 397.2,441.6 404,435.2 410.8,428.7 417.5,422 424.2,415.2 431,408.3 437.8,401.3 444.5,394.1 451.2,386.8 458,379.3 464.8,371.7 471.5,364 478.2,356.1 485,348.1 491.8,340 498.5,331.7 505.2,323.3 512,314.8 518.8,306.1 525.5,297.3 532.2,288.4 539,279.3 545.8,270.1 552.5,260.8 559.2,251.3 566,241.7 572.8,232 579.5,222.1 586.2,212.1 593,201.9 599.8,191.6 606.5,181.2 613.2,170.7 620,160" fill="none" stroke="#F6F1E4" stroke-width="3.4"/>
+<polyline points="252.8,584.7 576.8,264.7" fill="none" stroke="#E9C46A" stroke-width="3.4"/>
+<circle cx="414.8" cy="424.7" r="9" fill="#E9C46A"/>
+</g>
+</svg>

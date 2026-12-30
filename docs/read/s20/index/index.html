@@ -1,0 +1,132 @@
+<!doctype html>
+<!--
+  The template of a page of the reader. `mhb site pages` (tamnd/math3-agent)
+  fills each  field and writes the result under site/read/ (and
+  site/vi/read/ for Vietnamese). Pages under site/ are never edited by hand.
+  This file is not deployed.
+
+  Fields: lang, title, description, canonical, alternates (the hreflang
+  links), home, home_label, skip, breadcrumbs_label, breadcrumbs, languages
+  (the links to the other languages), dark, volume_code, volume_title, toc,
+  toc_label, body, pager, footer, byline, licence, edition, font (the
+  regular face to preload), page_class (vol-page on the page of a volume,
+  shelf-page on /read/, else empty).
+-->
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>索引: S20 数列与级数: Math 3.0</title>
+<meta name="description" content="索引 每个术语链接到其出现的节。粗体节是术语定义所在处。 符号 二阶差分 1.3 从起始值开始的数学归纳法 8.4 公差 2.1 公比 4.1 利用所有更早情形的归纳法 8.5 卡西尼恒等式 7.4, 8.5 发散级数 10.3 四面体数 9.5 大项与小项 4.3 奥雷姆的分组 10.3 差分数列 1.3 ...">
+<meta name="color-scheme" content="light">
+<meta name="theme-color" content="#ffffff">
+<script src="/math3-zh-cn/js/theme.js?v=633878c387"></script>
+<link rel="canonical" href="https://math3.tamnd.com/zh-cn/read/s20/index/">
+<link rel="alternate" hreflang="en" href="https://math3.tamnd.com/read/s20/index/">
+<link rel="alternate" hreflang="zh-CN" href="https://math3.tamnd.com/zh-cn/read/s20/index/">
+<link rel="alternate" hreflang="x-default" href="https://math3.tamnd.com/read/s20/index/">
+<link rel="icon" href="/math3-zh-cn/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="/math3-zh-cn/fonts/libertinus-serif-regular.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/math3-zh-cn/katex/katex.css?v=c3f977bb52">
+<link rel="stylesheet" href="/math3-zh-cn/css/math3.css?v=613d522e01">
+<link rel="stylesheet" href="/math3-zh-cn/css/read.css?v=b2f2d30c12">
+<link rel="stylesheet" href="/math3-zh-cn/read/code-a6d4343f.css">
+<link rel="stylesheet" href="/math3-zh-cn/read/covers-7be48488.css">
+<script src="/math3-zh-cn/read/build.js?v=e5d7709452" defer></script>
+<script src="/math3-zh-cn/read/nav.js?v=9a3c330c10" defer></script>
+</head>
+<body class="reading ">
+<a class="skip" href="#main">跳到正文</a>
+<header class="masthead">
+  <div class="wrap masthead-in">
+    <a class="wordmark" href="/math3-zh-cn/" aria-label="Math 3.0，首页">Math&#8202;<span>3.0</span></a>
+    <nav aria-label="面包屑导航"><ol class="crumbs"><li><a href="/math3-zh-cn/">首页</a></li><li><a href="/math3-zh-cn/read/">阅读</a></li><li><a href="/math3-zh-cn/read/s20/">S20 数列与级数</a></li><li><span aria-current="page">索引</span></li></ol></nav>
+    <nav class="langs" aria-label="语言"><a href="https://math3.tamnd.com/read/s20/index/" hreflang="en" lang="en">English</a></nav>
+    <button type="button" class="theme-switch" aria-pressed="false" hidden><span class="disc" aria-hidden="true"></span>深色</button>
+  </div>
+</header>
+<div class="wrap page">
+  <nav class="toc" aria-label="目录"><p class="toc-head"><a href="/math3-zh-cn/read/s20/">S20 数列与级数</a></p><ol class="toc-list"><li class="toc-front"><a href="/math3-zh-cn/read/s20/s20-how-to-use/">如何使用本书</a></li><li class="toc-front"><a href="/math3-zh-cn/read/s20/s20-how-to-use/#sec-s20-are-you-ready">你准备好了吗？</a></li><li class="toc-front"><a href="/math3-zh-cn/read/s20/s20-for-teachers/">给教师和家长的说明</a></li><li class="toc-chapter"><a href="/math3-zh-cn/read/s20/number-patterns/"><span class="num">1</span> 数字规律及其规则</a></li><li class="toc-chapter"><a href="/math3-zh-cn/read/s20/arithmetic-sequences/"><span class="num">2</span> 相同的步长：等差数列</a></li><li class="toc-chapter"><a href="/math3-zh-cn/read/s20/gauss-sum/"><span class="num">3</span> 高斯如何计算 1 + 2 + … + 100？</a></li><li class="toc-chapter"><a href="/math3-zh-cn/read/s20/geometric-sequences/"><span class="num">4</span> 相同的倍数：等比数列</a></li><li class="toc-chapter"><a href="/math3-zh-cn/read/s20/geometric-sums/"><span class="num">5</span> 等比数列的求和：储蓄与贷款</a></li><li class="toc-chapter"><a href="/math3-zh-cn/read/s20/sigma-notation/"><span class="num">6</span> 求和记号</a></li><li class="toc-chapter"><a href="/math3-zh-cn/read/s20/recursion-fibonacci/"><span class="num">7</span> 由前一项得到后一项：递归与斐波那契数列</a></li><li class="toc-chapter"><a href="/math3-zh-cn/read/s20/proof-by-induction/"><span class="num">8</span> 多米诺骨牌原理：数学归纳法</a></li><li class="toc-chapter"><a href="/math3-zh-cn/read/s20/squares-and-cubes/"><span class="num">9</span> 平方和与立方和</a></li><li class="toc-chapter"><a href="/math3-zh-cn/read/s20/infinite-sums/"><span class="num">10</span> 无穷和可以是有限的吗？</a></li><li class="toc-chapter"><a href="/math3-zh-cn/read/s20/infinite-geometric-series/"><span class="num">11</span> 无穷等比级数</a></li><li class="toc-back"><a href="/math3-zh-cn/read/s20/s20-milestone-check/">附录 A：阶段检测</a></li><li class="toc-back"><a href="/math3-zh-cn/read/s20/s20-how-to-use/#sec-s20-answers">附录 B：阶段检测答案</a></li><li class="toc-index"><a href="/math3-zh-cn/read/s20/index/" aria-current="page">索引</a></li></ol></nav>
+  <main id="main" class="prose">
+<h1 id="index">索引</h1>
+<div class="index">
+<p>每个术语链接到其出现的节。粗体节是术语定义所在处。</p>
+<p><span class="idxletter">符号</span></p>
+<p>二阶差分 <strong><a href="/math3-zh-cn/read/s20/number-patterns/npt-differences/#idx-4">1.3</a></strong></p>
+<p>从起始值开始的数学归纳法 <strong><a href="/math3-zh-cn/read/s20/proof-by-induction/dmn-sums/#thm-dmn-from-m">8.4</a></strong></p>
+<p>公差 <strong><a href="/math3-zh-cn/read/s20/arithmetic-sequences/ari-same-step/#idx-9">2.1</a></strong></p>
+<p>公比 <strong><a href="/math3-zh-cn/read/s20/geometric-sequences/gsq-same-factor/#idx-15">4.1</a></strong></p>
+<p>利用所有更早情形的归纳法 <strong><a href="/math3-zh-cn/read/s20/proof-by-induction/dmn-pitfalls/#thm-dmn-strong">8.5</a></strong></p>
+<p>卡西尼恒等式 <strong><a href="/math3-zh-cn/read/s20/recursion-fibonacci/rcs-counting/#thm-rcs-cassini">7.4</a></strong>, <strong><a href="/math3-zh-cn/read/s20/proof-by-induction/dmn-pitfalls/#thm-dmn-cassini">8.5</a></strong></p>
+<p>发散级数 <strong><a href="/math3-zh-cn/read/s20/infinite-sums/inf-zeno/#idx-53">10.3</a></strong></p>
+<p>四面体数 <strong><a href="/math3-zh-cn/read/s20/squares-and-cubes/sqc-mixed/#idx-48">9.5</a></strong></p>
+<p>大项与小项 <strong><a href="/math3-zh-cn/read/s20/geometric-sequences/gsq-ratio-sign/#thm-gsq-size">4.3</a></strong></p>
+<p>奥雷姆的分组 <strong><a href="/math3-zh-cn/read/s20/infinite-sums/inf-zeno/#thm-inf-oresme">10.3</a></strong></p>
+<p>差分数列 <strong><a href="/math3-zh-cn/read/s20/number-patterns/npt-differences/#idx-3">1.3</a></strong></p>
+<p>常二阶差分 <strong><a href="/math3-zh-cn/read/s20/number-patterns/npt-differences/#thm-npt-second">1.3</a></strong></p>
+<p>平方锥数 <strong><a href="/math3-zh-cn/read/s20/squares-and-cubes/sqc-squares-guess/#idx-45">9.2</a></strong></p>
+<p>年金 <strong><a href="/math3-zh-cn/read/s20/geometric-sums/gsm-formula/#idx-20">5.3</a></strong></p>
+<p>年金的价值 <strong><a href="/math3-zh-cn/read/s20/geometric-sums/gsm-formula/#thm-gsm-annuity">5.3</a></strong></p>
+<p>年金的现值 <strong><a href="/math3-zh-cn/read/s20/geometric-sums/gsm-loans/#thm-gsm-present">5.4</a></strong></p>
+<p>归纳假设 <strong><a href="/math3-zh-cn/read/s20/proof-by-induction/dmn-patterns/#idx-40">8.2</a></strong></p>
+<p>归纳原理 <strong><a href="/math3-zh-cn/read/s20/proof-by-induction/dmn-patterns/#thm-dmn-principle">8.2</a></strong></p>
+<p>归纳基础 <strong><a href="/math3-zh-cn/read/s20/proof-by-induction/dmn-patterns/#idx-38">8.2</a></strong></p>
+<p>归纳步骤 <strong><a href="/math3-zh-cn/read/s20/proof-by-induction/dmn-patterns/#idx-39">8.2</a></strong></p>
+<p>循环小数是分数 <strong><a href="/math3-zh-cn/read/s20/infinite-geometric-series/igs-formula/#thm-igs-fraction">11.2</a></strong></p>
+<p>抛物线段 <strong><a href="/math3-zh-cn/read/s20/infinite-geometric-series/igs-formula/#thm-igs-parabola">11.3</a></strong></p>
+<p>按固定比率增长的付款 <strong><a href="/math3-zh-cn/read/s20/geometric-sums/gsm-formula/#thm-gsm-growing">5.3</a></strong></p>
+<p>数列 <strong><a href="/math3-zh-cn/read/s20/number-patterns/npt-lists/#idx-0">1.1</a></strong></p>
+<p>数列的项 <strong><a href="/math3-zh-cn/read/s20/number-patterns/npt-lists/#idx-1">1.1</a></strong></p>
+<p>数学归纳法 <strong><a href="/math3-zh-cn/read/s20/proof-by-induction/dmn-patterns/#idx-37">8.2</a></strong></p>
+<p>斐波那契数列 <strong><a href="/math3-zh-cn/read/s20/recursion-fibonacci/rcs-rules/#idx-32">7.2</a></strong></p>
+<p>无穷等比级数 <strong><a href="/math3-zh-cn/read/s20/infinite-geometric-series/igs-formula/#idx-59">11.1</a></strong></p>
+<p>无穷等比级数的和 <strong><a href="/math3-zh-cn/read/s20/infinite-geometric-series/igs-formula/#thm-igs-sum">11.1</a></strong></p>
+<p>无穷级数 <strong><a href="/math3-zh-cn/read/s20/infinite-sums/inf-zeno/#idx-49">10.2</a></strong></p>
+<p>无穷级数的和 <strong><a href="/math3-zh-cn/read/s20/infinite-sums/inf-zeno/#idx-51">10.2</a></strong></p>
+<p>有和的级数的项 <strong><a href="/math3-zh-cn/read/s20/infinite-sums/inf-no-sum/#thm-inf-term-test">10.4</a></strong></p>
+<p>有界的部分和 <strong><a href="/math3-zh-cn/read/s20/infinite-sums/inf-no-sum/#thm-inf-bounded">10.5</a></strong></p>
+<p>比内公式 <strong><a href="/math3-zh-cn/read/s20/recursion-fibonacci/rcs-golden/#thm-rcs-binet">7.5</a></strong></p>
+<p>比较判别法 <strong><a href="/math3-zh-cn/read/s20/infinite-sums/inf-no-sum/#thm-inf-compare">10.5</a></strong></p>
+<p>永续年金 <strong><a href="/math3-zh-cn/read/s20/infinite-geometric-series/igs-bounce/#idx-63">11.5</a></strong></p>
+<p>永续年金的价值 <strong><a href="/math3-zh-cn/read/s20/infinite-geometric-series/igs-bounce/#thm-igs-perpetuity">11.5</a></strong></p>
+<p>求和指标 <strong><a href="/math3-zh-cn/read/s20/sigma-notation/sig-symbol/#idx-27">6.1</a></strong></p>
+<p>求和记号 <strong><a href="/math3-zh-cn/read/s20/sigma-notation/sig-symbol/#idx-26">6.1</a></strong></p>
+<p>现值 <strong><a href="/math3-zh-cn/read/s20/geometric-sums/gsm-loans/#idx-23">5.4</a></strong></p>
+<p>用数学归纳法证明高斯和 <strong><a href="/math3-zh-cn/read/s20/proof-by-induction/dmn-patterns/#thm-dmn-gauss">8.2</a></strong></p>
+<p>等差数列 <strong><a href="/math3-zh-cn/read/s20/arithmetic-sequences/ari-same-step/#idx-8">2.1</a></strong></p>
+<p>等差数列是一次函数 <strong><a href="/math3-zh-cn/read/s20/arithmetic-sequences/ari-graphs/#thm-ari-linear">2.3</a></strong></p>
+<p>等差级数 <strong><a href="/math3-zh-cn/read/s20/gauss-sum/gau-story/#idx-12">3.3</a></strong></p>
+<p>等差级数的和 <strong><a href="/math3-zh-cn/read/s20/gauss-sum/gau-story/#thm-gau-sum">3.3</a></strong></p>
+<p>等比数列 <strong><a href="/math3-zh-cn/read/s20/geometric-sequences/gsq-same-factor/#idx-14">4.1</a></strong></p>
+<p>等比级数 <strong><a href="/math3-zh-cn/read/s20/geometric-sums/gsm-formula/#idx-18">5.1</a></strong></p>
+<p>等比级数的和 <strong><a href="/math3-zh-cn/read/s20/geometric-sums/gsm-formula/#thm-gsm-sum">5.1</a></strong></p>
+<p>芝诺级数 <strong><a href="/math3-zh-cn/read/s20/infinite-sums/inf-zeno/#thm-inf-halves">10.2</a></strong></p>
+<p>裂项和 <strong><a href="/math3-zh-cn/read/s20/sigma-notation/sig-telescoping/#idx-28">6.5</a></strong></p>
+<p>裂项和折叠起来 <strong><a href="/math3-zh-cn/read/s20/sigma-notation/sig-telescoping/#thm-sig-telescope">6.5</a></strong></p>
+<p>调和级数发散 <strong><a href="/math3-zh-cn/read/s20/infinite-sums/inf-zeno/#thm-inf-harmonic">10.3</a></strong></p>
+<p>还款表 <strong><a href="/math3-zh-cn/read/s20/geometric-sums/gsm-loans/#idx-25">5.4</a></strong></p>
+<p>递减数列 <strong><a href="/math3-zh-cn/read/s20/number-patterns/npt-behaviour/#idx-7">1.5</a></strong></p>
+<p>递增数列 <strong><a href="/math3-zh-cn/read/s20/number-patterns/npt-behaviour/#idx-6">1.5</a></strong></p>
+<p>递推公式 <strong><a href="/math3-zh-cn/read/s20/recursion-fibonacci/rcs-rules/#idx-30">7.1</a></strong></p>
+<p>通项公式 <strong><a href="/math3-zh-cn/read/s20/recursion-fibonacci/rcs-rules/#idx-31">7.1</a></strong></p>
+<p>部分和 <strong><a href="/math3-zh-cn/read/s20/infinite-sums/inf-zeno/#idx-50">10.2</a></strong></p>
+<p>黄金比 <strong><a href="/math3-zh-cn/read/s20/recursion-fibonacci/rcs-golden/#idx-34">7.5</a></strong></p>
+<p><span class="idxletter">N</span></p>
+<p>前 n 个平方和 <strong><a href="/math3-zh-cn/read/s20/squares-and-cubes/sqc-squares-guess/#thm-sqc-squares">9.2</a></strong></p>
+<p>前 n 个立方的和 <strong><a href="/math3-zh-cn/read/s20/squares-and-cubes/sqc-telescoping/#thm-sqc-cubes">9.4</a></strong></p>
+<p>前 n 项和 <strong><a href="/math3-zh-cn/read/s20/gauss-sum/gau-story/#idx-11">3.3</a></strong></p>
+<p>第 n 项 <strong><a href="/math3-zh-cn/read/s20/number-patterns/npt-lists/#idx-2">1.2</a></strong>, <strong><a href="/math3-zh-cn/read/s20/geometric-sequences/gsq-same-factor/#thm-gsq-nth">4.2</a></strong></p>
+</div>
+
+  </main>
+  <nav class="pager" aria-label="上一页和下一页"><a class="prev" rel="prev" href="/math3-zh-cn/read/s20/s20-milestone-check/"><span class="pager-word">上一页</span> <span class="pager-title">附录 A：阶段检测</span></a></nav>
+</div>
+<footer class="colophon">
+  <div class="wrap colophon-in">
+    <p class="wordmark small">Math&#8202;<span>3.0</span></p>
+    <p><span data-built="于 {date} 从 math3-handbook {commit} 构建。">从 <a href="https://github.com/tamnd/math3-handbook">math3-handbook</a> 构建。</span> 作者：Duc-Tam Nguyen。</p>
+    <p class="fine">正文与插图：CC BY-NC-SA 4.0。</p>
+  </div>
+</footer>
+</body>
+</html>

@@ -1,0 +1,190 @@
+<!doctype html>
+<!--
+  The template of a page of the reader. `mhb site pages` (tamnd/math3-agent)
+  fills each  field and writes the result under site/read/ (and
+  site/vi/read/ for Vietnamese). Pages under site/ are never edited by hand.
+  This file is not deployed.
+
+  Fields: lang, title, description, canonical, alternates (the hreflang
+  links), home, home_label, skip, breadcrumbs_label, breadcrumbs, languages
+  (the links to the other languages), dark, volume_code, volume_title, toc,
+  toc_label, body, pager, footer, byline, licence, edition, font (the
+  regular face to preload), page_class (vol-page on the page of a volume,
+  shelf-page on /read/, else empty).
+-->
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>1 点、线与角: S7 图形、面积与体积: Math 3.0</title>
+<meta name="description" content="1 点、线与角 在一个晴朗的傍晚，小兰、本和金坐在灯塔旁的海滩上。最初的星星出来了。金指着四颗明亮的星星，用手指在它们之间画出笔直的路径。“一个筝形，”她说。本看着灯塔。它的灯射出一道长长的光束，直冲天空。看 图 1.1。 图 1.1. 夜晚的大海上空。金用笔直的路径连接四颗星星 A、B、C 和 ...">
+<meta name="color-scheme" content="light">
+<meta name="theme-color" content="#ffffff">
+<script src="/math3-zh-cn/js/theme.js?v=633878c387"></script>
+<link rel="canonical" href="https://math3.tamnd.com/zh-cn/read/s7/points-lines-angles/">
+<link rel="alternate" hreflang="en" href="https://math3.tamnd.com/read/s7/points-lines-angles/">
+<link rel="alternate" hreflang="zh-CN" href="https://math3.tamnd.com/zh-cn/read/s7/points-lines-angles/">
+<link rel="alternate" hreflang="x-default" href="https://math3.tamnd.com/read/s7/points-lines-angles/">
+<link rel="icon" href="/math3-zh-cn/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="/math3-zh-cn/fonts/libertinus-serif-regular.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/math3-zh-cn/katex/katex.css?v=c3f977bb52">
+<link rel="stylesheet" href="/math3-zh-cn/css/math3.css?v=613d522e01">
+<link rel="stylesheet" href="/math3-zh-cn/css/read.css?v=b2f2d30c12">
+<link rel="stylesheet" href="/math3-zh-cn/read/code-a6d4343f.css">
+<link rel="stylesheet" href="/math3-zh-cn/read/covers-0b942e6a.css">
+<script src="/math3-zh-cn/read/build.js?v=e5d7709452" defer></script>
+<script src="/math3-zh-cn/read/nav.js?v=9a3c330c10" defer></script>
+</head>
+<body class="reading ">
+<a class="skip" href="#main">跳到正文</a>
+<header class="masthead">
+  <div class="wrap masthead-in">
+    <a class="wordmark" href="/math3-zh-cn/" aria-label="Math 3.0，首页">Math&#8202;<span>3.0</span></a>
+    <nav aria-label="面包屑导航"><ol class="crumbs"><li><a href="/math3-zh-cn/">首页</a></li><li><a href="/math3-zh-cn/read/">阅读</a></li><li><a href="/math3-zh-cn/read/s7/">S7 图形、面积与体积</a></li><li><span aria-current="page"><span class="num">1</span> 点、线与角</span></li></ol></nav>
+    <nav class="langs" aria-label="语言"><a href="https://math3.tamnd.com/read/s7/points-lines-angles/" hreflang="en" lang="en">English</a></nav>
+    <button type="button" class="theme-switch" aria-pressed="false" hidden><span class="disc" aria-hidden="true"></span>深色</button>
+  </div>
+</header>
+<div class="wrap page">
+  <nav class="toc" aria-label="目录"><p class="toc-head"><a href="/math3-zh-cn/read/s7/">S7 图形、面积与体积</a></p><ol class="toc-list"><li class="toc-front"><a href="/math3-zh-cn/read/s7/s7-how-to-use/">如何使用本书</a></li><li class="toc-front"><a href="/math3-zh-cn/read/s7/s7-how-to-use/#sec-s7-are-you-ready">你准备好了吗？</a></li><li class="toc-front"><a href="/math3-zh-cn/read/s7/s7-for-parents/">给家长和教师的说明</a></li><li class="toc-chapter"><a href="/math3-zh-cn/read/s7/points-lines-angles/" aria-current="page"><span class="num">1</span> 点、线与角</a><ol><li><a href="/math3-zh-cn/read/s7/points-lines-angles/pla-points-and-lines/"><span class="num">1.1</span> 点、线段、直线与射线</a></li><li><a href="/math3-zh-cn/read/s7/points-lines-angles/pla-points-and-lines/#sec-pla-angles"><span class="num">1.2</span> 角：转了多少</a></li><li><a href="/math3-zh-cn/read/s7/points-lines-angles/pla-points-and-lines/#sec-pla-right-angles"><span class="num">1.3</span> 直角与角的检验器</a></li><li><a href="/math3-zh-cn/read/s7/points-lines-angles/pla-points-and-lines/#sec-pla-perpendicular-parallel"><span class="num">1.4</span> 垂直与平行的直线</a></li><li><a href="/math3-zh-cn/read/s7/points-lines-angles/pla-points-and-lines/#sec-pla-turns"><span class="num">1.5</span> 转动与方向</a></li><li><a href="/math3-zh-cn/read/s7/points-lines-angles/#notes">注记</a></li><li><a href="/math3-zh-cn/read/s7/points-lines-angles/#summary">小结</a></li><li><a href="/math3-zh-cn/read/s7/points-lines-angles/pla-points-and-lines/#exercises-1">习题</a></li></ol></li><li class="toc-chapter"><a href="/math3-zh-cn/read/s7/measuring-angles/"><span class="num">2</span> 测量角：度与量角器</a></li><li class="toc-chapter"><a href="/math3-zh-cn/read/s7/family-of-shapes/"><span class="num">3</span> 三角形和四边形：图形的家族树</a></li><li class="toc-chapter"><a href="/math3-zh-cn/read/s7/folding-and-turning/"><span class="num">4</span> 折叠与旋转：对称</a></li><li class="toc-chapter"><a href="/math3-zh-cn/read/s7/perimeter/"><span class="num">5</span> 周长：绕一周的长度</a></li><li class="toc-chapter"><a href="/math3-zh-cn/read/s7/area-of-rectangles/"><span class="num">6</span> 需要多少个方格才能铺满？长方形的面积</a></li><li class="toc-chapter"><a href="/math3-zh-cn/read/s7/cut-and-move/"><span class="num">7</span> 剪拼与移动：平行四边形、三角形和梯形</a></li><li class="toc-chapter"><a href="/math3-zh-cn/read/s7/around-a-circle/"><span class="num">8</span> 绕圆一周有多长？</a></li><li class="toc-chapter"><a href="/math3-zh-cn/read/s7/area-of-a-circle/"><span class="num">9</span> 给圆涂色需要多少涂料？</a></li><li class="toc-chapter"><a href="/math3-zh-cn/read/s7/volume-of-boxes/"><span class="num">10</span> 正方体与盒子：体积</a></li><li class="toc-chapter"><a href="/math3-zh-cn/read/s7/nets-and-surface-area/"><span class="num">11</span> 展开盒子：展开图与表面积</a></li><li class="toc-back"><a href="/math3-zh-cn/read/s7/s7-milestone-check/">附录 A：里程碑检测</a></li><li class="toc-back"><a href="/math3-zh-cn/read/s7/s7-how-to-use/#sec-s7-answers">附录 B：测试答案</a></li><li class="toc-notation"><a href="/math3-zh-cn/read/s7/notation/">记号</a></li><li class="toc-index"><a href="/math3-zh-cn/read/s7/notation/#index">索引</a></li></ol></nav>
+  <main id="main" class="prose">
+<h1 id="sec-points-lines-angles"><span class="num">1</span> 点、线与角</h1>
+<p>在一个晴朗的傍晚，小兰、本和金坐在灯塔旁的海滩上。最初的星星出来了。金指着四颗明亮的星星，用手指在它们之间画出笔直的路径。“一个筝形，”她说。本看着灯塔。它的灯射出一道长长的光束，直冲天空。看 <a href="#fig-pla-opening">图 1.1</a>。</p>
+<figure id="fig-pla-opening" class="fig fig-w100">
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape" version="1.1" viewBox="0 0 377.86 145.2" width="378" height="145" class="fig-img" role="img" aria-label="A night sky. Four stars A, B, C and D are joined by straight paths into a kite. A lighthouse on the left sends a straight beam up into the sky. The sea is at the bottom." data-fig="s7-pla-opening">
+<defs>
+<path id="s7-pla-opening--font_1_2716" d="M.17799378 .079071048 .2619934 .22418213C.2689972 .23719788 .27598573 .24119568 .29899598 .24119568H.49899293L.5239868 .07206726C.5249939 .06907654 .5249939 .06607056 .5249939 .063064578 .5249939 .041046144 .5089874 .032043458 .47599793 .029037476L.44799806 .027038575C.44400025 .027038575 .44099427 .024032593 .43998719 .019042969L.43798829 .000045776369 .43899537-.001953125C.47499085-.0009613037 .5289917 .000045776369 .56599429 .000045776369 .6049957 .000045776369 .6439972-.0009613037 .67900088-.001953125L.68099978 .000045776369 .68299868 .019042969C.6839905 .024032593 .6799927 .027038575 .6749878 .027038575L.6649933 .028045655C.6269989 .032043458 .61099246 .047058107 .6049957 .08609009L.5130005 .6281891C.5099945 .64720156 .5069885 .6582031 .49299623 .6582031 .47898866 .6582031 .46998597 .64920046 .45399476 .6221924L.13899231 .10209656C.101989749 .04005432 .07398987 .030044556 .03199768 .027038575 .026992798 .027038575 .023986817 .024032593 .022994996 .019042969L.019989014 .000045776369 .020996094-.001953125C.056991579-.0009613037 .07299805 .000045776369 .10998535 .000045776369 .14898682 .000045776369 .19999695-.0009613037 .23498535-.001953125L.23799134 .000045776369 .23999024 .019042969C.24099732 .024032593 .23799134 .027038575 .23399353 .027038575L.20698548 .029037476C.18199158 .031036377 .17098999 .041046144 .17098999 .05606079 .17098999 .063064578 .17298889 .07107544 .17799378 .079071048M.32398988 .28320313C.30799867 .28320313 .30099488 .28520204 .30099488 .29019166 .30099488 .29219056 .3019867 .29418946 .30299378 .29618836L.44799806 .5502014H.44999696L.4909973 .28320313H.32398988Z"/>
+<path id="s7-pla-opening--font_1_2717" d="M.023986817 .019042969 .019989014 .000045776369 .021987915-.001953125C.066986087-.0009613037 .10598755 .000045776369 .14399719 .000045776369 .18199158 .000045776369 .19499207-.001953125 .2809906-.001953125 .47200013-.001953125 .5419922 .09806824 .5589905 .18412781 .56199648 .1971283 .5629883 .20913697 .5629883 .22114563 .5629883 .29418946 .5149994 .3381958 .44699098 .36019898V.36219789C.5 .3872223 .5519867 .43927003 .56199648 .4933319 .56399539 .5053406 .56599429 .51734927 .56599429 .530365 .56599429 .5884247 .5329895 .64746096 .38598634 .64746096 .35198976 .64746096 .30799867 .6454468 .2689972 .6454468 .23199463 .6454468 .19299317 .64645388 .147995 .64746096L.14498902 .6454468 .14099121 .62545779C.14099121 .62145999 .14199829 .618454 .14698792 .618454L.1749878 .6164551C.20799256 .6144409 .21899414 .6104431 .21899414 .5924225 .21899414 .5874176 .21899414 .5814209 .21699524 .57440188L.11898804 .07106018C.11199951 .03604126 .101989749 .032043458 .06098938 .029037476L.03199768 .027038575C.026992798 .027038575 .024993897 .024032593 .023986817 .019042969M.24798584 .3321991H.31399537C.4269867 .3321991 .47399903 .275177 .47399903 .20213318 .47399903 .19012451 .47299195 .17811585 .46998597 .16511536 .45498658 .09207153 .4149933 .032043458 .2689972 .032043458 .21299744 .032043458 .19699097 .041046144 .19699097 .0640564 .19699097 .0680542 .19699097 .07305908 .19799805 .078063968L.24798584 .3321991M.2939911 .57040408C.2999878 .60343936 .3019867 .6134491 .38598634 .6134491 .43299867 .6134491 .48999024 .5904236 .48999024 .5163574 .48999024 .5053406 .4889984 .494339 .48599244 .48132325 .46899415 .39624024 .40499879 .36621095 .32499696 .36621095H.2539978L.2939911 .57040408Z"/>
+<path id="s7-pla-opening--font_1_2718" d="M.2689972-.009765625C.3619995-.009765625 .45700074 .036224367 .5389862 .12522888 .5359955 .13421631 .5309906 .14021302 .519989 .14021302 .43699647 .06222534 .36499024 .031219483 .27598573 .031219483 .1559906 .031219483 .10598755 .13322449 .10598755 .25021363 .10598755 .27720643 .10899353 .30621339 .11399841 .33421327 .1539917 .5372009 .30599977 .62120059 .38198854 .62120059 .5149994 .62120059 .5549927 .54019168 .5629883 .45420838L.59199526 .45820619C.59298709 .5101929 .59498599 .55918887 .6009979 .6131897 .5469971 .6161957 .5179901 .6582031 .3999939 .6582031 .24099732 .6582031 .06498718 .5121918 .026992798 .31521607 .021987915 .2902069 .019989014 .2662201 .019989014 .24121094 .019989014 .10821533 .09498596-.009765625 .2689972-.009765625Z"/>
+<path id="s7-pla-opening--font_1_2719" d="M.022994996 .018035889 .019989014 .000045776369 .021987915-.001953125C.066986087-.0009613037 .10499573 .000045776369 .14399719 .000045776369 .18099976 .000045776369 .21798706-.001953125 .31698609-.001953125 .45298768-.001953125 .6439972 .062057496 .69099429 .3082428 .69599917 .33125306 .69799807 .3542633 .69799807 .37528993 .69799807 .5303955 .58699038 .64746096 .42599488 .64746096 .36499024 .64746096 .30799867 .6454468 .2689972 .6454468 .23199463 .6454468 .19299317 .64645388 .147995 .64746096L.14498902 .6454468 .14199829 .6264496C.14099121 .62145999 .14399719 .618454 .14898682 .618454L.1749878 .6164551C.20698548 .6144562 .21899414 .6104431 .21899414 .59043887 .21899414 .58543398 .21798706 .579422 .21699524 .5724182L.11999512 .07406616C.11399841 .042053224 .09498596 .031036377 .06098938 .029037476L.03199768 .027038575C.027999878 .027038575 .023986817 .023040772 .022994996 .018035889M.19699097 .07307434 .29499818 .5744324C.3019867 .6094513 .33599855 .6134491 .3829956 .6134491 .5499878 .6134491 .6069946 .4993744 .6069946 .37428285 .6069946 .3442688 .60398867 .3142395 .59799197 .28422547 .5589905 .08207703 .42900086 .032043458 .2939911 .032043458 .21398926 .032043458 .19599915 .03904724 .19599915 .060058595 .19599915 .0640564 .19599915 .06806946 .19699097 .07307434Z"/>
+</defs>
+<path transform="matrix(1,0,0,-1,-1.8675995,-2.458992)" stroke-width=".89664" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#1f2328" d="M7.2611-139.04106H374.34336"/>
+<path transform="matrix(-1,-0,0,1,7.33261,136.58206)" d="M3.67467 0 1.36707 .84497 2.14548 0 1.36707-.84497Z" fill="#1f2328"/>
+<path transform="matrix(-1,-0,0,1,7.33261,136.58206)" stroke-width=".82547" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#1f2328" d="M3.67467 0 1.36707 .84497 2.14548 0 1.36707-.84497Z"/>
+<path transform="matrix(1,0,0,-1,370.53663,136.58206)" d="M3.67467 0 1.36707 .84497 2.14548 0 1.36707-.84497Z" fill="#1f2328"/>
+<path transform="matrix(1,0,0,-1,370.53663,136.58206)" stroke-width=".82547" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#1f2328" d="M3.67467 0 1.36707 .84497 2.14548 0 1.36707-.84497Z"/>
+<path transform="matrix(1,0,0,-1,-1.8675995,-2.458992)" stroke-width=".49814" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#6b7280" d="M17.09302-145.41927C17.09302-145.41927 21.6974-142.86815 23.47122-142.86815 25.24506-142.86815 29.87755-145.41927 29.87755-145.41927"/>
+<path transform="matrix(1,0,0,-1,-1.8675995,-2.458992)" stroke-width=".49814" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#6b7280" d="M42.63353-145.41927C42.63353-145.41927 47.2379-142.86815 49.01173-142.86815 50.78557-142.86815 55.41805-145.41927 55.41805-145.41927"/>
+<path transform="matrix(1,0,0,-1,-1.8675995,-2.458992)" stroke-width=".49814" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#6b7280" d="M68.17403-145.41927C68.17403-145.41927 72.80652-142.86815 74.58035-142.86815 76.35417-142.86815 80.95856-145.41927 80.95856-145.41927"/>
+<path transform="matrix(1,0,0,-1,-1.8675995,-2.458992)" stroke-width=".49814" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#6b7280" d="M93.74309-145.41927C93.74309-145.41927 98.35098-142.86815 100.12085-142.86815 101.8907-142.86815 106.49907-145.41927 106.49907-145.41927"/>
+<path transform="matrix(1,0,0,-1,-1.8675995,-2.458992)" stroke-width=".49814" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#6b7280" d="M119.28316-145.41927C119.28316-145.41927 123.89143-142.86815 125.66136-142.86815 127.43127-142.86815 132.03955-145.41927 132.03955-145.41927"/>
+<path transform="matrix(1,0,0,-1,-1.8675995,-2.458992)" stroke-width=".49814" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#6b7280" d="M144.82364-145.41927C144.82364-145.41927 149.43195-142.86815 151.20186-142.86815 152.97179-142.86815 157.58007-145.41927 157.58007-145.41927"/>
+<path transform="matrix(1,0,0,-1,-1.8675995,-2.458992)" stroke-width=".49814" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#6b7280" d="M170.36415-145.41927C170.36415-145.41927 174.96854-142.86815 176.74236-142.86815 178.51619-142.86815 183.14868-145.41927 183.14868-145.41927"/>
+<path transform="matrix(1,0,0,-1,-1.8675995,-2.458992)" stroke-width=".49814" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#6b7280" d="M195.90467-145.41927C195.90467-145.41927 200.53716-142.86815 202.31098-142.86815 204.08481-142.86815 208.68918-145.41927 208.68918-145.41927"/>
+<path transform="matrix(1,0,0,-1,-1.8675995,-2.458992)" stroke-width=".49814" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#6b7280" d="M221.44516-145.41927C221.44516-145.41927 226.07765-142.86815 227.85149-142.86815 229.62532-142.86815 234.22969-145.41927 234.22969-145.41927"/>
+<path transform="matrix(1,0,0,-1,-1.8675995,-2.458992)" stroke-width=".49814" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#6b7280" d="M247.01422-145.41927C247.01422-145.41927 251.62212-142.86815 253.39199-142.86815 255.16184-142.86815 259.7702-145.41927 259.7702-145.41927"/>
+<path transform="matrix(1,0,0,-1,-1.8675995,-2.458992)" stroke-width=".49814" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#6b7280" d="M272.55473-145.41927C272.55473-145.41927 277.16264-142.86815 278.9325-142.86815 280.70237-142.86815 285.3107-145.41927 285.3107-145.41927"/>
+<path transform="matrix(1,0,0,-1,-1.8675995,-2.458992)" stroke-width=".49814" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#6b7280" d="M298.0952-145.41927C298.0952-145.41927 302.69923-142.86815 304.473-142.86815 306.24678-142.86815 310.8793-145.41927 310.8793-145.41927"/>
+<path transform="matrix(1,0,0,-1,-1.8675995,-2.458992)" stroke-width=".49814" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#6b7280" d="M323.63575-145.41927C323.63575-145.41927 328.23973-142.86815 330.0135-142.86815 331.78727-142.86815 336.41984-145.41927 336.41984-145.41927"/>
+<path transform="matrix(1,0,0,-1,-1.8675995,-2.458992)" stroke-width=".49814" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#6b7280" d="M349.1758-145.41927C349.1758-145.41927 353.80873-142.86815 355.58256-142.86815 357.35639-142.86815 361.9603-145.41927 361.9603-145.41927"/>
+<path transform="matrix(1,0,0,-1,-1.8675995,-2.458992)" stroke-width="1.39478" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#1f4e8a" d="M206.13808-21.51529 262.3213-47.0558"/>
+<path transform="matrix(1,0,0,-1,-1.8675995,-2.458992)" stroke-width="1.39478" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#1f4e8a" d="M262.3213-47.0558 234.22969-93.0627"/>
+<path transform="matrix(1,0,0,-1,-1.8675995,-2.458992)" stroke-width="1.39478" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#1f4e8a" d="M234.22969-93.0627 175.46681-67.49408"/>
+<path transform="matrix(1,0,0,-1,-1.8675995,-2.458992)" stroke-width="1.39478" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#1f4e8a" d="M175.46681-67.49408 206.13808-21.51529"/>
+<path transform="matrix(1,0,0,-1,-1.8675995,-2.458992)" d="M315.98197-23.04605 315.01829-25.34239 312.58006-25.5405 314.45124-27.12791 313.88417-29.53758 315.98197-28.23349 318.07936-29.53758 317.5127-27.12791 319.38346-25.5405 316.9171-25.34239Z" fill="#dde4ed"/>
+<path transform="matrix(1,0,0,-1,-1.8675995,-2.458992)" stroke-width=".49814" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#1f2328" d="M315.98197-23.04605 315.01829-25.34239 312.58006-25.5405 314.45124-27.12791 313.88417-29.53758 315.98197-28.23349 318.07936-29.53758 317.5127-27.12791 319.38346-25.5405 316.9171-25.34239Z"/>
+<path transform="matrix(1,0,0,-1,-1.8675995,-2.458992)" d="M338.97093-76.70671 338.00724-78.97452 335.56947-79.1726 337.4406-80.78857 336.87355-83.1697 338.97093-81.89415 341.06874-83.1697 340.50169-80.78857 342.37284-79.1726 339.9065-78.97452Z" fill="#dde4ed"/>
+<path transform="matrix(1,0,0,-1,-1.8675995,-2.458992)" stroke-width=".49814" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#1f2328" d="M338.97093-76.70671 338.00724-78.97452 335.56947-79.1726 337.4406-80.78857 336.87355-83.1697 338.97093-81.89415 341.06874-83.1697 340.50169-80.78857 342.37284-79.1726 339.9065-78.97452Z"/>
+<path transform="matrix(1,0,0,-1,-1.8675995,-2.458992)" d="M88.6123-17.94383 87.67673-20.2112 85.21039-20.40973 87.08156-22.0257 86.5145-24.40681 88.6123-23.13126 90.7097-24.40681 90.14264-22.0257 92.0138-20.40973 89.576-20.2112Z" fill="#dde4ed"/>
+<path transform="matrix(1,0,0,-1,-1.8675995,-2.458992)" stroke-width=".49814" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#1f2328" d="M88.6123-17.94383 87.67673-20.2112 85.21039-20.40973 87.08156-22.0257 86.5145-24.40681 88.6123-23.13126 90.7097-24.40681 90.14264-22.0257 92.0138-20.40973 89.576-20.2112Z"/>
+<path transform="matrix(1,0,0,-1,-1.8675995,-2.458992)" d="M290.44148-102.24722 289.47779-104.51501 287.03999-104.71312 288.9107-106.32907 288.31556-108.7102 290.44148-107.43463 292.53926-108.7102 291.9722-106.32907 293.84294-104.71312 291.37705-104.51501Z" fill="#dde4ed"/>
+<path transform="matrix(1,0,0,-1,-1.8675995,-2.458992)" stroke-width=".49814" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#1f2328" d="M290.44148-102.24722 289.47779-104.51501 287.03999-104.71312 288.9107-106.32907 288.31556-108.7102 290.44148-107.43463 292.53926-108.7102 291.9722-106.32907 293.84294-104.71312 291.37705-104.51501Z"/>
+<path transform="matrix(1,0,0,-1,-1.8675995,-2.458992)" d="M206.13808-15.9027 204.63544-19.47458 200.78023-19.78601 203.72841-22.309 202.82137-26.079 206.13808-24.0664 209.42624-26.079 208.54732-22.309 211.46738-19.78601 207.61217-19.47458Z" fill="#9ab0ca"/>
+<path transform="matrix(1,0,0,-1,-1.8675995,-2.458992)" stroke-width=".49814" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#1f2328" d="M206.13808-15.9027 204.63544-19.47458 200.78023-19.78601 203.72841-22.309 202.82137-26.079 206.13808-24.0664 209.42624-26.079 208.54732-22.309 211.46738-19.78601 207.61217-19.47458Z"/>
+<path transform="matrix(1,0,0,-1,-1.8675995,-2.458992)" d="M262.3213-41.44319 260.8472-45.01466 256.992-45.3265 259.91206-47.84952 259.03315-51.6195 262.3213-49.6069 265.63804-51.6195 264.73097-47.84952 267.67875-45.3265 263.82395-45.01466Z" fill="#9ab0ca"/>
+<path transform="matrix(1,0,0,-1,-1.8675995,-2.458992)" stroke-width=".49814" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#1f2328" d="M262.3213-41.44319 260.8472-45.01466 256.992-45.3265 259.91206-47.84952 259.03315-51.6195 262.3213-49.6069 265.63804-51.6195 264.73097-47.84952 267.67875-45.3265 263.82395-45.01466Z"/>
+<path transform="matrix(1,0,0,-1,-1.8675995,-2.458992)" d="M234.22969-87.42154 232.7556-90.99344 228.87227-91.30531 231.82003-93.82787 230.91298-97.59831 234.22969-95.5857 237.5464-97.59831 236.63936-93.82787 239.58712-91.30531 235.70378-90.99344Z" fill="#9ab0ca"/>
+<path transform="matrix(1,0,0,-1,-1.8675995,-2.458992)" stroke-width=".49814" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#1f2328" d="M234.22969-87.42154 232.7556-90.99344 228.87227-91.30531 231.82003-93.82787 230.91298-97.59831 234.22969-95.5857 237.5464-97.59831 236.63936-93.82787 239.58712-91.30531 235.70378-90.99344Z"/>
+<path transform="matrix(1,0,0,-1,-1.8675995,-2.458992)" d="M175.46681-61.88104 173.99272-65.45294 170.13751-65.7648 173.05715-68.2878 172.17865-72.0578 175.46681-70.0452 178.78351-72.0578 177.87606-68.2878 180.82424-65.7648 176.96901-65.45294Z" fill="#9ab0ca"/>
+<path transform="matrix(1,0,0,-1,-1.8675995,-2.458992)" stroke-width=".49814" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#1f2328" d="M175.46681-61.88104 173.99272-65.45294 170.13751-65.7648 173.05715-68.2878 172.17865-72.0578 175.46681-70.0452 178.78351-72.0578 177.87606-68.2878 180.82424-65.7648 176.96901-65.45294Z"/>
+<path transform="matrix(1,0,0,-1,-1.8675995,-2.458992)" d="M34.97977-139.04106H65.62292L57.96916-87.93195H42.63353Z" fill="#ffffff"/>
+<path transform="matrix(1,0,0,-1,-1.8675995,-2.458992)" stroke-width=".89664" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#1f2328" d="M34.97977-139.04106H65.62292L57.96916-87.93195H42.63353Z"/>
+<path transform="matrix(1,0,0,-1,-1.8675995,-2.458992)" d="M37.27611-123.70543H63.32657L61.79582-113.50056H38.80685Z" fill="#9ab0ca"/>
+<path transform="matrix(1,0,0,-1,-1.8675995,-2.458992)" stroke-width=".49814" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#1f2328" d="M37.27611-123.70543H63.32657L61.79582-113.50056H38.80685Z"/>
+<path transform="matrix(1,0,0,-1,-1.8675995,-2.458992)" d="M40.59282-101.99202H60.0103L58.98952-94.33826H41.61317Z" fill="#9ab0ca"/>
+<path transform="matrix(1,0,0,-1,-1.8675995,-2.458992)" stroke-width=".49814" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#1f2328" d="M40.59282-101.99202H60.0103L58.98952-94.33826H41.61317Z"/>
+<path transform="matrix(1,0,0,-1,-1.8675995,-2.458992)" d="M41.35796-87.93195H59.24472V-72.62486H41.35796Z" fill="#dde4ed"/>
+<path transform="matrix(1,0,0,-1,-1.8675995,-2.458992)" stroke-width=".79701" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#1f2328" d="M41.35796-87.93195H59.24472V-72.62486H41.35796Z"/>
+<path transform="matrix(1,0,0,-1,-1.8675995,-2.458992)" d="M38.80685-72.62486H61.79582L50.3154-61.11588Z" fill="#9ab0ca"/>
+<path transform="matrix(1,0,0,-1,-1.8675995,-2.458992)" stroke-width=".79701" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#1f2328" d="M38.80685-72.62486H61.79582L50.3154-61.11588Z"/>
+<path transform="matrix(1,0,0,-1,-1.8675995,-2.458992)" stroke-width="1.59404" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#1f4e8a" d="M50.3154-80.27817 143.17488-25.82271"/>
+<path transform="matrix(.86258,-.50583,-.50583,-.86258,139.18102,24.610608)" d="M4.66731 0 1.73978 1.06982 2.72728 0 1.73978-1.06982Z" fill="#1f4e8a"/>
+<path transform="matrix(.86258,-.50583,-.50583,-.86258,139.18102,24.610608)" stroke-width="1.04909" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#1f4e8a" d="M4.66731 0 1.73978 1.06982 2.72728 0 1.73978-1.06982Z"/>
+<path transform="matrix(1,0,0,-1,-1.8675995,-2.458992)" d="M53.37689-80.27817C53.37689-78.58736 52.00623-77.21667 50.3154-77.21667 48.62457-77.21667 47.25389-78.58736 47.25389-80.27817 47.25389-81.969 48.62457-83.33968 50.3154-83.33968 52.00623-83.33968 53.37689-81.969 53.37689-80.27817ZM50.3154-80.27817" fill="#1f4e8a"/>
+<path transform="matrix(1,0,0,-1,-1.8675995,-2.458992)" stroke-width=".49814" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#1f2328" d="M53.37689-80.27817C53.37689-78.58736 52.00623-77.21667 50.3154-77.21667 48.62457-77.21667 47.25389-78.58736 47.25389-80.27817 47.25389-81.969 48.62457-83.33968 50.3154-83.33968 52.00623-83.33968 53.37689-81.969 53.37689-80.27817ZM50.3154-80.27817"/>
+<use data-text="&#x1d434;" xlink:href="#s7-pla-opening--font_1_2716" transform="matrix(11.955168,0,0,-11.955168,200.06819,11.357605)" fill="#1f2328"/>
+<use data-text="&#x1d435;" xlink:href="#s7-pla-opening--font_1_2717" transform="matrix(11.955168,0,0,-11.955168,268.12849,48.452409)" fill="#1f2328"/>
+<use data-text="&#x1d436;" xlink:href="#s7-pla-opening--font_1_2718" transform="matrix(11.955168,0,0,-11.955168,228.64998,106.117008)" fill="#1f2328"/>
+<use data-text="&#x1d437;" xlink:href="#s7-pla-opening--font_1_2719" transform="matrix(11.955168,0,0,-11.955168,157.3405,68.8907)" fill="#1f2328"/>
+</svg>
+<figcaption><span class="fig-n">图 1.1.</span> 夜晚的大海上空。金用笔直的路径连接四颗星星 A、B、C 和 D，组成一个筝形。灯塔的灯向天空射出一道笔直的光束。海面的边缘横贯底部。 <a class="fig-src" href="https://github.com/tamnd/math3-handbook/blob/main/figs/S7/s7-pla-opening.py">源文件</a></figcaption>
+</figure>
+<p>“你的路径到星星就停了，”本说。“光束从灯那里开始，但没有停。它一直伸向天空。”小兰看着海面的边缘。“而且大海没有起点，也没有终点。它向左延伸，也向右延伸。”</p>
+<p>三个孩子看到了三种笔直的路径。一种两端都停，一种只在一端停，还有一种永不停下。在本章中，你要给每一种起个名字。然后你看看两条路径相遇时会发生什么。它们会形成一个拐角，可能很尖，也可能很宽。在数学里，这就是角。角是本书中所有图形的起点。</p>
+<h2>学习目标</h2>
+<p>在本章中，你要学会：</p>
+<ul>
+<li>给点、线段、直线和射线命名，并画出它们；</li>
+<li>说出角是什么：绕顶点从一条边转到另一条边的转动量；</li>
+<li>用纸做一个直角检验器，并用它把角分为锐角、直角、钝角和平角；</li>
+<li>找出互相垂直或平行的直线，并用直尺和三角尺画出它们；</li>
+<li>描述一次转动：四分之一周角、半周角、四分之三周角或周角，顺时针或逆时针。</li>
+</ul>
+<h3>开始之前</h3>
+<p>你已经认识三角形、正方形和长方形，并能找出它们的边和角（S1，第 10 章）。你能用直尺以厘米和毫米为单位测量长度（S2，第 9 章和 S6，第 8 章）。你会看钟表，也知道分针一小时转一圈（S2，第 11 章）。手边备好一把直尺、一支削尖的铅笔、一张纸片和一把三角尺。</p>
+<div class="box note">
+<p><span class="box-title">致家长</span></p>
+<p>本章给本书中每个图形的各个部分命名。孩子把角认识为一个转动量，而不是两条线。这个概念是第 2 章的基础，在第 2 章中孩子以度为单位测量转动。一个常见错误是认为边更长的角比边更短的角更大。另一个错误是只有当一条边平放在纸面上时，才把一个角叫作直角。第 3 节的折叠纸片检验器能帮助克服这两个错误，因为孩子可以把它放在任何方向的任何角上。在家里，请孩子找一找厨房、街道和钟表上的直角、平行线和转动。</p>
+</div>
+<nav class="in-chapter" aria-label="本章内容">
+<p class="label">本章内容</p>
+<ol>
+<li><a href="/math3-zh-cn/read/s7/points-lines-angles/pla-points-and-lines/"><span class="num">1.1</span> 点、线段、直线与射线</a></li>
+<li><a href="/math3-zh-cn/read/s7/points-lines-angles/pla-points-and-lines/#sec-pla-angles"><span class="num">1.2</span> 角：转了多少</a></li>
+<li><a href="/math3-zh-cn/read/s7/points-lines-angles/pla-points-and-lines/#sec-pla-right-angles"><span class="num">1.3</span> 直角与角的检验器</a></li>
+<li><a href="/math3-zh-cn/read/s7/points-lines-angles/pla-points-and-lines/#sec-pla-perpendicular-parallel"><span class="num">1.4</span> 垂直与平行的直线</a></li>
+<li><a href="/math3-zh-cn/read/s7/points-lines-angles/pla-points-and-lines/#sec-pla-turns"><span class="num">1.5</span> 转动与方向</a></li>
+<li><a href="/math3-zh-cn/read/s7/points-lines-angles/#notes">注记</a></li>
+<li><a href="/math3-zh-cn/read/s7/points-lines-angles/#summary">小结</a></li>
+<li><a href="/math3-zh-cn/read/s7/points-lines-angles/pla-points-and-lines/#exercises-1">习题</a></li>
+</ol>
+</nav>
+<section class="chapter-part" id="notes">
+<h2 id="notes-1">注记</h2>
+<div class="box note">
+<p><span class="box-title">你知道吗？</span></p>
+<p>本章中的名称都很古老。大约 2300 年前，亚历山大的欧几里得写了一本几何书《几何原本》[<a href="/math3-zh-cn/read/s7/points-lines-angles/pla-points-and-lines/#ref-1-oconnor1999c">O’Connor 和 Robertson 1999</a>]。它以一组定义开头。第一条说，点是没有部分的东西。第二条说，线是有长度而没有宽度的东西。后面的定义说明了直角是什么：当一条直线立在另一条直线上，并使旁边两个角相等时，它们各自都是直角。钝角大于直角，锐角小于直角。列表中的最后一条定义说，平行线位于同一平面内，无论向两个方向画多长都永不相交 [<a href="/math3-zh-cn/read/s7/points-lines-angles/pla-points-and-lines/#ref-1-joyce1996c">Joyce 1996</a>]。这些就是本章的定义。2000 多年来，人们一直用《几何原本》学习几何。</p>
+</div>
+<h3>后续内容</h3>
+<p>在第 2 章中，你用量角器以度为单位测量角，并看到三角形的三个角总是构成一个平角。在第 3 章中，你按角给三角形分类，并按平行边给四边形分类。在第 4 章中，你再次折叠图形，找出它们的对称轴。在第 7 章中，图形的高是一条垂直于底的线段。在 S12 中，你会像欧几里得那样，从一小组初始事实出发证明关于角和平行线的结论。</p>
+<h3>给陪孩子阅读的成年人</h3>
+<p>关于儿童如何学习几何的研究表明，他们起初通过外形认识图形，后来才通过组成部分和性质认识图形 [<a href="/math3-zh-cn/read/s7/points-lines-angles/pla-points-and-lines/#ref-1-clements2014">Clements 和 Sarama 2014</a>]。本章让孩子认识各个组成部分：点、线段、角以及直线之间的关系。对角是一个转动量这一观念，许多孩子都觉得难，因为静态的图片把转动隐藏了起来。像本章所做的那样，让孩子用身体、门和钟表的指针表演转动。关于折纸和身体转动的课程见 [<a href="/math3-zh-cn/read/s7/points-lines-angles/pla-points-and-lines/#ref-1-vandewalle2019">de Walle 等 2019</a>]。机器人游戏很适合在乘车旅行时玩：一个人念卡片，另一个人在地图上找出路线。</p>
+</section>
+<section class="chapter-part" id="summary">
+<h2 id="summary-1">小结</h2>
+<ul>
+<li>点标记一个位置。我们用一个小圆点表示它，并用一个大写字母给它命名。</li>
+<li>线段是两点之间的笔直路径。它有两个端点和一个长度。直线向两个方向无限延伸。射线从一个点开始，向一个方向无限延伸；命名时把起点写在前面。</li>
+<li>经过两点恰好有一条直线。</li>
+<li>当 <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>n</mi></mrow><annotation encoding="application/x-tex">n</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.4306em;"></span><span class="mord mathnormal">n</span></span></span></span> 个点中没有三点在同一条直线上时，它们给出 <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>n</mi><mo>×</mo><mo stretchy="false">(</mo><mi>n</mi><mo>−</mo><mn>1</mn><mo stretchy="false">)</mo><mo>÷</mo><mn>2</mn></mrow><annotation encoding="application/x-tex">n \times (n - 1) \div 2</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.6667em;vertical-align:-0.0833em;"></span><span class="mord mathnormal">n</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">×</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="katex-base"><span class="katex-strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mopen">(</span><span class="mord mathnormal">n</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">−</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="katex-base"><span class="katex-strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mord">1</span><span class="mclose">)</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">÷</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="katex-base"><span class="katex-strut" style="height:0.6444em;"></span><span class="mord">2</span></span></span></span> 条线段（<a href="/math3-zh-cn/read/s7/points-lines-angles/pla-points-and-lines/#prop-pla-count-segments">命题 1.2</a>）。</li>
+<li>角由从同一点（顶点）出发的两条射线组成。它的大小是从一条边到另一条边的转动量。边的长度不会改变它。</li>
+<li>平角是半个周角：它的两条边构成一条直线。直角是平角的一半。围绕一点的四个直角构成一个周角（<a href="/math3-zh-cn/read/s7/points-lines-angles/pla-points-and-lines/#prop-pla-four-right">命题 1.5</a>）。</li>
+<li>锐角小于直角。钝角大于直角且小于平角。折叠纸片检验器可以把它们分类。</li>
+<li>垂直的直线相交成直角。两条直线相交处的四个角中，如果有一个是直角，那么四个都是直角（<a href="/math3-zh-cn/read/s7/points-lines-angles/pla-points-and-lines/#prop-pla-one-right-four">命题 1.7</a>）。</li>
+<li>平行线永不相交，它们之间的间隔保持不变。沿直尺滑动的三角尺可以画出平行线。</li>
+<li>一次转动有大小和方向：四分之一周角、半周角、四分之三周角或周角，顺时针或逆时针。顺时针转四分之三周角结束的位置，与逆时针转四分之一周角结束的位置相同（<a href="/math3-zh-cn/read/s7/points-lines-angles/pla-points-and-lines/#prop-pla-three-quarters">命题 1.10</a>）。</li>
+</ul>
+</section>
+<p class="page-src"><a href="https://github.com/tamnd/math3-handbook/blob/main/i18n/zh-cn/S7-shapes-area-and-volume/01-points-lines-angles/index.md">本页源文件</a></p>
+  </main>
+  <nav class="pager" aria-label="上一页和下一页"><a class="prev" rel="prev" href="/math3-zh-cn/read/s7/s7-for-parents/"><span class="pager-word">上一页</span> <span class="pager-title">给家长和教师的说明</span></a><a class="next" rel="next" href="/math3-zh-cn/read/s7/points-lines-angles/pla-points-and-lines/"><span class="pager-word">下一页</span> <span class="pager-title"><span class="num">1.1</span> 点、线段、直线与射线</span></a></nav>
+</div>
+<footer class="colophon">
+  <div class="wrap colophon-in">
+    <p class="wordmark small">Math&#8202;<span>3.0</span></p>
+    <p><span data-built="于 {date} 从 math3-handbook {commit} 构建。">从 <a href="https://github.com/tamnd/math3-handbook">math3-handbook</a> 构建。</span> 作者：Duc-Tam Nguyen。</p>
+    <p class="fine">正文与插图：CC BY-NC-SA 4.0。</p>
+  </div>
+</footer>
+</body>
+</html>

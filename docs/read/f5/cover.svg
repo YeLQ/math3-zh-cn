@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 1000" width="700" height="1000">
+<!-- The cover of F5 Computability, drawn by mhb/cover.py of tamnd/math3-agent from content/F5-computability/volume.yaml. -->
+<rect width="700" height="1000" fill="#1E3552"/>
+<g stroke-linecap="round" stroke-linejoin="round">
+<circle cx="350" cy="370" r="238" fill="none" stroke="#566678" stroke-width="2"/>
+<circle cx="350" cy="280" r="145" fill="none" stroke="#A4AAAD" stroke-width="2.4"/>
+<circle cx="440" cy="370" r="145" fill="none" stroke="#A4AAAD" stroke-width="2.4"/>
+<circle cx="350" cy="460" r="145" fill="none" stroke="#A4AAAD" stroke-width="2.4"/>
+<circle cx="260" cy="370" r="145" fill="none" stroke="#A4AAAD" stroke-width="2.4"/>
+<circle cx="350" cy="370" r="11" fill="#E9C46A"/>
+</g>
+</svg>

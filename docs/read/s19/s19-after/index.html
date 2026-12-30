@@ -1,0 +1,75 @@
+<!doctype html>
+<!--
+  The template of a page of the reader. `mhb site pages` (tamnd/math3-agent)
+  fills each  field and writes the result under site/read/ (and
+  site/vi/read/ for Vietnamese). Pages under site/ are never edited by hand.
+  This file is not deployed.
+
+  Fields: lang, title, description, canonical, alternates (the hreflang
+  links), home, home_label, skip, breadcrumbs_label, breadcrumbs, languages
+  (the links to the other languages), dark, volume_code, volume_title, toc,
+  toc_label, body, pager, footer, byline, licence, edition, font (the
+  regular face to preload), page_class (vol-page on the page of a volume,
+  shelf-page on /read/, else empty).
+-->
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>附录 C：接下来学什么: S19 三角函数: Math 3.0</title>
+<meta name="description" content="附录 C：接下来学什么 你现在能求出任意三角形的边和角，测量无法到达的高度和距离，并用振幅、周期和相位描述一个波。你能由和角公式证明正弦和余弦的恒等式，并解由它们给出的方程。这些技能通向三条道路。 S23 向量与复数 第 3 章把按方位角行进的一段旅程分解为向东的一部分和向北的一部分。S23 ...">
+<meta name="color-scheme" content="light">
+<meta name="theme-color" content="#ffffff">
+<script src="/math3-zh-cn/js/theme.js?v=633878c387"></script>
+<link rel="canonical" href="https://math3.tamnd.com/zh-cn/read/s19/s19-after/">
+<link rel="alternate" hreflang="en" href="https://math3.tamnd.com/read/s19/s19-after/">
+<link rel="alternate" hreflang="zh-CN" href="https://math3.tamnd.com/zh-cn/read/s19/s19-after/">
+<link rel="alternate" hreflang="x-default" href="https://math3.tamnd.com/read/s19/s19-after/">
+<link rel="icon" href="/math3-zh-cn/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="/math3-zh-cn/fonts/libertinus-serif-regular.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/math3-zh-cn/katex/katex.css?v=c3f977bb52">
+<link rel="stylesheet" href="/math3-zh-cn/css/math3.css?v=613d522e01">
+<link rel="stylesheet" href="/math3-zh-cn/css/read.css?v=b2f2d30c12">
+<link rel="stylesheet" href="/math3-zh-cn/read/code-a6d4343f.css">
+<link rel="stylesheet" href="/math3-zh-cn/read/covers-10bec3bb.css">
+<script src="/math3-zh-cn/read/build.js?v=e5d7709452" defer></script>
+<script src="/math3-zh-cn/read/nav.js?v=9a3c330c10" defer></script>
+</head>
+<body class="reading ">
+<a class="skip" href="#main">跳到正文</a>
+<header class="masthead">
+  <div class="wrap masthead-in">
+    <a class="wordmark" href="/math3-zh-cn/" aria-label="Math 3.0，首页">Math&#8202;<span>3.0</span></a>
+    <nav aria-label="面包屑导航"><ol class="crumbs"><li><a href="/math3-zh-cn/">首页</a></li><li><a href="/math3-zh-cn/read/">阅读</a></li><li><a href="/math3-zh-cn/read/s19/">S19 三角函数</a></li><li><span aria-current="page">附录 C：接下来学什么</span></li></ol></nav>
+    <nav class="langs" aria-label="语言"><a href="https://math3.tamnd.com/read/s19/s19-after/" hreflang="en" lang="en">English</a></nav>
+    <button type="button" class="theme-switch" aria-pressed="false" hidden><span class="disc" aria-hidden="true"></span>深色</button>
+  </div>
+</header>
+<div class="wrap page">
+  <nav class="toc" aria-label="目录"><p class="toc-head"><a href="/math3-zh-cn/read/s19/">S19 三角函数</a></p><ol class="toc-list"><li class="toc-front"><a href="/math3-zh-cn/read/s19/s19-how-to-use/">如何使用本书</a></li><li class="toc-front"><a href="/math3-zh-cn/read/s19/s19-how-to-use/#sec-s19-are-you-ready">你准备好了吗？</a></li><li class="toc-front"><a href="/math3-zh-cn/read/s19/s19-for-teachers/">给教师和家长的说明</a></li><li class="toc-chapter"><a href="/math3-zh-cn/read/s19/right-triangles/"><span class="num">1</span> 相似的直角三角形：正弦、余弦与正切</a></li><li class="toc-chapter"><a href="/math3-zh-cn/read/s19/special-angles/"><span class="num">2</span> 特殊角与精确值</a></li><li class="toc-chapter"><a href="/math3-zh-cn/read/s19/heights-distances/"><span class="num">3</span> 高度与距离</a></li><li class="toc-chapter"><a href="/math3-zh-cn/read/s19/sine-cosine-laws/"><span class="num">4</span> 正弦定理与余弦定理</a></li><li class="toc-chapter"><a href="/math3-zh-cn/read/s19/any-angle/"><span class="num">5</span> 绕圆一周：任意大小的角</a></li><li class="toc-chapter"><a href="/math3-zh-cn/read/s19/radians/"><span class="num">6</span> 弧度：用弧度量角</a></li><li class="toc-chapter"><a href="/math3-zh-cn/read/s19/waves/"><span class="num">7</span> 波：正弦与余弦的图象</a></li><li class="toc-chapter"><a href="/math3-zh-cn/read/s19/identities/"><span class="num">8</span> <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mrow><mi>sin</mi><mo>⁡</mo></mrow><mn>2</mn></msup><mi>x</mi><mo>+</mo><msup><mrow><mi>cos</mi><mo>⁡</mo></mrow><mn>2</mn></msup><mi>x</mi><mo>=</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">\sin^2 x + \cos^2 x = 1</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.9552em;vertical-align:-0.0833em;"></span><span class="mop"><span class="mop">sin</span><span class="msupsub"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:0.8719em;"><span style="top:-3.1208em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mtight">2</span></span></span></span></span></span></span></span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mord mathnormal">x</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">+</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="katex-base"><span class="katex-strut" style="height:0.8141em;"></span><span class="mop"><span class="mop">cos</span><span class="msupsub"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:0.8141em;"><span style="top:-3.063em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mtight">2</span></span></span></span></span></span></span></span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mord mathnormal">x</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="katex-base"><span class="katex-strut" style="height:0.6444em;"></span><span class="mord">1</span></span></span></span> 与其他恒等式</a></li><li class="toc-chapter"><a href="/math3-zh-cn/read/s19/addition-formulas/"><span class="num">9</span> 和角公式</a></li><li class="toc-chapter"><a href="/math3-zh-cn/read/s19/double-half-angles/"><span class="num">10</span> 二倍角与半角</a></li><li class="toc-chapter"><a href="/math3-zh-cn/read/s19/inverse-trig/"><span class="num">11</span> 反三角函数</a></li><li class="toc-chapter"><a href="/math3-zh-cn/read/s19/trig-equations/"><span class="num">12</span> 解三角方程</a></li><li class="toc-back"><a href="/math3-zh-cn/read/s19/s19-milestone-check/">附录 A：里程碑检查</a></li><li class="toc-back"><a href="/math3-zh-cn/read/s19/s19-how-to-use/#sec-s19-answers">附录 B：里程碑检查的答案</a></li><li class="toc-back"><a href="/math3-zh-cn/read/s19/s19-after/" aria-current="page">附录 C：接下来学什么</a></li><li class="toc-notation"><a href="/math3-zh-cn/read/s19/notation/">记号</a></li><li class="toc-index"><a href="/math3-zh-cn/read/s19/notation/#index">索引</a></li></ol></nav>
+  <main id="main" class="prose">
+<h1 id="sec-s19-after">附录 C：接下来学什么</h1>
+<p>你现在能求出任意三角形的边和角，测量无法到达的高度和距离，并用振幅、周期和相位描述一个波。你能由和角公式证明正弦和余弦的恒等式，并解由它们给出的方程。这些技能通向三条道路。</p>
+<h2>S23 向量与复数</h2>
+<p>第 3 章把按方位角行进的一段旅程分解为向东的一部分和向北的一部分。S23 把这样的旅程称为向量，并逐个分量地相加向量。第 4 章的余弦定理变为数量积，它求出两个向量之间的夹角。复数是平面上的一个点，极坐标形式用一个长度和一个角来表示它。于是第 9 章的和角公式表明：两个复数相乘时，把长度相乘、把角相加。棣莫弗公式随之得出，还有单位根，即正多边形各顶点所对应的数。</p>
+<h3>S24 预备微积分</h3>
+<p>第 6 章发现，对于小的弧度角，<span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>sin</mi><mo>⁡</mo><mi>x</mi></mrow><annotation encoding="application/x-tex">\sin x</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.6679em;"></span><span class="mop">sin</span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mord mathnormal">x</span></span></span></span> 接近于 <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>x</mi></mrow><annotation encoding="application/x-tex">x</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.4306em;"></span><span class="mord mathnormal">x</span></span></span></span>。S24 问曲线在某一点有多陡，并把这个事实用于正弦的图象。它还画出极坐标下的曲线，其中点由距离和角确定，以及用时间画出的曲线，例如旋转轮子上一点的路径。S24 要求能一眼认出的函数清单中，就包括第 7 章的波和第 11 章的反函数。</p>
+<h3>N1 微积分</h3>
+<p>正弦曲线在 <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>x</mi></mrow><annotation encoding="application/x-tex">x</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.4306em;"></span><span class="mord mathnormal">x</span></span></span></span> 处的斜率是 <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>cos</mi><mo>⁡</mo><mi>x</mi></mrow><annotation encoding="application/x-tex">\cos x</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.4306em;"></span><span class="mop">cos</span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mord mathnormal">x</span></span></span></span>，余弦曲线的斜率是 <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo>−</mo><mi>sin</mi><mo>⁡</mo><mi>x</mi></mrow><annotation encoding="application/x-tex">-\sin x</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.7512em;vertical-align:-0.0833em;"></span><span class="mord">−</span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mop">sin</span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mord mathnormal">x</span></span></span></span>。N1 用第 6 章的小角和第 9 章的和角公式证明这一点。然后，正弦曲线一个拱下方的面积恰好是 2，而第 11 章的反正切作为曲线 <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>y</mi><mo>=</mo><mfrac><mn>1</mn><mrow><mn>1</mn><mo>+</mo><msup><mi>x</mi><mn>2</mn></msup></mrow></mfrac></mrow><annotation encoding="application/x-tex">y = \frac{1}{1 + x^2}</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.625em;vertical-align:-0.1944em;"></span><span class="mord mathnormal" style="margin-right:0.0359em;">y</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="katex-base"><span class="katex-strut" style="height:1.2484em;vertical-align:-0.4033em;"></span><span class="mord"><span class="mopen nulldelimiter"></span><span class="mfrac"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.8451em;"><span style="top:-2.655em;"><span class="pstrut" style="height:3em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mtight">1</span><span class="mbin mtight">+</span><span class="mord mtight"><span class="mord mathnormal mtight">x</span><span class="msupsub"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:0.7463em;"><span style="top:-2.786em;margin-right:0.0714em;"><span class="pstrut" style="height:2.5em;"></span><span class="katex-sizing reset-size3 size1 mtight"><span class="mord mtight">2</span></span></span></span></span></span></span></span></span></span></span><span style="top:-3.23em;"><span class="pstrut" style="height:3em;"></span><span class="frac-line" style="border-bottom-width:0.04em;"></span></span><span style="top:-3.394em;"><span class="pstrut" style="height:3em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mtight">1</span></span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.4033em;"><span></span></span></span></span></span><span class="mclose nulldelimiter"></span></span></span></span></span> 下方的面积出现。</p>
+<h3>以后</h3>
+<p>第 7 章的波相加成更复杂的波。傅里叶分析把任何重复的信号，例如一个音符，写成正弦与余弦之和，它是声音和图像压缩的基础。在竞赛几何中，正弦定理和面积公式是解决许多问题的工具。在球面（例如地球）上，有一套自己的三角学，水手和飞行员用它来寻找最短航线。</p>
+<h3>给重新开始学习的成年人</h3>
+<p>如果你是为了重新学习数学而拿起这本书，你现在可以用几个角和一段长度求出一个高度、一个宽度或一个距离。当三角形没有直角时，使用正弦定理或余弦定理。当计算器给出奇怪的答案时，检查它处于度还是弧度模式。当一个量重复出现时，例如潮汐、白昼或交流电，就求它的振幅和周期。</p>
+<p class="page-src"><a href="https://github.com/tamnd/math3-handbook/blob/main/i18n/zh-cn/S19-trigonometry/99-back/03-s19-after.md">本页源文件</a></p>
+  </main>
+  <nav class="pager" aria-label="上一页和下一页"><a class="prev" rel="prev" href="/math3-zh-cn/read/s19/s19-milestone-check/"><span class="pager-word">上一页</span> <span class="pager-title">附录 A：里程碑检查</span></a><a class="next" rel="next" href="/math3-zh-cn/read/s19/notation/"><span class="pager-word">下一页</span> <span class="pager-title">记号</span></a></nav>
+</div>
+<footer class="colophon">
+  <div class="wrap colophon-in">
+    <p class="wordmark small">Math&#8202;<span>3.0</span></p>
+    <p><span data-built="于 {date} 从 math3-handbook {commit} 构建。">从 <a href="https://github.com/tamnd/math3-handbook">math3-handbook</a> 构建。</span> 作者：Duc-Tam Nguyen。</p>
+    <p class="fine">正文与插图：CC BY-NC-SA 4.0。</p>
+  </div>
+</footer>
+</body>
+</html>

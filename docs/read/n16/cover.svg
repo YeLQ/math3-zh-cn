@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 1000" width="700" height="1000">
+<!-- The cover of N16 Ergodic Theory, drawn by mhb/cover.py of tamnd/math3-agent from content/N16-ergodic-theory/volume.yaml. -->
+<rect width="700" height="1000" fill="#4E1721"/>
+<g stroke-linecap="round" stroke-linejoin="round">
+<polyline points="70,590 630,590" fill="none" stroke="#B69E9A" stroke-width="2"/>
+<polygon points="80,590 147.5,590 147.5,587.6 80,587.6" fill="none" stroke="#7A5054" stroke-width="1.8"/>
+<polygon points="147.5,590 215,590 215,576.6 147.5,576.6" fill="none" stroke="#7A5054" stroke-width="1.8"/>
+<polygon points="147.5,590 215,590 215,587.6 147.5,587.6" fill="#623138" stroke="#B69E9A" stroke-width="1.8"/>
+<polygon points="215,590 282.5,590 282.5,553 215,553" fill="none" stroke="#7A5054" stroke-width="1.8"/>
+<polygon points="215,590 282.5,590 282.5,576.6 215,576.6" fill="#623138" stroke="#B69E9A" stroke-width="1.8"/>
+<polygon points="282.5,590 350,590 350,514 282.5,514" fill="none" stroke="#7A5054" stroke-width="1.8"/>
+<polygon points="282.5,590 350,590 350,553 282.5,553" fill="#623138" stroke="#B69E9A" stroke-width="1.8"/>
+<polygon points="350,590 417.5,590 417.5,457.2 350,457.2" fill="none" stroke="#7A5054" stroke-width="1.8"/>
+<polygon points="350,590 417.5,590 417.5,514 350,514" fill="#623138" stroke="#B69E9A" stroke-width="1.8"/>
+<polygon points="417.5,590 485,590 485,380.5 417.5,380.5" fill="none" stroke="#7A5054" stroke-width="1.8"/>
+<polygon points="417.5,590 485,590 485,457.2 417.5,457.2" fill="#623138" stroke="#B69E9A" stroke-width="1.8"/>
+<polygon points="485,590 552.5,590 552.5,282 485,282" fill="none" stroke="#7A5054" stroke-width="1.8"/>
+<polygon points="485,590 552.5,590 552.5,380.5 485,380.5" fill="#623138" stroke="#B69E9A" stroke-width="1.8"/>
+<polygon points="552.5,590 620,590 620,160 552.5,160" fill="none" stroke="#7A5054" stroke-width="1.8"/>
+<polygon points="552.5,590 620,590 620,282 552.5,282" fill="#623138" stroke="#B69E9A" stroke-width="1.8"/>
+<polyline points="80,590 86.8,590 93.5,590 100.2,589.9 107,589.8 113.8,589.6 120.5,589.3 127.2,589 134,588.6 140.8,588.2 147.5,587.6 154.2,587 161,586.3 167.8,585.4 174.5,584.5 181.2,583.5 188,582.3 194.8,581 201.5,579.7 208.2,578.2 215,576.6 221.8,574.8 228.5,572.9 235.2,570.9 242,568.8 248.8,566.5 255.5,564.1 262.2,561.5 269,558.8 275.8,556 282.5,553 289.2,549.8 296,546.5 302.8,543 309.5,539.4 316.2,535.6 323,531.6 329.8,527.4 336.5,523.1 343.2,518.6 350,514 356.8,509.1 363.5,504.1 370.2,498.9 377,493.5 383.8,488 390.5,482.2 397.2,476.2 404,470.1 410.8,463.7 417.5,457.2 424.2,450.5 431,443.5 437.8,436.4 444.5,429 451.2,421.5 458,413.7 464.8,405.7 471.5,397.6 478.2,389.1 485,380.5 491.8,371.7 498.5,362.6 505.2,353.4 512,343.9 518.8,334.1 525.5,324.2 532.2,314 539,303.6 545.8,292.9 552.5,282 559.2,270.9 566,259.6 572.8,248 579.5,236.1 586.2,224.1 593,211.8 599.8,199.2 606.5,186.4 613.2,173.3 620,160" fill="none" stroke="#F6F1E4" stroke-width="3.4"/>
+<polyline points="252.8,617.3 576.8,302.4" fill="none" stroke="#E9C46A" stroke-width="3.4"/>
+<circle cx="414.8" cy="459.8" r="9" fill="#E9C46A"/>
+</g>
+</svg>

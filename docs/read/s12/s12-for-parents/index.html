@@ -1,0 +1,141 @@
+<!doctype html>
+<!--
+  The template of a page of the reader. `mhb site pages` (tamnd/math3-agent)
+  fills each  field and writes the result under site/read/ (and
+  site/vi/read/ for Vietnamese). Pages under site/ are never edited by hand.
+  This file is not deployed.
+
+  Fields: lang, title, description, canonical, alternates (the hreflang
+  links), home, home_label, skip, breadcrumbs_label, breadcrumbs, languages
+  (the links to the other languages), dark, volume_code, volume_title, toc,
+  toc_label, body, pager, footer, byline, licence, edition, font (the
+  regular face to preload), page_class (vol-page on the page of a volume,
+  shelf-page on /read/, else empty).
+-->
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>写给家长和教师的话: S12 几何与变换: Math 3.0</title>
+<meta name="description" content="写给家长和教师的话 本书面向七、八年级的学生，以及重新开始学数学的成年人。这个年龄的学习者可以自己读正文。你要做的是和他们谈论书中的内容：问一问“你是怎么知道的？”，要求他们画一幅标有字母的图，并倾听他们的理由。 本书教什么 之前的书通过测量来教几何。学习者用量角器量三角形的角，发现它们的和大约是 ...">
+<meta name="color-scheme" content="light">
+<meta name="theme-color" content="#ffffff">
+<script src="/math3-zh-cn/js/theme.js?v=633878c387"></script>
+<link rel="canonical" href="https://math3.tamnd.com/zh-cn/read/s12/s12-for-parents/">
+<link rel="alternate" hreflang="en" href="https://math3.tamnd.com/read/s12/s12-for-parents/">
+<link rel="alternate" hreflang="zh-CN" href="https://math3.tamnd.com/zh-cn/read/s12/s12-for-parents/">
+<link rel="alternate" hreflang="x-default" href="https://math3.tamnd.com/read/s12/s12-for-parents/">
+<link rel="icon" href="/math3-zh-cn/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="/math3-zh-cn/fonts/libertinus-serif-regular.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/math3-zh-cn/katex/katex.css?v=c3f977bb52">
+<link rel="stylesheet" href="/math3-zh-cn/css/math3.css?v=613d522e01">
+<link rel="stylesheet" href="/math3-zh-cn/css/read.css?v=b2f2d30c12">
+<link rel="stylesheet" href="/math3-zh-cn/read/code-a6d4343f.css">
+<link rel="stylesheet" href="/math3-zh-cn/read/covers-e9178e16.css">
+<script src="/math3-zh-cn/read/build.js?v=e5d7709452" defer></script>
+<script src="/math3-zh-cn/read/nav.js?v=9a3c330c10" defer></script>
+</head>
+<body class="reading ">
+<a class="skip" href="#main">跳到正文</a>
+<header class="masthead">
+  <div class="wrap masthead-in">
+    <a class="wordmark" href="/math3-zh-cn/" aria-label="Math 3.0，首页">Math&#8202;<span>3.0</span></a>
+    <nav aria-label="面包屑导航"><ol class="crumbs"><li><a href="/math3-zh-cn/">首页</a></li><li><a href="/math3-zh-cn/read/">阅读</a></li><li><a href="/math3-zh-cn/read/s12/">S12 几何与变换</a></li><li><span aria-current="page">写给家长和教师的话</span></li></ol></nav>
+    <nav class="langs" aria-label="语言"><a href="https://math3.tamnd.com/read/s12/s12-for-parents/" hreflang="en" lang="en">English</a></nav>
+    <button type="button" class="theme-switch" aria-pressed="false" hidden><span class="disc" aria-hidden="true"></span>深色</button>
+  </div>
+</header>
+<div class="wrap page">
+  <nav class="toc" aria-label="目录"><p class="toc-head"><a href="/math3-zh-cn/read/s12/">S12 几何与变换</a></p><ol class="toc-list"><li class="toc-front"><a href="/math3-zh-cn/read/s12/s12-how-to-use/">如何使用本书</a></li><li class="toc-front"><a href="/math3-zh-cn/read/s12/s12-how-to-use/#sec-s12-are-you-ready">你准备好了吗？</a></li><li class="toc-front"><a href="/math3-zh-cn/read/s12/s12-for-parents/" aria-current="page">写给家长和教师的话</a></li><li class="toc-chapter"><a href="/math3-zh-cn/read/s12/angles-and-parallels/"><span class="num">1</span> 相交处与平行线上的角</a></li><li class="toc-chapter"><a href="/math3-zh-cn/read/s12/triangle-angle-sum/"><span class="num">2</span> 三角形的内角和为什么等于 180°？</a></li><li class="toc-chapter"><a href="/math3-zh-cn/read/s12/ruler-and-compass/"><span class="num">3</span> 用直尺和圆规作三角形</a></li><li class="toc-chapter"><a href="/math3-zh-cn/read/s12/slides-flips-turns/"><span class="num">4</span> 滑移、翻折与旋转</a></li><li class="toc-chapter"><a href="/math3-zh-cn/read/s12/congruent-shapes/"><span class="num">5</span> 形状相同、大小相同：全等</a></li><li class="toc-chapter"><a href="/math3-zh-cn/read/s12/similar-shapes/"><span class="num">6</span> 形状相同、大小不同：相似与比例</a></li><li class="toc-chapter"><a href="/math3-zh-cn/read/s12/squares-and-roots/"><span class="num">7</span> 平方与平方根</a></li><li class="toc-chapter"><a href="/math3-zh-cn/read/s12/root-two/"><span class="num">8</span> <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msqrt><mn>2</mn></msqrt></mrow><annotation encoding="application/x-tex">\sqrt{2}</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:1.04em;vertical-align:-0.1328em;"></span><span class="mord sqrt"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.9072em;"><span class="svg-align" style="top:-3em;"><span class="pstrut" style="height:3em;"></span><span class="mord" style="padding-left:0.833em;"><span class="mord">2</span></span></span><span style="top:-2.8672em;"><span class="pstrut" style="height:3em;"></span><span class="hide-tail" style="min-width:0.853em;height:1.08em;"><svg xmlns="http://www.w3.org/2000/svg" width="400em" height="1.08em" viewBox="0 0 400000 1080" preserveAspectRatio="xMinYMin slice"><path d="M95,702
+c-2.7,0,-7.17,-2.7,-13.5,-8c-5.8,-5.3,-9.5,-10,-9.5,-14
+c0,-2,0.3,-3.3,1,-4c1.3,-2.7,23.83,-20.7,67.5,-54
+c44.2,-33.3,65.8,-50.3,66.5,-51c1.3,-1.3,3,-2,5,-2c4.7,0,8.7,3.3,12,10
+s173,378,173,378c0.7,0,35.3,-71,104,-213c68.7,-142,137.5,-285,206.5,-429
+c69,-144,104.5,-217.7,106.5,-221
+l0 -0
+c5.3,-9.3,12,-14,20,-14
+H400000v40H845.2724
+s-225.272,467,-225.272,467s-235,486,-235,486c-2.7,4.7,-9,7,-19,7
+c-6,0,-10,-1,-12,-3s-194,-422,-194,-422s-65,47,-65,47z
+M834 80h400000v40h-400000z"/></svg></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.1328em;"><span></span></span></span></span></span></span></span></span> 是分数吗？</a></li><li class="toc-chapter"><a href="/math3-zh-cn/read/s12/pythagoras/"><span class="num">9</span> 勾股定理</a></li><li class="toc-chapter"><a href="/math3-zh-cn/read/s12/distance-in-the-plane/"><span class="num">10</span> 坐标平面上的距离</a></li><li class="toc-chapter"><a href="/math3-zh-cn/read/s12/prisms-and-cylinders/"><span class="num">11</span> 棱柱与圆柱</a></li><li class="toc-chapter"><a href="/math3-zh-cn/read/s12/cones-and-spheres/"><span class="num">12</span> 圆锥与球</a></li><li class="toc-back"><a href="/math3-zh-cn/read/s12/s12-milestone-check/">附录 A：里程碑检查</a></li><li class="toc-back"><a href="/math3-zh-cn/read/s12/s12-how-to-use/#sec-s12-answers">附录 B：测试答案</a></li><li class="toc-notation"><a href="/math3-zh-cn/read/s12/notation/">记号</a></li><li class="toc-index"><a href="/math3-zh-cn/read/s12/notation/#index">索引</a></li></ol></nav>
+  <main id="main" class="prose">
+<h1 id="sec-s12-for-parents">写给家长和教师的话</h1>
+<p>本书面向七、八年级的学生，以及重新开始学数学的成年人。这个年龄的学习者可以自己读正文。你要做的是和他们谈论书中的内容：问一问“你是怎么知道的？”，要求他们画一幅标有字母的图，并倾听他们的理由。</p>
+<h2>本书教什么</h2>
+<p>之前的书通过测量来教几何。学习者用量角器量三角形的角，发现它们的和大约是 <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mn>180</mn><mo>∘</mo></msup></mrow><annotation encoding="application/x-tex">180^\circ</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.6741em;"></span><span class="mord">18</span><span class="mord"><span class="mord">0</span><span class="msupsub"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:0.6741em;"><span style="top:-3.063em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mbin mtight">∘</span></span></span></span></span></span></span></span></span></span></span>。本书第一次用文字给出证明。证明从我们已经知道的事实出发，每一步都给出理由。第一个事实是关于平行线的：当一条直线与两条平行线相交时，它与这两条平行线所成的同位角相等。仅凭这一个事实，第 1 章和第 2 章就证明了：对顶角相等，并且每个三角形的内角之和为 <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mn>180</mn><mo>∘</mo></msup></mrow><annotation encoding="application/x-tex">180^\circ</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.6741em;"></span><span class="mord">18</span><span class="mord"><span class="mord">0</span><span class="msupsub"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:0.6741em;"><span style="top:-3.063em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mbin mtight">∘</span></span></span></span></span></span></span></span></span></span></span>。后面的章节证明全等三角形的判定、相似三角形的判定和勾股定理。这些证明都很短，每个证明只用到了它之前的事实。S16《欧几里得几何》以后会从一组公理出发重新推导同样的结论。</p>
+<p>平面上的变换贯穿全书。滑移、翻折和旋转移动一个图形，同时保持它的长度和角不变。如果其中一种变换能把一个图形变到另一个图形上，这两个图形就全等。以某点为中心的拉伸保持角不变，并把各条长度都乘以同一个数。如果一次拉伸和一次变换能把一个图形变到另一个图形上，这两个图形就相似。借助相似三角形，学习者可以根据影子求出一棵树的高度，或者站在一岸求出一条河的宽度。</p>
+<p>本书中的数涉及平方与平方根。面积为 2 的正方形有一条边长，但这条边长不是分数。第 8 章证明了这个事实。这是学习者第一次遇到不是分数的数，证明用的是反证法：先假设相反的情形，最后推出一个不可能的结论。然后勾股定理把数和图形联系在一起。它给出了坐标平面内两点之间的距离，以及盒子里两点之间的距离，还给出了圆锥的斜高。最后两章求棱柱、圆柱、圆锥和球的体积与表面积。</p>
+<h3>四种常见的困难</h3>
+<h4>把图当作证明</h4>
+<p>学习者画了一个三角形，量了量，就说这个事实对所有三角形成立。一幅图只展示了一种情形，而测量从来不是精确的。可以问：“又长又细的三角形也成立吗？为什么？”本书先给出一幅图来寻找想法，然后给出一个不依赖于图的证明。当学习者说出一个理由时，问一问这个理由用到了前面哪一节中的哪个事实。</p>
+<h4>同位角与内错角混淆</h4>
+<p>一条直线与两条平行线相交，一共得到八个角。同位角在两个交点处处于相同的位置。内错角位于截线的两侧，并且在两条平行线之间。许多学习者会把这两个名称弄混，有些人在两条直线不平行时也照样使用。第 1 章用 F 形和 Z 形来帮助辨认。请学习者先用箭头标出平行线，然后说出每一个角是由哪个事实得到的。</p>
+<h4>没有直角却用 <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mi>a</mi><mn>2</mn></msup><mo>+</mo><msup><mi>b</mi><mn>2</mn></msup><mo>=</mo><msup><mi>c</mi><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">a^2 + b^2 = c^2</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.8974em;vertical-align:-0.0833em;"></span><span class="mord"><span class="mord mathnormal">a</span><span class="msupsub"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:0.8141em;"><span style="top:-3.063em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mtight">2</span></span></span></span></span></span></span></span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">+</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="katex-base"><span class="katex-strut" style="height:0.8141em;"></span><span class="mord"><span class="mord mathnormal">b</span><span class="msupsub"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:0.8141em;"><span style="top:-3.063em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mtight">2</span></span></span></span></span></span></span></span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="katex-base"><span class="katex-strut" style="height:0.8141em;"></span><span class="mord"><span class="mord mathnormal">c</span><span class="msupsub"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:0.8141em;"><span style="top:-3.063em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mtight">2</span></span></span></span></span></span></span></span></span></span></span></h4>
+<p>勾股定理只对直角三角形成立，而且 <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>c</mi></mrow><annotation encoding="application/x-tex">c</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.4306em;"></span><span class="mord mathnormal">c</span></span></span></span> 必须是直角所对的边。学习者会把它用在任意三角形上，或者把最长边放错了位置。第 9 章给出了没有直角的三角形，其中 <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mi>a</mi><mn>2</mn></msup><mo>+</mo><msup><mi>b</mi><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">a^2 + b^2</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.8974em;vertical-align:-0.0833em;"></span><span class="mord"><span class="mord mathnormal">a</span><span class="msupsub"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:0.8141em;"><span style="top:-3.063em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mtight">2</span></span></span></span></span></span></span></span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">+</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="katex-base"><span class="katex-strut" style="height:0.8141em;"></span><span class="mord"><span class="mord mathnormal">b</span><span class="msupsub"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:0.8141em;"><span style="top:-3.063em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mtight">2</span></span></span></span></span></span></span></span></span></span></span> 与 <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mi>c</mi><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">c^2</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.8141em;"></span><span class="mord"><span class="mord mathnormal">c</span><span class="msupsub"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:0.8141em;"><span style="top:-3.063em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mtight">2</span></span></span></span></span></span></span></span></span></span></span> 并不相等。可以问：“直角在哪里？哪条边是它的对边？”</p>
+<h4>把 <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msqrt><mrow><msup><mi>a</mi><mn>2</mn></msup><mo>+</mo><msup><mi>b</mi><mn>2</mn></msup></mrow></msqrt></mrow><annotation encoding="application/x-tex">\sqrt{a^2 + b^2}</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:1.04em;vertical-align:-0.1266em;"></span><span class="mord sqrt"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.9134em;"><span class="svg-align" style="top:-3em;"><span class="pstrut" style="height:3em;"></span><span class="mord" style="padding-left:0.833em;"><span class="mord"><span class="mord mathnormal">a</span><span class="msupsub"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:0.7401em;"><span style="top:-2.989em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mtight">2</span></span></span></span></span></span></span></span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">+</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mord"><span class="mord mathnormal">b</span><span class="msupsub"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:0.7401em;"><span style="top:-2.989em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mtight">2</span></span></span></span></span></span></span></span></span></span><span style="top:-2.8734em;"><span class="pstrut" style="height:3em;"></span><span class="hide-tail" style="min-width:0.853em;height:1.08em;"><svg xmlns="http://www.w3.org/2000/svg" width="400em" height="1.08em" viewBox="0 0 400000 1080" preserveAspectRatio="xMinYMin slice"><path d="M95,702
+c-2.7,0,-7.17,-2.7,-13.5,-8c-5.8,-5.3,-9.5,-10,-9.5,-14
+c0,-2,0.3,-3.3,1,-4c1.3,-2.7,23.83,-20.7,67.5,-54
+c44.2,-33.3,65.8,-50.3,66.5,-51c1.3,-1.3,3,-2,5,-2c4.7,0,8.7,3.3,12,10
+s173,378,173,378c0.7,0,35.3,-71,104,-213c68.7,-142,137.5,-285,206.5,-429
+c69,-144,104.5,-217.7,106.5,-221
+l0 -0
+c5.3,-9.3,12,-14,20,-14
+H400000v40H845.2724
+s-225.272,467,-225.272,467s-235,486,-235,486c-2.7,4.7,-9,7,-19,7
+c-6,0,-10,-1,-12,-3s-194,-422,-194,-422s-65,47,-65,47z
+M834 80h400000v40h-400000z"/></svg></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.1266em;"><span></span></span></span></span></span></span></span></span> 写成 <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>a</mi><mo>+</mo><mi>b</mi></mrow><annotation encoding="application/x-tex">a + b</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.6667em;vertical-align:-0.0833em;"></span><span class="mord mathnormal">a</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">+</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="katex-base"><span class="katex-strut" style="height:0.6944em;"></span><span class="mord mathnormal">b</span></span></span></span></h4>
+<p>和的平方根不等于平方根的和。对于两条直角边为 3 和 4 的直角三角形，斜边是 <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msqrt><mrow><mn>9</mn><mo>+</mo><mn>16</mn></mrow></msqrt><mo>=</mo><msqrt><mn>25</mn></msqrt><mo>=</mo><mn>5</mn></mrow><annotation encoding="application/x-tex">\sqrt{9 + 16} = \sqrt{25} = 5</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:1.04em;vertical-align:-0.1744em;"></span><span class="mord sqrt"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.8656em;"><span class="svg-align" style="top:-3em;"><span class="pstrut" style="height:3em;"></span><span class="mord" style="padding-left:0.833em;"><span class="mord">9</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">+</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mord">16</span></span></span><span style="top:-2.8256em;"><span class="pstrut" style="height:3em;"></span><span class="hide-tail" style="min-width:0.853em;height:1.08em;"><svg xmlns="http://www.w3.org/2000/svg" width="400em" height="1.08em" viewBox="0 0 400000 1080" preserveAspectRatio="xMinYMin slice"><path d="M95,702
+c-2.7,0,-7.17,-2.7,-13.5,-8c-5.8,-5.3,-9.5,-10,-9.5,-14
+c0,-2,0.3,-3.3,1,-4c1.3,-2.7,23.83,-20.7,67.5,-54
+c44.2,-33.3,65.8,-50.3,66.5,-51c1.3,-1.3,3,-2,5,-2c4.7,0,8.7,3.3,12,10
+s173,378,173,378c0.7,0,35.3,-71,104,-213c68.7,-142,137.5,-285,206.5,-429
+c69,-144,104.5,-217.7,106.5,-221
+l0 -0
+c5.3,-9.3,12,-14,20,-14
+H400000v40H845.2724
+s-225.272,467,-225.272,467s-235,486,-235,486c-2.7,4.7,-9,7,-19,7
+c-6,0,-10,-1,-12,-3s-194,-422,-194,-422s-65,47,-65,47z
+M834 80h400000v40h-400000z"/></svg></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.1744em;"><span></span></span></span></span></span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="katex-base"><span class="katex-strut" style="height:1.04em;vertical-align:-0.1328em;"></span><span class="mord sqrt"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.9072em;"><span class="svg-align" style="top:-3em;"><span class="pstrut" style="height:3em;"></span><span class="mord" style="padding-left:0.833em;"><span class="mord">25</span></span></span><span style="top:-2.8672em;"><span class="pstrut" style="height:3em;"></span><span class="hide-tail" style="min-width:0.853em;height:1.08em;"><svg xmlns="http://www.w3.org/2000/svg" width="400em" height="1.08em" viewBox="0 0 400000 1080" preserveAspectRatio="xMinYMin slice"><path d="M95,702
+c-2.7,0,-7.17,-2.7,-13.5,-8c-5.8,-5.3,-9.5,-10,-9.5,-14
+c0,-2,0.3,-3.3,1,-4c1.3,-2.7,23.83,-20.7,67.5,-54
+c44.2,-33.3,65.8,-50.3,66.5,-51c1.3,-1.3,3,-2,5,-2c4.7,0,8.7,3.3,12,10
+s173,378,173,378c0.7,0,35.3,-71,104,-213c68.7,-142,137.5,-285,206.5,-429
+c69,-144,104.5,-217.7,106.5,-221
+l0 -0
+c5.3,-9.3,12,-14,20,-14
+H400000v40H845.2724
+s-225.272,467,-225.272,467s-235,486,-235,486c-2.7,4.7,-9,7,-19,7
+c-6,0,-10,-1,-12,-3s-194,-422,-194,-422s-65,47,-65,47z
+M834 80h400000v40h-400000z"/></svg></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.1328em;"><span></span></span></span></span></span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="katex-base"><span class="katex-strut" style="height:0.6444em;"></span><span class="mord">5</span></span></span></span>，而不是 <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>3</mn><mo>+</mo><mn>4</mn><mo>=</mo><mn>7</mn></mrow><annotation encoding="application/x-tex">3 + 4 = 7</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.7278em;vertical-align:-0.0833em;"></span><span class="mord">3</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">+</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="katex-base"><span class="katex-strut" style="height:0.6444em;"></span><span class="mord">4</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="katex-base"><span class="katex-strut" style="height:0.6444em;"></span><span class="mord">7</span></span></span></span>。一幅图立刻就能看出错误：斜边比两条直角边加起来还短。第 7 章给出了乘积的平方根法则，第 9 章展示了这个错误。请学习者把答案与按比例画出的图作比较。</p>
+<h3>如何帮助孩子</h3>
+<ul>
+<li>每道题都要求画一幅标有字母的图。标出各点的图等于解答的一半。</li>
+<li>追问每一步的理由。“哪个事实给出了这个角？”是本书中最有用的问题。</li>
+<li>让学习者剪一剪、折一折纸。第 9 章中勾股定理的证明就是一个由四个三角形和两个正方形组成的拼图，学习者可以把它剪下来移动。</li>
+<li>提出日常生活中的问题：一棵树的高度、一架梯子的长度、一块屏幕的对角线、一个罐子的容积。</li>
+<li>两人一组或分小组做“自我检查”和“讨论一下”中的问题。</li>
+</ul>
+<h3>资料来源</h3>
+<p>从平行线到内角和、再到全等三角形与相似三角形这一主题顺序，依据的是基谢廖夫 [<a href="#ref-front-s12-for-parents-kiselev2006">Kiselev 2006</a>] 和雅各布斯 [<a href="#ref-front-s12-for-parents-jacobs2003">Jacobs 2003</a>]。雅各布斯还展示了如何从一幅图或一个实验开始引出每个想法。日常生活中的问题取自日本八、九年级的课程 [<a href="#ref-front-s12-for-parents-kodaira1992c">Kodaira 1992</a>; <a href="#ref-front-s12-for-parents-kodaira1992b">Kodaira 1992</a>]，平方与平方根部分则依据鲁奇克、帕特里克和博帕纳 [<a href="#ref-front-s12-for-parents-rusczyk2011">Rusczyk 等 2011</a>]。关于平行线、内角和与勾股定理的证明可以追溯到欧几里得 [<a href="#ref-front-s12-for-parents-joyce1996c">Joyce 1996</a>]。</p>
+<h2 id="works-s12-for-parents">参考文献</h2>
+<div class="mhbrefs">
+<p><span id="ref-front-s12-for-parents-kiselev2006"></span>A. P. Kiselev. <em>Kiselev’s Geometry, Book I: Planimetry</em>. Sumizdat, 2006. Alexander Givental 据俄文原著改编。这是俄罗斯学校多年使用的平面几何课程，每个事实都由前面的结论简短证出，并含大量作图题。.</p>
+<p><span id="ref-front-s12-for-parents-jacobs2003"></span>Harold R. Jacobs. <em>Geometry: Seeing, Doing, Understanding</em>. 第 3 版。 W. H. Freeman, 2003. 面向中学生的几何入门课程。从作图与尺规实验出发，进而证明平行线、全等与相似三角形以及勾股定理的有关事实。.</p>
+<p><span id="ref-front-s12-for-parents-kodaira1992c"></span>Kunihiko Kodaira. <em>Japanese Grade 8 Mathematics</em>. University of Chicago School Mathematics Project, 1992. 小平邦彦主编；Hiromi Nagata 英译，George Fowler 编校。书中有联立一次方程、一次函数与联立一次不等式等章节。.</p>
+<p><span id="ref-front-s12-for-parents-kodaira1992b"></span>Kunihiko Kodaira. <em>Japanese Grade 9 Mathematics</em>. University of Chicago School Mathematics Project, 1992. Kodaira 是主编；Hiromi Nagata 翻译此书，George Fowler 审校译文。.</p>
+<p><span id="ref-front-s12-for-parents-rusczyk2011"></span>Richard Rusczyk, David Patrick 和 Ravi Boppana. <em>Prealgebra</em>. AoPS Incorporated, 2011. <a href="https://artofproblemsolving.com/store/book/prealgebra" class="uri">https://artofproblemsolving.com/store/book/prealgebra</a>. 面向约 11 至 13 岁学有余力学习者的课程。比、比率与百分数各章善用表格与单位比率解题。.</p>
+<p><span id="ref-front-s12-for-parents-joyce1996c"></span>David E. Joyce. Euclid’s Elements, Book I. 1996. <a href="https://mathcs.clarku.edu/~djoyce/java/elements/bookI/bookI.html" class="uri">https://mathcs.clarku.edu/~djoyce/java/elements/bookI/bookI.html</a>. 《几何原本》的网络版；第一卷的定义 15 至 22 定义了圆、三角形、正方形与长方形。.</p>
+</div>
+<p class="page-src"><a href="https://github.com/tamnd/math3-handbook/blob/main/i18n/zh-cn/S12-geometry-and-transformations/00-front/03-s12-for-parents.md">本页源文件</a></p>
+  </main>
+  <nav class="pager" aria-label="上一页和下一页"><a class="prev" rel="prev" href="/math3-zh-cn/read/s12/s12-how-to-use/"><span class="pager-word">上一页</span> <span class="pager-title">如何使用本书</span></a><a class="next" rel="next" href="/math3-zh-cn/read/s12/angles-and-parallels/"><span class="pager-word">下一页</span> <span class="pager-title"><span class="num">1</span> 相交处与平行线上的角</span></a></nav>
+</div>
+<footer class="colophon">
+  <div class="wrap colophon-in">
+    <p class="wordmark small">Math&#8202;<span>3.0</span></p>
+    <p><span data-built="于 {date} 从 math3-handbook {commit} 构建。">从 <a href="https://github.com/tamnd/math3-handbook">math3-handbook</a> 构建。</span> 作者：Duc-Tam Nguyen。</p>
+    <p class="fine">正文与插图：CC BY-NC-SA 4.0。</p>
+  </div>
+</footer>
+</body>
+</html>

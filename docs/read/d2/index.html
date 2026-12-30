@@ -1,0 +1,74 @@
+<!doctype html>
+<!--
+  The template of a page of the reader. `mhb site pages` (tamnd/math3-agent)
+  fills each  field and writes the result under site/read/ (and
+  site/vi/read/ for Vietnamese). Pages under site/ are never edited by hand.
+  This file is not deployed.
+
+  Fields: lang, title, description, canonical, alternates (the hreflang
+  links), home, home_label, skip, breadcrumbs_label, breadcrumbs, languages
+  (the links to the other languages), dark, volume_code, volume_title, toc,
+  toc_label, body, pager, footer, byline, licence, edition, font (the
+  regular face to preload), page_class (vol-page on the page of a volume,
+  shelf-page on /read/, else empty).
+-->
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>D2 组合学: Math 3.0</title>
+<meta name="description" content="D1 教你用双射、递推和简单的生成函数来计数。本卷把这些工具提升为一套系统方法：把计数问题转化为幂级数方程，然后求解该方程、求其复合逆，或分析其奇点。学完本卷，你将能对树、整数分拆、按统计量分类的排列、互不相交的路径以及对称意义下的项链进行计数，并估计这些计数的增长速度。">
+<meta name="color-scheme" content="light">
+<meta name="theme-color" content="#ffffff">
+<script src="/math3-zh-cn/js/theme.js?v=633878c387"></script>
+<link rel="canonical" href="https://math3.tamnd.com/zh-cn/read/d2/">
+<link rel="alternate" hreflang="en" href="https://math3.tamnd.com/read/d2/">
+<link rel="alternate" hreflang="zh-CN" href="https://math3.tamnd.com/zh-cn/read/d2/">
+<link rel="alternate" hreflang="x-default" href="https://math3.tamnd.com/read/d2/">
+<link rel="icon" href="/math3-zh-cn/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="/math3-zh-cn/fonts/libertinus-serif-regular.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/math3-zh-cn/katex/katex.css?v=c3f977bb52">
+<link rel="stylesheet" href="/math3-zh-cn/css/math3.css?v=613d522e01">
+<link rel="stylesheet" href="/math3-zh-cn/css/read.css?v=b2f2d30c12">
+<link rel="stylesheet" href="/math3-zh-cn/read/code-a6d4343f.css">
+<link rel="stylesheet" href="/math3-zh-cn/read/covers-1ac2206b.css">
+<script src="/math3-zh-cn/read/build.js?v=e5d7709452" defer></script>
+<script src="/math3-zh-cn/read/nav.js?v=9a3c330c10" defer></script>
+</head>
+<body class="reading vol-page">
+<a class="skip" href="#main">跳到正文</a>
+<header class="masthead">
+  <div class="wrap masthead-in">
+    <a class="wordmark" href="/math3-zh-cn/" aria-label="Math 3.0，首页">Math&#8202;<span>3.0</span></a>
+    <nav aria-label="面包屑导航"><ol class="crumbs"><li><a href="/math3-zh-cn/">首页</a></li><li><a href="/math3-zh-cn/read/">阅读</a></li><li><span aria-current="page">D2 组合学</span></li></ol></nav>
+    <nav class="langs" aria-label="语言"><a href="https://math3.tamnd.com/read/d2/" hreflang="en" lang="en">English</a></nav>
+    <button type="button" class="theme-switch" aria-pressed="false" hidden><span class="disc" aria-hidden="true"></span>深色</button>
+  </div>
+</header>
+<div class="wrap page">
+  <nav class="toc" aria-label="目录"></nav>
+  <main id="main" class="prose">
+<div class="vol-head">
+<div class="vol-cover"><span class="cover shelf-D cloth-D2" aria-hidden="true" lang="zh-CN"><img src="/math3-zh-cn/read/d2/cover.svg" alt="" width="700" height="1000" decoding="async"><span class="cover-top"><span>Math 3.0</span><span>本科</span></span><span class="cover-code">D2</span><span class="cover-title">组合学</span><span class="cover-author">Duc-Tam Nguyen</span></span></div>
+<div class="vol-info">
+<p class="vol-kicker">离散数学，本科</p>
+<h1><span class="vol-code">D2</span> 组合学</h1>
+<p class="vol-blurb">D1 教你用双射、递推和简单的生成函数来计数。本卷把这些工具提升为一套系统方法：把计数问题转化为幂级数方程，然后求解该方程、求其复合逆，或分析其奇点。学完本卷，你将能对树、整数分拆、按统计量分类的排列、互不相交的路径以及对称意义下的项链进行计数，并估计这些计数的增长速度。</p>
+<p class="vol-status">已完成，共 12 章</p>
+<p class="vol-actions"><a class="btn" href="/math3-zh-cn/read/d2/d2-how-to-use/">开始阅读</a><a class="btn quiet" href="https://github.com/YeLQ/math3-zh-cn/releases/latest/download/D2-combinatorics-0.1.54-zh-cn.pdf">下载 PDF</a><a class="btn quiet" href="https://github.com/YeLQ/math3-zh-cn/releases/latest/download/D2-combinatorics-0.1.54-zh-cn.epub">下载 EPUB</a></p>
+</div>
+</div>
+<h2>目录</h2>
+<ol class="toc-list"><li class="toc-front"><a href="/math3-zh-cn/read/d2/d2-how-to-use/">如何使用本书</a></li><li class="toc-front"><a href="/math3-zh-cn/read/d2/d2-how-to-use/#sec-d2-are-you-ready">你准备好了吗？</a></li><li class="toc-chapter"><a href="/math3-zh-cn/read/d2/involutions/"><span class="num">1</span> 双射与变号对合</a></li><li class="toc-chapter"><a href="/math3-zh-cn/read/d2/lgv/"><span class="num">2</span> 不相交格路与林德斯特伦-盖塞尔-维耶诺引理</a></li><li class="toc-chapter"><a href="/math3-zh-cn/read/d2/permutation-statistics/"><span class="num">3</span> 排列统计量：逆序、下降与欧拉数</a></li><li class="toc-chapter"><a href="/math3-zh-cn/read/d2/q-analogues/"><span class="num">4</span> q-模拟与高斯二项式系数</a></li><li class="toc-chapter"><a href="/math3-zh-cn/read/d2/partition-identities/"><span class="num">5</span> 分拆恒等式：欧拉五边形数定理与雅可比三重积</a></li><li class="toc-chapter"><a href="/math3-zh-cn/read/d2/transfer-matrix/"><span class="num">6</span> 有理生成函数与转移矩阵法</a></li><li class="toc-chapter"><a href="/math3-zh-cn/read/d2/symbolic-method/"><span class="num">7</span> 无标号结构的符号方法</a></li><li class="toc-chapter"><a href="/math3-zh-cn/read/d2/labelled-structures/"><span class="num">8</span> 有标号结构与指数公式</a></li><li class="toc-chapter"><a href="/math3-zh-cn/read/d2/mobius-inversion/"><span class="num">9</span> 偏序集、关联代数与莫比乌斯反演</a></li><li class="toc-chapter"><a href="/math3-zh-cn/read/d2/polya/"><span class="num">10</span> 对称意义下的计数：伯恩赛德引理与波利亚定理</a></li><li class="toc-chapter"><a href="/math3-zh-cn/read/d2/coefficient-asymptotics/"><span class="num">11</span> 系数的渐近：极点、鞍点与奇点分析初探</a></li><li class="toc-chapter"><a href="/math3-zh-cn/read/d2/lagrange-inversion/"><span class="num">12</span> 拉格朗日反演与树的计数</a></li><li class="toc-back"><a href="/math3-zh-cn/read/d2/d2-how-to-use/#sec-d2-answers">附录 A：测试的答案</a></li><li class="toc-back"><a href="/math3-zh-cn/read/d2/d2-milestone-check/">附录 B：里程碑检查</a></li><li class="toc-back"><a href="/math3-zh-cn/read/d2/d2-milestone-answers/">附录 C：里程碑检查的答案</a></li><li class="toc-back"><a href="/math3-zh-cn/read/d2/d2-how-to-use/#sec-d2-where-next">附录 D：接下来学什么</a></li><li class="toc-notation"><a href="/math3-zh-cn/read/d2/notation/">记号</a></li><li class="toc-index"><a href="/math3-zh-cn/read/d2/notation/#index">索引</a></li></ol>
+  </main>
+  <nav class="pager" aria-label="上一页和下一页"><a class="next" rel="next" href="/math3-zh-cn/read/d2/d2-how-to-use/"><span class="pager-word">下一页</span> <span class="pager-title">如何使用本书</span></a></nav>
+</div>
+<footer class="colophon">
+  <div class="wrap colophon-in">
+    <p class="wordmark small">Math&#8202;<span>3.0</span></p>
+    <p><span data-built="于 {date} 从 math3-handbook {commit} 构建。">从 <a href="https://github.com/tamnd/math3-handbook">math3-handbook</a> 构建。</span> 作者：Duc-Tam Nguyen。</p>
+    <p class="fine">正文与插图：CC BY-NC-SA 4.0。</p>
+  </div>
+</footer>
+</body>
+</html>

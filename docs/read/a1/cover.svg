@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 1000" width="700" height="1000">
+<!-- The cover of A1 Linear Algebra, drawn by mhb/cover.py of tamnd/math3-agent from content/A1-linear-algebra/volume.yaml. -->
+<rect width="700" height="1000" fill="#0B4643"/>
+<g stroke-linecap="round" stroke-linejoin="round">
+<polyline points="60,507 114.5,130" fill="none" stroke="#48726D" stroke-width="1.6"/>
+<polyline points="443.1,610 640,568.8" fill="none" stroke="#48726D" stroke-width="1.6"/>
+<polyline points="127.4,610 196.9,130" fill="none" stroke="#48726D" stroke-width="1.6"/>
+<polyline points="60,597.9 640,476.4" fill="none" stroke="#48726D" stroke-width="1.6"/>
+<polyline points="209.7,610 279.2,130" fill="none" stroke="#9DB0A7" stroke-width="2.6"/>
+<polyline points="60,505.6 640,384.1" fill="none" stroke="#9DB0A7" stroke-width="2.6"/>
+<polyline points="292.1,610 361.5,130" fill="none" stroke="#48726D" stroke-width="1.6"/>
+<polyline points="60,413.3 640,291.8" fill="none" stroke="#48726D" stroke-width="1.6"/>
+<polyline points="374.4,610 443.8,130" fill="none" stroke="#48726D" stroke-width="1.6"/>
+<polyline points="60,321 640,199.5" fill="none" stroke="#48726D" stroke-width="1.6"/>
+<polyline points="456.7,610 526.2,130" fill="none" stroke="#48726D" stroke-width="1.6"/>
+<polyline points="60,228.6 530.9,130" fill="none" stroke="#48726D" stroke-width="1.6"/>
+<polyline points="539.1,610 608.5,130" fill="none" stroke="#48726D" stroke-width="1.6"/>
+<polyline points="60,136.3 90.2,130" fill="none" stroke="#48726D" stroke-width="1.6"/>
+<polyline points="621.4,610 640,481.3" fill="none" stroke="#48726D" stroke-width="1.6"/>
+<polygon points="230,470 314.9,452.2 328.7,357 243.8,374.8" fill="#275B56" stroke="#E9C46A" stroke-width="2.4"/>
+<polyline points="230,470 314.9,452.2" fill="none" stroke="#E9C46A" stroke-width="5"/>
+<circle cx="314.9" cy="452.2" r="8" fill="#E9C46A"/>
+<polyline points="230,470 243.8,374.8" fill="none" stroke="#E9C46A" stroke-width="5"/>
+<circle cx="243.8" cy="374.8" r="8" fill="#E9C46A"/>
+<circle cx="230" cy="470" r="7" fill="#F6F1E4"/>
+</g>
+</svg>

@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 1000" width="700" height="1000">
+<!-- The cover of S11 Expressions and Equations, drawn by mhb/cover.py of tamnd/math3-agent from content/S11-expressions-and-equations/volume.yaml. -->
+<rect width="700" height="1000" fill="#7E2E20"/>
+<g stroke-linecap="round" stroke-linejoin="round">
+<polygon points="350,250 270,610 430,610" fill="#8C4538" stroke="#C8A79A" stroke-width="2.6"/>
+<polyline points="190,610 510,610" fill="none" stroke="#C8A79A" stroke-width="2.6"/>
+<polyline points="120,250 580,250" fill="none" stroke="#E9C46A" stroke-width="5"/>
+<circle cx="350" cy="250" r="11" fill="#E9C46A"/>
+<polyline points="120,250 50,460" fill="none" stroke="#9D6153" stroke-width="2"/>
+<polyline points="120,250 190,460" fill="none" stroke="#9D6153" stroke-width="2"/>
+<polyline points="25,460 25.8,463.4 28.2,466.7 32.2,469.9 37.7,473 44.6,475.8 52.8,478.4 62.2,480.6 72.5,482.5 83.6,484 95.4,485.1 107.6,485.8 120,486 132.4,485.8 144.6,485.1 156.4,484 167.5,482.5 177.8,480.6 187.2,478.4 195.4,475.8 202.3,473 207.8,469.9 211.8,466.7 214.2,463.4 215,460" fill="none" stroke="#C8A79A" stroke-width="2.6"/>
+<polyline points="25,460 215,460" fill="none" stroke="#C8A79A" stroke-width="2.6"/>
+<polyline points="580,250 510,460" fill="none" stroke="#9D6153" stroke-width="2"/>
+<polyline points="580,250 650,460" fill="none" stroke="#9D6153" stroke-width="2"/>
+<polyline points="485,460 485.8,463.4 488.2,466.7 492.2,469.9 497.7,473 504.6,475.8 512.8,478.4 522.2,480.6 532.5,482.5 543.6,484 555.4,485.1 567.6,485.8 580,486 592.4,485.8 604.6,485.1 616.4,484 627.5,482.5 637.8,480.6 647.2,478.4 655.4,475.8 662.3,473 667.8,469.9 671.8,466.7 674.2,463.4 675,460" fill="none" stroke="#C8A79A" stroke-width="2.6"/>
+<polyline points="485,460 675,460" fill="none" stroke="#C8A79A" stroke-width="2.6"/>
+<polygon points="34,456 74,456 74,416 34,416" fill="#8C4538" stroke="#F6F1E4" stroke-width="2.6"/>
+<polygon points="80,456 120,456 120,416 80,416" fill="#8C4538" stroke="#F6F1E4" stroke-width="2.6"/>
+<polygon points="126,456 166,456 166,416 126,416" fill="#8C4538" stroke="#F6F1E4" stroke-width="2.6"/>
+<circle cx="190" cy="441" r="15" fill="#C8A79A"/>
+<circle cx="508" cy="441" r="15" fill="#C8A79A"/>
+<circle cx="540" cy="441" r="15" fill="#C8A79A"/>
+<circle cx="572" cy="441" r="15" fill="#C8A79A"/>
+<circle cx="604" cy="441" r="15" fill="#C8A79A"/>
+<circle cx="524" cy="411" r="15" fill="#C8A79A"/>
+<circle cx="556" cy="411" r="15" fill="#C8A79A"/>
+<circle cx="588" cy="411" r="15" fill="#C8A79A"/>
+</g>
+</svg>

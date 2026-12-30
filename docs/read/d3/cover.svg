@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 1000" width="700" height="1000">
+<!-- The cover of D3 Graph Theory, drawn by mhb/cover.py of tamnd/math3-agent from content/D3-graph-theory/volume.yaml. -->
+<rect width="700" height="1000" fill="#381F43"/>
+<g stroke-linecap="round" stroke-linejoin="round">
+<polyline points="350,138 531.4,225.4" fill="none" stroke="#AEA1A7" stroke-width="2.6"/>
+<polyline points="350,258 459.2,394.9" fill="none" stroke="#AEA1A7" stroke-width="2.6"/>
+<polyline points="350,138 350,258" fill="none" stroke="#E9C46A" stroke-width="3.4"/>
+<polyline points="531.4,225.4 576.2,421.6" fill="none" stroke="#AEA1A7" stroke-width="2.6"/>
+<polyline points="437.6,300.2 398.6,470.9" fill="none" stroke="#AEA1A7" stroke-width="2.6"/>
+<polyline points="531.4,225.4 437.6,300.2" fill="none" stroke="#69566D" stroke-width="2.6"/>
+<polyline points="576.2,421.6 450.7,579" fill="none" stroke="#AEA1A7" stroke-width="2.6"/>
+<polyline points="459.2,394.9 301.4,470.9" fill="none" stroke="#AEA1A7" stroke-width="2.6"/>
+<polyline points="576.2,421.6 459.2,394.9" fill="none" stroke="#69566D" stroke-width="2.6"/>
+<polyline points="450.7,579 249.3,579" fill="none" stroke="#AEA1A7" stroke-width="2.6"/>
+<polyline points="398.6,470.9 240.8,394.9" fill="none" stroke="#AEA1A7" stroke-width="2.6"/>
+<polyline points="450.7,579 398.6,470.9" fill="none" stroke="#69566D" stroke-width="2.6"/>
+<polyline points="249.3,579 123.8,421.6" fill="none" stroke="#AEA1A7" stroke-width="2.6"/>
+<polyline points="301.4,470.9 262.4,300.2" fill="none" stroke="#AEA1A7" stroke-width="2.6"/>
+<polyline points="249.3,579 301.4,470.9" fill="none" stroke="#69566D" stroke-width="2.6"/>
+<polyline points="123.8,421.6 168.6,225.4" fill="none" stroke="#AEA1A7" stroke-width="2.6"/>
+<polyline points="240.8,394.9 350,258" fill="none" stroke="#AEA1A7" stroke-width="2.6"/>
+<polyline points="123.8,421.6 240.8,394.9" fill="none" stroke="#69566D" stroke-width="2.6"/>
+<polyline points="168.6,225.4 350,138" fill="none" stroke="#AEA1A7" stroke-width="2.6"/>
+<polyline points="262.4,300.2 437.6,300.2" fill="none" stroke="#AEA1A7" stroke-width="2.6"/>
+<polyline points="168.6,225.4 262.4,300.2" fill="none" stroke="#69566D" stroke-width="2.6"/>
+<circle cx="350" cy="138" r="13" fill="#E9C46A"/>
+<circle cx="531.4" cy="225.4" r="13" fill="#381F43" stroke="#F6F1E4" stroke-width="2.6"/>
+<circle cx="576.2" cy="421.6" r="13" fill="#381F43" stroke="#F6F1E4" stroke-width="2.6"/>
+<circle cx="450.7" cy="579" r="13" fill="#381F43" stroke="#F6F1E4" stroke-width="2.6"/>
+<circle cx="249.3" cy="579" r="13" fill="#381F43" stroke="#F6F1E4" stroke-width="2.6"/>
+<circle cx="123.8" cy="421.6" r="13" fill="#381F43" stroke="#F6F1E4" stroke-width="2.6"/>
+<circle cx="168.6" cy="225.4" r="13" fill="#381F43" stroke="#F6F1E4" stroke-width="2.6"/>
+<circle cx="350" cy="258" r="13" fill="#E9C46A"/>
+<circle cx="437.6" cy="300.2" r="13" fill="#381F43" stroke="#F6F1E4" stroke-width="2.6"/>
+<circle cx="459.2" cy="394.9" r="13" fill="#381F43" stroke="#F6F1E4" stroke-width="2.6"/>
+<circle cx="398.6" cy="470.9" r="13" fill="#381F43" stroke="#F6F1E4" stroke-width="2.6"/>
+<circle cx="301.4" cy="470.9" r="13" fill="#381F43" stroke="#F6F1E4" stroke-width="2.6"/>
+<circle cx="240.8" cy="394.9" r="13" fill="#381F43" stroke="#F6F1E4" stroke-width="2.6"/>
+<circle cx="262.4" cy="300.2" r="13" fill="#381F43" stroke="#F6F1E4" stroke-width="2.6"/>
+</g>
+</svg>

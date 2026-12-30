@@ -1,0 +1,875 @@
+<!doctype html>
+<!--
+  The template of a page of the reader. `mhb site pages` (tamnd/math3-agent)
+  fills each  field and writes the result under site/read/ (and
+  site/vi/read/ for Vietnamese). Pages under site/ are never edited by hand.
+  This file is not deployed.
+
+  Fields: lang, title, description, canonical, alternates (the hreflang
+  links), home, home_label, skip, breadcrumbs_label, breadcrumbs, languages
+  (the links to the other languages), dark, volume_code, volume_title, toc,
+  toc_label, body, pager, footer, byline, licence, edition, font (the
+  regular face to preload), page_class (vol-page on the page of a volume,
+  shelf-page on /read/, else empty).
+-->
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>记号: A1 线性代数: Math 3.0</title>
+<meta name="description" content="记号 本附录列出本卷的符号、含义以及每个符号首次出现的节。 拉丁字母 符号 含义 章 aᵢⱼ A 中第 i 行第 j 列的元素 2 adj A A 的伴随矩阵，即代数余子式矩阵的转置 7 AB 矩阵的乘积，先 B 后 A 3 A ∼ B A 与 B 行等价 2 Aᵀ A 的转置 3 Ax 矩阵-向量乘积，A ...">
+<meta name="color-scheme" content="light">
+<meta name="theme-color" content="#ffffff">
+<script src="/math3-zh-cn/js/theme.js?v=633878c387"></script>
+<link rel="canonical" href="https://math3.tamnd.com/zh-cn/read/a1/notation/">
+<link rel="alternate" hreflang="en" href="https://math3.tamnd.com/read/a1/notation/">
+<link rel="alternate" hreflang="zh-CN" href="https://math3.tamnd.com/zh-cn/read/a1/notation/">
+<link rel="alternate" hreflang="x-default" href="https://math3.tamnd.com/read/a1/notation/">
+<link rel="icon" href="/math3-zh-cn/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="/math3-zh-cn/fonts/libertinus-serif-regular.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/math3-zh-cn/katex/katex.css?v=c3f977bb52">
+<link rel="stylesheet" href="/math3-zh-cn/css/math3.css?v=613d522e01">
+<link rel="stylesheet" href="/math3-zh-cn/css/read.css?v=b2f2d30c12">
+<link rel="stylesheet" href="/math3-zh-cn/read/code-a6d4343f.css">
+<link rel="stylesheet" href="/math3-zh-cn/read/covers-c623f233.css">
+<script src="/math3-zh-cn/read/build.js?v=e5d7709452" defer></script>
+<script src="/math3-zh-cn/read/nav.js?v=9a3c330c10" defer></script>
+</head>
+<body class="reading ">
+<a class="skip" href="#main">跳到正文</a>
+<header class="masthead">
+  <div class="wrap masthead-in">
+    <a class="wordmark" href="/math3-zh-cn/" aria-label="Math 3.0，首页">Math&#8202;<span>3.0</span></a>
+    <nav aria-label="面包屑导航"><ol class="crumbs"><li><a href="/math3-zh-cn/">首页</a></li><li><a href="/math3-zh-cn/read/">阅读</a></li><li><a href="/math3-zh-cn/read/a1/">A1 线性代数</a></li><li><span aria-current="page">记号</span></li></ol></nav>
+    <nav class="langs" aria-label="语言"><a href="https://math3.tamnd.com/read/a1/notation/" hreflang="en" lang="en">English</a></nav>
+    <button type="button" class="theme-switch" aria-pressed="false" hidden><span class="disc" aria-hidden="true"></span>深色</button>
+  </div>
+</header>
+<div class="wrap page">
+  <nav class="toc" aria-label="目录"><p class="toc-head"><a href="/math3-zh-cn/read/a1/">A1 线性代数</a></p><ol class="toc-list"><li class="toc-front"><a href="/math3-zh-cn/read/a1/a1-how-to-use/">如何使用本书</a></li><li class="toc-front"><a href="/math3-zh-cn/read/a1/a1-how-to-use/#sec-a1-are-you-ready">你准备好了吗？</a></li><li class="toc-chapter"><a href="/math3-zh-cn/read/a1/vectors/"><span class="num">1</span> 向量</a></li><li class="toc-chapter"><a href="/math3-zh-cn/read/a1/systems/"><span class="num">2</span> 线性方程组</a></li><li class="toc-chapter"><a href="/math3-zh-cn/read/a1/matrices/"><span class="num">3</span> 矩阵</a></li><li class="toc-chapter"><a href="/math3-zh-cn/read/a1/spaces/"><span class="num">4</span> 向量空间与子空间</a></li><li class="toc-chapter"><a href="/math3-zh-cn/read/a1/dimension/"><span class="num">5</span> 线性无关、基与维数</a></li><li class="toc-chapter"><a href="/math3-zh-cn/read/a1/linear-maps/"><span class="num">6</span> 线性映射</a></li><li class="toc-chapter"><a href="/math3-zh-cn/read/a1/determinants/"><span class="num">7</span> 行列式</a></li><li class="toc-chapter"><a href="/math3-zh-cn/read/a1/eigenvalues/"><span class="num">8</span> 特征值与特征向量</a></li><li class="toc-chapter"><a href="/math3-zh-cn/read/a1/markov-graphs-odes/"><span class="num">9</span> 马尔可夫链、图与微分方程</a></li><li class="toc-chapter"><a href="/math3-zh-cn/read/a1/orthogonality/"><span class="num">10</span> 内积与正交性</a></li><li class="toc-chapter"><a href="/math3-zh-cn/read/a1/least-squares/"><span class="num">11</span> 最小二乘法</a></li><li class="toc-chapter"><a href="/math3-zh-cn/read/a1/symmetric/"><span class="num">12</span> 对称矩阵与谱定理</a></li><li class="toc-chapter"><a href="/math3-zh-cn/read/a1/svd/"><span class="num">13</span> 奇异值分解</a></li><li class="toc-chapter"><a href="/math3-zh-cn/read/a1/data-pca/"><span class="num">14</span> 数据与主成分</a></li><li class="toc-back"><a href="/math3-zh-cn/read/a1/a1-how-to-use/#sec-a1-answers">附录 A：测试题答案</a></li><li class="toc-back"><a href="/math3-zh-cn/read/a1/a1-how-to-use/#sec-a1-where-next">附录 B：接下来学什么</a></li><li class="toc-notation"><a href="/math3-zh-cn/read/a1/notation/" aria-current="page">记号</a></li><li class="toc-index"><a href="/math3-zh-cn/read/a1/notation/#index">索引</a></li></ol></nav>
+  <main id="main" class="prose">
+<h1 id="notation">记号</h1>
+<p>本附录列出本卷的符号、含义以及每个符号首次出现的节。</p>
+<h2 id="notation-latin">拉丁字母</h2>
+<table>
+<thead>
+<tr>
+<th class="al-l">符号</th>
+<th class="al-l">含义</th>
+<th class="al-l">章</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td class="al-l"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>a</mi><mrow><mi>i</mi><mi>j</mi></mrow></msub></mrow><annotation encoding="application/x-tex">a_{ij}</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.7167em;vertical-align:-0.2861em;"></span><span class="mord"><span class="mord mathnormal">a</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.3117em;"><span style="top:-2.55em;margin-left:0em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mathnormal mtight" style="margin-right:0.0572em;">ij</span></span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.2861em;"><span></span></span></span></span></span></span></span></span></span></td>
+<td class="al-l"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>A</mi></mrow><annotation encoding="application/x-tex">A</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.6833em;"></span><span class="mord mathnormal">A</span></span></span></span> 中第 <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>i</mi></mrow><annotation encoding="application/x-tex">i</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.6595em;"></span><span class="mord mathnormal">i</span></span></span></span> 行第 <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>j</mi></mrow><annotation encoding="application/x-tex">j</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.854em;vertical-align:-0.1944em;"></span><span class="mord mathnormal" style="margin-right:0.0572em;">j</span></span></span></span> 列的元素</td>
+<td class="al-l"><a href="/math3-zh-cn/read/a1/systems/two-pictures/#sec-two-pictures">2</a></td>
+</tr>
+<tr>
+<td class="al-l"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi mathvariant="normal">adj</mi><mo>⁡</mo><mi>A</mi></mrow><annotation encoding="application/x-tex">\operatorname{adj} A</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.8889em;vertical-align:-0.1944em;"></span><span class="mop"><span class="mord mathrm">adj</span></span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mord mathnormal">A</span></span></span></span></td>
+<td class="al-l"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>A</mi></mrow><annotation encoding="application/x-tex">A</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.6833em;"></span><span class="mord mathnormal">A</span></span></span></span> 的伴随矩阵，即代数余子式矩阵的转置</td>
+<td class="al-l"><a href="/math3-zh-cn/read/a1/determinants/cramer/#sec-cramer">7</a></td>
+</tr>
+<tr>
+<td class="al-l"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>A</mi><mi>B</mi></mrow><annotation encoding="application/x-tex">AB</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.6833em;"></span><span class="mord mathnormal">A</span><span class="mord mathnormal" style="margin-right:0.0502em;">B</span></span></span></span></td>
+<td class="al-l">矩阵的乘积，先 <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>B</mi></mrow><annotation encoding="application/x-tex">B</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.6833em;"></span><span class="mord mathnormal" style="margin-right:0.0502em;">B</span></span></span></span> 后 <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>A</mi></mrow><annotation encoding="application/x-tex">A</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.6833em;"></span><span class="mord mathnormal">A</span></span></span></span></td>
+<td class="al-l"><a href="/math3-zh-cn/read/a1/matrices/product/#sec-product">3</a></td>
+</tr>
+<tr>
+<td class="al-l"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>A</mi><mo>∼</mo><mi>B</mi></mrow><annotation encoding="application/x-tex">A \sim B</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.6833em;"></span><span class="mord mathnormal">A</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">∼</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="katex-base"><span class="katex-strut" style="height:0.6833em;"></span><span class="mord mathnormal" style="margin-right:0.0502em;">B</span></span></span></span></td>
+<td class="al-l"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>A</mi></mrow><annotation encoding="application/x-tex">A</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.6833em;"></span><span class="mord mathnormal">A</span></span></span></span> 与 <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>B</mi></mrow><annotation encoding="application/x-tex">B</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.6833em;"></span><span class="mord mathnormal" style="margin-right:0.0502em;">B</span></span></span></span> 行等价</td>
+<td class="al-l"><a href="/math3-zh-cn/read/a1/systems/elimination/#sec-elimination">2</a></td>
+</tr>
+<tr>
+<td class="al-l"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mi>A</mi><mi mathvariant="sans-serif">T</mi></msup></mrow><annotation encoding="application/x-tex">A^{\mathsf T}</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.8491em;"></span><span class="mord"><span class="mord mathnormal">A</span><span class="msupsub"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:0.8491em;"><span style="top:-3.063em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mathsf mtight">T</span></span></span></span></span></span></span></span></span></span></span></span></td>
+<td class="al-l"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>A</mi></mrow><annotation encoding="application/x-tex">A</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.6833em;"></span><span class="mord mathnormal">A</span></span></span></span> 的转置</td>
+<td class="al-l"><a href="/math3-zh-cn/read/a1/matrices/transpose/#sec-transpose">3</a></td>
+</tr>
+<tr>
+<td class="al-l"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>A</mi><mi mathvariant="bold">x</mi></mrow><annotation encoding="application/x-tex">A\mathbf{x}</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.6833em;"></span><span class="mord mathnormal">A</span><span class="mord mathbf">x</span></span></span></span></td>
+<td class="al-l">矩阵-向量乘积，<span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>A</mi></mrow><annotation encoding="application/x-tex">A</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.6833em;"></span><span class="mord mathnormal">A</span></span></span></span> 的各列的线性组合</td>
+<td class="al-l"><a href="/math3-zh-cn/read/a1/systems/two-pictures/#sec-two-pictures">2</a></td>
+</tr>
+<tr>
+<td class="al-l"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mi>A</mi><mo lspace="0em" rspace="0em">+</mo></msup></mrow><annotation encoding="application/x-tex">A^{+}</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.7713em;"></span><span class="mord"><span class="mord mathnormal">A</span><span class="msupsub"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:0.7713em;"><span style="top:-3.063em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mtight">+</span></span></span></span></span></span></span></span></span></span></span></span></td>
+<td class="al-l">矩阵的伪逆</td>
+<td class="al-l"><a href="/math3-zh-cn/read/a1/svd/pseudoinverse/#sec-pseudoinverse">13</a></td>
+</tr>
+<tr>
+<td class="al-l"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mi>A</mi><mrow><mo>−</mo><mn>1</mn></mrow></msup></mrow><annotation encoding="application/x-tex">A^{-1}</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.8141em;"></span><span class="mord"><span class="mord mathnormal">A</span><span class="msupsub"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:0.8141em;"><span style="top:-3.063em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mtight">−</span><span class="mord mtight">1</span></span></span></span></span></span></span></span></span></span></span></span></td>
+<td class="al-l"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>A</mi></mrow><annotation encoding="application/x-tex">A</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.6833em;"></span><span class="mord mathnormal">A</span></span></span></span> 的逆矩阵</td>
+<td class="al-l"><a href="/math3-zh-cn/read/a1/matrices/inverses/#sec-inverses">3</a></td>
+</tr>
+<tr>
+<td class="al-l"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>C</mi><mo stretchy="false">(</mo><mi>A</mi><mo stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">C(A)</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mord mathnormal" style="margin-right:0.0715em;">C</span><span class="mopen">(</span><span class="mord mathnormal">A</span><span class="mclose">)</span></span></span></span></td>
+<td class="al-l"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>A</mi></mrow><annotation encoding="application/x-tex">A</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.6833em;"></span><span class="mord mathnormal">A</span></span></span></span> 的列空间，即其列的张成空间</td>
+<td class="al-l"><a href="/math3-zh-cn/read/a1/spaces/column-and-null-space/#sec-column-and-null-space">4</a></td>
+</tr>
+<tr>
+<td class="al-l"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>C</mi><mo stretchy="false">(</mo><msup><mi>A</mi><mi mathvariant="sans-serif">T</mi></msup><mo stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">C(A^{\mathsf T})</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:1.0991em;vertical-align:-0.25em;"></span><span class="mord mathnormal" style="margin-right:0.0715em;">C</span><span class="mopen">(</span><span class="mord"><span class="mord mathnormal">A</span><span class="msupsub"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:0.8491em;"><span style="top:-3.063em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mathsf mtight">T</span></span></span></span></span></span></span></span></span><span class="mclose">)</span></span></span></span></td>
+<td class="al-l"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>A</mi></mrow><annotation encoding="application/x-tex">A</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.6833em;"></span><span class="mord mathnormal">A</span></span></span></span> 的行空间，即其各行的张成空间</td>
+<td class="al-l"><a href="/math3-zh-cn/read/a1/dimension/four-subspaces/#sec-four-subspaces">5</a></td>
+</tr>
+<tr>
+<td class="al-l"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>C</mi><mrow><mi>i</mi><mi>j</mi></mrow></msub></mrow><annotation encoding="application/x-tex">C_{ij}</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.9694em;vertical-align:-0.2861em;"></span><span class="mord"><span class="mord mathnormal" style="margin-right:0.0715em;">C</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.3117em;"><span style="top:-2.55em;margin-left:-0.0715em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mathnormal mtight" style="margin-right:0.0572em;">ij</span></span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.2861em;"><span></span></span></span></span></span></span></span></span></span></td>
+<td class="al-l">代数余子式 <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="false">(</mo><mo>−</mo><mn>1</mn><msup><mo stretchy="false">)</mo><mrow><mi>i</mi><mo>+</mo><mi>j</mi></mrow></msup><msub><mi>M</mi><mrow><mi>i</mi><mi>j</mi></mrow></msub></mrow><annotation encoding="application/x-tex">(-1)^{i+j} M_{ij}</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:1.1108em;vertical-align:-0.2861em;"></span><span class="mopen">(</span><span class="mord">−</span><span class="mord">1</span><span class="mclose"><span class="mclose">)</span><span class="msupsub"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:0.8247em;"><span style="top:-3.063em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mathnormal mtight">i</span><span class="mbin mtight">+</span><span class="mord mathnormal mtight" style="margin-right:0.0572em;">j</span></span></span></span></span></span></span></span></span><span class="mord"><span class="mord mathnormal" style="margin-right:0.109em;">M</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.3117em;"><span style="top:-2.55em;margin-left:-0.109em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mathnormal mtight" style="margin-right:0.0572em;">ij</span></span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.2861em;"><span></span></span></span></span></span></span></span></span></span></td>
+<td class="al-l"><a href="/math3-zh-cn/read/a1/determinants/cofactors/#sec-cofactors">7</a></td>
+</tr>
+<tr>
+<td class="al-l"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi mathvariant="normal">diag</mi><mo>⁡</mo><mo stretchy="false">(</mo><msub><mi>d</mi><mn>1</mn></msub><mo separator="true">,</mo><mo>…</mo><mo separator="true">,</mo><msub><mi>d</mi><mi>n</mi></msub><mo stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">\operatorname{diag}(d_1, \dots, d_n)</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mop"><span class="mord mathrm" style="margin-right:0.0139em;">diag</span></span><span class="mopen">(</span><span class="mord"><span class="mord mathnormal">d</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.3011em;"><span style="top:-2.55em;margin-left:0em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mtight">1</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span><span class="mpunct">,</span><span class="mspace" style="margin-right:0.1667em;"></span><span class="minner">…</span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mpunct">,</span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mord"><span class="mord mathnormal">d</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.1514em;"><span style="top:-2.55em;margin-left:0em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mathnormal mtight">n</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span><span class="mclose">)</span></span></span></span></td>
+<td class="al-l">对角元为 <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>d</mi><mn>1</mn></msub><mo separator="true">,</mo><mo>…</mo><mo separator="true">,</mo><msub><mi>d</mi><mi>n</mi></msub></mrow><annotation encoding="application/x-tex">d_1, \dots, d_n</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.8889em;vertical-align:-0.1944em;"></span><span class="mord"><span class="mord mathnormal">d</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.3011em;"><span style="top:-2.55em;margin-left:0em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mtight">1</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span><span class="mpunct">,</span><span class="mspace" style="margin-right:0.1667em;"></span><span class="minner">…</span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mpunct">,</span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mord"><span class="mord mathnormal">d</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.1514em;"><span style="top:-2.55em;margin-left:0em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mathnormal mtight">n</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span></span></span></span> 的对角矩阵</td>
+<td class="al-l"><a href="/math3-zh-cn/read/a1/eigenvalues/diagonalization/#sec-diagonalization">8</a></td>
+</tr>
+<tr>
+<td class="al-l"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>D</mi><mi>i</mi></msub><mo stretchy="false">(</mo><mi>c</mi><mo stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">D_i(c)</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mord"><span class="mord mathnormal" style="margin-right:0.0278em;">D</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.3117em;"><span style="top:-2.55em;margin-left:-0.0278em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mathnormal mtight">i</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span><span class="mopen">(</span><span class="mord mathnormal">c</span><span class="mclose">)</span></span></span></span></td>
+<td class="al-l">将第 <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>i</mi></mrow><annotation encoding="application/x-tex">i</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.6595em;"></span><span class="mord mathnormal">i</span></span></span></span> 行乘以 <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>c</mi><mo mathvariant="normal">≠</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">c \neq 0</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.8889em;vertical-align:-0.1944em;"></span><span class="mord mathnormal">c</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel"><span class="mrel">≠</span></span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="katex-base"><span class="katex-strut" style="height:0.6444em;"></span><span class="mord">0</span></span></span></span> 的初等矩阵</td>
+<td class="al-l"><a href="/math3-zh-cn/read/a1/matrices/inverses/#sec-elementary-matrices">3</a></td>
+</tr>
+<tr>
+<td class="al-l"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mi>e</mi><mrow><mi>t</mi><mi>A</mi></mrow></msup></mrow><annotation encoding="application/x-tex">e^{tA}</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.8413em;"></span><span class="mord"><span class="mord mathnormal">e</span><span class="msupsub"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:0.8413em;"><span style="top:-3.063em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mathnormal mtight">t</span><span class="mord mathnormal mtight">A</span></span></span></span></span></span></span></span></span></span></span></span></td>
+<td class="al-l">方阵的指数，即级数 <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>I</mi><mo>+</mo><mi>A</mi><mo>+</mo><msup><mi>A</mi><mn>2</mn></msup><mi mathvariant="normal">/</mi><mn>2</mn><mo stretchy="false">!</mo><mo>+</mo><mo>…</mo></mrow><annotation encoding="application/x-tex">I + A + A^2/2! + \dots</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.7667em;vertical-align:-0.0833em;"></span><span class="mord mathnormal" style="margin-right:0.0785em;">I</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">+</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="katex-base"><span class="katex-strut" style="height:0.7667em;vertical-align:-0.0833em;"></span><span class="mord mathnormal">A</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">+</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="katex-base"><span class="katex-strut" style="height:1.0641em;vertical-align:-0.25em;"></span><span class="mord"><span class="mord mathnormal">A</span><span class="msupsub"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:0.8141em;"><span style="top:-3.063em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mtight">2</span></span></span></span></span></span></span></span><span class="mord">/2</span><span class="mclose">!</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">+</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="katex-base"><span class="katex-strut" style="height:0.123em;"></span><span class="minner">…</span></span></span></span> 的和</td>
+<td class="al-l"><a href="/math3-zh-cn/read/a1/markov-graphs-odes/matrix-exponential/#sec-matrix-exponential">9</a></td>
+</tr>
+<tr>
+<td class="al-l"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi mathvariant="bold">e</mi><mi>i</mi></msub></mrow><annotation encoding="application/x-tex">\mathbf{e}_i</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.5944em;vertical-align:-0.15em;"></span><span class="mord"><span class="mord mathbf">e</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.3117em;"><span style="top:-2.55em;margin-left:0em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mathnormal mtight">i</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span></span></span></span></td>
+<td class="al-l">第 <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>i</mi></mrow><annotation encoding="application/x-tex">i</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.6595em;"></span><span class="mord mathnormal">i</span></span></span></span> 个分量为 1 的标准单位向量</td>
+<td class="al-l"><a href="/math3-zh-cn/read/a1/vectors/arrows-and-lists/#sec-linear-combinations">1</a></td>
+</tr>
+<tr>
+<td class="al-l"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>E</mi><mrow><mi>i</mi><mi>j</mi></mrow></msub><mo stretchy="false">(</mo><mi>c</mi><mo stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">E_{ij}(c)</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:1.0361em;vertical-align:-0.2861em;"></span><span class="mord"><span class="mord mathnormal" style="margin-right:0.0576em;">E</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.3117em;"><span style="top:-2.55em;margin-left:-0.0576em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mathnormal mtight" style="margin-right:0.0572em;">ij</span></span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.2861em;"><span></span></span></span></span></span></span><span class="mopen">(</span><span class="mord mathnormal">c</span><span class="mclose">)</span></span></span></span></td>
+<td class="al-l">对应 <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>R</mi><mi>i</mi></msub><mo>→</mo><msub><mi>R</mi><mi>i</mi></msub><mo>+</mo><mi>c</mi><msub><mi>R</mi><mi>j</mi></msub></mrow><annotation encoding="application/x-tex">R_i \to R_i + cR_j</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.8333em;vertical-align:-0.15em;"></span><span class="mord"><span class="mord mathnormal" style="margin-right:0.0077em;">R</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.3117em;"><span style="top:-2.55em;margin-left:-0.0077em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mathnormal mtight">i</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">→</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="katex-base"><span class="katex-strut" style="height:0.8333em;vertical-align:-0.15em;"></span><span class="mord"><span class="mord mathnormal" style="margin-right:0.0077em;">R</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.3117em;"><span style="top:-2.55em;margin-left:-0.0077em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mathnormal mtight">i</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">+</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="katex-base"><span class="katex-strut" style="height:0.9694em;vertical-align:-0.2861em;"></span><span class="mord mathnormal">c</span><span class="mord"><span class="mord mathnormal" style="margin-right:0.0077em;">R</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.3117em;"><span style="top:-2.55em;margin-left:-0.0077em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mathnormal mtight" style="margin-right:0.0572em;">j</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.2861em;"><span></span></span></span></span></span></span></span></span></span> 的初等矩阵</td>
+<td class="al-l"><a href="/math3-zh-cn/read/a1/matrices/inverses/#sec-elementary-matrices">3</a></td>
+</tr>
+<tr>
+<td class="al-l"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>E</mi><mi>λ</mi></msub></mrow><annotation encoding="application/x-tex">E_\lambda</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.8333em;vertical-align:-0.15em;"></span><span class="mord"><span class="mord mathnormal" style="margin-right:0.0576em;">E</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.3361em;"><span style="top:-2.55em;margin-left:-0.0576em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mathnormal mtight">λ</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span></span></span></span></td>
+<td class="al-l">特征值 <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>λ</mi></mrow><annotation encoding="application/x-tex">\lambda</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.6944em;"></span><span class="mord mathnormal">λ</span></span></span></span> 的特征空间 <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>N</mi><mo stretchy="false">(</mo><mi>A</mi><mo>−</mo><mi>λ</mi><mi>I</mi><mo stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">N(A - \lambda I)</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mord mathnormal" style="margin-right:0.109em;">N</span><span class="mopen">(</span><span class="mord mathnormal">A</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">−</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="katex-base"><span class="katex-strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mord mathnormal">λ</span><span class="mord mathnormal" style="margin-right:0.0785em;">I</span><span class="mclose">)</span></span></span></span></td>
+<td class="al-l"><a href="/math3-zh-cn/read/a1/eigenvalues/eigenspaces/#sec-eigenspaces">8</a></td>
+</tr>
+<tr>
+<td class="al-l"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi mathvariant="double-struck">F</mi><mn>2</mn></msub></mrow><annotation encoding="application/x-tex">\mathbb{F}_2</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.8389em;vertical-align:-0.15em;"></span><span class="mord"><span class="mord mathbb">F</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.3011em;"><span style="top:-2.55em;margin-left:0em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mtight">2</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span></span></span></span></td>
+<td class="al-l">含两个元素 0 和 1 的域，其中 <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>1</mn><mo>+</mo><mn>1</mn><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">1 + 1 = 0</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.7278em;vertical-align:-0.0833em;"></span><span class="mord">1</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">+</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="katex-base"><span class="katex-strut" style="height:0.6444em;"></span><span class="mord">1</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="katex-base"><span class="katex-strut" style="height:0.6444em;"></span><span class="mord">0</span></span></span></span></td>
+<td class="al-l"><a href="/math3-zh-cn/read/a1/spaces/subspace-sums/#sec-other-fields">4</a></td>
+</tr>
+<tr>
+<td class="al-l"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi mathvariant="script">F</mi><mo stretchy="false">(</mo><mi>S</mi><mo stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">\mathcal{F}(S)</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mord mathcal" style="margin-right:0.0993em;">F</span><span class="mopen">(</span><span class="mord mathnormal" style="margin-right:0.0576em;">S</span><span class="mclose">)</span></span></span></span></td>
+<td class="al-l">从集合 <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>S</mi></mrow><annotation encoding="application/x-tex">S</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.6833em;"></span><span class="mord mathnormal" style="margin-right:0.0576em;">S</span></span></span></span> 到 <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi mathvariant="double-struck">R</mi></mrow><annotation encoding="application/x-tex">\mathbb{R}</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.6889em;"></span><span class="mord mathbb">R</span></span></span></span> 的函数构成的向量空间</td>
+<td class="al-l"><a href="/math3-zh-cn/read/a1/spaces/axioms/#sec-examples">4</a></td>
+</tr>
+<tr>
+<td class="al-l"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>H</mi></mrow><annotation encoding="application/x-tex">H</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.6833em;"></span><span class="mord mathnormal" style="margin-right:0.0813em;">H</span></span></span></span></td>
+<td class="al-l">豪斯霍尔德反射</td>
+<td class="al-l"><a href="/math3-zh-cn/read/a1/orthogonality/householder/#sec-householder">10</a></td>
+</tr>
+<tr>
+<td class="al-l"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi mathvariant="normal">im</mi><mo>⁡</mo><mi>T</mi></mrow><annotation encoding="application/x-tex">\operatorname{im} T</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.6833em;"></span><span class="mop"><span class="mord mathrm">im</span></span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mord mathnormal" style="margin-right:0.1389em;">T</span></span></span></span></td>
+<td class="al-l">线性映射的像，即它能达到的向量 <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>T</mi><mi mathvariant="bold">v</mi></mrow><annotation encoding="application/x-tex">T\mathbf{v}</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.6833em;"></span><span class="mord mathnormal" style="margin-right:0.1389em;">T</span><span class="mord mathbf" style="margin-right:0.016em;">v</span></span></span></span></td>
+<td class="al-l"><a href="/math3-zh-cn/read/a1/linear-maps/maps-and-examples/#sec-kernel-and-image">6</a></td>
+</tr>
+<tr>
+<td class="al-l"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>I</mi></mrow><annotation encoding="application/x-tex">I</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.6833em;"></span><span class="mord mathnormal" style="margin-right:0.0785em;">I</span></span></span></span></td>
+<td class="al-l">单位矩阵，当其阶数明确时</td>
+<td class="al-l"><a href="/math3-zh-cn/read/a1/matrices/product/#sec-product">3</a></td>
+</tr>
+<tr>
+<td class="al-l"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>I</mi><mi>n</mi></msub></mrow><annotation encoding="application/x-tex">I_n</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.8333em;vertical-align:-0.15em;"></span><span class="mord"><span class="mord mathnormal" style="margin-right:0.0785em;">I</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.1514em;"><span style="top:-2.55em;margin-left:-0.0785em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mathnormal mtight">n</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span></span></span></span></td>
+<td class="al-l"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>n</mi><mo>×</mo><mi>n</mi></mrow><annotation encoding="application/x-tex">n \times n</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.6667em;vertical-align:-0.0833em;"></span><span class="mord mathnormal">n</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">×</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="katex-base"><span class="katex-strut" style="height:0.4306em;"></span><span class="mord mathnormal">n</span></span></span></span> 单位矩阵</td>
+<td class="al-l"><a href="/math3-zh-cn/read/a1/matrices/product/#sec-product">3</a></td>
+</tr>
+<tr>
+<td class="al-l"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>L</mi></mrow><annotation encoding="application/x-tex">L</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.6833em;"></span><span class="mord mathnormal">L</span></span></span></span></td>
+<td class="al-l">图的拉普拉斯矩阵</td>
+<td class="al-l"><a href="/math3-zh-cn/read/a1/markov-graphs-odes/pagerank/#sec-laplacian">9</a></td>
+</tr>
+<tr>
+<td class="al-l"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>L</mi><msup><mi>L</mi><mi mathvariant="sans-serif">T</mi></msup></mrow><annotation encoding="application/x-tex">LL^{\mathsf T}</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.8491em;"></span><span class="mord mathnormal">L</span><span class="mord"><span class="mord mathnormal">L</span><span class="msupsub"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:0.8491em;"><span style="top:-3.063em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mathsf mtight">T</span></span></span></span></span></span></span></span></span></span></span></span></td>
+<td class="al-l">正定矩阵的乔列斯基分解</td>
+<td class="al-l"><a href="/math3-zh-cn/read/a1/symmetric/positive-definite/#sec-cholesky">12</a></td>
+</tr>
+<tr>
+<td class="al-l"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>M</mi><mrow><mi>i</mi><mi>j</mi></mrow></msub></mrow><annotation encoding="application/x-tex">M_{ij}</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.9694em;vertical-align:-0.2861em;"></span><span class="mord"><span class="mord mathnormal" style="margin-right:0.109em;">M</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.3117em;"><span style="top:-2.55em;margin-left:-0.109em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mathnormal mtight" style="margin-right:0.0572em;">ij</span></span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.2861em;"><span></span></span></span></span></span></span></span></span></span></td>
+<td class="al-l"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>A</mi></mrow><annotation encoding="application/x-tex">A</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.6833em;"></span><span class="mord mathnormal">A</span></span></span></span> 关于第 <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>i</mi></mrow><annotation encoding="application/x-tex">i</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.6595em;"></span><span class="mord mathnormal">i</span></span></span></span> 行和第 <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>j</mi></mrow><annotation encoding="application/x-tex">j</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.854em;vertical-align:-0.1944em;"></span><span class="mord mathnormal" style="margin-right:0.0572em;">j</span></span></span></span> 列的余子式</td>
+<td class="al-l"><a href="/math3-zh-cn/read/a1/determinants/cofactors/#sec-cofactors">7</a></td>
+</tr>
+<tr>
+<td class="al-l"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>N</mi><mo stretchy="false">(</mo><mi>A</mi><mo stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">N(A)</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mord mathnormal" style="margin-right:0.109em;">N</span><span class="mopen">(</span><span class="mord mathnormal">A</span><span class="mclose">)</span></span></span></span></td>
+<td class="al-l"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>A</mi></mrow><annotation encoding="application/x-tex">A</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.6833em;"></span><span class="mord mathnormal">A</span></span></span></span> 的零空间，即 <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>A</mi><mi mathvariant="bold">x</mi><mo>=</mo><mn mathvariant="bold">0</mn></mrow><annotation encoding="application/x-tex">A\mathbf{x} = \mathbf{0}</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.6833em;"></span><span class="mord mathnormal">A</span><span class="mord mathbf">x</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="katex-base"><span class="katex-strut" style="height:0.6444em;"></span><span class="mord mathbf">0</span></span></span></span> 的解集</td>
+<td class="al-l"><a href="/math3-zh-cn/read/a1/spaces/column-and-null-space/#sec-column-and-null-space">4</a></td>
+</tr>
+<tr>
+<td class="al-l"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>N</mi><mo stretchy="false">(</mo><msup><mi>A</mi><mi mathvariant="sans-serif">T</mi></msup><mo stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">N(A^{\mathsf T})</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:1.0991em;vertical-align:-0.25em;"></span><span class="mord mathnormal" style="margin-right:0.109em;">N</span><span class="mopen">(</span><span class="mord"><span class="mord mathnormal">A</span><span class="msupsub"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:0.8491em;"><span style="top:-3.063em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mathsf mtight">T</span></span></span></span></span></span></span></span></span><span class="mclose">)</span></span></span></span></td>
+<td class="al-l"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>A</mi></mrow><annotation encoding="application/x-tex">A</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.6833em;"></span><span class="mord mathnormal">A</span></span></span></span> 的左零空间，即满足 <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mi mathvariant="bold">y</mi><mi mathvariant="sans-serif">T</mi></msup><mi>A</mi><mo>=</mo><msup><mn mathvariant="bold">0</mn><mi mathvariant="sans-serif">T</mi></msup></mrow><annotation encoding="application/x-tex">\mathbf{y}^{\mathsf T}A = \mathbf{0}^{\mathsf T}</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:1.0435em;vertical-align:-0.1944em;"></span><span class="mord"><span class="mord mathbf" style="margin-right:0.016em;">y</span><span class="msupsub"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:0.8491em;"><span style="top:-3.063em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mathsf mtight">T</span></span></span></span></span></span></span></span></span><span class="mord mathnormal">A</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="katex-base"><span class="katex-strut" style="height:0.8491em;"></span><span class="mord"><span class="mord mathbf">0</span><span class="msupsub"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:0.8491em;"><span style="top:-3.063em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mathsf mtight">T</span></span></span></span></span></span></span></span></span></span></span></span> 的向量 <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi mathvariant="bold">y</mi></mrow><annotation encoding="application/x-tex">\mathbf{y}</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.6389em;vertical-align:-0.1944em;"></span><span class="mord mathbf" style="margin-right:0.016em;">y</span></span></span></span></td>
+<td class="al-l"><a href="/math3-zh-cn/read/a1/dimension/four-subspaces/#sec-four-subspaces">5</a></td>
+</tr>
+<tr>
+<td class="al-l"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi mathvariant="normal">off</mi><mo>⁡</mo><mo stretchy="false">(</mo><mi>A</mi><mo stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">\operatorname{off}(A)</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mop"><span class="mord mathrm" style="margin-right:0.0778em;">off</span></span><span class="mopen">(</span><span class="mord mathnormal">A</span><span class="mclose">)</span></span></span></span></td>
+<td class="al-l">对角线外元素平方和的平方根</td>
+<td class="al-l"><a href="/math3-zh-cn/read/a1/symmetric/rayleigh/#sec-rayleigh">12</a></td>
+</tr>
+<tr>
+<td class="al-l"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>p</mi><mi>A</mi></msub><mo stretchy="false">(</mo><mi>λ</mi><mo stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">p_A(\lambda)</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mord"><span class="mord mathnormal">p</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.3283em;"><span style="top:-2.55em;margin-left:0em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mathnormal mtight">A</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span><span class="mopen">(</span><span class="mord mathnormal">λ</span><span class="mclose">)</span></span></span></span></td>
+<td class="al-l">特征多项式 <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>det</mi><mo>⁡</mo><mo stretchy="false">(</mo><mi>λ</mi><mi>I</mi><mo>−</mo><mi>A</mi><mo stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">\det(\lambda I - A)</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mop">det</span><span class="mopen">(</span><span class="mord mathnormal">λ</span><span class="mord mathnormal" style="margin-right:0.0785em;">I</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">−</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="katex-base"><span class="katex-strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mord mathnormal">A</span><span class="mclose">)</span></span></span></span></td>
+<td class="al-l"><a href="/math3-zh-cn/read/a1/eigenvalues/characteristic-polynomial/#sec-characteristic-polynomial">8</a></td>
+</tr>
+<tr>
+<td class="al-l"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>P</mi></mrow><annotation encoding="application/x-tex">P</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.6833em;"></span><span class="mord mathnormal" style="margin-right:0.1389em;">P</span></span></span></span></td>
+<td class="al-l">到子空间上的投影矩阵</td>
+<td class="al-l"><a href="/math3-zh-cn/read/a1/orthogonality/projections/#sec-projections">10</a></td>
+</tr>
+<tr>
+<td class="al-l"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>P</mi><mrow><mi>i</mi><mi>j</mi></mrow></msub></mrow><annotation encoding="application/x-tex">P_{ij}</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.9694em;vertical-align:-0.2861em;"></span><span class="mord"><span class="mord mathnormal" style="margin-right:0.1389em;">P</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.3117em;"><span style="top:-2.55em;margin-left:-0.1389em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mathnormal mtight" style="margin-right:0.0572em;">ij</span></span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.2861em;"><span></span></span></span></span></span></span></span></span></span></td>
+<td class="al-l">交换第 <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>i</mi></mrow><annotation encoding="application/x-tex">i</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.6595em;"></span><span class="mord mathnormal">i</span></span></span></span> 行与第 <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>j</mi></mrow><annotation encoding="application/x-tex">j</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.854em;vertical-align:-0.1944em;"></span><span class="mord mathnormal" style="margin-right:0.0572em;">j</span></span></span></span> 行的初等矩阵</td>
+<td class="al-l"><a href="/math3-zh-cn/read/a1/matrices/inverses/#sec-elementary-matrices">3</a></td>
+</tr>
+<tr>
+<td class="al-l"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi mathvariant="script">P</mi></mrow><annotation encoding="application/x-tex">\mathcal{P}</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.6833em;"></span><span class="mord mathcal" style="margin-right:0.0822em;">P</span></span></span></span></td>
+<td class="al-l">所有多项式构成的向量空间</td>
+<td class="al-l"><a href="/math3-zh-cn/read/a1/spaces/axioms/#sec-examples">4</a></td>
+</tr>
+<tr>
+<td class="al-l"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi mathvariant="script">P</mi><mi>n</mi></msub></mrow><annotation encoding="application/x-tex">\mathcal{P}_n</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.8333em;vertical-align:-0.15em;"></span><span class="mord"><span class="mord mathcal" style="margin-right:0.0822em;">P</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.1514em;"><span style="top:-2.55em;margin-left:-0.0822em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mathnormal mtight">n</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span></span></span></span></td>
+<td class="al-l">次数至多为 <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>n</mi></mrow><annotation encoding="application/x-tex">n</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.4306em;"></span><span class="mord mathnormal">n</span></span></span></span> 的多项式构成的向量空间</td>
+<td class="al-l"><a href="/math3-zh-cn/read/a1/spaces/axioms/#sec-examples">4</a></td>
+</tr>
+<tr>
+<td class="al-l"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>Q</mi></mrow><annotation encoding="application/x-tex">Q</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.8778em;vertical-align:-0.1944em;"></span><span class="mord mathnormal">Q</span></span></span></span></td>
+<td class="al-l">列标准正交的矩阵</td>
+<td class="al-l"><a href="/math3-zh-cn/read/a1/orthogonality/gram-schmidt/#sec-gram-schmidt">10</a></td>
+</tr>
+<tr>
+<td class="al-l"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>Q</mi></mrow><annotation encoding="application/x-tex">Q</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.8778em;vertical-align:-0.1944em;"></span><span class="mord mathnormal">Q</span></span></span></span></td>
+<td class="al-l">列向量为特征向量的正交矩阵</td>
+<td class="al-l"><a href="/math3-zh-cn/read/a1/symmetric/real-eigenvalues/#sec-spectral-theorem">12</a></td>
+</tr>
+<tr>
+<td class="al-l"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi mathvariant="double-struck">Q</mi></mrow><annotation encoding="application/x-tex">\mathbb{Q}</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.8556em;vertical-align:-0.1667em;"></span><span class="mord mathbb">Q</span></span></span></span></td>
+<td class="al-l">有理数域</td>
+<td class="al-l"><a href="/math3-zh-cn/read/a1/spaces/subspace-sums/#sec-other-fields">4</a></td>
+</tr>
+<tr>
+<td class="al-l"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi mathvariant="bold">r</mi></mrow><annotation encoding="application/x-tex">\mathbf{r}</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.4444em;"></span><span class="mord mathbf">r</span></span></span></span></td>
+<td class="al-l">残差 <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi mathvariant="bold">b</mi><mo>−</mo><mi>A</mi><mi mathvariant="bold">x</mi></mrow><annotation encoding="application/x-tex">\mathbf{b} - A\mathbf{x}</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.7778em;vertical-align:-0.0833em;"></span><span class="mord mathbf">b</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">−</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="katex-base"><span class="katex-strut" style="height:0.6833em;"></span><span class="mord mathnormal">A</span><span class="mord mathbf">x</span></span></span></span></td>
+<td class="al-l"><a href="/math3-zh-cn/read/a1/least-squares/inconsistent-systems/#sec-inconsistent-systems">11</a></td>
+</tr>
+<tr>
+<td class="al-l"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi mathvariant="normal">rank</mi><mo>⁡</mo><mi>A</mi></mrow><annotation encoding="application/x-tex">\operatorname{rank} A</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.6944em;"></span><span class="mop"><span class="mord mathrm">rank</span></span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mord mathnormal">A</span></span></span></span></td>
+<td class="al-l"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>A</mi></mrow><annotation encoding="application/x-tex">A</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.6833em;"></span><span class="mord mathnormal">A</span></span></span></span> 的秩，即主元的个数</td>
+<td class="al-l"><a href="/math3-zh-cn/read/a1/systems/row-reduction/#sec-row-reduction">2</a></td>
+</tr>
+<tr>
+<td class="al-l"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi mathvariant="normal">rref</mi><mo>⁡</mo><mo stretchy="false">(</mo><mi>A</mi><mo stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">\operatorname{rref}(A)</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mop"><span class="mord mathrm" style="margin-right:0.0778em;">rref</span></span><span class="mopen">(</span><span class="mord mathnormal">A</span><span class="mclose">)</span></span></span></span></td>
+<td class="al-l"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>A</mi></mrow><annotation encoding="application/x-tex">A</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.6833em;"></span><span class="mord mathnormal">A</span></span></span></span> 的简化阶梯形</td>
+<td class="al-l"><a href="/math3-zh-cn/read/a1/systems/row-reduction/#sec-row-reduction">2</a></td>
+</tr>
+<tr>
+<td class="al-l"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>R</mi></mrow><annotation encoding="application/x-tex">R</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.6833em;"></span><span class="mord mathnormal" style="margin-right:0.0077em;">R</span></span></span></span></td>
+<td class="al-l"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>A</mi><mo>=</mo><mi>Q</mi><mi>R</mi></mrow><annotation encoding="application/x-tex">A = QR</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.6833em;"></span><span class="mord mathnormal">A</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="katex-base"><span class="katex-strut" style="height:0.8778em;vertical-align:-0.1944em;"></span><span class="mord mathnormal" style="margin-right:0.0077em;">QR</span></span></span></span> 中的上三角因子</td>
+<td class="al-l"><a href="/math3-zh-cn/read/a1/orthogonality/gram-schmidt/#sec-gram-schmidt">10</a></td>
+</tr>
+<tr>
+<td class="al-l"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>R</mi><mo stretchy="false">(</mo><mi mathvariant="bold">x</mi><mo stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">R(\mathbf{x})</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mord mathnormal" style="margin-right:0.0077em;">R</span><span class="mopen">(</span><span class="mord mathbf">x</span><span class="mclose">)</span></span></span></span></td>
+<td class="al-l">瑞利商 <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi mathvariant="bold">x</mi><mo>⋅</mo><mi>A</mi><mi mathvariant="bold">x</mi><mi mathvariant="normal">/</mi><mi mathvariant="bold">x</mi><mo>⋅</mo><mi mathvariant="bold">x</mi></mrow><annotation encoding="application/x-tex">\mathbf{x} \cdot A\mathbf{x} / \mathbf{x} \cdot \mathbf{x}</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.4445em;"></span><span class="mord mathbf">x</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">⋅</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="katex-base"><span class="katex-strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mord mathnormal">A</span><span class="mord mathbf">x</span><span class="mord">/</span><span class="mord mathbf">x</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">⋅</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="katex-base"><span class="katex-strut" style="height:0.4444em;"></span><span class="mord mathbf">x</span></span></span></span></td>
+<td class="al-l"><a href="/math3-zh-cn/read/a1/eigenvalues/recurrences/#sec-power-method">8</a></td>
+</tr>
+<tr>
+<td class="al-l"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>R</mi><mo stretchy="false">(</mo><mi mathvariant="bold">x</mi><mo stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">R(\mathbf{x})</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mord mathnormal" style="margin-right:0.0077em;">R</span><span class="mopen">(</span><span class="mord mathbf">x</span><span class="mclose">)</span></span></span></span></td>
+<td class="al-l">对称矩阵在 <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi mathvariant="bold">x</mi></mrow><annotation encoding="application/x-tex">\mathbf{x}</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.4444em;"></span><span class="mord mathbf">x</span></span></span></span> 处的瑞利商</td>
+<td class="al-l"><a href="/math3-zh-cn/read/a1/symmetric/rayleigh/#sec-rayleigh">12</a></td>
+</tr>
+<tr>
+<td class="al-l"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>R</mi><mi>i</mi></msub><mo>→</mo><mi>c</mi><msub><mi>R</mi><mi>i</mi></msub></mrow><annotation encoding="application/x-tex">R_i \to cR_i</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.8333em;vertical-align:-0.15em;"></span><span class="mord"><span class="mord mathnormal" style="margin-right:0.0077em;">R</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.3117em;"><span style="top:-2.55em;margin-left:-0.0077em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mathnormal mtight">i</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">→</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="katex-base"><span class="katex-strut" style="height:0.8333em;vertical-align:-0.15em;"></span><span class="mord mathnormal">c</span><span class="mord"><span class="mord mathnormal" style="margin-right:0.0077em;">R</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.3117em;"><span style="top:-2.55em;margin-left:-0.0077em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mathnormal mtight">i</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span></span></span></span></td>
+<td class="al-l">用 <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>c</mi><mo mathvariant="normal">≠</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">c \ne 0</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.8889em;vertical-align:-0.1944em;"></span><span class="mord mathnormal">c</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel"><span class="mrel">≠</span></span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="katex-base"><span class="katex-strut" style="height:0.6444em;"></span><span class="mord">0</span></span></span></span> 乘第 <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>i</mi></mrow><annotation encoding="application/x-tex">i</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.6595em;"></span><span class="mord mathnormal">i</span></span></span></span> 行</td>
+<td class="al-l"><a href="/math3-zh-cn/read/a1/systems/elimination/#sec-elimination">2</a></td>
+</tr>
+<tr>
+<td class="al-l"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>R</mi><mi>i</mi></msub><mo>→</mo><msub><mi>R</mi><mi>i</mi></msub><mo>+</mo><mi>c</mi><msub><mi>R</mi><mi>j</mi></msub></mrow><annotation encoding="application/x-tex">R_i \to R_i + cR_j</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.8333em;vertical-align:-0.15em;"></span><span class="mord"><span class="mord mathnormal" style="margin-right:0.0077em;">R</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.3117em;"><span style="top:-2.55em;margin-left:-0.0077em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mathnormal mtight">i</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">→</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="katex-base"><span class="katex-strut" style="height:0.8333em;vertical-align:-0.15em;"></span><span class="mord"><span class="mord mathnormal" style="margin-right:0.0077em;">R</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.3117em;"><span style="top:-2.55em;margin-left:-0.0077em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mathnormal mtight">i</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">+</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="katex-base"><span class="katex-strut" style="height:0.9694em;vertical-align:-0.2861em;"></span><span class="mord mathnormal">c</span><span class="mord"><span class="mord mathnormal" style="margin-right:0.0077em;">R</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.3117em;"><span style="top:-2.55em;margin-left:-0.0077em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mathnormal mtight" style="margin-right:0.0572em;">j</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.2861em;"><span></span></span></span></span></span></span></span></span></span></td>
+<td class="al-l">把第 <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>j</mi></mrow><annotation encoding="application/x-tex">j</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.854em;vertical-align:-0.1944em;"></span><span class="mord mathnormal" style="margin-right:0.0572em;">j</span></span></span></span> 行的 <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>c</mi></mrow><annotation encoding="application/x-tex">c</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.4306em;"></span><span class="mord mathnormal">c</span></span></span></span> 倍加到第 <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>i</mi></mrow><annotation encoding="application/x-tex">i</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.6595em;"></span><span class="mord mathnormal">i</span></span></span></span> 行</td>
+<td class="al-l"><a href="/math3-zh-cn/read/a1/systems/elimination/#sec-elimination">2</a></td>
+</tr>
+<tr>
+<td class="al-l"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>R</mi><mi>i</mi></msub><mo>↔</mo><msub><mi>R</mi><mi>j</mi></msub></mrow><annotation encoding="application/x-tex">R_i \leftrightarrow R_j</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.8333em;vertical-align:-0.15em;"></span><span class="mord"><span class="mord mathnormal" style="margin-right:0.0077em;">R</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.3117em;"><span style="top:-2.55em;margin-left:-0.0077em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mathnormal mtight">i</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">↔</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="katex-base"><span class="katex-strut" style="height:0.9694em;vertical-align:-0.2861em;"></span><span class="mord"><span class="mord mathnormal" style="margin-right:0.0077em;">R</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.3117em;"><span style="top:-2.55em;margin-left:-0.0077em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mathnormal mtight" style="margin-right:0.0572em;">j</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.2861em;"><span></span></span></span></span></span></span></span></span></span></td>
+<td class="al-l">交换第 <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>i</mi></mrow><annotation encoding="application/x-tex">i</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.6595em;"></span><span class="mord mathnormal">i</span></span></span></span> 行与第 <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>j</mi></mrow><annotation encoding="application/x-tex">j</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.854em;vertical-align:-0.1944em;"></span><span class="mord mathnormal" style="margin-right:0.0572em;">j</span></span></span></span> 行</td>
+<td class="al-l"><a href="/math3-zh-cn/read/a1/systems/elimination/#sec-elimination">2</a></td>
+</tr>
+<tr>
+<td class="al-l"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mi mathvariant="double-struck">R</mi><mi>n</mi></msup></mrow><annotation encoding="application/x-tex">\mathbb{R}^n</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.6889em;"></span><span class="mord"><span class="mord mathbb">R</span><span class="msupsub"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:0.6644em;"><span style="top:-3.063em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mathnormal mtight">n</span></span></span></span></span></span></span></span></span></span></span></td>
+<td class="al-l">具有 <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>n</mi></mrow><annotation encoding="application/x-tex">n</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.4306em;"></span><span class="mord mathnormal">n</span></span></span></span> 个实分量的向量</td>
+<td class="al-l"><a href="/math3-zh-cn/read/a1/vectors/arrows-and-lists/#sec-arrows-and-lists">1</a></td>
+</tr>
+<tr>
+<td class="al-l"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi mathvariant="bold">s</mi><mi>f</mi></msub></mrow><annotation encoding="application/x-tex">\mathbf{s}_f</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.7305em;vertical-align:-0.2861em;"></span><span class="mord"><span class="mord mathbf">s</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.3361em;"><span style="top:-2.55em;margin-left:0em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mathnormal mtight" style="margin-right:0.1076em;">f</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.2861em;"><span></span></span></span></span></span></span></span></span></span></td>
+<td class="al-l">自由变量 <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>x</mi><mi>f</mi></msub></mrow><annotation encoding="application/x-tex">x_f</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.7167em;vertical-align:-0.2861em;"></span><span class="mord"><span class="mord mathnormal">x</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.3361em;"><span style="top:-2.55em;margin-left:0em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mathnormal mtight" style="margin-right:0.1076em;">f</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.2861em;"><span></span></span></span></span></span></span></span></span></span> 对应的特解</td>
+<td class="al-l"><a href="/math3-zh-cn/read/a1/systems/row-reduction/#sec-row-reduction">2</a></td>
+</tr>
+<tr>
+<td class="al-l"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi mathvariant="normal">span</mi><mo>⁡</mo><mo stretchy="false">(</mo><msub><mi mathvariant="bold">v</mi><mn>1</mn></msub><mo separator="true">,</mo><mo>…</mo><mo separator="true">,</mo><msub><mi mathvariant="bold">v</mi><mi>k</mi></msub><mo stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">\operatorname{span}(\mathbf{v}_1, \dots, \mathbf{v}_k)</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mop"><span class="mord mathrm">span</span></span><span class="mopen">(</span><span class="mord"><span class="mord mathbf" style="margin-right:0.016em;">v</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.3011em;"><span style="top:-2.55em;margin-left:-0.016em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mtight">1</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span><span class="mpunct">,</span><span class="mspace" style="margin-right:0.1667em;"></span><span class="minner">…</span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mpunct">,</span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mord"><span class="mord mathbf" style="margin-right:0.016em;">v</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.3361em;"><span style="top:-2.55em;margin-left:-0.016em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mathnormal mtight" style="margin-right:0.0315em;">k</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span><span class="mclose">)</span></span></span></span></td>
+<td class="al-l">一组向量的张成空间</td>
+<td class="al-l"><a href="/math3-zh-cn/read/a1/vectors/arrows-and-lists/#sec-linear-combinations">1</a></td>
+</tr>
+<tr>
+<td class="al-l"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi mathvariant="normal">sgn</mi><mo>⁡</mo><mi>σ</mi></mrow><annotation encoding="application/x-tex">\operatorname{sgn} \sigma</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.625em;vertical-align:-0.1944em;"></span><span class="mop"><span class="mord mathrm">sgn</span></span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mord mathnormal" style="margin-right:0.0359em;">σ</span></span></span></span></td>
+<td class="al-l">排列 <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>σ</mi></mrow><annotation encoding="application/x-tex">\sigma</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.4306em;"></span><span class="mord mathnormal" style="margin-right:0.0359em;">σ</span></span></span></span> 的符号</td>
+<td class="al-l"><a href="/math3-zh-cn/read/a1/determinants/by-elimination/#sec-permutations">7</a></td>
+</tr>
+<tr>
+<td class="al-l"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>S</mi></mrow><annotation encoding="application/x-tex">S</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.6833em;"></span><span class="mord mathnormal" style="margin-right:0.0576em;">S</span></span></span></span></td>
+<td class="al-l">数据矩阵的样本协方差矩阵</td>
+<td class="al-l"><a href="/math3-zh-cn/read/a1/data-pca/data-matrix/#sec-covariance">14</a></td>
+</tr>
+<tr>
+<td class="al-l"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi mathvariant="normal">tr</mi><mo>⁡</mo><mi>A</mi></mrow><annotation encoding="application/x-tex">\operatorname{tr} A</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.6833em;"></span><span class="mop"><span class="mord mathrm">tr</span></span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mord mathnormal">A</span></span></span></span></td>
+<td class="al-l"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>A</mi></mrow><annotation encoding="application/x-tex">A</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.6833em;"></span><span class="mord mathnormal">A</span></span></span></span> 的迹，即其对角元之和</td>
+<td class="al-l"><a href="/math3-zh-cn/read/a1/eigenvalues/characteristic-polynomial/#sec-characteristic-polynomial">8</a></td>
+</tr>
+<tr>
+<td class="al-l"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi mathvariant="bold">u</mi><mo>⋅</mo><mi mathvariant="bold">v</mi></mrow><annotation encoding="application/x-tex">\mathbf{u} \cdot \mathbf{v}</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.4445em;"></span><span class="mord mathbf">u</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">⋅</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="katex-base"><span class="katex-strut" style="height:0.4444em;"></span><span class="mord mathbf" style="margin-right:0.016em;">v</span></span></span></span></td>
+<td class="al-l">点积</td>
+<td class="al-l"><a href="/math3-zh-cn/read/a1/vectors/dot-length-angle/#sec-dot-length-angle">1</a></td>
+</tr>
+<tr>
+<td class="al-l"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi mathvariant="bold">u</mi><mo>×</mo><mi mathvariant="bold">v</mi></mrow><annotation encoding="application/x-tex">\mathbf{u} \times \mathbf{v}</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.6667em;vertical-align:-0.0833em;"></span><span class="mord mathbf">u</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">×</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="katex-base"><span class="katex-strut" style="height:0.4444em;"></span><span class="mord mathbf" style="margin-right:0.016em;">v</span></span></span></span></td>
+<td class="al-l"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mi mathvariant="double-struck">R</mi><mn>3</mn></msup></mrow><annotation encoding="application/x-tex">\mathbb{R}^3</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.8141em;"></span><span class="mord"><span class="mord mathbb">R</span><span class="msupsub"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:0.8141em;"><span style="top:-3.063em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mtight">3</span></span></span></span></span></span></span></span></span></span></span> 中的叉积</td>
+<td class="al-l"><a href="/math3-zh-cn/read/a1/vectors/lines-and-planes/#sec-cross-product">1</a></td>
+</tr>
+<tr>
+<td class="al-l"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>U</mi><mo>+</mo><mi>W</mi></mrow><annotation encoding="application/x-tex">U + W</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.7667em;vertical-align:-0.0833em;"></span><span class="mord mathnormal" style="margin-right:0.109em;">U</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">+</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="katex-base"><span class="katex-strut" style="height:0.6833em;"></span><span class="mord mathnormal" style="margin-right:0.1389em;">W</span></span></span></span></td>
+<td class="al-l">两个子空间的和</td>
+<td class="al-l"><a href="/math3-zh-cn/read/a1/spaces/subspace-sums/#sec-subspace-sums">4</a></td>
+</tr>
+<tr>
+<td class="al-l"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>U</mi><mo>∩</mo><mi>W</mi></mrow><annotation encoding="application/x-tex">U \cap W</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.6833em;"></span><span class="mord mathnormal" style="margin-right:0.109em;">U</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">∩</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="katex-base"><span class="katex-strut" style="height:0.6833em;"></span><span class="mord mathnormal" style="margin-right:0.1389em;">W</span></span></span></span></td>
+<td class="al-l">两个子空间的交</td>
+<td class="al-l"><a href="/math3-zh-cn/read/a1/spaces/subspace-sums/#sec-subspace-sums">4</a></td>
+</tr>
+<tr>
+<td class="al-l"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>U</mi><mo>⊕</mo><mi>W</mi></mrow><annotation encoding="application/x-tex">U \oplus W</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.7667em;vertical-align:-0.0833em;"></span><span class="mord mathnormal" style="margin-right:0.109em;">U</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">⊕</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="katex-base"><span class="katex-strut" style="height:0.6833em;"></span><span class="mord mathnormal" style="margin-right:0.1389em;">W</span></span></span></span></td>
+<td class="al-l">两个子空间的直和</td>
+<td class="al-l"><a href="/math3-zh-cn/read/a1/spaces/subspace-sums/#sec-subspace-sums">4</a></td>
+</tr>
+<tr>
+<td class="al-l"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi mathvariant="bold">v</mi></mrow><annotation encoding="application/x-tex">\mathbf{v}</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.4444em;"></span><span class="mord mathbf" style="margin-right:0.016em;">v</span></span></span></span></td>
+<td class="al-l">一个向量，用粗体表示</td>
+<td class="al-l"><a href="/math3-zh-cn/read/a1/vectors/arrows-and-lists/#sec-arrows-and-lists">1</a></td>
+</tr>
+<tr>
+<td class="al-l"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi mathvariant="normal">vol</mi><mo>⁡</mo><mi>S</mi></mrow><annotation encoding="application/x-tex">\operatorname{vol} S</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.6944em;"></span><span class="mop"><span class="mord mathrm">vol</span></span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mord mathnormal" style="margin-right:0.0576em;">S</span></span></span></span></td>
+<td class="al-l">区域 <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>S</mi></mrow><annotation encoding="application/x-tex">S</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.6833em;"></span><span class="mord mathnormal" style="margin-right:0.0576em;">S</span></span></span></span> 的体积，或在平面中为其面积</td>
+<td class="al-l"><a href="/math3-zh-cn/read/a1/determinants/cramer/#sec-volume-scaling">7</a></td>
+</tr>
+<tr>
+<td class="al-l"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>V</mi><mo>≅</mo><mi>W</mi></mrow><annotation encoding="application/x-tex">V \cong W</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.6833em;"></span><span class="mord mathnormal" style="margin-right:0.2222em;">V</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">≅</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="katex-base"><span class="katex-strut" style="height:0.6833em;"></span><span class="mord mathnormal" style="margin-right:0.1389em;">W</span></span></span></span></td>
+<td class="al-l">向量空间 <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>V</mi></mrow><annotation encoding="application/x-tex">V</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.6833em;"></span><span class="mord mathnormal" style="margin-right:0.2222em;">V</span></span></span></span> 与 <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>W</mi></mrow><annotation encoding="application/x-tex">W</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.6833em;"></span><span class="mord mathnormal" style="margin-right:0.1389em;">W</span></span></span></span> 同构</td>
+<td class="al-l"><a href="/math3-zh-cn/read/a1/linear-maps/change-of-basis/#sec-isomorphisms">6</a></td>
+</tr>
+<tr>
+<td class="al-l"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mi>W</mi><mo lspace="0em" rspace="0em">⊥</mo></msup></mrow><annotation encoding="application/x-tex">W^{\perp}</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.8491em;"></span><span class="mord"><span class="mord mathnormal" style="margin-right:0.1389em;">W</span><span class="msupsub"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:0.8491em;"><span style="top:-3.063em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mrel mtight">⊥</span></span></span></span></span></span></span></span></span></span></span></span></td>
+<td class="al-l">子空间 <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>W</mi></mrow><annotation encoding="application/x-tex">W</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.6833em;"></span><span class="mord mathnormal" style="margin-right:0.1389em;">W</span></span></span></span> 的正交补</td>
+<td class="al-l"><a href="/math3-zh-cn/read/a1/orthogonality/orthonormal-bases/#sec-complements">10</a></td>
+</tr>
+<tr>
+<td class="al-l"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mover accent="true"><mi mathvariant="bold">x</mi><mo>ˉ</mo></mover></mrow><annotation encoding="application/x-tex">\bar{\mathbf{x}}</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.5812em;"></span><span class="mord katex-accent"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:0.5812em;"><span style="top:-3em;"><span class="pstrut" style="height:3em;"></span><span class="mord mathbf">x</span></span><span style="top:-3.0134em;"><span class="pstrut" style="height:3em;"></span><span class="accent-body" style="left:-0.25em;"><span class="mord">ˉ</span></span></span></span></span></span></span></span></span></span></td>
+<td class="al-l">向量的复共轭，逐分量取共轭</td>
+<td class="al-l"><a href="/math3-zh-cn/read/a1/symmetric/real-eigenvalues/#sec-real-eigenvalues">12</a></td>
+</tr>
+<tr>
+<td class="al-l"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mover accent="true"><mi mathvariant="bold">x</mi><mo>^</mo></mover></mrow><annotation encoding="application/x-tex">\hat{\mathbf{x}}</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.7079em;"></span><span class="mord katex-accent"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:0.7079em;"><span style="top:-3em;"><span class="pstrut" style="height:3em;"></span><span class="mord mathbf">x</span></span><span style="top:-3.0134em;"><span class="pstrut" style="height:3em;"></span><span class="accent-body" style="left:-0.25em;"><span class="mord">^</span></span></span></span></span></span></span></span></span></span></td>
+<td class="al-l"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>A</mi><mi mathvariant="bold">x</mi><mo>=</mo><mi mathvariant="bold">b</mi></mrow><annotation encoding="application/x-tex">A\mathbf{x} = \mathbf{b}</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.6833em;"></span><span class="mord mathnormal">A</span><span class="mord mathbf">x</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="katex-base"><span class="katex-strut" style="height:0.6944em;"></span><span class="mord mathbf">b</span></span></span></span> 的最小二乘解</td>
+<td class="al-l"><a href="/math3-zh-cn/read/a1/least-squares/inconsistent-systems/#sec-inconsistent-systems">11</a></td>
+</tr>
+<tr>
+<td class="al-l"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi mathvariant="bold">x</mi><mi>p</mi></msub></mrow><annotation encoding="application/x-tex">\mathbf{x}_p</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.7305em;vertical-align:-0.2861em;"></span><span class="mord"><span class="mord mathbf">x</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.1514em;"><span style="top:-2.55em;margin-left:0em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mathnormal mtight">p</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.2861em;"><span></span></span></span></span></span></span></span></span></span></td>
+<td class="al-l">一个特解</td>
+<td class="al-l"><a href="/math3-zh-cn/read/a1/systems/general-solution/#sec-general-solution">2</a></td>
+</tr>
+<tr>
+<td class="al-l"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mi mathvariant="bold">x</mi><mi mathvariant="sans-serif">T</mi></msup><mi>A</mi><mi mathvariant="bold">x</mi></mrow><annotation encoding="application/x-tex">\mathbf{x}^{\mathsf T}A\mathbf{x}</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.8491em;"></span><span class="mord"><span class="mord mathbf">x</span><span class="msupsub"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:0.8491em;"><span style="top:-3.063em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mathsf mtight">T</span></span></span></span></span></span></span></span></span><span class="mord mathnormal">A</span><span class="mord mathbf">x</span></span></span></span></td>
+<td class="al-l"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>A</mi></mrow><annotation encoding="application/x-tex">A</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.6833em;"></span><span class="mord mathnormal">A</span></span></span></span> 的二次型，即它在 <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi mathvariant="bold">x</mi></mrow><annotation encoding="application/x-tex">\mathbf{x}</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.4444em;"></span><span class="mord mathbf">x</span></span></span></span> 处的能量</td>
+<td class="al-l"><a href="/math3-zh-cn/read/a1/symmetric/principal-axes/#sec-principal-axes">12</a></td>
+</tr>
+<tr>
+<td class="al-l"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>X</mi><mi>c</mi></msub></mrow><annotation encoding="application/x-tex">X_c</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.8333em;vertical-align:-0.15em;"></span><span class="mord"><span class="mord mathnormal" style="margin-right:0.0785em;">X</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.1514em;"><span style="top:-2.55em;margin-left:-0.0785em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mathnormal mtight">c</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span></span></span></span></td>
+<td class="al-l">中心化数据矩阵，即从每一行减去均值后的数据</td>
+<td class="al-l"><a href="/math3-zh-cn/read/a1/data-pca/data-matrix/#sec-data-matrix">14</a></td>
+</tr>
+</tbody>
+</table>
+<h2 id="notation-greek">希腊字母</h2>
+<table>
+<thead>
+<tr>
+<th class="al-l">符号</th>
+<th class="al-l">含义</th>
+<th class="al-l">章</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td class="al-l"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>κ</mi><mo stretchy="false">(</mo><mi>A</mi><mo stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">\kappa(A)</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mord mathnormal">κ</span><span class="mopen">(</span><span class="mord mathnormal">A</span><span class="mclose">)</span></span></span></span></td>
+<td class="al-l">可逆矩阵的条件数，即其最大奇异值与最小奇异值之比</td>
+<td class="al-l"><a href="/math3-zh-cn/read/a1/svd/reading-the-svd/#sec-norms">13</a></td>
+</tr>
+<tr>
+<td class="al-l"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi mathvariant="normal">Λ</mi></mrow><annotation encoding="application/x-tex">\Lambda</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.6833em;"></span><span class="mord">Λ</span></span></span></span></td>
+<td class="al-l">特征值构成的对角矩阵</td>
+<td class="al-l"><a href="/math3-zh-cn/read/a1/symmetric/real-eigenvalues/#sec-spectral-theorem">12</a></td>
+</tr>
+<tr>
+<td class="al-l"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>σ</mi><mi>i</mi></msub></mrow><annotation encoding="application/x-tex">\sigma_i</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.5806em;vertical-align:-0.15em;"></span><span class="mord"><span class="mord mathnormal" style="margin-right:0.0359em;">σ</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.3117em;"><span style="top:-2.55em;margin-left:-0.0359em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mathnormal mtight">i</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span></span></span></span></td>
+<td class="al-l">矩阵的第 <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>i</mi></mrow><annotation encoding="application/x-tex">i</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.6595em;"></span><span class="mord mathnormal">i</span></span></span></span> 个奇异值，按递减顺序排列</td>
+<td class="al-l"><a href="/math3-zh-cn/read/a1/svd/circle-to-ellipse/#sec-circle-to-ellipse">13</a></td>
+</tr>
+<tr>
+<td class="al-l"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi mathvariant="normal">Σ</mi></mrow><annotation encoding="application/x-tex">\Sigma</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.6833em;"></span><span class="mord">Σ</span></span></span></span></td>
+<td class="al-l">SVD 中奇异值构成的矩阵</td>
+<td class="al-l"><a href="/math3-zh-cn/read/a1/svd/decomposition/#sec-decomposition">13</a></td>
+</tr>
+</tbody>
+</table>
+<h2 id="notation-other">其他符号</h2>
+<table>
+<thead>
+<tr>
+<th class="al-l">符号</th>
+<th class="al-l">含义</th>
+<th class="al-l">章</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td class="al-l"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="false">[</mo><mi>A</mi><mo>∣</mo><mi mathvariant="bold">b</mi><mo stretchy="false">]</mo></mrow><annotation encoding="application/x-tex">[A \mid \mathbf{b}]</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mopen">[</span><span class="mord mathnormal">A</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">∣</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="katex-base"><span class="katex-strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mord mathbf">b</span><span class="mclose">]</span></span></span></span></td>
+<td class="al-l">增广矩阵</td>
+<td class="al-l"><a href="/math3-zh-cn/read/a1/systems/elimination/#sec-elimination">2</a></td>
+</tr>
+<tr>
+<td class="al-l"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="false">[</mo><mi>T</mi><msub><mo stretchy="false">]</mo><mrow><mi mathvariant="script">C</mi><mi mathvariant="script">B</mi></mrow></msub></mrow><annotation encoding="application/x-tex">[T]_{\mathcal{C}\mathcal{B}}</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mopen">[</span><span class="mord mathnormal" style="margin-right:0.1389em;">T</span><span class="mclose"><span class="mclose">]</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.3283em;"><span style="top:-2.55em;margin-left:0em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mathcal mtight" style="margin-right:0.0304em;">CB</span></span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span></span></span></span></td>
+<td class="al-l"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>T</mi></mrow><annotation encoding="application/x-tex">T</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.6833em;"></span><span class="mord mathnormal" style="margin-right:0.1389em;">T</span></span></span></span> 在其定义域的基 <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi mathvariant="script">B</mi></mrow><annotation encoding="application/x-tex">\mathcal{B}</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.6833em;"></span><span class="mord mathcal" style="margin-right:0.0304em;">B</span></span></span></span> 与目标空间的基 <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi mathvariant="script">C</mi></mrow><annotation encoding="application/x-tex">\mathcal{C}</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.6833em;"></span><span class="mord mathcal" style="margin-right:0.0583em;">C</span></span></span></span> 下的矩阵</td>
+<td class="al-l"><a href="/math3-zh-cn/read/a1/linear-maps/rank-nullity/#sec-matrix-of-a-map">6</a></td>
+</tr>
+<tr>
+<td class="al-l"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="false">[</mo><mi mathvariant="bold">x</mi><msub><mo stretchy="false">]</mo><mi mathvariant="script">B</mi></msub></mrow><annotation encoding="application/x-tex">[\mathbf{x}]_{\mathcal{B}}</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mopen">[</span><span class="mord mathbf">x</span><span class="mclose"><span class="mclose">]</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.3283em;"><span style="top:-2.55em;margin-left:0em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mathcal mtight" style="margin-right:0.0304em;">B</span></span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span></span></span></span></td>
+<td class="al-l"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi mathvariant="bold">x</mi></mrow><annotation encoding="application/x-tex">\mathbf{x}</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.4444em;"></span><span class="mord mathbf">x</span></span></span></span> 在基 <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi mathvariant="script">B</mi></mrow><annotation encoding="application/x-tex">\mathcal{B}</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.6833em;"></span><span class="mord mathcal" style="margin-right:0.0304em;">B</span></span></span></span> 下的坐标向量</td>
+<td class="al-l"><a href="/math3-zh-cn/read/a1/dimension/dimension-of-a-space/#sec-coordinate-vectors">5</a></td>
+</tr>
+<tr>
+<td class="al-l"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>det</mi><mo>⁡</mo><mi>A</mi></mrow><annotation encoding="application/x-tex">\det A</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.6944em;"></span><span class="mop">det</span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mord mathnormal">A</span></span></span></span></td>
+<td class="al-l">方阵 <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>A</mi></mrow><annotation encoding="application/x-tex">A</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.6833em;"></span><span class="mord mathnormal">A</span></span></span></span> 的行列式</td>
+<td class="al-l"><a href="/math3-zh-cn/read/a1/determinants/volume/#sec-three-rules">7</a></td>
+</tr>
+<tr>
+<td class="al-l"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>dim</mi><mo>⁡</mo><mi>V</mi></mrow><annotation encoding="application/x-tex">\dim V</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.6944em;"></span><span class="mop">dim</span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mord mathnormal" style="margin-right:0.2222em;">V</span></span></span></span></td>
+<td class="al-l"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>V</mi></mrow><annotation encoding="application/x-tex">V</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.6833em;"></span><span class="mord mathnormal" style="margin-right:0.2222em;">V</span></span></span></span> 的维数，即一个基中向量的个数</td>
+<td class="al-l"><a href="/math3-zh-cn/read/a1/dimension/dimension-of-a-space/#sec-dimension-of-a-space">5</a></td>
+</tr>
+<tr>
+<td class="al-l"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>ker</mi><mo>⁡</mo><mi>T</mi></mrow><annotation encoding="application/x-tex">\ker T</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.6944em;"></span><span class="mop">ker</span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mord mathnormal" style="margin-right:0.1389em;">T</span></span></span></span></td>
+<td class="al-l">线性映射的核，即被它映到 0 的向量</td>
+<td class="al-l"><a href="/math3-zh-cn/read/a1/linear-maps/maps-and-examples/#sec-kernel-and-image">6</a></td>
+</tr>
+<tr>
+<td class="al-l"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="false">⟨</mo><mi mathvariant="bold">u</mi><mo separator="true">,</mo><mi mathvariant="bold">v</mi><mo stretchy="false">⟩</mo></mrow><annotation encoding="application/x-tex">\langle \mathbf{u}, \mathbf{v} \rangle</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mopen">⟨</span><span class="mord mathbf">u</span><span class="mpunct">,</span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mord mathbf" style="margin-right:0.016em;">v</span><span class="mclose">⟩</span></span></span></span></td>
+<td class="al-l"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi mathvariant="bold">u</mi></mrow><annotation encoding="application/x-tex">\mathbf{u}</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.4444em;"></span><span class="mord mathbf">u</span></span></span></span> 与 <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi mathvariant="bold">v</mi></mrow><annotation encoding="application/x-tex">\mathbf{v}</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.4444em;"></span><span class="mord mathbf" style="margin-right:0.016em;">v</span></span></span></span> 的内积</td>
+<td class="al-l"><a href="/math3-zh-cn/read/a1/orthogonality/inner-products/#sec-inner-products">10</a></td>
+</tr>
+<tr>
+<td class="al-l"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn mathvariant="bold">0</mn></mrow><annotation encoding="application/x-tex">\mathbf{0}</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.6444em;"></span><span class="mord mathbf">0</span></span></span></span></td>
+<td class="al-l">零向量</td>
+<td class="al-l"><a href="/math3-zh-cn/read/a1/vectors/arrows-and-lists/#sec-sums-and-multiples">1</a></td>
+</tr>
+<tr>
+<td class="al-l"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn mathvariant="bold">1</mn></mrow><annotation encoding="application/x-tex">\mathbf{1}</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.6444em;"></span><span class="mord mathbf">1</span></span></span></span></td>
+<td class="al-l">所有元素均为 1 的向量</td>
+<td class="al-l"><a href="/math3-zh-cn/read/a1/markov-graphs-odes/markov-chains/#sec-markov-chains">9</a></td>
+</tr>
+<tr>
+<td class="al-l"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="false">∥</mo><mi>A</mi><mo stretchy="false">∥</mo></mrow><annotation encoding="application/x-tex">\lVert A \rVert</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mopen">∥</span><span class="mord mathnormal">A</span><span class="mclose">∥</span></span></span></span></td>
+<td class="al-l">矩阵的谱范数，即其最大奇异值</td>
+<td class="al-l"><a href="/math3-zh-cn/read/a1/svd/reading-the-svd/#sec-norms">13</a></td>
+</tr>
+<tr>
+<td class="al-l"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="false">∥</mo><mi>A</mi><msub><mo stretchy="false">∥</mo><mi>F</mi></msub></mrow><annotation encoding="application/x-tex">\lVert A \rVert_F</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mopen">∥</span><span class="mord mathnormal">A</span><span class="mclose"><span class="mclose">∥</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.3283em;"><span style="top:-2.55em;margin-left:0em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mathnormal mtight" style="margin-right:0.1389em;">F</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span></span></span></span></td>
+<td class="al-l">矩阵的弗罗贝尼乌斯范数，即其各元素平方和的平方根</td>
+<td class="al-l"><a href="/math3-zh-cn/read/a1/svd/reading-the-svd/#sec-norms">13</a></td>
+</tr>
+<tr>
+<td class="al-l"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="false">∥</mo><mi mathvariant="bold">v</mi><mo stretchy="false">∥</mo></mrow><annotation encoding="application/x-tex">\lVert \mathbf{v} \rVert</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mopen">∥</span><span class="mord mathbf" style="margin-right:0.016em;">v</span><span class="mclose">∥</span></span></span></span></td>
+<td class="al-l">向量的长度</td>
+<td class="al-l"><a href="/math3-zh-cn/read/a1/vectors/dot-length-angle/#sec-dot-length-angle">1</a></td>
+</tr>
+</tbody>
+</table>
+<h2 id="index">索引</h2>
+<div class="index">
+<p>每个术语链接到其出现的节。粗体节是术语定义所在处。</p>
+<p><span class="idxletter">符号</span></p>
+<p><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mi>A</mi><mi mathvariant="sans-serif">T</mi></msup><mi>A</mi></mrow><annotation encoding="application/x-tex">A^{\mathsf T}A</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.8491em;"></span><span class="mord"><span class="mord mathnormal">A</span><span class="msupsub"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:0.8491em;"><span style="top:-3.063em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mathsf mtight">T</span></span></span></span></span></span></span></span></span><span class="mord mathnormal">A</span></span></span></span> 的秩 <strong><a href="/math3-zh-cn/read/a1/least-squares/inconsistent-systems/#thm-ata-invertible">11.2</a></strong></p>
+<p><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mi mathvariant="double-struck">R</mi><mi>n</mi></msup></mrow><annotation encoding="application/x-tex">\mathbb{R}^n</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.6889em;"></span><span class="mord"><span class="mord mathbb">R</span><span class="msupsub"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:0.6644em;"><span style="top:-3.063em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mathnormal mtight">n</span></span></span></span></span></span></span></span></span></span></span> 的每个线性映射都是一个矩阵 <strong><a href="/math3-zh-cn/read/a1/linear-maps/rank-nullity/#thm-matrix-of-map">6.4</a></strong></p>
+<p>三角不等式 <strong><a href="/math3-zh-cn/read/a1/vectors/dot-length-angle/#thm-triangle-inequality">1.4</a></strong></p>
+<p>三重积 <strong><a href="/math3-zh-cn/read/a1/vectors/lines-and-planes/#idx-27">1.6</a></strong></p>
+<p>上三角矩阵 <a href="/math3-zh-cn/read/a1/matrices/lu/#idx-92">3.7</a></p>
+<p>下三角矩阵 <a href="/math3-zh-cn/read/a1/matrices/lu/#idx-90">3.7</a></p>
+<p>不同特征值给出线性无关的特征向量 <strong><a href="/math3-zh-cn/read/a1/eigenvalues/eigenspaces/#thm-eigenvectors-independent">8.3</a></strong></p>
+<p>不定的 <a href="/math3-zh-cn/read/a1/symmetric/positive-definite/#idx-332">12.4</a></p>
+<p>中心 <a href="/math3-zh-cn/read/a1/markov-graphs-odes/linear-odes/#idx-270">9.4</a></p>
+<p>中心化数据 <strong><a href="/math3-zh-cn/read/a1/data-pca/data-matrix/#idx-363">14.1</a></strong></p>
+<p>中心化矩阵 <a href="/math3-zh-cn/read/a1/data-pca/data-matrix/#idx-364">14.1</a></p>
+<p>主元 <strong><a href="/math3-zh-cn/read/a1/systems/row-reduction/#idx-44">2.3</a></strong></p>
+<p>主变量 <strong><a href="/math3-zh-cn/read/a1/systems/row-reduction/#idx-50">2.3</a></strong></p>
+<p>主子式 <a href="/math3-zh-cn/read/a1/eigenvalues/characteristic-polynomial/#idx-213">8.2</a>, <a href="/math3-zh-cn/read/a1/symmetric/exercises/#idx-344">12</a></p>
+<p>主成分分析 <strong><a href="/math3-zh-cn/read/a1/data-pca/principal-components/#alg-pca">14.4</a></strong></p>
+<p>主成分得分 <strong><a href="/math3-zh-cn/read/a1/data-pca/principal-components/#idx-376">14.3</a></strong></p>
+<p>主方向 <strong><a href="/math3-zh-cn/read/a1/data-pca/principal-components/#idx-375">14.3</a></strong></p>
+<p>主轴 <strong><a href="/math3-zh-cn/read/a1/symmetric/principal-axes/#idx-328">12.3</a></strong></p>
+<p>乔列斯基分解 <strong><a href="/math3-zh-cn/read/a1/symmetric/positive-definite/#idx-337">12.5</a></strong></p>
+<p>乘数 <a href="/math3-zh-cn/read/a1/matrices/lu/#idx-94">3.7</a></p>
+<p>乘积即复合 <strong><a href="/math3-zh-cn/read/a1/matrices/product/#thm-product-composition">3.2</a></strong></p>
+<p>乘积法则 <strong><a href="/math3-zh-cn/read/a1/determinants/cofactors/#thm-det-product">7.6</a></strong></p>
+<p>二次型 <strong><a href="/math3-zh-cn/read/a1/symmetric/principal-axes/#idx-326">12.3</a></strong></p>
+<p>亏损矩阵 <a href="/math3-zh-cn/read/a1/eigenvalues/multiplicities/#idx-223">8.5</a></p>
+<p>交换引理 <strong><a href="/math3-zh-cn/read/a1/dimension/independence/#thm-exchange">5.2</a></strong></p>
+<p>代数余子式 <strong><a href="/math3-zh-cn/read/a1/determinants/cofactors/#idx-194">7.5</a></strong></p>
+<p>代数基本定理 <a href="/math3-zh-cn/read/a1/eigenvalues/multiplicities/#idx-226">8.6</a></p>
+<p>代数连通度 <a href="/math3-zh-cn/read/a1/markov-graphs-odes/pagerank/#idx-262">9.3</a></p>
+<p>代数重数 <strong><a href="/math3-zh-cn/read/a1/eigenvalues/multiplicities/#idx-220">8.5</a></strong></p>
+<p>仿射映射 <a href="/math3-zh-cn/read/a1/linear-maps/maps-and-examples/#idx-148">6.1</a></p>
+<p>伪逆 <strong><a href="/math3-zh-cn/read/a1/svd/pseudoinverse/#idx-355">13.5</a></strong></p>
+<p>伪逆求解最小二乘 <strong><a href="/math3-zh-cn/read/a1/svd/pseudoinverse/#thm-pseudoinverse">13.5</a></strong></p>
+<p>伴随矩阵 <strong><a href="/math3-zh-cn/read/a1/determinants/cramer/#idx-199">7.7</a></strong>, <a href="/math3-zh-cn/read/a1/eigenvalues/recurrences/#idx-235">8.7</a></p>
+<p>余子式 <strong><a href="/math3-zh-cn/read/a1/determinants/cofactors/#idx-193">7.5</a></strong></p>
+<p>余弦相似度 <a href="/math3-zh-cn/read/a1/vectors/r-n/#idx-28">1.7</a></p>
+<p>修正格拉姆-施密特 <a href="/math3-zh-cn/read/a1/orthogonality/gram-schmidt/#idx-302">10.5</a></p>
+<p>偶排列 <a href="/math3-zh-cn/read/a1/determinants/by-elimination/#idx-188">7.4</a></p>
+<p>傅里叶系数 <strong><a href="/math3-zh-cn/read/a1/least-squares/least-squares-qr/#idx-319">11.5</a></strong></p>
+<p>像 <strong><a href="/math3-zh-cn/read/a1/linear-maps/maps-and-examples/#idx-151">6.2</a></strong></p>
+<p>克拉默法则 <strong><a href="/math3-zh-cn/read/a1/determinants/cramer/#alg-cramer">7.7</a></strong></p>
+<p>共轭 <a href="/math3-zh-cn/read/a1/eigenvalues/multiplicities/#idx-228">8.6</a>, <a href="/math3-zh-cn/read/a1/symmetric/real-eigenvalues/#idx-322">12.1</a></p>
+<p>关联矩阵 <strong><a href="/math3-zh-cn/read/a1/markov-graphs-odes/pagerank/#idx-255">9.3</a></strong></p>
+<p>内积 <strong><a href="/math3-zh-cn/read/a1/orthogonality/inner-products/#idx-282">10.1</a></strong></p>
+<p>内积空间 <strong><a href="/math3-zh-cn/read/a1/orthogonality/inner-products/#idx-283">10.1</a></strong></p>
+<p>内积空间中的柯西-施瓦茨不等式 <strong><a href="/math3-zh-cn/read/a1/orthogonality/inner-products/#thm-orth-cauchy-schwarz">10.1</a></strong></p>
+<p>几何重数 <strong><a href="/math3-zh-cn/read/a1/eigenvalues/multiplicities/#idx-221">8.5</a></strong></p>
+<p>几何重数不超过代数重数 <strong><a href="/math3-zh-cn/read/a1/eigenvalues/multiplicities/#thm-multiplicity-bound">8.5</a></strong></p>
+<p>分块上三角 <a href="/math3-zh-cn/read/a1/matrices/transpose/#idx-88">3.6</a></p>
+<p>分块矩阵 <a href="/math3-zh-cn/read/a1/matrices/transpose/#idx-87">3.6</a></p>
+<p>分支与零空间 <strong><a href="/math3-zh-cn/read/a1/markov-graphs-odes/pagerank/#thm-laplacian-components">9.3</a></strong></p>
+<p>列图像 <strong><a href="/math3-zh-cn/read/a1/systems/two-pictures/#idx-31">2.1</a></strong></p>
+<p>列空间 <strong><a href="/math3-zh-cn/read/a1/spaces/column-and-null-space/#idx-114">4.5</a></strong></p>
+<p>列空间上的投影 <strong><a href="/math3-zh-cn/read/a1/orthogonality/projections/#alg-projection">10.4</a></strong></p>
+<p>列空间的基 <strong><a href="/math3-zh-cn/read/a1/dimension/independence/#alg-pivot-columns-basis">5.3</a></strong></p>
+<p>列空间的成员判定 <strong><a href="/math3-zh-cn/read/a1/spaces/column-and-null-space/#alg-column-space-test">4.5</a></strong></p>
+<p>刚性系统 <a href="/math3-zh-cn/read/a1/markov-graphs-odes/matrix-exponential/#idx-279">9.6</a></p>
+<p>初等矩阵 <strong><a href="/math3-zh-cn/read/a1/matrices/inverses/#idx-82">3.4</a></strong></p>
+<p>前代 <a href="/math3-zh-cn/read/a1/matrices/lu/#idx-96">3.7</a></p>
+<p>剪切 <a href="/math3-zh-cn/read/a1/matrices/matrices-as-maps/#idx-70">3.1</a>, <a href="/math3-zh-cn/read/a1/determinants/volume/#idx-179">7.1</a></p>
+<p>半正定 <strong><a href="/math3-zh-cn/read/a1/symmetric/positive-definite/#idx-331">12.4</a></strong></p>
+<p>协方差 <a href="/math3-zh-cn/read/a1/data-pca/data-matrix/#idx-368">14.2</a></p>
+<p>协方差椭圆 <a href="/math3-zh-cn/read/a1/data-pca/data-matrix/#idx-372">14.2</a></p>
+<p>协方差矩阵是半正定的 <strong><a href="/math3-zh-cn/read/a1/data-pca/data-matrix/#thm-covariance-psd">14.2</a></strong></p>
+<p>单位下三角矩阵 <a href="/math3-zh-cn/read/a1/matrices/lu/#idx-91">3.7</a></p>
+<p>单位向量 <strong><a href="/math3-zh-cn/read/a1/vectors/dot-length-angle/#idx-10">1.4</a></strong></p>
+<p>单位矩阵 <strong><a href="/math3-zh-cn/read/a1/matrices/product/#idx-75">3.2</a></strong></p>
+<p>单位立方体 <a href="/math3-zh-cn/read/a1/determinants/volume/#idx-178">7.1</a></p>
+<p>单侧逆矩阵就是逆矩阵 <strong><a href="/math3-zh-cn/read/a1/matrices/inverses/#thm-one-sided-inverse">3.3</a></strong></p>
+<p>单射 <a href="/math3-zh-cn/read/a1/linear-maps/maps-and-examples/#idx-152">6.2</a></p>
+<p>单边雅可比方法 <strong><a href="/math3-zh-cn/read/a1/svd/decomposition/#alg-svd-jacobi">13.2</a></strong></p>
+<p>参数 <a href="/math3-zh-cn/read/a1/vectors/lines-and-planes/#idx-18">1.5</a></p>
+<p>参数方程 <a href="/math3-zh-cn/read/a1/vectors/lines-and-planes/#idx-17">1.5</a></p>
+<p>叉积 <strong><a href="/math3-zh-cn/read/a1/vectors/lines-and-planes/#idx-24">1.6</a></strong></p>
+<p>双射 <a href="/math3-zh-cn/read/a1/linear-maps/maps-and-examples/#idx-154">6.2</a></p>
+<p>反对称矩阵 <a href="/math3-zh-cn/read/a1/matrices/transpose/#idx-86">3.5</a></p>
+<p>反射 <a href="/math3-zh-cn/read/a1/matrices/matrices-as-maps/#idx-69">3.1</a></p>
+<p>反迭代 <strong><a href="/math3-zh-cn/read/a1/eigenvalues/recurrences/#alg-inverse-iteration">8.8</a></strong></p>
+<p>可对角化 <strong><a href="/math3-zh-cn/read/a1/eigenvalues/diagonalization/#idx-217">8.4</a></strong></p>
+<p>可对角化矩阵的指数 <strong><a href="/math3-zh-cn/read/a1/markov-graphs-odes/matrix-exponential/#thm-exp-diagonal">9.5</a></strong></p>
+<p>可逆的 <a href="/math3-zh-cn/read/a1/matrices/inverses/#idx-78">3.3</a></p>
+<p>可逆矩阵 <strong><a href="/math3-zh-cn/read/a1/matrices/inverses/#thm-invertible-elementary">3.4</a></strong></p>
+<p>可逆矩阵定理 <strong><a href="/math3-zh-cn/read/a1/linear-maps/change-of-basis/#thm-invertible-matrix">6.6</a></strong></p>
+<p>右手定则 <a href="/math3-zh-cn/read/a1/vectors/lines-and-planes/#idx-26">1.6</a></p>
+<p>右移 <a href="/math3-zh-cn/read/a1/linear-maps/maps-and-examples/#idx-147">6.1</a></p>
+<p>同构 <strong><a href="/math3-zh-cn/read/a1/linear-maps/change-of-basis/#idx-166">6.6</a></strong></p>
+<p>同构的空间 <strong><a href="/math3-zh-cn/read/a1/linear-maps/change-of-basis/#thm-isomorphic-iff-dimension">6.6</a></strong></p>
+<p>向量 <strong><a href="/math3-zh-cn/read/a1/vectors/arrows-and-lists/#idx-0">1.1</a></strong></p>
+<p>向量空间 <strong><a href="/math3-zh-cn/read/a1/spaces/axioms/#idx-110">4.1</a></strong></p>
+<p>四个子空间 <strong><a href="/math3-zh-cn/read/a1/dimension/four-subspaces/#alg-four-subspaces">5.6</a></strong></p>
+<p>回代 <strong><a href="/math3-zh-cn/read/a1/systems/elimination/#idx-41">2.2</a></strong></p>
+<p>回归直线 <strong><a href="/math3-zh-cn/read/a1/least-squares/fitting/#idx-313">11.3</a></strong></p>
+<p>图 <a href="/math3-zh-cn/read/a1/matrices/lu/#idx-101">3.8</a></p>
+<p>均值 <a href="/math3-zh-cn/read/a1/data-pca/data-matrix/#idx-362">14.1</a></p>
+<p>坐标向量 <strong><a href="/math3-zh-cn/read/a1/dimension/dimension-of-a-space/#idx-133">5.5</a></strong></p>
+<p>垂足 <a href="/math3-zh-cn/read/a1/vectors/lines-and-planes/#idx-23">1.5</a></p>
+<p>埃卡特与扬 <strong><a href="/math3-zh-cn/read/a1/svd/pseudoinverse/#thm-eckart-young">13.6</a></strong></p>
+<p>域 <strong><a href="/math3-zh-cn/read/a1/spaces/subspace-sums/#idx-121">4.7</a></strong></p>
+<p>基 <strong><a href="/math3-zh-cn/read/a1/dimension/independence/#idx-125">5.3</a></strong></p>
+<p>基变换 <strong><a href="/math3-zh-cn/read/a1/linear-maps/change-of-basis/#thm-change-of-basis">6.5</a></strong></p>
+<p>基变换矩阵 <strong><a href="/math3-zh-cn/read/a1/linear-maps/change-of-basis/#idx-163">6.5</a></strong></p>
+<p>基的存在性 <strong><a href="/math3-zh-cn/read/a1/dimension/independence/#thm-basis-exists">5.3</a></strong></p>
+<p>增广矩阵 <strong><a href="/math3-zh-cn/read/a1/systems/elimination/#idx-36">2.2</a></strong></p>
+<p>复 <a href="/math3-zh-cn/read/a1/eigenvalues/multiplicities/#idx-225">8.6</a></p>
+<p>复合 <a href="/math3-zh-cn/read/a1/linear-maps/maps-and-examples/#idx-149">6.1</a></p>
+<p>复合的矩阵 <strong><a href="/math3-zh-cn/read/a1/linear-maps/rank-nullity/#thm-composition-matrix">6.4</a></strong></p>
+<p>外积 <a href="/math3-zh-cn/read/a1/matrices/product/#idx-74">3.2</a></p>
+<p>多项式拟合 <strong><a href="/math3-zh-cn/read/a1/least-squares/fitting/#alg-polyfit">11.3</a></strong></p>
+<p>夹角 <strong><a href="/math3-zh-cn/read/a1/vectors/dot-length-angle/#idx-14">1.4</a></strong></p>
+<p>奇异值 <strong><a href="/math3-zh-cn/read/a1/svd/circle-to-ellipse/#idx-345">13.1</a></strong></p>
+<p>奇异值分解 <strong><a href="/math3-zh-cn/read/a1/svd/decomposition/#thm-svd">13.2</a></strong></p>
+<p>奇异值分解与四个子空间 <strong><a href="/math3-zh-cn/read/a1/svd/reading-the-svd/#thm-svd-rank">13.3</a></strong></p>
+<p>奇异向量 <strong><a href="/math3-zh-cn/read/a1/svd/decomposition/#idx-346">13.2</a></strong></p>
+<p>奇异的 <a href="/math3-zh-cn/read/a1/matrices/inverses/#idx-79">3.3</a></p>
+<p>奇异矩阵 <a href="/math3-zh-cn/read/a1/determinants/cofactors/#idx-197">7.6</a></p>
+<p>奇排列 <a href="/math3-zh-cn/read/a1/determinants/by-elimination/#idx-189">7.4</a></p>
+<p>子空间 <strong><a href="/math3-zh-cn/read/a1/spaces/subspaces/#idx-111">4.3</a></strong></p>
+<p>子空间和的维数 <strong><a href="/math3-zh-cn/read/a1/dimension/four-subspaces/#thm-dimension-of-sum">5.7</a></strong></p>
+<p>子空间检验法 <strong><a href="/math3-zh-cn/read/a1/spaces/subspaces/#thm-subspace-test">4.3</a></strong></p>
+<p>子空间的和 <strong><a href="/math3-zh-cn/read/a1/spaces/subspace-sums/#idx-118">4.6</a></strong></p>
+<p>定义域 <a href="/math3-zh-cn/read/a1/linear-maps/maps-and-examples/#idx-140">6.1</a></p>
+<p>对称矩阵 <strong><a href="/math3-zh-cn/read/a1/matrices/transpose/#idx-85">3.5</a></strong></p>
+<p>对称矩阵的特征值与特征向量 <strong><a href="/math3-zh-cn/read/a1/symmetric/real-eigenvalues/#thm-symmetric-real-eigenvalues">12.1</a></strong></p>
+<p>对角化 <a href="/math3-zh-cn/read/a1/eigenvalues/diagonalization/#idx-218">8.4</a></p>
+<p>小矩阵的特征多项式 <strong><a href="/math3-zh-cn/read/a1/eigenvalues/characteristic-polynomial/#alg-charpoly-small">8.2</a></strong></p>
+<p>左移 <a href="/math3-zh-cn/read/a1/linear-maps/maps-and-examples/#idx-146">6.1</a></p>
+<p>左零空间 <strong><a href="/math3-zh-cn/read/a1/dimension/four-subspaces/#idx-135">5.6</a></strong></p>
+<p>差分方程 <a href="/math3-zh-cn/read/a1/eigenvalues/recurrences/#idx-233">8.7</a></p>
+<p>带排列的公式 <strong><a href="/math3-zh-cn/read/a1/determinants/by-elimination/#thm-det-formula">7.4</a></strong></p>
+<p>带状矩阵 <a href="/math3-zh-cn/read/a1/matrices/lu/#idx-98">3.7</a></p>
+<p>幂法 <strong><a href="/math3-zh-cn/read/a1/eigenvalues/recurrences/#alg-power-method">8.8</a></strong></p>
+<p>平凡解 <strong><a href="/math3-zh-cn/read/a1/systems/general-solution/#idx-60">2.5</a></strong></p>
+<p>平行六面体 <strong><a href="/math3-zh-cn/read/a1/determinants/volume/#idx-176">7.1</a></strong></p>
+<p>平面 <strong><a href="/math3-zh-cn/read/a1/vectors/lines-and-planes/#idx-19">1.5</a></strong></p>
+<p>度 <a href="/math3-zh-cn/read/a1/matrices/lu/#idx-105">3.8</a>, <a href="/math3-zh-cn/read/a1/markov-graphs-odes/pagerank/#idx-254">9.3</a></p>
+<p>异行代数余子式展开 <a href="/math3-zh-cn/read/a1/determinants/cramer/#idx-200">7.7</a></p>
+<p>弗罗贝尼乌斯范数 <strong><a href="/math3-zh-cn/read/a1/svd/reading-the-svd/#idx-352">13.4</a></strong></p>
+<p>张成空间 <strong><a href="/math3-zh-cn/read/a1/vectors/arrows-and-lists/#idx-6">1.3</a></strong></p>
+<p>张成空间是最小的子空间 <strong><a href="/math3-zh-cn/read/a1/spaces/subspaces/#thm-span-smallest">4.4</a></strong></p>
+<p>循环雅可比方法 <strong><a href="/math3-zh-cn/read/a1/symmetric/rayleigh/#alg-jacobi-eigen">12.6</a></strong></p>
+<p>总方差 <strong><a href="/math3-zh-cn/read/a1/data-pca/data-matrix/#idx-373">14.2</a></strong></p>
+<p>恒等排列 <a href="/math3-zh-cn/read/a1/determinants/by-elimination/#idx-185">7.4</a></p>
+<p>恒等映射 <a href="/math3-zh-cn/read/a1/linear-maps/maps-and-examples/#idx-144">6.1</a></p>
+<p>恰好一个行列式 <strong><a href="/math3-zh-cn/read/a1/determinants/volume/#thm-det-unique">7.2</a></strong></p>
+<p>所有基的长度相同 <strong><a href="/math3-zh-cn/read/a1/dimension/dimension-of-a-space/#thm-dimension-well-defined">5.4</a></strong></p>
+<p>扩充为基 <strong><a href="/math3-zh-cn/read/a1/dimension/independence/#alg-extend-basis">5.3</a></strong></p>
+<p>扫描 <a href="/math3-zh-cn/read/a1/symmetric/rayleigh/#idx-343">12.6</a></p>
+<p>投影 <a href="/math3-zh-cn/read/a1/vectors/dot-length-angle/#idx-12">1.4</a>, <a href="/math3-zh-cn/read/a1/matrices/matrices-as-maps/#idx-71">3.1</a></p>
+<p>投影一个场景 <strong><a href="/math3-zh-cn/read/a1/linear-maps/graphics/#alg-graphics-pipeline">6.7</a></strong></p>
+<p>投影矩阵 <a href="/math3-zh-cn/read/a1/linear-maps/graphics/#idx-172">6.7</a>, <strong><a href="/math3-zh-cn/read/a1/orthogonality/projections/#idx-294">10.4</a></strong></p>
+<p>拉普拉斯矩阵 <strong><a href="/math3-zh-cn/read/a1/markov-graphs-odes/pagerank/#idx-256">9.3</a></strong></p>
+<p>拉格朗日恒等式 <a href="/math3-zh-cn/read/a1/vectors/lines-and-planes/#idx-25">1.6</a></p>
+<p>指示向量 <a href="/math3-zh-cn/read/a1/markov-graphs-odes/pagerank/#idx-260">9.3</a></p>
+<p>排列 <a href="/math3-zh-cn/read/a1/determinants/by-elimination/#idx-184">7.4</a></p>
+<p>数乘 <strong><a href="/math3-zh-cn/read/a1/vectors/arrows-and-lists/#idx-1">1.2</a></strong></p>
+<p>数据矩阵 <strong><a href="/math3-zh-cn/read/a1/data-pca/data-matrix/#idx-361">14.1</a></strong></p>
+<p>方差 <a href="/math3-zh-cn/read/a1/data-pca/data-matrix/#idx-365">14.1</a></p>
+<p>方阵 <a href="/math3-zh-cn/read/a1/matrices/matrices-as-maps/#idx-65">3.1</a></p>
+<p>旋转 <a href="/math3-zh-cn/read/a1/matrices/matrices-as-maps/#idx-68">3.1</a></p>
+<p>旋转-伸缩矩阵 <a href="/math3-zh-cn/read/a1/eigenvalues/multiplicities/#idx-229">8.6</a></p>
+<p>最佳子空间 <strong><a href="/math3-zh-cn/read/a1/data-pca/best-subspace/#thm-best-subspace">14.5</a></strong></p>
+<p>最佳逼近 <strong><a href="/math3-zh-cn/read/a1/orthogonality/projections/#thm-best-approximation">10.4</a></strong></p>
+<p>最好的三角多项式 <strong><a href="/math3-zh-cn/read/a1/least-squares/least-squares-qr/#thm-lsq-best-trigonometric">11.5</a></strong></p>
+<p>最小二乘解 <strong><a href="/math3-zh-cn/read/a1/least-squares/inconsistent-systems/#idx-308">11.1</a></strong></p>
+<p>最小二乘解的集合 <strong><a href="/math3-zh-cn/read/a1/least-squares/inconsistent-systems/#thm-least-squares-unique">11.2</a></strong></p>
+<p>最速下降法 <a href="/math3-zh-cn/read/a1/symmetric/positive-definite/#idx-336">12.4</a></p>
+<p>有向图 <a href="/math3-zh-cn/read/a1/matrices/lu/#idx-109">3.8</a></p>
+<p>有向面积 <a href="/math3-zh-cn/read/a1/determinants/volume/#idx-175">7.1</a></p>
+<p>有限维 <strong><a href="/math3-zh-cn/read/a1/dimension/independence/#idx-127">5.3</a></strong></p>
+<p>权重 <a href="/math3-zh-cn/read/a1/vectors/arrows-and-lists/#idx-5">1.3</a></p>
+<p>条件数 <a href="/math3-zh-cn/read/a1/least-squares/conditioning/#idx-321">11.6</a>, <strong><a href="/math3-zh-cn/read/a1/svd/reading-the-svd/#idx-354">13.4</a></strong></p>
+<p>极化 <a href="/math3-zh-cn/read/a1/orthogonality/orthogonal-matrices/#idx-304">10.6</a></p>
+<p>柯西-施瓦茨不等式 <strong><a href="/math3-zh-cn/read/a1/vectors/dot-length-angle/#thm-cauchy-schwarz">1.4</a></strong></p>
+<p>标准化 <a href="/math3-zh-cn/read/a1/data-pca/data-matrix/#idx-367">14.1</a></p>
+<p>标准单位向量 <a href="/math3-zh-cn/read/a1/vectors/arrows-and-lists/#idx-7">1.3</a></p>
+<p>标准基 <strong><a href="/math3-zh-cn/read/a1/dimension/independence/#idx-126">5.3</a></strong></p>
+<p>标准差 <a href="/math3-zh-cn/read/a1/data-pca/data-matrix/#idx-366">14.1</a></p>
+<p>标准正交 <strong><a href="/math3-zh-cn/read/a1/orthogonality/orthonormal-bases/#idx-287">10.2</a></strong></p>
+<p>标准正交基 <strong><a href="/math3-zh-cn/read/a1/orthogonality/orthonormal-bases/#idx-288">10.2</a></strong></p>
+<p>标准矩阵 <a href="/math3-zh-cn/read/a1/linear-maps/rank-nullity/#idx-159">6.4</a></p>
+<p>标量 <a href="/math3-zh-cn/read/a1/vectors/arrows-and-lists/#idx-2">1.2</a></p>
+<p>样本 <a href="/math3-zh-cn/read/a1/data-pca/data-matrix/#idx-359">14.1</a></p>
+<p>样本协方差矩阵 <strong><a href="/math3-zh-cn/read/a1/data-pca/data-matrix/#idx-369">14.2</a></strong></p>
+<p>核 <strong><a href="/math3-zh-cn/read/a1/linear-maps/maps-and-examples/#idx-150">6.2</a></strong></p>
+<p>格拉姆-施密特 <strong><a href="/math3-zh-cn/read/a1/orthogonality/gram-schmidt/#alg-gram-schmidt">10.5</a></strong></p>
+<p>格拉姆-施密特正交化过程 <strong><a href="/math3-zh-cn/read/a1/orthogonality/gram-schmidt/#idx-298">10.5</a></strong></p>
+<p>棱 <a href="/math3-zh-cn/read/a1/determinants/volume/#idx-177">7.1</a></p>
+<p>椭球面 <a href="/math3-zh-cn/read/a1/symmetric/principal-axes/#idx-329">12.3</a></p>
+<p>概率向量 <a href="/math3-zh-cn/read/a1/markov-graphs-odes/markov-chains/#idx-241">9.1</a></p>
+<p>模 <a href="/math3-zh-cn/read/a1/eigenvalues/multiplicities/#idx-230">8.6</a></p>
+<p>模型矩阵 <a href="/math3-zh-cn/read/a1/linear-maps/graphics/#idx-170">6.7</a></p>
+<p>欧拉步与精确解对比 <strong><a href="/math3-zh-cn/read/a1/markov-graphs-odes/matrix-exponential/#alg-phase-portrait">9.6</a></strong></p>
+<p>欧拉法 <a href="/math3-zh-cn/read/a1/markov-graphs-odes/matrix-exponential/#idx-277">9.6</a></p>
+<p>正交 <strong><a href="/math3-zh-cn/read/a1/vectors/dot-length-angle/#idx-11">1.4</a></strong></p>
+<p>正交投影 <strong><a href="/math3-zh-cn/read/a1/orthogonality/projections/#idx-292">10.4</a></strong></p>
+<p>正交矩阵 <strong><a href="/math3-zh-cn/read/a1/orthogonality/orthogonal-matrices/#idx-303">10.6</a></strong></p>
+<p>正交组 <strong><a href="/math3-zh-cn/read/a1/orthogonality/orthonormal-bases/#idx-286">10.2</a></strong></p>
+<p>正交组线性无关 <strong><a href="/math3-zh-cn/read/a1/orthogonality/orthonormal-bases/#thm-orthogonal-independent">10.2</a></strong></p>
+<p>正交补 <strong><a href="/math3-zh-cn/read/a1/orthogonality/orthonormal-bases/#idx-290">10.3</a></strong></p>
+<p>正则链 <strong><a href="/math3-zh-cn/read/a1/markov-graphs-odes/markov-chains/#idx-246">9.1</a></strong></p>
+<p>正定 <strong><a href="/math3-zh-cn/read/a1/symmetric/positive-definite/#idx-330">12.4</a></strong></p>
+<p>正定向 <a href="/math3-zh-cn/read/a1/determinants/cramer/#idx-203">7.8</a></p>
+<p>正定矩阵的检验 <strong><a href="/math3-zh-cn/read/a1/symmetric/positive-definite/#thm-positive-definite-tests">12.4</a></strong></p>
+<p>正规方程 <a href="/math3-zh-cn/read/a1/orthogonality/projections/#idx-293">10.4</a>, <strong><a href="/math3-zh-cn/read/a1/least-squares/inconsistent-systems/#thm-normal-equations">11.2</a></strong></p>
+<p>残差 <strong><a href="/math3-zh-cn/read/a1/least-squares/inconsistent-systems/#idx-307">11.1</a></strong></p>
+<p>求值 <a href="/math3-zh-cn/read/a1/linear-maps/maps-and-examples/#idx-145">6.1</a></p>
+<p>汉明码 <strong><a href="/math3-zh-cn/read/a1/spaces/subspace-sums/#alg-hamming">4.7</a></strong></p>
+<p>沿一个方向的方差 <strong><a href="/math3-zh-cn/read/a1/data-pca/principal-components/#thm-pca-variance">14.3</a></strong></p>
+<p>法向量 <strong><a href="/math3-zh-cn/read/a1/vectors/lines-and-planes/#idx-20">1.5</a></strong></p>
+<p>法式方程 <a href="/math3-zh-cn/read/a1/vectors/lines-and-planes/#idx-21">1.5</a></p>
+<p>浮点运算 <strong><a href="/math3-zh-cn/read/a1/systems/networks/#idx-61">2.7</a></strong></p>
+<p>消元法 <strong><a href="/math3-zh-cn/read/a1/systems/elimination/#idx-40">2.2</a></strong></p>
+<p>游走 <a href="/math3-zh-cn/read/a1/matrices/lu/#idx-106">3.8</a></p>
+<p>游走与幂 <strong><a href="/math3-zh-cn/read/a1/matrices/lu/#thm-walks">3.8</a></strong></p>
+<p>满射 <a href="/math3-zh-cn/read/a1/linear-maps/maps-and-examples/#idx-153">6.2</a></p>
+<p>点到平面的距离 <a href="/math3-zh-cn/read/a1/vectors/lines-and-planes/#idx-22">1.5</a></p>
+<p>点积 <strong><a href="/math3-zh-cn/read/a1/vectors/dot-length-angle/#idx-8">1.4</a></strong></p>
+<p>特征 <a href="/math3-zh-cn/read/a1/data-pca/data-matrix/#idx-360">14.1</a></p>
+<p>特征值 <strong><a href="/math3-zh-cn/read/a1/eigenvalues/eigenvectors/#idx-207">8.1</a></strong></p>
+<p>特征值是根 <strong><a href="/math3-zh-cn/read/a1/eigenvalues/characteristic-polynomial/#thm-eigenvalue-root">8.2</a></strong></p>
+<p>特征向量 <strong><a href="/math3-zh-cn/read/a1/eigenvalues/eigenvectors/#idx-206">8.1</a></strong></p>
+<p>特征多项式 <strong><a href="/math3-zh-cn/read/a1/eigenvalues/characteristic-polynomial/#idx-209">8.2</a></strong></p>
+<p>特征对 <a href="/math3-zh-cn/read/a1/eigenvalues/eigenvectors/#idx-208">8.1</a></p>
+<p>特征方程 <a href="/math3-zh-cn/read/a1/eigenvalues/characteristic-polynomial/#idx-210">8.2</a></p>
+<p>特征空间 <strong><a href="/math3-zh-cn/read/a1/eigenvalues/eigenspaces/#idx-215">8.3</a></strong></p>
+<p>特解 <strong><a href="/math3-zh-cn/read/a1/systems/row-reduction/#idx-52">2.3</a></strong>, <strong><a href="/math3-zh-cn/read/a1/systems/general-solution/#idx-57">2.4</a></strong></p>
+<p>瑞利 <strong><a href="/math3-zh-cn/read/a1/symmetric/rayleigh/#thm-rayleigh">12.6</a></strong></p>
+<p>瑞利商 <a href="/math3-zh-cn/read/a1/eigenvalues/recurrences/#idx-236">8.8</a>, <strong><a href="/math3-zh-cn/read/a1/symmetric/rayleigh/#idx-340">12.6</a></strong></p>
+<p>瑞利商迭代 <a href="/math3-zh-cn/read/a1/eigenvalues/recurrences/#idx-240">8.8</a></p>
+<p>生成树 <a href="/math3-zh-cn/read/a1/markov-graphs-odes/exercises/#idx-280">9</a></p>
+<p>用代数余子式计算行列式 <strong><a href="/math3-zh-cn/read/a1/determinants/cofactors/#alg-det-cofactor">7.5</a></strong></p>
+<p>用正规方程求解最小二乘 <strong><a href="/math3-zh-cn/read/a1/least-squares/least-squares-qr/#alg-lsq-normal">11.4</a></strong></p>
+<p>用消元法计算行列式 <strong><a href="/math3-zh-cn/read/a1/determinants/by-elimination/#thm-det-elimination">7.3</a></strong></p>
+<p>用高斯-若尔当消元法求逆 <strong><a href="/math3-zh-cn/read/a1/matrices/inverses/#alg-inverse">3.3</a></strong></p>
+<p>由奇异值给出的范数 <strong><a href="/math3-zh-cn/read/a1/svd/reading-the-svd/#thm-norm-sigma">13.4</a></strong></p>
+<p>由特征值求迹与行列式 <strong><a href="/math3-zh-cn/read/a1/eigenvalues/multiplicities/#thm-trace-det-eigenvalues">8.6</a></strong></p>
+<p>由边构造拉普拉斯矩阵 <strong><a href="/math3-zh-cn/read/a1/markov-graphs-odes/pagerank/#alg-laplacian">9.3</a></strong></p>
+<p>目标空间 <a href="/math3-zh-cn/read/a1/linear-maps/maps-and-examples/#idx-141">6.1</a></p>
+<p>直和 <strong><a href="/math3-zh-cn/read/a1/spaces/subspace-sums/#idx-119">4.6</a></strong></p>
+<p>直和判别法 <strong><a href="/math3-zh-cn/read/a1/spaces/subspace-sums/#thm-direct-sum-criterion">4.6</a></strong></p>
+<p>直线 <strong><a href="/math3-zh-cn/read/a1/vectors/lines-and-planes/#idx-16">1.5</a></strong></p>
+<p>相似 <strong><a href="/math3-zh-cn/read/a1/linear-maps/change-of-basis/#idx-165">6.5</a></strong></p>
+<p>相关系数 <a href="/math3-zh-cn/read/a1/data-pca/data-matrix/#idx-370">14.2</a></p>
+<p>相图 <a href="/math3-zh-cn/read/a1/markov-graphs-odes/linear-odes/#idx-266">9.4</a></p>
+<p>相容 <strong><a href="/math3-zh-cn/read/a1/systems/general-solution/#idx-56">2.4</a></strong></p>
+<p>矩阵 <strong><a href="/math3-zh-cn/read/a1/matrices/matrices-as-maps/#idx-64">3.1</a></strong></p>
+<p>矩阵-向量乘积 <strong><a href="/math3-zh-cn/read/a1/systems/two-pictures/#idx-34">2.1</a></strong></p>
+<p>矩阵乘积 <strong><a href="/math3-zh-cn/read/a1/matrices/product/#idx-72">3.2</a></strong></p>
+<p>矩阵何时可对角化 <strong><a href="/math3-zh-cn/read/a1/eigenvalues/diagonalization/#thm-diagonalizable-criterion">8.4</a></strong></p>
+<p>矩阵将体积乘以它的行列式 <strong><a href="/math3-zh-cn/read/a1/determinants/cramer/#thm-det-volume">7.8</a></strong></p>
+<p>矩阵指数 <strong><a href="/math3-zh-cn/read/a1/markov-graphs-odes/matrix-exponential/#idx-271">9.5</a></strong></p>
+<p>矩阵树定理 <a href="/math3-zh-cn/read/a1/markov-graphs-odes/exercises/#idx-281">9</a></p>
+<p>矩阵的两个子空间 <strong><a href="/math3-zh-cn/read/a1/spaces/column-and-null-space/#thm-null-space-subspace">4.5</a></strong></p>
+<p>矩阵的映射 <a href="/math3-zh-cn/read/a1/matrices/matrices-as-maps/#idx-67">3.1</a></p>
+<p>碎石图 <a href="/math3-zh-cn/read/a1/data-pca/best-subspace/#idx-381">14.6</a></p>
+<p>秩 <strong><a href="/math3-zh-cn/read/a1/systems/row-reduction/#idx-54">2.3</a></strong></p>
+<p>秩-零度定理 <strong><a href="/math3-zh-cn/read/a1/linear-maps/rank-nullity/#thm-rank-nullity-maps">6.3</a></strong></p>
+<p>秩与特解 <strong><a href="/math3-zh-cn/read/a1/systems/row-reduction/#thm-rank-nullity">2.3</a></strong></p>
+<p>移位 <a href="/math3-zh-cn/read/a1/eigenvalues/recurrences/#idx-238">8.8</a></p>
+<p>稳定 <strong><a href="/math3-zh-cn/read/a1/markov-graphs-odes/matrix-exponential/#idx-276">9.6</a></strong></p>
+<p>稳态 <strong><a href="/math3-zh-cn/read/a1/markov-graphs-odes/markov-chains/#idx-245">9.1</a></strong></p>
+<p>符号 <strong><a href="/math3-zh-cn/read/a1/determinants/by-elimination/#idx-187">7.4</a></strong></p>
+<p>简化阶梯形 <strong><a href="/math3-zh-cn/read/a1/systems/row-reduction/#idx-45">2.3</a></strong></p>
+<p>简化阶梯形的唯一性 <strong><a href="/math3-zh-cn/read/a1/systems/row-reduction/#thm-rref-unique">2.3</a></strong></p>
+<p>简化阶梯形的存在性 <strong><a href="/math3-zh-cn/read/a1/systems/row-reduction/#thm-rref-exists">2.3</a></strong></p>
+<p>系数矩阵 <strong><a href="/math3-zh-cn/read/a1/systems/two-pictures/#idx-33">2.1</a></strong></p>
+<p>线性微分方程组 <a href="/math3-zh-cn/read/a1/markov-graphs-odes/linear-odes/#idx-265">9.4</a></p>
+<p>线性方程组 <strong><a href="/math3-zh-cn/read/a1/systems/two-pictures/#idx-32">2.1</a></strong></p>
+<p>线性方程组的解 <strong><a href="/math3-zh-cn/read/a1/markov-graphs-odes/matrix-exponential/#thm-linear-ode">9.5</a></strong></p>
+<p>线性无关 <strong><a href="/math3-zh-cn/read/a1/dimension/independence/#idx-123">5.1</a></strong></p>
+<p>线性映射 <strong><a href="/math3-zh-cn/read/a1/linear-maps/maps-and-examples/#idx-139">6.1</a></strong></p>
+<p>线性映射的矩阵 <strong><a href="/math3-zh-cn/read/a1/linear-maps/rank-nullity/#idx-160">6.4</a></strong></p>
+<p>线性映射的秩 <strong><a href="/math3-zh-cn/read/a1/linear-maps/rank-nullity/#idx-155">6.3</a></strong></p>
+<p>线性算子 <a href="/math3-zh-cn/read/a1/linear-maps/maps-and-examples/#idx-142">6.1</a></p>
+<p>线性组合 <strong><a href="/math3-zh-cn/read/a1/vectors/arrows-and-lists/#idx-4">1.3</a></strong></p>
+<p>线性递推 <a href="/math3-zh-cn/read/a1/eigenvalues/recurrences/#idx-232">8.7</a></p>
+<p>结点 <a href="/math3-zh-cn/read/a1/markov-graphs-odes/linear-odes/#idx-268">9.4</a></p>
+<p>维数 <strong><a href="/math3-zh-cn/read/a1/dimension/dimension-of-a-space/#idx-132">5.4</a></strong></p>
+<p>缓存 <a href="/math3-zh-cn/read/a1/matrices/transpose/#idx-89">3.6</a></p>
+<p>缩放与平方 <strong><a href="/math3-zh-cn/read/a1/markov-graphs-odes/matrix-exponential/#idx-274">9.5</a></strong></p>
+<p>置换矩阵 <strong><a href="/math3-zh-cn/read/a1/matrices/lu/#idx-99">3.7</a></strong></p>
+<p>能量 <a href="/math3-zh-cn/read/a1/symmetric/principal-axes/#idx-327">12.3</a></p>
+<p>自由变量 <strong><a href="/math3-zh-cn/read/a1/systems/row-reduction/#idx-51">2.3</a></strong></p>
+<p>舍入误差 <strong><a href="/math3-zh-cn/read/a1/systems/networks/#idx-62">2.7</a></strong></p>
+<p>若尔当标准形 <a href="/math3-zh-cn/read/a1/eigenvalues/multiplicities/#idx-224">8.5</a></p>
+<p>范德蒙德矩阵 <a href="/math3-zh-cn/read/a1/determinants/exercises/#idx-205">7</a>, <a href="/math3-zh-cn/read/a1/least-squares/fitting/#idx-314">11.3</a></p>
+<p>范数 <a href="/math3-zh-cn/read/a1/orthogonality/inner-products/#idx-284">10.1</a></p>
+<p>莱布尼茨公式 <a href="/math3-zh-cn/read/a1/determinants/by-elimination/#idx-191">7.4</a></p>
+<p>螺线 <a href="/math3-zh-cn/read/a1/markov-graphs-odes/linear-odes/#idx-269">9.4</a></p>
+<p>行列式 <strong><a href="/math3-zh-cn/read/a1/determinants/volume/#idx-180">7.2</a></strong></p>
+<p>行列式判定可逆性 <strong><a href="/math3-zh-cn/read/a1/determinants/cofactors/#thm-det-invertible">7.6</a></strong></p>
+<p>行化简 <strong><a href="/math3-zh-cn/read/a1/systems/row-reduction/#idx-46">2.3</a></strong></p>
+<p>行变换 <strong><a href="/math3-zh-cn/read/a1/systems/elimination/#idx-37">2.2</a></strong></p>
+<p>行变换保持解集 <strong><a href="/math3-zh-cn/read/a1/systems/elimination/#thm-row-operations-preserve">2.2</a></strong></p>
+<p>行图像 <strong><a href="/math3-zh-cn/read/a1/systems/two-pictures/#idx-30">2.1</a></strong></p>
+<p>行秩等于列秩 <strong><a href="/math3-zh-cn/read/a1/dimension/four-subspaces/#thm-row-rank-column-rank">5.6</a></strong></p>
+<p>行空间 <strong><a href="/math3-zh-cn/read/a1/dimension/four-subspaces/#idx-134">5.6</a></strong></p>
+<p>行等价 <strong><a href="/math3-zh-cn/read/a1/systems/elimination/#idx-38">2.2</a></strong></p>
+<p>西尔维斯特秩不等式 <a href="/math3-zh-cn/read/a1/linear-maps/exercises/#idx-174">6</a></p>
+<p>视图矩阵 <a href="/math3-zh-cn/read/a1/linear-maps/graphics/#idx-171">6.7</a></p>
+<p>解释方差 <strong><a href="/math3-zh-cn/read/a1/data-pca/principal-components/#idx-377">14.3</a></strong></p>
+<p>解集的结构 <strong><a href="/math3-zh-cn/read/a1/systems/general-solution/#thm-solution-structure">2.4</a></strong></p>
+<p>谱分解 <strong><a href="/math3-zh-cn/read/a1/symmetric/real-eigenvalues/#idx-324">12.2</a></strong></p>
+<p>谱划分 <a href="/math3-zh-cn/read/a1/markov-graphs-odes/pagerank/#idx-264">9.3</a></p>
+<p>谱定理 <strong><a href="/math3-zh-cn/read/a1/symmetric/real-eigenvalues/#thm-spectral-real">12.2</a></strong></p>
+<p>谱范数 <strong><a href="/math3-zh-cn/read/a1/svd/reading-the-svd/#idx-351">13.4</a></strong></p>
+<p>豪斯霍尔德反射 <strong><a href="/math3-zh-cn/read/a1/orthogonality/householder/#idx-305">10.7</a></strong></p>
+<p>负定向 <a href="/math3-zh-cn/read/a1/determinants/cramer/#idx-204">7.8</a></p>
+<p>超平面 <a href="/math3-zh-cn/read/a1/vectors/r-n/#idx-29">1.7</a></p>
+<p>距离 <a href="/math3-zh-cn/read/a1/matrices/lu/#idx-108">3.8</a></p>
+<p>转置 <strong><a href="/math3-zh-cn/read/a1/matrices/transpose/#idx-84">3.5</a></strong></p>
+<p>辐角 <a href="/math3-zh-cn/read/a1/eigenvalues/multiplicities/#idx-231">8.6</a></p>
+<p>边 <a href="/math3-zh-cn/read/a1/matrices/lu/#idx-103">3.8</a></p>
+<p>连通分支 <a href="/math3-zh-cn/read/a1/markov-graphs-odes/pagerank/#idx-259">9.3</a></p>
+<p>连通的 <a href="/math3-zh-cn/read/a1/markov-graphs-odes/pagerank/#idx-258">9.3</a></p>
+<p>迭代马尔可夫链 <strong><a href="/math3-zh-cn/read/a1/markov-graphs-odes/markov-chains/#alg-markov-iterate">9.1</a></strong></p>
+<p>迹 <strong><a href="/math3-zh-cn/read/a1/eigenvalues/characteristic-polynomial/#idx-212">8.2</a></strong></p>
+<p>逆序 <a href="/math3-zh-cn/read/a1/determinants/by-elimination/#idx-186">7.4</a></p>
+<p>逆排列 <a href="/math3-zh-cn/read/a1/determinants/by-elimination/#idx-192">7.4</a></p>
+<p>逆矩阵 <strong><a href="/math3-zh-cn/read/a1/matrices/inverses/#idx-77">3.3</a></strong></p>
+<p>通解 <strong><a href="/math3-zh-cn/read/a1/systems/general-solution/#idx-59">2.4</a></strong></p>
+<p>邻接矩阵 <strong><a href="/math3-zh-cn/read/a1/matrices/lu/#idx-104">3.8</a></strong></p>
+<p>部分主元法 <strong><a href="/math3-zh-cn/read/a1/systems/networks/#idx-63">2.7</a></strong>, <a href="/math3-zh-cn/read/a1/matrices/lu/#idx-100">3.7</a></p>
+<p>配方法 <a href="/math3-zh-cn/read/a1/symmetric/positive-definite/#idx-335">12.4</a></p>
+<p>链接矩阵 <a href="/math3-zh-cn/read/a1/markov-graphs-odes/pagerank/#idx-249">9.2</a></p>
+<p>长度 <strong><a href="/math3-zh-cn/read/a1/vectors/dot-length-angle/#idx-9">1.4</a></strong></p>
+<p>阶梯形 <strong><a href="/math3-zh-cn/read/a1/systems/row-reduction/#idx-43">2.3</a></strong></p>
+<p>阻尼因子 <a href="/math3-zh-cn/read/a1/markov-graphs-odes/pagerank/#idx-251">9.2</a></p>
+<p>随机冲浪者 <a href="/math3-zh-cn/read/a1/markov-graphs-odes/pagerank/#idx-250">9.2</a></p>
+<p>随机矩阵 <strong><a href="/math3-zh-cn/read/a1/markov-graphs-odes/markov-chains/#idx-242">9.1</a></strong></p>
+<p>随机矩阵的佩龙定理 <strong><a href="/math3-zh-cn/read/a1/markov-graphs-odes/markov-chains/#thm-perron-positive">9.1</a></strong></p>
+<p>随机矩阵的特征值 <strong><a href="/math3-zh-cn/read/a1/markov-graphs-odes/markov-chains/#thm-stochastic-eigenvalue">9.1</a></strong></p>
+<p>零向量 <strong><a href="/math3-zh-cn/read/a1/vectors/arrows-and-lists/#idx-3">1.2</a></strong></p>
+<p>零度 <strong><a href="/math3-zh-cn/read/a1/linear-maps/rank-nullity/#idx-156">6.3</a></strong></p>
+<p>零映射 <a href="/math3-zh-cn/read/a1/linear-maps/maps-and-examples/#idx-143">6.1</a></p>
+<p>零矩阵 <a href="/math3-zh-cn/read/a1/matrices/matrices-as-maps/#idx-66">3.1</a></p>
+<p>零空间 <strong><a href="/math3-zh-cn/read/a1/spaces/column-and-null-space/#idx-115">4.5</a></strong></p>
+<p>鞍点 <a href="/math3-zh-cn/read/a1/markov-graphs-odes/linear-odes/#idx-267">9.4</a></p>
+<p>顶点 <a href="/math3-zh-cn/read/a1/matrices/lu/#idx-102">3.8</a></p>
+<p>顺序主子式 <a href="/math3-zh-cn/read/a1/symmetric/positive-definite/#idx-333">12.4</a></p>
+<p>马尔可夫链 <strong><a href="/math3-zh-cn/read/a1/markov-graphs-odes/markov-chains/#idx-243">9.1</a></strong></p>
+<p>高斯-若尔当行化简 <strong><a href="/math3-zh-cn/read/a1/systems/row-reduction/#alg-gauss-jordan">2.3</a></strong></p>
+<p>齐次坐标 <strong><a href="/math3-zh-cn/read/a1/linear-maps/graphics/#idx-169">6.7</a></strong></p>
+<p>齐次方程组 <strong><a href="/math3-zh-cn/read/a1/systems/two-pictures/#idx-35">2.1</a></strong></p>
+<p><span class="idxletter">B</span></p>
+<p>Binet 公式 <a href="/math3-zh-cn/read/a1/eigenvalues/recurrences/#idx-234">8.7</a></p>
+<p><span class="idxletter">F</span></p>
+<p>Fiedler 向量 <a href="/math3-zh-cn/read/a1/markov-graphs-odes/pagerank/#idx-263">9.3</a></p>
+<p><span class="idxletter">L</span></p>
+<p>LU 分解 <strong><a href="/math3-zh-cn/read/a1/matrices/lu/#idx-93">3.7</a></strong></p>
+<p>LU 分解与求解 <strong><a href="/math3-zh-cn/read/a1/matrices/lu/#alg-lu">3.7</a></strong></p>
+<p><span class="idxletter">P</span></p>
+<p>PageRank <strong><a href="/math3-zh-cn/read/a1/markov-graphs-odes/pagerank/#idx-252">9.2</a></strong></p>
+<p>由奇异值分解得到 PCA <strong><a href="/math3-zh-cn/read/a1/data-pca/principal-components/#thm-pca-svd">14.4</a></strong></p>
+<p><span class="idxletter">Q</span></p>
+<p>QR 分解 <strong><a href="/math3-zh-cn/read/a1/orthogonality/gram-schmidt/#idx-300">10.5</a></strong></p>
+<p>用 QR 分解求解最小二乘 <strong><a href="/math3-zh-cn/read/a1/least-squares/least-squares-qr/#thm-least-squares-qr">11.4</a></strong></p>
+<p>豪斯霍尔德 QR <strong><a href="/math3-zh-cn/read/a1/orthogonality/householder/#alg-householder-qr">10.7</a></strong></p>
+<p><span class="idxletter">S</span></p>
+<p>通过 SVD 计算伪逆 <strong><a href="/math3-zh-cn/read/a1/svd/pseudoinverse/#alg-pinv">13.5</a></strong></p>
+</div>
+
+  </main>
+  <nav class="pager" aria-label="上一页和下一页"><a class="prev" rel="prev" href="/math3-zh-cn/read/a1/data-pca/exercises/"><span class="pager-word">上一页</span> <span class="pager-title">第 14 章的习题</span></a></nav>
+</div>
+<footer class="colophon">
+  <div class="wrap colophon-in">
+    <p class="wordmark small">Math&#8202;<span>3.0</span></p>
+    <p><span data-built="于 {date} 从 math3-handbook {commit} 构建。">从 <a href="https://github.com/tamnd/math3-handbook">math3-handbook</a> 构建。</span> 作者：Duc-Tam Nguyen。</p>
+    <p class="fine">正文与插图：CC BY-NC-SA 4.0。</p>
+  </div>
+</footer>
+</body>
+</html>

@@ -1,0 +1,148 @@
+<!doctype html>
+<!--
+  The template of a page of the reader. `mhb site pages` (tamnd/math3-agent)
+  fills each  field and writes the result under site/read/ (and
+  site/vi/read/ for Vietnamese). Pages under site/ are never edited by hand.
+  This file is not deployed.
+
+  Fields: lang, title, description, canonical, alternates (the hreflang
+  links), home, home_label, skip, breadcrumbs_label, breadcrumbs, languages
+  (the links to the other languages), dark, volume_code, volume_title, toc,
+  toc_label, body, pager, footer, byline, licence, edition, font (the
+  regular face to preload), page_class (vol-page on the page of a volume,
+  shelf-page on /read/, else empty).
+-->
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>3 三角形和四边形：图形的家族树: S7 图形、面积与体积: Math 3.0</title>
+<meta name="description" content="3 三角形和四边形：图形的家族树 一个有风的下午，小兰在公园里放她的新风筝。本和金坐在草地上看着。风筝有四条直的边，两根交叉的细棍把它撑开。公园后面有一座小房子，屋顶是三角形，窗户是正方形，门是长方形。请看 图 3.1。 图 3.1. ...">
+<meta name="color-scheme" content="light">
+<meta name="theme-color" content="#ffffff">
+<script src="/math3-zh-cn/js/theme.js?v=633878c387"></script>
+<link rel="canonical" href="https://math3.tamnd.com/zh-cn/read/s7/family-of-shapes/">
+<link rel="alternate" hreflang="en" href="https://math3.tamnd.com/read/s7/family-of-shapes/">
+<link rel="alternate" hreflang="zh-CN" href="https://math3.tamnd.com/zh-cn/read/s7/family-of-shapes/">
+<link rel="alternate" hreflang="x-default" href="https://math3.tamnd.com/read/s7/family-of-shapes/">
+<link rel="icon" href="/math3-zh-cn/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="/math3-zh-cn/fonts/libertinus-serif-regular.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/math3-zh-cn/katex/katex.css?v=c3f977bb52">
+<link rel="stylesheet" href="/math3-zh-cn/css/math3.css?v=613d522e01">
+<link rel="stylesheet" href="/math3-zh-cn/css/read.css?v=b2f2d30c12">
+<link rel="stylesheet" href="/math3-zh-cn/read/code-a6d4343f.css">
+<link rel="stylesheet" href="/math3-zh-cn/read/covers-0b942e6a.css">
+<script src="/math3-zh-cn/read/build.js?v=e5d7709452" defer></script>
+<script src="/math3-zh-cn/read/nav.js?v=9a3c330c10" defer></script>
+</head>
+<body class="reading ">
+<a class="skip" href="#main">跳到正文</a>
+<header class="masthead">
+  <div class="wrap masthead-in">
+    <a class="wordmark" href="/math3-zh-cn/" aria-label="Math 3.0，首页">Math&#8202;<span>3.0</span></a>
+    <nav aria-label="面包屑导航"><ol class="crumbs"><li><a href="/math3-zh-cn/">首页</a></li><li><a href="/math3-zh-cn/read/">阅读</a></li><li><a href="/math3-zh-cn/read/s7/">S7 图形、面积与体积</a></li><li><span aria-current="page"><span class="num">3</span> 三角形和四边形：图形的家族树</span></li></ol></nav>
+    <nav class="langs" aria-label="语言"><a href="https://math3.tamnd.com/read/s7/family-of-shapes/" hreflang="en" lang="en">English</a></nav>
+    <button type="button" class="theme-switch" aria-pressed="false" hidden><span class="disc" aria-hidden="true"></span>深色</button>
+  </div>
+</header>
+<div class="wrap page">
+  <nav class="toc" aria-label="目录"><p class="toc-head"><a href="/math3-zh-cn/read/s7/">S7 图形、面积与体积</a></p><ol class="toc-list"><li class="toc-front"><a href="/math3-zh-cn/read/s7/s7-how-to-use/">如何使用本书</a></li><li class="toc-front"><a href="/math3-zh-cn/read/s7/s7-how-to-use/#sec-s7-are-you-ready">你准备好了吗？</a></li><li class="toc-front"><a href="/math3-zh-cn/read/s7/s7-for-parents/">给家长和教师的说明</a></li><li class="toc-chapter"><a href="/math3-zh-cn/read/s7/points-lines-angles/"><span class="num">1</span> 点、线与角</a></li><li class="toc-chapter"><a href="/math3-zh-cn/read/s7/measuring-angles/"><span class="num">2</span> 测量角：度与量角器</a></li><li class="toc-chapter"><a href="/math3-zh-cn/read/s7/family-of-shapes/" aria-current="page"><span class="num">3</span> 三角形和四边形：图形的家族树</a><ol><li><a href="/math3-zh-cn/read/s7/family-of-shapes/shp-polygons/"><span class="num">3.1</span> 多边形</a></li><li><a href="/math3-zh-cn/read/s7/family-of-shapes/shp-polygons/#sec-shp-triangles-by-sides"><span class="num">3.2</span> 按边分类的三角形</a></li><li><a href="/math3-zh-cn/read/s7/family-of-shapes/shp-polygons/#sec-shp-triangles-by-angles"><span class="num">3.3</span> 按角分类的三角形</a></li><li><a href="/math3-zh-cn/read/s7/family-of-shapes/shp-polygons/#sec-shp-quadrilaterals"><span class="num">3.4</span> 四边形</a></li><li><a href="/math3-zh-cn/read/s7/family-of-shapes/shp-polygons/#sec-shp-family-tree"><span class="num">3.5</span> 家族树</a></li><li><a href="/math3-zh-cn/read/s7/family-of-shapes/#notes">注记</a></li><li><a href="/math3-zh-cn/read/s7/family-of-shapes/#summary">小结</a></li><li><a href="/math3-zh-cn/read/s7/family-of-shapes/shp-polygons/#exercises-3">习题</a></li></ol></li><li class="toc-chapter"><a href="/math3-zh-cn/read/s7/folding-and-turning/"><span class="num">4</span> 折叠与旋转：对称</a></li><li class="toc-chapter"><a href="/math3-zh-cn/read/s7/perimeter/"><span class="num">5</span> 周长：绕一周的长度</a></li><li class="toc-chapter"><a href="/math3-zh-cn/read/s7/area-of-rectangles/"><span class="num">6</span> 需要多少个方格才能铺满？长方形的面积</a></li><li class="toc-chapter"><a href="/math3-zh-cn/read/s7/cut-and-move/"><span class="num">7</span> 剪拼与移动：平行四边形、三角形和梯形</a></li><li class="toc-chapter"><a href="/math3-zh-cn/read/s7/around-a-circle/"><span class="num">8</span> 绕圆一周有多长？</a></li><li class="toc-chapter"><a href="/math3-zh-cn/read/s7/area-of-a-circle/"><span class="num">9</span> 给圆涂色需要多少涂料？</a></li><li class="toc-chapter"><a href="/math3-zh-cn/read/s7/volume-of-boxes/"><span class="num">10</span> 正方体与盒子：体积</a></li><li class="toc-chapter"><a href="/math3-zh-cn/read/s7/nets-and-surface-area/"><span class="num">11</span> 展开盒子：展开图与表面积</a></li><li class="toc-back"><a href="/math3-zh-cn/read/s7/s7-milestone-check/">附录 A：里程碑检测</a></li><li class="toc-back"><a href="/math3-zh-cn/read/s7/s7-how-to-use/#sec-s7-answers">附录 B：测试答案</a></li><li class="toc-notation"><a href="/math3-zh-cn/read/s7/notation/">记号</a></li><li class="toc-index"><a href="/math3-zh-cn/read/s7/notation/#index">索引</a></li></ol></nav>
+  <main id="main" class="prose">
+<h1 id="sec-family-of-shapes"><span class="num">3</span> 三角形和四边形：图形的家族树</h1>
+<p>一个有风的下午，小兰在公园里放她的新风筝。本和金坐在草地上看着。风筝有四条直的边，两根交叉的细棍把它撑开。公园后面有一座小房子，屋顶是三角形，窗户是正方形，门是长方形。请看 <a href="#fig-shp-opening">图 3.1</a>。</p>
+<figure id="fig-shp-opening" class="fig fig-w70">
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape" version="1.1" viewBox="0 0 281.61 122.24" width="282" height="122" class="fig-img" role="img" aria-label="A kite with four sides and two cross sticks flies above a small house. Its string goes down to the ground and its tail has three bows. The house has a triangle roof, a square window and a rectangle door." data-fig="s7-shp-opening">
+<path transform="matrix(1,0,0,-1,-12.193657,2.4449006)" stroke-width=".59776" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#6b7280" d="M14.48524-117.35576H291.5185"/>
+<path transform="matrix(1,0,0,-1,-12.193657,2.4449006)" d="M23.41457-117.35576H88.95229V-66.72849H23.41457Z" fill="#edeef0"/>
+<path transform="matrix(1,0,0,-1,-12.193657,2.4449006)" stroke-width=".89664" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#1f2328" d="M23.41457-117.35576H88.95229V-66.72849H23.41457Z"/>
+<path transform="matrix(1,0,0,-1,-12.193657,2.4449006)" d="M15.98746-66.72849H96.40752L56.18321-35.43349Z" fill="#9ab0ca"/>
+<path transform="matrix(1,0,0,-1,-12.193657,2.4449006)" stroke-width=".89664" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#1f2328" d="M15.98746-66.72849H96.40752L56.18321-35.43349Z"/>
+<path transform="matrix(1,0,0,-1,-12.193657,2.4449006)" d="M32.372-95.01863H51.73283V-75.6578H32.372Z" fill="#ffffff"/>
+<path transform="matrix(1,0,0,-1,-12.193657,2.4449006)" stroke-width=".69739" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#1f2328" d="M32.372-95.01863H51.73283V-75.6578H32.372Z"/>
+<path transform="matrix(1,0,0,-1,-12.193657,2.4449006)" d="M62.16435-117.35576H80.02298V-83.11302H62.16435Z" fill="#dde4ed"/>
+<path transform="matrix(1,0,0,-1,-12.193657,2.4449006)" stroke-width=".69739" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#1f2328" d="M62.16435-117.35576H80.02298V-83.11302H62.16435Z"/>
+<path transform="matrix(1,0,0,-1,-12.193657,2.4449006)" stroke-width=".49814" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#6b7280" d="M241.45827-19.04895C241.45827-19.04895 188.99004-56.06491 172.37676-69.70479 155.76349-83.34467 121.72136-117.35576 121.72136-117.35576"/>
+<path transform="matrix(1,0,0,-1,-12.193657,2.4449006)" d="M241.45827-66.72849 274.8225-19.04895 241.45827 0 208.12213-19.04895Z" fill="#dde4ed"/>
+<path transform="matrix(1,0,0,-1,-12.193657,2.4449006)" stroke-width=".89664" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#1f2328" d="M241.45827-66.72849 274.8225-19.04895 241.45827 0 208.12213-19.04895Z"/>
+<path transform="matrix(1,0,0,-1,-12.193657,2.4449006)" stroke-width=".79701" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#1f4e8a" d="M241.45827-66.72849V0"/>
+<path transform="matrix(1,0,0,-1,-12.193657,2.4449006)" stroke-width=".79701" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#1f4e8a" d="M208.12213-19.04895H274.8225"/>
+<path transform="matrix(1,0,0,-1,-12.193657,2.4449006)" stroke-width=".49814" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#1f2328" d="M241.45827-66.72849C241.45827-66.72849 228.20983-77.89366 228.95705-81.61038 229.70427-85.3271 245.60488-90.00375 246.8438-93.51599 248.0827-97.02824 236.64745-103.61653 237.88636-106.92424 239.12528-110.23196 255.77312-117.35576 255.77312-117.35576"/>
+<path transform="matrix(1,0,0,-1,-12.193657,2.4449006)" d="M224.78998-78.6341 233.12413-84.58669V-78.6341L224.78998-84.58669Z" fill="#9ab0ca"/>
+<path transform="matrix(1,0,0,-1,-12.193657,2.4449006)" stroke-width=".3985" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#1f2328" d="M224.78998-78.6341 233.12413-84.58669V-78.6341L224.78998-84.58669Z"/>
+<path transform="matrix(1,0,0,-1,-12.193657,2.4449006)" d="M242.6486-90.5397 251.01087-96.49272V-90.5397L242.6486-96.49272Z" fill="#9ab0ca"/>
+<path transform="matrix(1,0,0,-1,-12.193657,2.4449006)" stroke-width=".3985" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#1f2328" d="M242.6486-90.5397 251.01087-96.49272V-90.5397L242.6486-96.49272Z"/>
+<path transform="matrix(1,0,0,-1,-12.193657,2.4449006)" d="M233.7193-103.94753 242.05344-109.90054V-103.94753L233.7193-109.90054Z" fill="#9ab0ca"/>
+<path transform="matrix(1,0,0,-1,-12.193657,2.4449006)" stroke-width=".3985" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#1f2328" d="M233.7193-103.94753 242.05344-109.90054V-103.94753L233.7193-109.90054Z"/>
+</svg>
+<figcaption><span class="fig-n">图 3.1.</span> 小兰的风筝飞在一座小房子上方。风筝有四条边和两根交叉的细棍。房子有三角形的屋顶、正方形的窗户和长方形的门。 <a class="fig-src" href="https://github.com/tamnd/math3-handbook/blob/main/figs/S7/s7-shp-opening.py">源文件</a></figcaption>
+</figure>
+<p>“你的风筝是被人拉长的正方形，”本说。“不，”金说。“正方形四条边都相等。风筝上面两条边短，下面两条边长。”小兰拉了拉线。“那它是什么？它不是正方形，也不是长方形。它根本没有直角。”</p>
+<p>孩子们已经能叫出几种图形的名字：三角形<span class="homeref">S1 §10.1</span>、正方形<span class="homeref">S1 §10.2</span> 和 长方形<span class="homeref">S1 §10.2</span>。但由直的边围成的图形还有很多。本章你要给它们起名字，并按边和按角给它们分类。然后你会发现，有些图形同时属于不止一个家族。每个正方形也都是长方形，每个正方形也都是筝形。最后你要画一棵家族树，表示这些图形之间的亲缘关系。</p>
+<h2>学习目标</h2>
+<p>本章你将学会：</p>
+<ul>
+<li>说明什么是多边形，并按边的条数给多边形命名；</li>
+<li>辨认正多边形与非正多边形，并求出正多边形各个角的大小；</li>
+<li>按边把三角形分成等边三角形、等腰三角形和不等边三角形；</li>
+<li>按角把三角形分成直角三角形、锐角三角形和钝角三角形，并解释为什么一个三角形不可能有两个直角；</li>
+<li>说出四条边的图形的名称：梯形、平行四边形、菱形、筝形、长方形和正方形；</li>
+<li>读懂并画出四边形的家族树，并画出每个图形的对角线。</li>
+</ul>
+<h3>开始之前</h3>
+<p>你知道三角形、正方形和长方形的 边<span class="homeref">S1 §10.1</span> 和角（S1 第 10 章）。你知道 <a href="/math3-zh-cn/read/s7/points-lines-angles/pla-points-and-lines/#sec-pla-right-angles">直角</a><span class="homeref"><a href="/math3-zh-cn/read/s7/points-lines-angles/pla-points-and-lines/#sec-pla-right-angles">S7 §1.3</a></span>、<a href="/math3-zh-cn/read/s7/points-lines-angles/pla-points-and-lines/#sec-pla-right-angles">锐角</a><span class="homeref"><a href="/math3-zh-cn/read/s7/points-lines-angles/pla-points-and-lines/#sec-pla-right-angles">S7 §1.3</a></span> 和 <a href="/math3-zh-cn/read/s7/points-lines-angles/pla-points-and-lines/#sec-pla-right-angles">钝角</a><span class="homeref"><a href="/math3-zh-cn/read/s7/points-lines-angles/pla-points-and-lines/#sec-pla-right-angles">S7 §1.3</a></span>，并且能分辨 <a href="/math3-zh-cn/read/s7/points-lines-angles/pla-points-and-lines/#sec-pla-perpendicular-parallel">平行</a><span class="homeref"><a href="/math3-zh-cn/read/s7/points-lines-angles/pla-points-and-lines/#sec-pla-perpendicular-parallel">S7 §1.4</a></span> 的直线和 <a href="/math3-zh-cn/read/s7/points-lines-angles/pla-points-and-lines/#sec-pla-perpendicular-parallel">垂直</a><span class="homeref"><a href="/math3-zh-cn/read/s7/points-lines-angles/pla-points-and-lines/#sec-pla-perpendicular-parallel">S7 §1.4</a></span> 的直线（第 1 章）。你能用 <a href="/math3-zh-cn/read/s7/measuring-angles/prot-degrees/#sec-prot-reading">量角器</a><span class="homeref"><a href="/math3-zh-cn/read/s7/measuring-angles/prot-degrees/#sec-prot-reading">S7 §2.2</a></span> 以 <a href="/math3-zh-cn/read/s7/measuring-angles/prot-degrees/#sec-prot-degrees">度</a><span class="homeref"><a href="/math3-zh-cn/read/s7/measuring-angles/prot-degrees/#sec-prot-degrees">S7 §2.1</a></span> 为单位测量角。你知道三角形的三个角加起来是 <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mn>180</mn><mo>∘</mo></msup></mrow><annotation encoding="application/x-tex">180^\circ</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.6741em;"></span><span class="mord">18</span><span class="mord"><span class="mord">0</span><span class="msupsub"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:0.6741em;"><span style="top:-3.063em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mbin mtight">∘</span></span></span></span></span></span></span></span></span></span></span>（第 2 章）。请在手边备好直尺、三角板、量角器、方格纸、剪刀和一些草稿纸。</p>
+<div class="box note">
+<p><span class="box-title">致家长</span></p>
+<p>本章引导孩子从凭外形认识图形，过渡到凭性质认识图形。这样的孩子会说，一个把角朝上的正方形是“菱形”，而不是正方形。孩子也可能说正方形不是长方形，因为它“太短”。本章采用包含式的定义：长方形是四个角都是直角的四边形，所以正方形也是长方形。这是数学家的用法，也正是第 5 节家族树能够成立的原因。有些学校教科书说梯形只有一对平行边；本书说至少有一对，并把这一点告诉孩子。在家里，可以请孩子在瓷砖、窗户、路标和折纸中找出三角形和四边形，并说出它们各属于哪些家族。</p>
+</div>
+<nav class="in-chapter" aria-label="本章内容">
+<p class="label">本章内容</p>
+<ol>
+<li><a href="/math3-zh-cn/read/s7/family-of-shapes/shp-polygons/"><span class="num">3.1</span> 多边形</a></li>
+<li><a href="/math3-zh-cn/read/s7/family-of-shapes/shp-polygons/#sec-shp-triangles-by-sides"><span class="num">3.2</span> 按边分类的三角形</a></li>
+<li><a href="/math3-zh-cn/read/s7/family-of-shapes/shp-polygons/#sec-shp-triangles-by-angles"><span class="num">3.3</span> 按角分类的三角形</a></li>
+<li><a href="/math3-zh-cn/read/s7/family-of-shapes/shp-polygons/#sec-shp-quadrilaterals"><span class="num">3.4</span> 四边形</a></li>
+<li><a href="/math3-zh-cn/read/s7/family-of-shapes/shp-polygons/#sec-shp-family-tree"><span class="num">3.5</span> 家族树</a></li>
+<li><a href="/math3-zh-cn/read/s7/family-of-shapes/#notes">注记</a></li>
+<li><a href="/math3-zh-cn/read/s7/family-of-shapes/#summary">小结</a></li>
+<li><a href="/math3-zh-cn/read/s7/family-of-shapes/shp-polygons/#exercises-3">习题</a></li>
+</ol>
+</nav>
+<section class="chapter-part" id="notes">
+<h2 id="notes-3">注记</h2>
+<div class="box note">
+<p><span class="box-title">你知道吗？</span></p>
+<p>本章的名称来自亚历山大的欧几里得在大约 2300 年前写成的《几何原本》[<a href="/math3-zh-cn/read/s7/family-of-shapes/shp-polygons/#ref-3-oconnor1999c">O’Connor 和 Robertson 1999</a>]。它的第一卷像第 3 节那样，用两种方式给三角形分类。按边分，三角形是等边的、等腰的或不等边的。按角分，它是直角的、钝角的或锐角的。然后这本书给四条边的图形分类。正方形各边相等，并且有直角。长方形（oblong）有直角，但各条边不全相等。菱形各边相等，但没有直角 [<a href="/math3-zh-cn/read/s7/family-of-shapes/shp-polygons/#ref-3-joyce1996c">Joyce 1996</a>]。欧几里得的定义是排他的：在他看来，正方形不是 oblong。今天数学家使用包含式的定义，像本章这样，因为这样一来，一条关于所有长方形的证明也就覆盖了所有正方形。</p>
+</div>
+<h3>这一章通向哪里</h3>
+<p>在第 4 章你会折纸来找出图形的对称轴。第 2 节中等腰三角形的对折就是第一个例子。在第 5 章你会把各条边相加，求出绕多边形一周的长度。在第 6 章和第 7 章你会求出长方形、平行四边形、三角形和梯形覆盖多大的平面，而家族树会告诉你哪一条规则适用于哪一种图形。在 S12 中，你会像欧几里得那样，从一小组起始事实出发，证明第 5 节中关于对角线的结论。</p>
+<h3>写给和孩子一起阅读的大人</h3>
+<p>关于儿童如何学习几何的研究表明，他们会从凭外形认识图形，发展到凭性质认识图形，再发展到看出性质之间怎样相互依赖 [<a href="/math3-zh-cn/read/s7/family-of-shapes/shp-polygons/#ref-3-clements2014">Clements 和 Sarama 2014</a>]。家族树正是进入最后一个阶段的第一步。许多孩子，也有许多成年人，都不接受“正方形是长方形”这个想法。不要强迫。可以改问：“长方形需要什么？正方形有这些吗？”让孩子把每条定义与图形逐一对照。用卡片做分类游戏，以及在方格纸上或在用橡皮筋的钉板上画图形，见 [<a href="/math3-zh-cn/read/s7/family-of-shapes/shp-polygons/#ref-3-vandewalle2019">de Walle 等 2019</a>]。“猜猜我的图形”很适合在乘车途中玩，卡片记在孩子的脑子里。</p>
+</section>
+<section class="chapter-part" id="summary">
+<h2 id="summary-3">小结</h2>
+<ul>
+<li>多边形是由直的边围成的平的、封闭的图形，它的边只在端点处相接，每个顶点处有两条边。多边形的顶点个数与边的条数相同（<a href="/math3-zh-cn/read/s7/family-of-shapes/shp-polygons/#prop-shp-sides-corners">命题 3.2</a>）。</li>
+<li>3 条边的多边形是三角形，4 条边的是四边形，5 条边的是五边形，6 条边的是六边形，8 条边的是八边形。</li>
+<li>正多边形的各条边都相等，各个角也都相等。正三角形、正方形、正五边形、正六边形和正八边形的每个角分别是 <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mn>60</mn><mo>∘</mo></msup></mrow><annotation encoding="application/x-tex">60^\circ</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.6741em;"></span><span class="mord">6</span><span class="mord"><span class="mord">0</span><span class="msupsub"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:0.6741em;"><span style="top:-3.063em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mbin mtight">∘</span></span></span></span></span></span></span></span></span></span></span>、<span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mn>90</mn><mo>∘</mo></msup></mrow><annotation encoding="application/x-tex">90^\circ</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.6741em;"></span><span class="mord">9</span><span class="mord"><span class="mord">0</span><span class="msupsub"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:0.6741em;"><span style="top:-3.063em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mbin mtight">∘</span></span></span></span></span></span></span></span></span></span></span>、<span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mn>108</mn><mo>∘</mo></msup></mrow><annotation encoding="application/x-tex">108^\circ</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.6741em;"></span><span class="mord">10</span><span class="mord"><span class="mord">8</span><span class="msupsub"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:0.6741em;"><span style="top:-3.063em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mbin mtight">∘</span></span></span></span></span></span></span></span></span></span></span>、<span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mn>120</mn><mo>∘</mo></msup></mrow><annotation encoding="application/x-tex">120^\circ</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.6741em;"></span><span class="mord">12</span><span class="mord"><span class="mord">0</span><span class="msupsub"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:0.6741em;"><span style="top:-3.063em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mbin mtight">∘</span></span></span></span></span></span></span></span></span></span></span> 和 <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mn>135</mn><mo>∘</mo></msup></mrow><annotation encoding="application/x-tex">135^\circ</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.6741em;"></span><span class="mord">13</span><span class="mord"><span class="mord">5</span><span class="msupsub"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:0.6741em;"><span style="top:-3.063em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mbin mtight">∘</span></span></span></span></span></span></span></span></span></span></span>。</li>
+<li>按边分，三角形是等边三角形（三条边相等）、等腰三角形（至少两条边相等）或不等边三角形（没有相等的边）。每个等边三角形都是等腰三角形。</li>
+<li>等腰三角形的两个底角相等（<a href="/math3-zh-cn/read/s7/family-of-shapes/shp-polygons/#prop-shp-iso-base">命题 3.5</a>）。等边三角形的每个角都是 <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mn>60</mn><mo>∘</mo></msup></mrow><annotation encoding="application/x-tex">60^\circ</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.6741em;"></span><span class="mord">6</span><span class="mord"><span class="mord">0</span><span class="msupsub"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:0.6741em;"><span style="top:-3.063em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mbin mtight">∘</span></span></span></span></span></span></span></span></span></span></span>（<a href="/math3-zh-cn/read/s7/family-of-shapes/shp-polygons/#prop-shp-equi-angles">命题 3.6</a>）。</li>
+<li>按角分，三角形是直角三角形（一个直角）、锐角三角形（三个锐角）或钝角三角形（一个钝角）。一个三角形至多有一个直角或钝角（<a href="/math3-zh-cn/read/s7/family-of-shapes/shp-polygons/#prop-shp-one-large">命题 3.7</a>）。</li>
+<li>四边形有四条边。梯形至少有一对平行边，平行四边形有两对平行边。菱形有四条相等的边。筝形有两对相等的边，每一对中的两条边相邻。</li>
+<li>在平行四边形中，对边相等，对角也相等（<a href="/math3-zh-cn/read/s7/family-of-shapes/shp-polygons/#prop-shp-para-opposite">命题 3.10</a>）。</li>
+<li>家族树：每个正方形都是长方形和菱形（<a href="/math3-zh-cn/read/s7/family-of-shapes/shp-polygons/#prop-shp-square-family">命题 3.12</a>），每个长方形都是平行四边形（<a href="/math3-zh-cn/read/s7/family-of-shapes/shp-polygons/#prop-shp-rect-para">命题 3.13</a>），每个菱形都是平行四边形和筝形（<a href="/math3-zh-cn/read/s7/family-of-shapes/shp-polygons/#prop-shp-rhombus-para">命题 3.14</a>），每个平行四边形都是梯形。</li>
+<li>对角线连接两个不相邻的顶点。有 <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>n</mi></mrow><annotation encoding="application/x-tex">n</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.4306em;"></span><span class="mord mathnormal">n</span></span></span></span> 个顶点的多边形，从每个顶点出发有 <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>n</mi><mo>−</mo><mn>3</mn></mrow><annotation encoding="application/x-tex">n - 3</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.6667em;vertical-align:-0.0833em;"></span><span class="mord mathnormal">n</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">−</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="katex-base"><span class="katex-strut" style="height:0.6444em;"></span><span class="mord">3</span></span></span></span> 条对角线。</li>
+</ul>
+</section>
+<p class="page-src"><a href="https://github.com/tamnd/math3-handbook/blob/main/i18n/zh-cn/S7-shapes-area-and-volume/03-family-of-shapes/index.md">本页源文件</a></p>
+  </main>
+  <nav class="pager" aria-label="上一页和下一页"><a class="prev" rel="prev" href="/math3-zh-cn/read/s7/measuring-angles/prot-angles-on-a-line/"><span class="pager-word">上一页</span> <span class="pager-title"><span class="num">2.4</span> 直线上的角与围绕一点的角</span></a><a class="next" rel="next" href="/math3-zh-cn/read/s7/family-of-shapes/shp-polygons/"><span class="pager-word">下一页</span> <span class="pager-title"><span class="num">3.1</span> 多边形</span></a></nav>
+</div>
+<footer class="colophon">
+  <div class="wrap colophon-in">
+    <p class="wordmark small">Math&#8202;<span>3.0</span></p>
+    <p><span data-built="于 {date} 从 math3-handbook {commit} 构建。">从 <a href="https://github.com/tamnd/math3-handbook">math3-handbook</a> 构建。</span> 作者：Duc-Tam Nguyen。</p>
+    <p class="fine">正文与插图：CC BY-NC-SA 4.0。</p>
+  </div>
+</footer>
+</body>
+</html>

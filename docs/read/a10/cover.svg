@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 1000" width="700" height="1000">
+<!-- The cover of A10 Homological Algebra, drawn by mhb/cover.py of tamnd/math3-agent from content/A10-homological-algebra/volume.yaml. -->
+<rect width="700" height="1000" fill="#0C514E"/>
+<g stroke-linecap="round" stroke-linejoin="round">
+<polyline points="60,217.2 93,130" fill="none" stroke="#497B75" stroke-width="1.6"/>
+<polyline points="60,450.9 181.6,130" fill="none" stroke="#497B75" stroke-width="1.6"/>
+<polyline points="406,610 640,559.3" fill="none" stroke="#497B75" stroke-width="1.6"/>
+<polyline points="88.3,610 270.3,130" fill="none" stroke="#497B75" stroke-width="1.6"/>
+<polyline points="60,595.9 640,470.3" fill="none" stroke="#497B75" stroke-width="1.6"/>
+<polyline points="176.9,610 358.9,130" fill="none" stroke="#9DB4AB" stroke-width="2.6"/>
+<polyline points="60,506.8 640,381.2" fill="none" stroke="#9DB4AB" stroke-width="2.6"/>
+<polyline points="265.5,610 447.5,130" fill="none" stroke="#497B75" stroke-width="1.6"/>
+<polyline points="60,417.8 640,292.1" fill="none" stroke="#497B75" stroke-width="1.6"/>
+<polyline points="354.2,610 536.1,130" fill="none" stroke="#497B75" stroke-width="1.6"/>
+<polyline points="60,328.7 640,203.1" fill="none" stroke="#497B75" stroke-width="1.6"/>
+<polyline points="442.8,610 624.7,130" fill="none" stroke="#497B75" stroke-width="1.6"/>
+<polyline points="60,239.6 566.2,130" fill="none" stroke="#497B75" stroke-width="1.6"/>
+<polyline points="531.4,610 640,323.4" fill="none" stroke="#497B75" stroke-width="1.6"/>
+<polyline points="60,150.6 155,130" fill="none" stroke="#497B75" stroke-width="1.6"/>
+<polyline points="620,610 640,557.2" fill="none" stroke="#497B75" stroke-width="1.6"/>
+<polygon points="230,470 326.5,449.1 363.3,352.1 266.8,373" fill="#286460" stroke="#E9C46A" stroke-width="2.4"/>
+<polyline points="230,470 326.5,449.1" fill="none" stroke="#E9C46A" stroke-width="5"/>
+<circle cx="326.5" cy="449.1" r="8" fill="#E9C46A"/>
+<polyline points="230,470 266.8,373" fill="none" stroke="#E9C46A" stroke-width="5"/>
+<circle cx="266.8" cy="373" r="8" fill="#E9C46A"/>
+<circle cx="230" cy="470" r="7" fill="#F6F1E4"/>
+</g>
+</svg>

@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 1000" width="700" height="1000">
+<!-- The cover of S5 Fractions, drawn by mhb/cover.py of tamnd/math3-agent from content/S5-fractions/volume.yaml. -->
+<rect width="700" height="1000" fill="#A23B29"/>
+<g stroke-linecap="round" stroke-linejoin="round">
+<polygon points="73,130 627,130 627,183 73,183" fill="#AC513F" stroke="#D6AC9D" stroke-width="2"/>
+<polygon points="73,191 347,191 347,244 73,244" fill="#AC513F" stroke="#D6AC9D" stroke-width="2"/>
+<polygon points="353,191 627,191 627,244 353,244" fill="none" stroke="#B86A5A" stroke-width="2"/>
+<polygon points="73,252 253.7,252 253.7,305 73,305" fill="#AC513F" stroke="#D6AC9D" stroke-width="2"/>
+<polygon points="259.7,252 440.3,252 440.3,305 259.7,305" fill="none" stroke="#B86A5A" stroke-width="2"/>
+<polygon points="446.3,252 627,252 627,305 446.3,305" fill="none" stroke="#B86A5A" stroke-width="2"/>
+<polygon points="73,313 207,313 207,366 73,366" fill="#AC513F" stroke="#D6AC9D" stroke-width="2"/>
+<polygon points="213,313 347,313 347,366 213,366" fill="none" stroke="#B86A5A" stroke-width="2"/>
+<polygon points="353,313 487,313 487,366 353,366" fill="none" stroke="#B86A5A" stroke-width="2"/>
+<polygon points="493,313 627,313 627,366 493,366" fill="none" stroke="#B86A5A" stroke-width="2"/>
+<polygon points="73,374 179,374 179,427 73,427" fill="#AC513F" stroke="#D6AC9D" stroke-width="2"/>
+<polygon points="185,374 291,374 291,427 185,427" fill="none" stroke="#B86A5A" stroke-width="2"/>
+<polygon points="297,374 403,374 403,427 297,427" fill="none" stroke="#B86A5A" stroke-width="2"/>
+<polygon points="409,374 515,374 515,427 409,427" fill="none" stroke="#B86A5A" stroke-width="2"/>
+<polygon points="521,374 627,374 627,427 521,427" fill="none" stroke="#B86A5A" stroke-width="2"/>
+<polygon points="73,435 160.3,435 160.3,488 73,488" fill="#AC513F" stroke="#D6AC9D" stroke-width="2"/>
+<polygon points="166.3,435 253.7,435 253.7,488 166.3,488" fill="none" stroke="#B86A5A" stroke-width="2"/>
+<polygon points="259.7,435 347,435 347,488 259.7,488" fill="none" stroke="#B86A5A" stroke-width="2"/>
+<polygon points="353,435 440.3,435 440.3,488 353,488" fill="none" stroke="#B86A5A" stroke-width="2"/>
+<polygon points="446.3,435 533.7,435 533.7,488 446.3,488" fill="none" stroke="#B86A5A" stroke-width="2"/>
+<polygon points="539.7,435 627,435 627,488 539.7,488" fill="none" stroke="#B86A5A" stroke-width="2"/>
+<polygon points="73,496 147,496 147,549 73,549" fill="#AC513F" stroke="#D6AC9D" stroke-width="2"/>
+<polygon points="153,496 227,496 227,549 153,549" fill="none" stroke="#B86A5A" stroke-width="2"/>
+<polygon points="233,496 307,496 307,549 233,549" fill="none" stroke="#B86A5A" stroke-width="2"/>
+<polygon points="313,496 387,496 387,549 313,549" fill="none" stroke="#B86A5A" stroke-width="2"/>
+<polygon points="393,496 467,496 467,549 393,549" fill="none" stroke="#B86A5A" stroke-width="2"/>
+<polygon points="473,496 547,496 547,549 473,549" fill="none" stroke="#B86A5A" stroke-width="2"/>
+<polygon points="553,496 627,496 627,549 553,549" fill="none" stroke="#B86A5A" stroke-width="2"/>
+<polygon points="73,557 137,557 137,610 73,610" fill="#AC513F" stroke="#D6AC9D" stroke-width="2"/>
+<polygon points="143,557 207,557 207,610 143,610" fill="none" stroke="#B86A5A" stroke-width="2"/>
+<polygon points="213,557 277,557 277,610 213,610" fill="none" stroke="#B86A5A" stroke-width="2"/>
+<polygon points="283,557 347,557 347,610 283,610" fill="none" stroke="#B86A5A" stroke-width="2"/>
+<polygon points="353,557 417,557 417,610 353,610" fill="none" stroke="#B86A5A" stroke-width="2"/>
+<polygon points="423,557 487,557 487,610 423,610" fill="none" stroke="#B86A5A" stroke-width="2"/>
+<polygon points="493,557 557,557 557,610 493,610" fill="none" stroke="#B86A5A" stroke-width="2"/>
+<polygon points="563,557 627,557 627,610 563,610" fill="none" stroke="#B86A5A" stroke-width="2"/>
+<polyline points="350,177 350,624" fill="none" stroke="#E9C46A" stroke-width="3.4"/>
+</g>
+</svg>

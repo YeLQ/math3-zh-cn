@@ -1,0 +1,88 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 1000" width="700" height="1000">
+<!-- The cover of P1 Probability, drawn by mhb/cover.py of tamnd/math3-agent from content/P1-probability/volume.yaml. -->
+<rect width="700" height="1000" fill="#223970"/>
+<g stroke-linecap="round" stroke-linejoin="round">
+<circle cx="350" cy="140" r="5.5" fill="#A5ABB8"/>
+<circle cx="325.5" cy="168" r="5.5" fill="#A5ABB8"/>
+<circle cx="374.5" cy="168" r="5.5" fill="#A5ABB8"/>
+<circle cx="300.9" cy="196" r="5.5" fill="#A5ABB8"/>
+<circle cx="350" cy="196" r="5.5" fill="#A5ABB8"/>
+<circle cx="399.1" cy="196" r="5.5" fill="#A5ABB8"/>
+<circle cx="276.4" cy="224" r="5.5" fill="#A5ABB8"/>
+<circle cx="325.5" cy="224" r="5.5" fill="#A5ABB8"/>
+<circle cx="374.5" cy="224" r="5.5" fill="#A5ABB8"/>
+<circle cx="423.6" cy="224" r="5.5" fill="#A5ABB8"/>
+<circle cx="251.8" cy="252" r="5.5" fill="#A5ABB8"/>
+<circle cx="300.9" cy="252" r="5.5" fill="#A5ABB8"/>
+<circle cx="350" cy="252" r="5.5" fill="#A5ABB8"/>
+<circle cx="399.1" cy="252" r="5.5" fill="#A5ABB8"/>
+<circle cx="448.2" cy="252" r="5.5" fill="#A5ABB8"/>
+<circle cx="227.3" cy="280" r="5.5" fill="#A5ABB8"/>
+<circle cx="276.4" cy="280" r="5.5" fill="#A5ABB8"/>
+<circle cx="325.5" cy="280" r="5.5" fill="#A5ABB8"/>
+<circle cx="374.5" cy="280" r="5.5" fill="#A5ABB8"/>
+<circle cx="423.6" cy="280" r="5.5" fill="#A5ABB8"/>
+<circle cx="472.7" cy="280" r="5.5" fill="#A5ABB8"/>
+<circle cx="202.7" cy="308" r="5.5" fill="#A5ABB8"/>
+<circle cx="251.8" cy="308" r="5.5" fill="#A5ABB8"/>
+<circle cx="300.9" cy="308" r="5.5" fill="#A5ABB8"/>
+<circle cx="350" cy="308" r="5.5" fill="#A5ABB8"/>
+<circle cx="399.1" cy="308" r="5.5" fill="#A5ABB8"/>
+<circle cx="448.2" cy="308" r="5.5" fill="#A5ABB8"/>
+<circle cx="497.3" cy="308" r="5.5" fill="#A5ABB8"/>
+<circle cx="178.2" cy="336" r="5.5" fill="#A5ABB8"/>
+<circle cx="227.3" cy="336" r="5.5" fill="#A5ABB8"/>
+<circle cx="276.4" cy="336" r="5.5" fill="#A5ABB8"/>
+<circle cx="325.5" cy="336" r="5.5" fill="#A5ABB8"/>
+<circle cx="374.5" cy="336" r="5.5" fill="#A5ABB8"/>
+<circle cx="423.6" cy="336" r="5.5" fill="#A5ABB8"/>
+<circle cx="472.7" cy="336" r="5.5" fill="#A5ABB8"/>
+<circle cx="521.8" cy="336" r="5.5" fill="#A5ABB8"/>
+<circle cx="153.6" cy="364" r="5.5" fill="#A5ABB8"/>
+<circle cx="202.7" cy="364" r="5.5" fill="#A5ABB8"/>
+<circle cx="251.8" cy="364" r="5.5" fill="#A5ABB8"/>
+<circle cx="300.9" cy="364" r="5.5" fill="#A5ABB8"/>
+<circle cx="350" cy="364" r="5.5" fill="#A5ABB8"/>
+<circle cx="399.1" cy="364" r="5.5" fill="#A5ABB8"/>
+<circle cx="448.2" cy="364" r="5.5" fill="#A5ABB8"/>
+<circle cx="497.3" cy="364" r="5.5" fill="#A5ABB8"/>
+<circle cx="546.4" cy="364" r="5.5" fill="#A5ABB8"/>
+<circle cx="129.1" cy="392" r="5.5" fill="#A5ABB8"/>
+<circle cx="178.2" cy="392" r="5.5" fill="#A5ABB8"/>
+<circle cx="227.3" cy="392" r="5.5" fill="#A5ABB8"/>
+<circle cx="276.4" cy="392" r="5.5" fill="#A5ABB8"/>
+<circle cx="325.5" cy="392" r="5.5" fill="#A5ABB8"/>
+<circle cx="374.5" cy="392" r="5.5" fill="#A5ABB8"/>
+<circle cx="423.6" cy="392" r="5.5" fill="#A5ABB8"/>
+<circle cx="472.7" cy="392" r="5.5" fill="#A5ABB8"/>
+<circle cx="521.8" cy="392" r="5.5" fill="#A5ABB8"/>
+<circle cx="570.9" cy="392" r="5.5" fill="#A5ABB8"/>
+<polyline points="80,434 80,610" fill="none" stroke="#59698E" stroke-width="1.6"/>
+<polygon points="85.9,610 123.2,610 123.2,609.4 85.9,609.4" fill="#A5ABB8"/>
+<polyline points="129.1,434 129.1,610" fill="none" stroke="#59698E" stroke-width="1.6"/>
+<polygon points="135,610 172.3,610 172.3,604 135,604" fill="#A5ABB8"/>
+<polyline points="178.2,434 178.2,610" fill="none" stroke="#59698E" stroke-width="1.6"/>
+<polygon points="184.1,610 221.4,610 221.4,583.2 184.1,583.2" fill="#A5ABB8"/>
+<polyline points="227.3,434 227.3,610" fill="none" stroke="#59698E" stroke-width="1.6"/>
+<polygon points="233.2,610 270.5,610 270.5,538.6 233.2,538.6" fill="#E9C46A"/>
+<polyline points="276.4,434 276.4,610" fill="none" stroke="#59698E" stroke-width="1.6"/>
+<polygon points="282.3,610 319.6,610 319.6,485 282.3,485" fill="#A5ABB8"/>
+<polyline points="325.5,434 325.5,610" fill="none" stroke="#59698E" stroke-width="1.6"/>
+<polygon points="331.3,610 368.7,610 368.7,460 331.3,460" fill="#A5ABB8"/>
+<polyline points="374.5,434 374.5,610" fill="none" stroke="#59698E" stroke-width="1.6"/>
+<polygon points="380.4,610 417.7,610 417.7,485 380.4,485" fill="#A5ABB8"/>
+<polyline points="423.6,434 423.6,610" fill="none" stroke="#59698E" stroke-width="1.6"/>
+<polygon points="429.5,610 466.8,610 466.8,538.6 429.5,538.6" fill="#A5ABB8"/>
+<polyline points="472.7,434 472.7,610" fill="none" stroke="#59698E" stroke-width="1.6"/>
+<polygon points="478.6,610 515.9,610 515.9,583.2 478.6,583.2" fill="#A5ABB8"/>
+<polyline points="521.8,434 521.8,610" fill="none" stroke="#59698E" stroke-width="1.6"/>
+<polygon points="527.7,610 565,610 565,604 527.7,604" fill="#A5ABB8"/>
+<polyline points="570.9,434 570.9,610" fill="none" stroke="#59698E" stroke-width="1.6"/>
+<polygon points="576.8,610 614.1,610 614.1,609.4 576.8,609.4" fill="#A5ABB8"/>
+<polyline points="620,434 620,610" fill="none" stroke="#59698E" stroke-width="1.6"/>
+<polyline points="70,610 630,610" fill="none" stroke="#A5ABB8" stroke-width="2.4"/>
+<polyline points="80,609.6 84.5,609.6 89,609.5 93.5,609.4 98,609.2 102.5,609.1 107,608.9 111.5,608.7 116,608.4 120.5,608.1 125,607.8 129.5,607.3 134,606.9 138.5,606.3 143,605.7 147.5,605 152,604.2 156.5,603.3 161,602.3 165.5,601.1 170,599.8 174.5,598.4 179,596.8 183.5,595 188,593 192.5,590.9 197,588.5 201.5,585.9 206,583.2 210.5,580.2 215,576.9 219.5,573.5 224,569.8 228.5,565.9 233,561.8 237.5,557.5 242,553 246.5,548.3 251,543.5 255.5,538.5 260,533.4 264.5,528.2 269,523 273.5,517.7 278,512.4 282.5,507.2 287,502.1 291.5,497.1 296,492.2 300.5,487.6 305,483.2 309.5,479.1 314,475.3 318.5,471.9 323,468.8 327.5,466.2 332,464 336.5,462.3 341,461 345.5,460.3 350,460 354.5,460.3 359,461 363.5,462.3 368,464 372.5,466.2 377,468.8 381.5,471.9 386,475.3 390.5,479.1 395,483.2 399.5,487.6 404,492.2 408.5,497.1 413,502.1 417.5,507.2 422,512.4 426.5,517.7 431,523 435.5,528.2 440,533.4 444.5,538.5 449,543.5 453.5,548.3 458,553 462.5,557.5 467,561.8 471.5,565.9 476,569.8 480.5,573.5 485,576.9 489.5,580.2 494,583.2 498.5,585.9 503,588.5 507.5,590.9 512,593 516.5,595 521,596.8 525.5,598.4 530,599.8 534.5,601.1 539,602.3 543.5,603.3 548,604.2 552.5,605 557,605.7 561.5,606.3 566,606.9 570.5,607.3 575,607.8 579.5,608.1 584,608.4 588.5,608.7 593,608.9 597.5,609.1 602,609.2 606.5,609.4 611,609.5 615.5,609.6 620,609.6" fill="none" stroke="#F6F1E4" stroke-width="2.6"/>
+<polyline points="350,110 350,129 374.5,157 350,185 325.5,213 350,241 325.5,269 300.9,297 276.4,325 251.8,353 227.3,381 251.8,424" fill="none" stroke="#E9C46A" stroke-width="3"/>
+<circle cx="350" cy="110" r="10" fill="#E9C46A"/>
+</g>
+</svg>

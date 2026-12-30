@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 1000" width="700" height="1000">
+<!-- The cover of A3 Groups, drawn by mhb/cover.py of tamnd/math3-agent from content/A3-groups/volume.yaml. -->
+<rect width="700" height="1000" fill="#0A403D"/>
+<g stroke-linecap="round" stroke-linejoin="round">
+<polyline points="486.2,610 640,549.6" fill="none" stroke="#476E68" stroke-width="1.6"/>
+<polyline points="60,467.3 142.3,130" fill="none" stroke="#476E68" stroke-width="1.6"/>
+<polyline points="282,610 640,469.3" fill="none" stroke="#476E68" stroke-width="1.6"/>
+<polyline points="110.5,610 227.6,130" fill="none" stroke="#476E68" stroke-width="1.6"/>
+<polyline points="77.8,610 640,389.1" fill="none" stroke="#476E68" stroke-width="1.6"/>
+<polyline points="195.9,610 312.9,130" fill="none" stroke="#9CAEA5" stroke-width="2.6"/>
+<polyline points="60,536.8 640,308.9" fill="none" stroke="#9CAEA5" stroke-width="2.6"/>
+<polyline points="281.2,610 398.3,130" fill="none" stroke="#476E68" stroke-width="1.6"/>
+<polyline points="60,456.6 640,228.7" fill="none" stroke="#476E68" stroke-width="1.6"/>
+<polyline points="366.5,610 483.6,130" fill="none" stroke="#476E68" stroke-width="1.6"/>
+<polyline points="60,376.4 640,148.5" fill="none" stroke="#476E68" stroke-width="1.6"/>
+<polyline points="451.8,610 568.9,130" fill="none" stroke="#476E68" stroke-width="1.6"/>
+<polyline points="60,296.1 482.8,130" fill="none" stroke="#476E68" stroke-width="1.6"/>
+<polyline points="537.2,610 640,188.4" fill="none" stroke="#476E68" stroke-width="1.6"/>
+<polyline points="60,215.9 278.7,130" fill="none" stroke="#476E68" stroke-width="1.6"/>
+<polyline points="622.5,610 640,538.3" fill="none" stroke="#476E68" stroke-width="1.6"/>
+<polyline points="60,135.7 74.5,130" fill="none" stroke="#476E68" stroke-width="1.6"/>
+<polygon points="230,470 324.4,432.9 346,344.2 251.6,381.3" fill="#265551" stroke="#E9C46A" stroke-width="2.4"/>
+<polyline points="230,470 324.4,432.9" fill="none" stroke="#E9C46A" stroke-width="5"/>
+<circle cx="324.4" cy="432.9" r="8" fill="#E9C46A"/>
+<polyline points="230,470 251.6,381.3" fill="none" stroke="#E9C46A" stroke-width="5"/>
+<circle cx="251.6" cy="381.3" r="8" fill="#E9C46A"/>
+<circle cx="230" cy="470" r="7" fill="#F6F1E4"/>
+</g>
+</svg>

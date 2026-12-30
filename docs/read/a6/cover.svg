@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 1000" width="700" height="1000">
+<!-- The cover of A6 Modules, drawn by mhb/cover.py of tamnd/math3-agent from content/A6-modules/volume.yaml. -->
+<rect width="700" height="1000" fill="#0A4441"/>
+<g stroke-linecap="round" stroke-linejoin="round">
+<polyline points="504,610 640,543.2" fill="none" stroke="#47716B" stroke-width="1.6"/>
+<polyline points="60,348.8 118.3,130" fill="none" stroke="#47716B" stroke-width="1.6"/>
+<polyline points="364.3,610 640,474.5" fill="none" stroke="#47716B" stroke-width="1.6"/>
+<polyline points="60,601.9 185.7,130" fill="none" stroke="#47716B" stroke-width="1.6"/>
+<polyline points="224.5,610 640,405.9" fill="none" stroke="#47716B" stroke-width="1.6"/>
+<polyline points="125.3,610 253.1,130" fill="none" stroke="#47716B" stroke-width="1.6"/>
+<polyline points="84.8,610 640,337.2" fill="none" stroke="#47716B" stroke-width="1.6"/>
+<polyline points="192.7,610 320.6,130" fill="none" stroke="#9CAFA6" stroke-width="2.6"/>
+<polyline points="60,553.5 640,268.5" fill="none" stroke="#9CAFA6" stroke-width="2.6"/>
+<polyline points="260.1,610 388,130" fill="none" stroke="#47716B" stroke-width="1.6"/>
+<polyline points="60,484.9 640,199.9" fill="none" stroke="#47716B" stroke-width="1.6"/>
+<polyline points="327.6,610 455.4,130" fill="none" stroke="#47716B" stroke-width="1.6"/>
+<polyline points="60,416.2 640,131.2" fill="none" stroke="#47716B" stroke-width="1.6"/>
+<polyline points="395,610 522.9,130" fill="none" stroke="#47716B" stroke-width="1.6"/>
+<polyline points="60,347.6 502.8,130" fill="none" stroke="#47716B" stroke-width="1.6"/>
+<polyline points="462.4,610 590.3,130" fill="none" stroke="#47716B" stroke-width="1.6"/>
+<polyline points="60,278.9 363,130" fill="none" stroke="#47716B" stroke-width="1.6"/>
+<polyline points="529.9,610 640,196.5" fill="none" stroke="#47716B" stroke-width="1.6"/>
+<polyline points="60,210.2 223.3,130" fill="none" stroke="#47716B" stroke-width="1.6"/>
+<polyline points="597.3,610 640,449.7" fill="none" stroke="#47716B" stroke-width="1.6"/>
+<polyline points="60,141.6 83.6,130" fill="none" stroke="#47716B" stroke-width="1.6"/>
+<polygon points="230,470 307.6,431.9 328.6,352.9 251,391" fill="#265955" stroke="#E9C46A" stroke-width="2.4"/>
+<polyline points="230,470 307.6,431.9" fill="none" stroke="#E9C46A" stroke-width="5"/>
+<circle cx="307.6" cy="431.9" r="8" fill="#E9C46A"/>
+<polyline points="230,470 251,391" fill="none" stroke="#E9C46A" stroke-width="5"/>
+<circle cx="251" cy="391" r="8" fill="#E9C46A"/>
+<circle cx="230" cy="470" r="7" fill="#F6F1E4"/>
+</g>
+</svg>

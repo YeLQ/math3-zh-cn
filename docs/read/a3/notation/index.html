@@ -1,0 +1,539 @@
+<!doctype html>
+<!--
+  The template of a page of the reader. `mhb site pages` (tamnd/math3-agent)
+  fills each  field and writes the result under site/read/ (and
+  site/vi/read/ for Vietnamese). Pages under site/ are never edited by hand.
+  This file is not deployed.
+
+  Fields: lang, title, description, canonical, alternates (the hreflang
+  links), home, home_label, skip, breadcrumbs_label, breadcrumbs, languages
+  (the links to the other languages), dark, volume_code, volume_title, toc,
+  toc_label, body, pager, footer, byline, licence, edition, font (the
+  regular face to preload), page_class (vol-page on the page of a volume,
+  shelf-page on /read/, else empty).
+-->
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>记号: A3 群: Math 3.0</title>
+<meta name="description" content="记号 本附录列出本卷的符号、含义以及每个符号首次出现的节。 拉丁字母 符号 含义 章 A₄ 正四面体的十二个旋转，作为其顶点的置换 2 Aₙ n 个点的偶置换组成的交错群 6 Aut(G) G 的自同构 3 c_g 由 g 给出的共轭，即映射 x ↦ g x g⁻¹ 3 cl(x) x 的共轭类 4 C_G(x) x ...">
+<meta name="color-scheme" content="light">
+<meta name="theme-color" content="#ffffff">
+<script src="/math3-zh-cn/js/theme.js?v=633878c387"></script>
+<link rel="canonical" href="https://math3.tamnd.com/zh-cn/read/a3/notation/">
+<link rel="alternate" hreflang="en" href="https://math3.tamnd.com/read/a3/notation/">
+<link rel="alternate" hreflang="zh-CN" href="https://math3.tamnd.com/zh-cn/read/a3/notation/">
+<link rel="alternate" hreflang="x-default" href="https://math3.tamnd.com/read/a3/notation/">
+<link rel="icon" href="/math3-zh-cn/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="/math3-zh-cn/fonts/libertinus-serif-regular.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/math3-zh-cn/katex/katex.css?v=c3f977bb52">
+<link rel="stylesheet" href="/math3-zh-cn/css/math3.css?v=613d522e01">
+<link rel="stylesheet" href="/math3-zh-cn/css/read.css?v=b2f2d30c12">
+<link rel="stylesheet" href="/math3-zh-cn/read/code-a6d4343f.css">
+<link rel="stylesheet" href="/math3-zh-cn/read/covers-91ef3dcd.css">
+<script src="/math3-zh-cn/read/build.js?v=e5d7709452" defer></script>
+<script src="/math3-zh-cn/read/nav.js?v=9a3c330c10" defer></script>
+</head>
+<body class="reading ">
+<a class="skip" href="#main">跳到正文</a>
+<header class="masthead">
+  <div class="wrap masthead-in">
+    <a class="wordmark" href="/math3-zh-cn/" aria-label="Math 3.0，首页">Math&#8202;<span>3.0</span></a>
+    <nav aria-label="面包屑导航"><ol class="crumbs"><li><a href="/math3-zh-cn/">首页</a></li><li><a href="/math3-zh-cn/read/">阅读</a></li><li><a href="/math3-zh-cn/read/a3/">A3 群</a></li><li><span aria-current="page">记号</span></li></ol></nav>
+    <nav class="langs" aria-label="语言"><a href="https://math3.tamnd.com/read/a3/notation/" hreflang="en" lang="en">English</a></nav>
+    <button type="button" class="theme-switch" aria-pressed="false" hidden><span class="disc" aria-hidden="true"></span>深色</button>
+  </div>
+</header>
+<div class="wrap page">
+  <nav class="toc" aria-label="目录"><p class="toc-head"><a href="/math3-zh-cn/read/a3/">A3 群</a></p><ol class="toc-list"><li class="toc-front"><a href="/math3-zh-cn/read/a3/a3-how-to-use/">如何使用本书</a></li><li class="toc-front"><a href="/math3-zh-cn/read/a3/a3-how-to-use/#sec-a3-are-you-ready">你准备好了吗？</a></li><li class="toc-chapter"><a href="/math3-zh-cn/read/a3/symmetries/"><span class="num">1</span> 对称性与群的公理</a></li><li class="toc-chapter"><a href="/math3-zh-cn/read/a3/subgroups-cosets/"><span class="num">2</span> 子群、陪集与拉格朗日定理</a></li><li class="toc-chapter"><a href="/math3-zh-cn/read/a3/homomorphisms-quotients/"><span class="num">3</span> 同态、正规子群与商群</a></li><li class="toc-chapter"><a href="/math3-zh-cn/read/a3/group-actions/"><span class="num">4</span> 群作用、轨道与类方程</a></li><li class="toc-chapter"><a href="/math3-zh-cn/read/a3/sylow/"><span class="num">5</span> Sylow 定理</a></li><li class="toc-chapter"><a href="/math3-zh-cn/read/a3/symmetric-alternating/"><span class="num">6</span> 对称群与交错群，及 <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>A</mi><mi>n</mi></msub></mrow><annotation encoding="application/x-tex">A_n</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.8333em;vertical-align:-0.15em;"></span><span class="mord"><span class="mord mathnormal">A</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.1514em;"><span style="top:-2.55em;margin-left:0em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mathnormal mtight">n</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span></span></span></span> 的单性</a></li><li class="toc-chapter"><a href="/math3-zh-cn/read/a3/products/"><span class="num">7</span> 直积与半直积</a></li><li class="toc-chapter"><a href="/math3-zh-cn/read/a3/abelian-groups/"><span class="num">8</span> 有限生成交换群</a></li><li class="toc-chapter"><a href="/math3-zh-cn/read/a3/composition-series/"><span class="num">9</span> 合成列与若尔当-赫尔德定理</a></li><li class="toc-chapter"><a href="/math3-zh-cn/read/a3/solvable-nilpotent/"><span class="num">10</span> 可解群与幂零群</a></li><li class="toc-chapter"><a href="/math3-zh-cn/read/a3/free-groups/"><span class="num">11</span> 自由群与表现</a></li><li class="toc-chapter"><a href="/math3-zh-cn/read/a3/small-groups/"><span class="num">12</span> 阶不超过 15 的群</a></li><li class="toc-back"><a href="/math3-zh-cn/read/a3/a3-how-to-use/#sec-a3-answers">附录 A：测试题答案</a></li><li class="toc-notation"><a href="/math3-zh-cn/read/a3/notation/" aria-current="page">记号</a></li><li class="toc-index"><a href="/math3-zh-cn/read/a3/notation/#index">索引</a></li></ol></nav>
+  <main id="main" class="prose">
+<h1 id="notation">记号</h1>
+<p>本附录列出本卷的符号、含义以及每个符号首次出现的节。</p>
+<h2 id="notation-latin">拉丁字母</h2>
+<table>
+<thead>
+<tr>
+<th class="al-l">符号</th>
+<th class="al-l">含义</th>
+<th class="al-l">章</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td class="al-l"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>A</mi><mn>4</mn></msub></mrow><annotation encoding="application/x-tex">A_4</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.8333em;vertical-align:-0.15em;"></span><span class="mord"><span class="mord mathnormal">A</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.3011em;"><span style="top:-2.55em;margin-left:0em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mtight">4</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span></span></span></span></td>
+<td class="al-l">正四面体的十二个旋转，作为其顶点的置换</td>
+<td class="al-l"><a href="/math3-zh-cn/read/a3/subgroups-cosets/cos-lagrange/#sec-cos-converse">2</a></td>
+</tr>
+<tr>
+<td class="al-l"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>A</mi><mi>n</mi></msub></mrow><annotation encoding="application/x-tex">A_n</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.8333em;vertical-align:-0.15em;"></span><span class="mord"><span class="mord mathnormal">A</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.1514em;"><span style="top:-2.55em;margin-left:0em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mathnormal mtight">n</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span></span></span></span></td>
+<td class="al-l"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>n</mi></mrow><annotation encoding="application/x-tex">n</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.4306em;"></span><span class="mord mathnormal">n</span></span></span></span> 个点的偶置换组成的交错群</td>
+<td class="al-l"><a href="/math3-zh-cn/read/a3/symmetric-alternating/alt-sign/#sec-alt-sign">6</a></td>
+</tr>
+<tr>
+<td class="al-l"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi mathvariant="normal">Aut</mi><mo>⁡</mo><mo stretchy="false">(</mo><mi>G</mi><mo stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">\operatorname{Aut}(G)</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mop"><span class="mord mathrm">Aut</span></span><span class="mopen">(</span><span class="mord mathnormal">G</span><span class="mclose">)</span></span></span></span></td>
+<td class="al-l"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>G</mi></mrow><annotation encoding="application/x-tex">G</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.6833em;"></span><span class="mord mathnormal">G</span></span></span></span> 的自同构</td>
+<td class="al-l"><a href="/math3-zh-cn/read/a3/homomorphisms-quotients/hom-homomorphisms/#sec-hom-automorphisms">3</a></td>
+</tr>
+<tr>
+<td class="al-l"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>c</mi><mi>g</mi></msub></mrow><annotation encoding="application/x-tex">c_g</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.7167em;vertical-align:-0.2861em;"></span><span class="mord"><span class="mord mathnormal">c</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.1514em;"><span style="top:-2.55em;margin-left:0em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mathnormal mtight" style="margin-right:0.0359em;">g</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.2861em;"><span></span></span></span></span></span></span></span></span></span></td>
+<td class="al-l">由 <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>g</mi></mrow><annotation encoding="application/x-tex">g</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.625em;vertical-align:-0.1944em;"></span><span class="mord mathnormal" style="margin-right:0.0359em;">g</span></span></span></span> 给出的共轭，即映射 <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>x</mi><mo>↦</mo><mi>g</mi><mi>x</mi><msup><mi>g</mi><mrow><mo>−</mo><mn>1</mn></mrow></msup></mrow><annotation encoding="application/x-tex">x \mapsto g x g^{-1}</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.522em;vertical-align:-0.011em;"></span><span class="mord mathnormal">x</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">↦</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="katex-base"><span class="katex-strut" style="height:1.0085em;vertical-align:-0.1944em;"></span><span class="mord mathnormal" style="margin-right:0.0359em;">g</span><span class="mord mathnormal">x</span><span class="mord"><span class="mord mathnormal" style="margin-right:0.0359em;">g</span><span class="msupsub"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:0.8141em;"><span style="top:-3.063em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mtight">−</span><span class="mord mtight">1</span></span></span></span></span></span></span></span></span></span></span></span></td>
+<td class="al-l"><a href="/math3-zh-cn/read/a3/homomorphisms-quotients/hom-homomorphisms/#sec-hom-automorphisms">3</a></td>
+</tr>
+<tr>
+<td class="al-l"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi mathvariant="normal">cl</mi><mo>⁡</mo><mo stretchy="false">(</mo><mi>x</mi><mo stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">\operatorname{cl}(x)</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mop"><span class="mord mathrm">cl</span></span><span class="mopen">(</span><span class="mord mathnormal">x</span><span class="mclose">)</span></span></span></span></td>
+<td class="al-l"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>x</mi></mrow><annotation encoding="application/x-tex">x</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.4306em;"></span><span class="mord mathnormal">x</span></span></span></span> 的共轭类</td>
+<td class="al-l"><a href="/math3-zh-cn/read/a3/group-actions/act-class-equation/#sec-act-class-equation">4</a></td>
+</tr>
+<tr>
+<td class="al-l"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>C</mi><mi>G</mi></msub><mo stretchy="false">(</mo><mi>x</mi><mo stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">C_G(x)</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mord"><span class="mord mathnormal" style="margin-right:0.0715em;">C</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.3283em;"><span style="top:-2.55em;margin-left:-0.0715em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mathnormal mtight">G</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span><span class="mopen">(</span><span class="mord mathnormal">x</span><span class="mclose">)</span></span></span></span></td>
+<td class="al-l"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>x</mi></mrow><annotation encoding="application/x-tex">x</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.4306em;"></span><span class="mord mathnormal">x</span></span></span></span> 的中心化子</td>
+<td class="al-l"><a href="/math3-zh-cn/read/a3/group-actions/act-class-equation/#sec-act-class-equation">4</a></td>
+</tr>
+<tr>
+<td class="al-l"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>D</mi><mi>n</mi></msub></mrow><annotation encoding="application/x-tex">D_n</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.8333em;vertical-align:-0.15em;"></span><span class="mord"><span class="mord mathnormal" style="margin-right:0.0278em;">D</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.1514em;"><span style="top:-2.55em;margin-left:-0.0278em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mathnormal mtight">n</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span></span></span></span></td>
+<td class="al-l"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>2</mn><mi>n</mi></mrow><annotation encoding="application/x-tex">2n</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.6444em;"></span><span class="mord">2</span><span class="mord mathnormal">n</span></span></span></span> 阶二面体群，即正 <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>n</mi></mrow><annotation encoding="application/x-tex">n</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.4306em;"></span><span class="mord mathnormal">n</span></span></span></span> 边形的对称性组成的群</td>
+<td class="al-l"><a href="/math3-zh-cn/read/a3/symmetries/grp-dihedral/#sec-grp-dihedral">1</a></td>
+</tr>
+<tr>
+<td class="al-l"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>e</mi></mrow><annotation encoding="application/x-tex">e</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.4306em;"></span><span class="mord mathnormal">e</span></span></span></span></td>
+<td class="al-l">群的单位元</td>
+<td class="al-l"><a href="/math3-zh-cn/read/a3/symmetries/grp-symmetries/#sec-grp-axioms">1</a></td>
+</tr>
+<tr>
+<td class="al-l"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>g</mi><mi>H</mi></mrow><annotation encoding="application/x-tex">gH</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.8778em;vertical-align:-0.1944em;"></span><span class="mord mathnormal" style="margin-right:0.0359em;">g</span><span class="mord mathnormal" style="margin-right:0.0813em;">H</span></span></span></span></td>
+<td class="al-l">过 <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>g</mi></mrow><annotation encoding="application/x-tex">g</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.625em;vertical-align:-0.1944em;"></span><span class="mord mathnormal" style="margin-right:0.0359em;">g</span></span></span></span> 的 <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>H</mi></mrow><annotation encoding="application/x-tex">H</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.6833em;"></span><span class="mord mathnormal" style="margin-right:0.0813em;">H</span></span></span></span> 的左陪集</td>
+<td class="al-l"><a href="/math3-zh-cn/read/a3/subgroups-cosets/cos-cayley-graphs/#sec-cos-cosets">2</a></td>
+</tr>
+<tr>
+<td class="al-l"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mi>G</mi><mo mathvariant="normal" lspace="0em" rspace="0em">′</mo></msup></mrow><annotation encoding="application/x-tex">G&#x27;</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.7519em;"></span><span class="mord"><span class="mord mathnormal">G</span><span class="msupsub"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:0.7519em;"><span style="top:-3.063em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mtight">′</span></span></span></span></span></span></span></span></span></span></span></span></td>
+<td class="al-l"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>G</mi></mrow><annotation encoding="application/x-tex">G</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.6833em;"></span><span class="mord mathnormal">G</span></span></span></span> 的换位子群</td>
+<td class="al-l"><a href="/math3-zh-cn/read/a3/homomorphisms-quotients/hom-first-isomorphism/#sec-hom-abelianization">3</a></td>
+</tr>
+<tr>
+<td class="al-l"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>G</mi><mi mathvariant="normal">/</mi><mi>N</mi></mrow><annotation encoding="application/x-tex">G/N</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mord mathnormal">G</span><span class="mord">/</span><span class="mord mathnormal" style="margin-right:0.109em;">N</span></span></span></span></td>
+<td class="al-l"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>G</mi></mrow><annotation encoding="application/x-tex">G</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.6833em;"></span><span class="mord mathnormal">G</span></span></span></span> 关于正规子群 <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>N</mi></mrow><annotation encoding="application/x-tex">N</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.6833em;"></span><span class="mord mathnormal" style="margin-right:0.109em;">N</span></span></span></span> 的商群</td>
+<td class="al-l"><a href="/math3-zh-cn/read/a3/homomorphisms-quotients/hom-normal/#sec-hom-quotients">3</a></td>
+</tr>
+<tr>
+<td class="al-l"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>G</mi><mi>x</mi></msub></mrow><annotation encoding="application/x-tex">G_x</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.8333em;vertical-align:-0.15em;"></span><span class="mord"><span class="mord mathnormal">G</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.1514em;"><span style="top:-2.55em;margin-left:0em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mathnormal mtight">x</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span></span></span></span></td>
+<td class="al-l"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>x</mi></mrow><annotation encoding="application/x-tex">x</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.4306em;"></span><span class="mord mathnormal">x</span></span></span></span> 的稳定化子</td>
+<td class="al-l"><a href="/math3-zh-cn/read/a3/group-actions/act-actions/#sec-act-orbits">4</a></td>
+</tr>
+<tr>
+<td class="al-l"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>G</mi><mo>≀</mo><mi>H</mi></mrow><annotation encoding="application/x-tex">G \wr H</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.8889em;vertical-align:-0.1944em;"></span><span class="mord mathnormal">G</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">≀</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="katex-base"><span class="katex-strut" style="height:0.6833em;"></span><span class="mord mathnormal" style="margin-right:0.0813em;">H</span></span></span></span></td>
+<td class="al-l"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>G</mi></mrow><annotation encoding="application/x-tex">G</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.6833em;"></span><span class="mord mathnormal">G</span></span></span></span> 被置换群 <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>H</mi></mrow><annotation encoding="application/x-tex">H</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.6833em;"></span><span class="mord mathnormal" style="margin-right:0.0813em;">H</span></span></span></span> 的圈积</td>
+<td class="al-l"><a href="/math3-zh-cn/read/a3/products/sdp-extensions/#sec-sdp-wreath">7</a></td>
+</tr>
+<tr>
+<td class="al-l"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>G</mi><mo>⋅</mo><mi>x</mi></mrow><annotation encoding="application/x-tex">G \cdot x</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.6833em;"></span><span class="mord mathnormal">G</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">⋅</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="katex-base"><span class="katex-strut" style="height:0.4306em;"></span><span class="mord mathnormal">x</span></span></span></span></td>
+<td class="al-l"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>x</mi></mrow><annotation encoding="application/x-tex">x</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.4306em;"></span><span class="mord mathnormal">x</span></span></span></span> 的轨道</td>
+<td class="al-l"><a href="/math3-zh-cn/read/a3/group-actions/act-actions/#sec-act-orbits">4</a></td>
+</tr>
+<tr>
+<td class="al-l"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>G</mi><mo>≅</mo><mi>H</mi></mrow><annotation encoding="application/x-tex">G \cong H</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.6833em;"></span><span class="mord mathnormal">G</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">≅</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="katex-base"><span class="katex-strut" style="height:0.6833em;"></span><span class="mord mathnormal" style="margin-right:0.0813em;">H</span></span></span></span></td>
+<td class="al-l"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>G</mi></mrow><annotation encoding="application/x-tex">G</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.6833em;"></span><span class="mord mathnormal">G</span></span></span></span> 与 <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>H</mi></mrow><annotation encoding="application/x-tex">H</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.6833em;"></span><span class="mord mathnormal" style="margin-right:0.0813em;">H</span></span></span></span> 同构</td>
+<td class="al-l"><a href="/math3-zh-cn/read/a3/symmetries/grp-order/#sec-grp-isomorphic">1</a></td>
+</tr>
+<tr>
+<td class="al-l"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mrow><mi mathvariant="normal">G</mi><mi mathvariant="normal">L</mi></mrow><mi>n</mi></msub><mo stretchy="false">(</mo><mi>F</mi><mo stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">\mathrm{GL}_n(F)</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mord"><span class="mord"><span class="mord mathrm">GL</span></span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.1514em;"><span style="top:-2.55em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mathnormal mtight">n</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span><span class="mopen">(</span><span class="mord mathnormal" style="margin-right:0.1389em;">F</span><span class="mclose">)</span></span></span></span></td>
+<td class="al-l">域 <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>F</mi></mrow><annotation encoding="application/x-tex">F</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.6833em;"></span><span class="mord mathnormal" style="margin-right:0.1389em;">F</span></span></span></span> 上的可逆 <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>n</mi></mrow><annotation encoding="application/x-tex">n</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.4306em;"></span><span class="mord mathnormal">n</span></span></span></span> × <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>n</mi></mrow><annotation encoding="application/x-tex">n</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.4306em;"></span><span class="mord mathnormal">n</span></span></span></span> 矩阵，即一般线性群</td>
+<td class="al-l"><a href="/math3-zh-cn/read/a3/symmetries/grp-symmetries/#sec-grp-examples">1</a></td>
+</tr>
+<tr>
+<td class="al-l"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>H</mi><mi>K</mi></mrow><annotation encoding="application/x-tex">HK</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.6833em;"></span><span class="mord mathnormal" style="margin-right:0.0813em;">H</span><span class="mord mathnormal" style="margin-right:0.0715em;">K</span></span></span></span></td>
+<td class="al-l">两个子群的乘积 <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>h</mi><mi>k</mi></mrow><annotation encoding="application/x-tex">hk</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.6944em;"></span><span class="mord mathnormal" style="margin-right:0.0315em;">hk</span></span></span></span> 构成的集合</td>
+<td class="al-l"><a href="/math3-zh-cn/read/a3/subgroups-cosets/cos-lagrange/#sec-cos-lattice">2</a></td>
+</tr>
+<tr>
+<td class="al-l"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>H</mi><mi>g</mi></mrow><annotation encoding="application/x-tex">Hg</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.8778em;vertical-align:-0.1944em;"></span><span class="mord mathnormal" style="margin-right:0.0813em;">H</span><span class="mord mathnormal" style="margin-right:0.0359em;">g</span></span></span></span></td>
+<td class="al-l">过 <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>g</mi></mrow><annotation encoding="application/x-tex">g</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.625em;vertical-align:-0.1944em;"></span><span class="mord mathnormal" style="margin-right:0.0359em;">g</span></span></span></span> 的 <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>H</mi></mrow><annotation encoding="application/x-tex">H</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.6833em;"></span><span class="mord mathnormal" style="margin-right:0.0813em;">H</span></span></span></span> 的右陪集</td>
+<td class="al-l"><a href="/math3-zh-cn/read/a3/subgroups-cosets/cos-cayley-graphs/#sec-cos-cosets">2</a></td>
+</tr>
+<tr>
+<td class="al-l"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi mathvariant="normal">im</mi><mo>⁡</mo><mi>φ</mi></mrow><annotation encoding="application/x-tex">\operatorname{im} \varphi</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.8623em;vertical-align:-0.1944em;"></span><span class="mop"><span class="mord mathrm">im</span></span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mord mathnormal">φ</span></span></span></span></td>
+<td class="al-l">同态的像</td>
+<td class="al-l"><a href="/math3-zh-cn/read/a3/homomorphisms-quotients/hom-homomorphisms/#sec-hom-homomorphisms">3</a></td>
+</tr>
+<tr>
+<td class="al-l"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi mathvariant="normal">Inn</mi><mo>⁡</mo><mo stretchy="false">(</mo><mi>G</mi><mo stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">\operatorname{Inn}(G)</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mop"><span class="mord mathrm">Inn</span></span><span class="mopen">(</span><span class="mord mathnormal">G</span><span class="mclose">)</span></span></span></span></td>
+<td class="al-l"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>G</mi></mrow><annotation encoding="application/x-tex">G</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.6833em;"></span><span class="mord mathnormal">G</span></span></span></span> 的内自同构</td>
+<td class="al-l"><a href="/math3-zh-cn/read/a3/homomorphisms-quotients/hom-homomorphisms/#sec-hom-automorphisms">3</a></td>
+</tr>
+<tr>
+<td class="al-l"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>n</mi><mi>p</mi></msub></mrow><annotation encoding="application/x-tex">n_p</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.7167em;vertical-align:-0.2861em;"></span><span class="mord"><span class="mord mathnormal">n</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.1514em;"><span style="top:-2.55em;margin-left:0em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mathnormal mtight">p</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.2861em;"><span></span></span></span></span></span></span></span></span></span></td>
+<td class="al-l">Sylow <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>p</mi></mrow><annotation encoding="application/x-tex">p</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.625em;vertical-align:-0.1944em;"></span><span class="mord mathnormal">p</span></span></span></span>-子群的个数</td>
+<td class="al-l"><a href="/math3-zh-cn/read/a3/sylow/syl-question/#sec-syl-question">5</a></td>
+</tr>
+<tr>
+<td class="al-l"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>n</mi><mi mathvariant="double-struck">Z</mi></mrow><annotation encoding="application/x-tex">n\mathbb{Z}</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.6889em;"></span><span class="mord mathnormal">n</span><span class="mord mathbb">Z</span></span></span></span></td>
+<td class="al-l"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>n</mi></mrow><annotation encoding="application/x-tex">n</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.4306em;"></span><span class="mord mathnormal">n</span></span></span></span> 的倍数，整数的子群</td>
+<td class="al-l"><a href="/math3-zh-cn/read/a3/subgroups-cosets/cos-subgroups/#sec-cos-cyclic">2</a></td>
+</tr>
+<tr>
+<td class="al-l"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>N</mi><mi>G</mi></msub><mo stretchy="false">(</mo><mi>H</mi><mo stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">N_G(H)</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mord"><span class="mord mathnormal" style="margin-right:0.109em;">N</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.3283em;"><span style="top:-2.55em;margin-left:-0.109em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mathnormal mtight">G</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span><span class="mopen">(</span><span class="mord mathnormal" style="margin-right:0.0813em;">H</span><span class="mclose">)</span></span></span></span></td>
+<td class="al-l">子群 <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>H</mi></mrow><annotation encoding="application/x-tex">H</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.6833em;"></span><span class="mord mathnormal" style="margin-right:0.0813em;">H</span></span></span></span> 的正规化子</td>
+<td class="al-l"><a href="/math3-zh-cn/read/a3/group-actions/act-class-equation/#sec-act-class-equation">4</a></td>
+</tr>
+<tr>
+<td class="al-l"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>N</mi><msub><mo>⋊</mo><mi>φ</mi></msub><mi>H</mi></mrow><annotation encoding="application/x-tex">N \rtimes_\varphi H</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.9694em;vertical-align:-0.2861em;"></span><span class="mord mathnormal" style="margin-right:0.109em;">N</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin"><span class="mbin amsrm">⋊</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.1514em;"><span style="top:-2.55em;margin-left:0em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mathnormal mtight">φ</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.2861em;"><span></span></span></span></span></span></span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="katex-base"><span class="katex-strut" style="height:0.6833em;"></span><span class="mord mathnormal" style="margin-right:0.0813em;">H</span></span></span></span></td>
+<td class="al-l"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>N</mi></mrow><annotation encoding="application/x-tex">N</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.6833em;"></span><span class="mord mathnormal" style="margin-right:0.109em;">N</span></span></span></span> 与 <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>H</mi></mrow><annotation encoding="application/x-tex">H</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.6833em;"></span><span class="mord mathnormal" style="margin-right:0.0813em;">H</span></span></span></span> 由作用 <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>φ</mi></mrow><annotation encoding="application/x-tex">\varphi</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.625em;vertical-align:-0.1944em;"></span><span class="mord mathnormal">φ</span></span></span></span> 得到的半直积</td>
+<td class="al-l"><a href="/math3-zh-cn/read/a3/products/sdp-semidirect/#sec-sdp-semidirect">7</a></td>
+</tr>
+<tr>
+<td class="al-l"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>N</mi><mo>⊴</mo><mi>G</mi></mrow><annotation encoding="application/x-tex">N \trianglelefteq G</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.82em;vertical-align:-0.1367em;"></span><span class="mord mathnormal" style="margin-right:0.109em;">N</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel amsrm">⊴</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="katex-base"><span class="katex-strut" style="height:0.6833em;"></span><span class="mord mathnormal">G</span></span></span></span></td>
+<td class="al-l"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>N</mi></mrow><annotation encoding="application/x-tex">N</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.6833em;"></span><span class="mord mathnormal" style="margin-right:0.109em;">N</span></span></span></span> 是 <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>G</mi></mrow><annotation encoding="application/x-tex">G</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.6833em;"></span><span class="mord mathnormal">G</span></span></span></span> 的正规子群</td>
+<td class="al-l"><a href="/math3-zh-cn/read/a3/homomorphisms-quotients/hom-normal/#sec-hom-normal">3</a></td>
+</tr>
+<tr>
+<td class="al-l"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi mathvariant="normal">ord</mi><mo>⁡</mo><mo stretchy="false">(</mo><mi>g</mi><mo stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">\operatorname{ord}(g)</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mop"><span class="mord mathrm">ord</span></span><span class="mopen">(</span><span class="mord mathnormal" style="margin-right:0.0359em;">g</span><span class="mclose">)</span></span></span></span></td>
+<td class="al-l">元素的阶</td>
+<td class="al-l"><a href="/math3-zh-cn/read/a3/symmetries/grp-order/#sec-grp-order">1</a></td>
+</tr>
+<tr>
+<td class="al-l"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi mathvariant="normal">O</mi><mo stretchy="false">(</mo><mi>n</mi><mo stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">\mathrm{O}(n)</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mord mathrm">O</span><span class="mopen">(</span><span class="mord mathnormal">n</span><span class="mclose">)</span></span></span></span></td>
+<td class="al-l">正交的 <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>n</mi></mrow><annotation encoding="application/x-tex">n</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.4306em;"></span><span class="mord mathnormal">n</span></span></span></span> × <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>n</mi></mrow><annotation encoding="application/x-tex">n</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.4306em;"></span><span class="mord mathnormal">n</span></span></span></span> 实矩阵，即正交群</td>
+<td class="al-l"><a href="/math3-zh-cn/read/a3/symmetries/grp-symmetries/#sec-grp-examples">1</a></td>
+</tr>
+<tr>
+<td class="al-l"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>Q</mi><mn>8</mn></msub></mrow><annotation encoding="application/x-tex">Q_8</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.8778em;vertical-align:-0.1944em;"></span><span class="mord"><span class="mord mathnormal">Q</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.3011em;"><span style="top:-2.55em;margin-left:0em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mtight">8</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span></span></span></span></td>
+<td class="al-l">8 阶四元数群</td>
+<td class="al-l"><a href="/math3-zh-cn/read/a3/subgroups-cosets/cos-cayley-graphs/#sec-cos-cayley-graphs">2</a></td>
+</tr>
+<tr>
+<td class="al-l"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>S</mi><mi>n</mi></msub></mrow><annotation encoding="application/x-tex">S_n</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.8333em;vertical-align:-0.15em;"></span><span class="mord"><span class="mord mathnormal" style="margin-right:0.0576em;">S</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.1514em;"><span style="top:-2.55em;margin-left:-0.0576em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mathnormal mtight">n</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span></span></span></span></td>
+<td class="al-l"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>n</mi></mrow><annotation encoding="application/x-tex">n</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.4306em;"></span><span class="mord mathnormal">n</span></span></span></span> 个点上的对称群</td>
+<td class="al-l"><a href="/math3-zh-cn/read/a3/symmetries/grp-dihedral/#sec-grp-permutations">1</a></td>
+</tr>
+<tr>
+<td class="al-l"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mrow><mi mathvariant="normal">S</mi><mi mathvariant="normal">L</mi></mrow><mi>n</mi></msub><mo stretchy="false">(</mo><mi>F</mi><mo stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">\mathrm{SL}_n(F)</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mord"><span class="mord"><span class="mord mathrm">SL</span></span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.1514em;"><span style="top:-2.55em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mathnormal mtight">n</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span><span class="mopen">(</span><span class="mord mathnormal" style="margin-right:0.1389em;">F</span><span class="mclose">)</span></span></span></span></td>
+<td class="al-l">域 <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>F</mi></mrow><annotation encoding="application/x-tex">F</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.6833em;"></span><span class="mord mathnormal" style="margin-right:0.1389em;">F</span></span></span></span> 上行列式为 1 的 <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>n</mi></mrow><annotation encoding="application/x-tex">n</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.4306em;"></span><span class="mord mathnormal">n</span></span></span></span> × <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>n</mi></mrow><annotation encoding="application/x-tex">n</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.4306em;"></span><span class="mord mathnormal">n</span></span></span></span> 矩阵</td>
+<td class="al-l"><a href="/math3-zh-cn/read/a3/symmetries/grp-symmetries/#sec-grp-examples">1</a></td>
+</tr>
+<tr>
+<td class="al-l"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mrow><mi mathvariant="normal">Syl</mi><mo>⁡</mo></mrow><mi>p</mi></msub><mo stretchy="false">(</mo><mi>G</mi><mo stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">\operatorname{Syl}_p(G)</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:1.1302em;vertical-align:-0.3802em;"></span><span class="mop"><span class="mop"><span class="mord mathrm">Syl</span></span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.0573em;"><span style="top:-2.4559em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mathnormal mtight">p</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.3802em;"><span></span></span></span></span></span></span><span class="mopen">(</span><span class="mord mathnormal">G</span><span class="mclose">)</span></span></span></span></td>
+<td class="al-l"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>G</mi></mrow><annotation encoding="application/x-tex">G</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.6833em;"></span><span class="mord mathnormal">G</span></span></span></span> 的 Sylow <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>p</mi></mrow><annotation encoding="application/x-tex">p</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.625em;vertical-align:-0.1944em;"></span><span class="mord mathnormal">p</span></span></span></span>-子群的集合</td>
+<td class="al-l"><a href="/math3-zh-cn/read/a3/sylow/syl-question/#sec-syl-question">5</a></td>
+</tr>
+<tr>
+<td class="al-l"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>T</mi><mo stretchy="false">(</mo><mi>G</mi><mo stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">T(G)</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mord mathnormal" style="margin-right:0.1389em;">T</span><span class="mopen">(</span><span class="mord mathnormal">G</span><span class="mclose">)</span></span></span></span></td>
+<td class="al-l">交换群 <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>G</mi></mrow><annotation encoding="application/x-tex">G</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.6833em;"></span><span class="mord mathnormal">G</span></span></span></span> 的挠子群</td>
+<td class="al-l"><a href="/math3-zh-cn/read/a3/abelian-groups/fab-additive/#sec-fab-additive">8</a></td>
+</tr>
+<tr>
+<td class="al-l"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi mathvariant="double-struck">T</mi></mrow><annotation encoding="application/x-tex">\mathbb{T}</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.6889em;"></span><span class="mord mathbb">T</span></span></span></span></td>
+<td class="al-l">模为 1 的复数组成的圆群</td>
+<td class="al-l"><a href="/math3-zh-cn/read/a3/symmetries/grp-symmetries/#sec-grp-examples">1</a></td>
+</tr>
+<tr>
+<td class="al-l"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>U</mi><mo stretchy="false">(</mo><mi>n</mi><mo stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">U(n)</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mord mathnormal" style="margin-right:0.109em;">U</span><span class="mopen">(</span><span class="mord mathnormal">n</span><span class="mclose">)</span></span></span></span></td>
+<td class="al-l">模 <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>n</mi></mrow><annotation encoding="application/x-tex">n</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.4306em;"></span><span class="mord mathnormal">n</span></span></span></span> 的单位在乘法下，即单位群</td>
+<td class="al-l"><a href="/math3-zh-cn/read/a3/symmetries/grp-symmetries/#sec-grp-examples">1</a></td>
+</tr>
+<tr>
+<td class="al-l"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>U</mi><mi>n</mi></msub><mo stretchy="false">(</mo><mi mathvariant="double-struck">F</mi><mo stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">U_n(\mathbb{F})</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mord"><span class="mord mathnormal" style="margin-right:0.109em;">U</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.1514em;"><span style="top:-2.55em;margin-left:-0.109em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mathnormal mtight">n</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span><span class="mopen">(</span><span class="mord mathbb">F</span><span class="mclose">)</span></span></span></span></td>
+<td class="al-l">域 <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi mathvariant="double-struck">F</mi></mrow><annotation encoding="application/x-tex">\mathbb{F}</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.6889em;"></span><span class="mord mathbb">F</span></span></span></span> 上的单位上三角 <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>n</mi></mrow><annotation encoding="application/x-tex">n</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.4306em;"></span><span class="mord mathnormal">n</span></span></span></span> 乘 <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>n</mi></mrow><annotation encoding="application/x-tex">n</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.4306em;"></span><span class="mord mathnormal">n</span></span></span></span> 矩阵</td>
+<td class="al-l"><a href="/math3-zh-cn/read/a3/sylow/syl-matrix/#sec-syl-matrix">5</a></td>
+</tr>
+<tr>
+<td class="al-l"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>V</mi><mn>4</mn></msub></mrow><annotation encoding="application/x-tex">V_4</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.8333em;vertical-align:-0.15em;"></span><span class="mord"><span class="mord mathnormal" style="margin-right:0.2222em;">V</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.3011em;"><span style="top:-2.55em;margin-left:-0.2222em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mtight">4</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span></span></span></span></td>
+<td class="al-l">克莱因四元群</td>
+<td class="al-l"><a href="/math3-zh-cn/read/a3/symmetries/grp-symmetries/#sec-grp-examples">1</a></td>
+</tr>
+<tr>
+<td class="al-l"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mi>X</mi><mi>G</mi></msup></mrow><annotation encoding="application/x-tex">X^G</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.8413em;"></span><span class="mord"><span class="mord mathnormal" style="margin-right:0.0785em;">X</span><span class="msupsub"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:0.8413em;"><span style="top:-3.063em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mathnormal mtight">G</span></span></span></span></span></span></span></span></span></span></span></td>
+<td class="al-l">被 <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>G</mi></mrow><annotation encoding="application/x-tex">G</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.6833em;"></span><span class="mord mathnormal">G</span></span></span></span> 的每个元素固定的点</td>
+<td class="al-l"><a href="/math3-zh-cn/read/a3/group-actions/act-actions/#sec-act-orbits">4</a></td>
+</tr>
+<tr>
+<td class="al-l"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mi>X</mi><mi>g</mi></msup></mrow><annotation encoding="application/x-tex">X^g</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.6833em;"></span><span class="mord"><span class="mord mathnormal" style="margin-right:0.0785em;">X</span><span class="msupsub"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:0.6644em;"><span style="top:-3.063em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mathnormal mtight" style="margin-right:0.0359em;">g</span></span></span></span></span></span></span></span></span></span></span></td>
+<td class="al-l">被 <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>g</mi></mrow><annotation encoding="application/x-tex">g</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.625em;vertical-align:-0.1944em;"></span><span class="mord mathnormal" style="margin-right:0.0359em;">g</span></span></span></span> 固定的点</td>
+<td class="al-l"><a href="/math3-zh-cn/read/a3/group-actions/act-actions/#sec-act-orbits">4</a></td>
+</tr>
+<tr>
+<td class="al-l"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>Z</mi><mo stretchy="false">(</mo><mi>G</mi><mo stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">Z(G)</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mord mathnormal" style="margin-right:0.0715em;">Z</span><span class="mopen">(</span><span class="mord mathnormal">G</span><span class="mclose">)</span></span></span></span></td>
+<td class="al-l"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>G</mi></mrow><annotation encoding="application/x-tex">G</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.6833em;"></span><span class="mord mathnormal">G</span></span></span></span> 的中心</td>
+<td class="al-l"><a href="/math3-zh-cn/read/a3/homomorphisms-quotients/hom-homomorphisms/#sec-hom-automorphisms">3</a></td>
+</tr>
+<tr>
+<td class="al-l"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi mathvariant="double-struck">Z</mi><mi mathvariant="normal">/</mi><mi>n</mi></mrow><annotation encoding="application/x-tex">\mathbb{Z}/n</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mord mathbb">Z</span><span class="mord">/</span><span class="mord mathnormal">n</span></span></span></span></td>
+<td class="al-l">模 <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>n</mi></mrow><annotation encoding="application/x-tex">n</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.4306em;"></span><span class="mord mathnormal">n</span></span></span></span> 的整数在加法下</td>
+<td class="al-l"><a href="/math3-zh-cn/read/a3/symmetries/grp-symmetries/#sec-grp-examples">1</a></td>
+</tr>
+</tbody>
+</table>
+<h2 id="notation-other">其他符号</h2>
+<table>
+<thead>
+<tr>
+<th class="al-l">符号</th>
+<th class="al-l">含义</th>
+<th class="al-l">章</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td class="al-l"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="false">(</mo><msub><mi>a</mi><mn>1</mn></msub><mtext> </mtext><msub><mi>a</mi><mn>2</mn></msub><mtext> </mtext><mo>…</mo><mtext> </mtext><msub><mi>a</mi><mi>k</mi></msub><mo stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">(a_1\ a_2\ \dots\ a_k)</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mopen">(</span><span class="mord"><span class="mord mathnormal">a</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.3011em;"><span style="top:-2.55em;margin-left:0em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mtight">1</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span><span class="mspace"> </span><span class="mord"><span class="mord mathnormal">a</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.3011em;"><span style="top:-2.55em;margin-left:0em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mtight">2</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span><span class="mspace"> </span><span class="mspace" style="margin-right:0.1667em;"></span><span class="minner">…</span><span class="mspace"> </span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mord"><span class="mord mathnormal">a</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.3361em;"><span style="top:-2.55em;margin-left:0em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mathnormal mtight" style="margin-right:0.0315em;">k</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span><span class="mclose">)</span></span></span></span></td>
+<td class="al-l">一个轮换</td>
+<td class="al-l"><a href="/math3-zh-cn/read/a3/symmetries/grp-dihedral/#sec-grp-permutations">1</a></td>
+</tr>
+<tr>
+<td class="al-l"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="false">[</mo><mi>G</mi><mo>:</mo><mi>H</mi><mo stretchy="false">]</mo></mrow><annotation encoding="application/x-tex">[G : H]</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mopen">[</span><span class="mord mathnormal">G</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">:</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="katex-base"><span class="katex-strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mord mathnormal" style="margin-right:0.0813em;">H</span><span class="mclose">]</span></span></span></span></td>
+<td class="al-l">子群 <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>H</mi></mrow><annotation encoding="application/x-tex">H</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.6833em;"></span><span class="mord mathnormal" style="margin-right:0.0813em;">H</span></span></span></span> 在 <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>G</mi></mrow><annotation encoding="application/x-tex">G</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.6833em;"></span><span class="mord mathnormal">G</span></span></span></span> 中的指数</td>
+<td class="al-l"><a href="/math3-zh-cn/read/a3/subgroups-cosets/cos-cayley-graphs/#sec-cos-cosets">2</a></td>
+</tr>
+<tr>
+<td class="al-l"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="false">[</mo><mi>a</mi><mo separator="true">,</mo><mi>b</mi><mo stretchy="false">]</mo></mrow><annotation encoding="application/x-tex">[a, b]</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mopen">[</span><span class="mord mathnormal">a</span><span class="mpunct">,</span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mord mathnormal">b</span><span class="mclose">]</span></span></span></span></td>
+<td class="al-l">换位子 <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>a</mi><mi>b</mi><msup><mi>a</mi><mrow><mo>−</mo><mn>1</mn></mrow></msup><msup><mi>b</mi><mrow><mo>−</mo><mn>1</mn></mrow></msup></mrow><annotation encoding="application/x-tex">a b a^{-1} b^{-1}</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.8141em;"></span><span class="mord mathnormal">ab</span><span class="mord"><span class="mord mathnormal">a</span><span class="msupsub"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:0.8141em;"><span style="top:-3.063em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mtight">−</span><span class="mord mtight">1</span></span></span></span></span></span></span></span></span><span class="mord"><span class="mord mathnormal">b</span><span class="msupsub"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:0.8141em;"><span style="top:-3.063em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mtight">−</span><span class="mord mtight">1</span></span></span></span></span></span></span></span></span></span></span></span></td>
+<td class="al-l"><a href="/math3-zh-cn/read/a3/homomorphisms-quotients/hom-first-isomorphism/#sec-hom-abelianization">3</a></td>
+</tr>
+<tr>
+<td class="al-l"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>ker</mi><mo>⁡</mo><mi>φ</mi></mrow><annotation encoding="application/x-tex">\ker \varphi</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.8889em;vertical-align:-0.1944em;"></span><span class="mop">ker</span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mord mathnormal">φ</span></span></span></span></td>
+<td class="al-l">同态的核</td>
+<td class="al-l"><a href="/math3-zh-cn/read/a3/homomorphisms-quotients/hom-homomorphisms/#sec-hom-homomorphisms">3</a></td>
+</tr>
+<tr>
+<td class="al-l"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="false">⟨</mo><mi>S</mi><mo stretchy="false">⟩</mo></mrow><annotation encoding="application/x-tex">\langle S \rangle</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mopen">⟨</span><span class="mord mathnormal" style="margin-right:0.0576em;">S</span><span class="mclose">⟩</span></span></span></span></td>
+<td class="al-l">由集合 <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>S</mi></mrow><annotation encoding="application/x-tex">S</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.6833em;"></span><span class="mord mathnormal" style="margin-right:0.0576em;">S</span></span></span></span> 生成的子群</td>
+<td class="al-l"><a href="/math3-zh-cn/read/a3/subgroups-cosets/cos-subgroups/#sec-cos-cyclic">2</a></td>
+</tr>
+<tr>
+<td class="al-l"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="false">∣</mo><mi>G</mi><mo stretchy="false">∣</mo></mrow><annotation encoding="application/x-tex">\lvert G \rvert</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mopen">∣</span><span class="mord mathnormal">G</span><span class="mclose">∣</span></span></span></span></td>
+<td class="al-l">群的阶</td>
+<td class="al-l"><a href="/math3-zh-cn/read/a3/symmetries/grp-symmetries/#sec-grp-axioms">1</a></td>
+</tr>
+</tbody>
+</table>
+<h2 id="index">索引</h2>
+<div class="index">
+<p>每个术语链接到其出现的节。粗体节是术语定义所在处。</p>
+<p><span class="idxletter">符号</span></p>
+<p><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>A</mi><mn>5</mn></msub></mrow><annotation encoding="application/x-tex">A_5</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.8333em;vertical-align:-0.15em;"></span><span class="mord"><span class="mord mathnormal">A</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.3011em;"><span style="top:-2.55em;margin-left:0em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mtight">5</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span></span></span></span> 是单群 <strong><a href="/math3-zh-cn/read/a3/symmetric-alternating/alt-simplicity/#thm-alt-a5-simple">6.6</a></strong></p>
+<p><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>D</mi><mi>n</mi></msub></mrow><annotation encoding="application/x-tex">D_n</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.8333em;vertical-align:-0.15em;"></span><span class="mord"><span class="mord mathnormal" style="margin-right:0.0278em;">D</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.1514em;"><span style="top:-2.55em;margin-left:-0.0278em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mathnormal mtight">n</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span></span></span></span> 的元素 <strong><a href="/math3-zh-cn/read/a3/symmetries/grp-dihedral/#thm-grp-dihedral-elements">1.4</a></strong></p>
+<p><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mi mathvariant="double-struck">Z</mi><mi>n</mi></msup></mrow><annotation encoding="application/x-tex">\mathbb{Z}^n</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.6889em;"></span><span class="mord"><span class="mord mathbb">Z</span><span class="msupsub"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:0.6644em;"><span style="top:-3.063em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mathnormal mtight">n</span></span></span></span></span></span></span></span></span></span></span> 的子群 <strong><a href="/math3-zh-cn/read/a3/abelian-groups/fab-additive/#thm-fab-subgroup-free">8.2</a></strong></p>
+<p>一般线性群 <strong><a href="/math3-zh-cn/read/a3/symmetries/grp-symmetries/#idx-12">1.3</a></strong></p>
+<p>上中心列 <strong><a href="/math3-zh-cn/read/a3/solvable-nilpotent/solv-galois/#idx-177">10.4</a></strong></p>
+<p>下中心列 <strong><a href="/math3-zh-cn/read/a3/solvable-nilpotent/solv-galois/#idx-176">10.4</a></strong></p>
+<p>不动点集 <strong><a href="/math3-zh-cn/read/a3/group-actions/act-actions/#idx-71">4.2</a></strong></p>
+<p>不变因子 <strong><a href="/math3-zh-cn/read/a3/abelian-groups/fab-smith/#idx-149">8.4</a></strong></p>
+<p>不相交 <a href="/math3-zh-cn/read/a3/symmetric-alternating/alt-cycles/#idx-103">6.1</a></p>
+<p>不相交的 <a href="/math3-zh-cn/read/a3/symmetries/grp-dihedral/#idx-24">1.5</a></p>
+<p>中心 <strong><a href="/math3-zh-cn/read/a3/homomorphisms-quotients/hom-homomorphisms/#idx-55">3.2</a></strong></p>
+<p>中心化子 <strong><a href="/math3-zh-cn/read/a3/group-actions/act-class-equation/#idx-77">4.5</a></strong></p>
+<p>乔治·波利亚 <a href="/math3-zh-cn/read/a3/group-actions/act-class-equation/#idx-85">4.6</a></p>
+<p>二元运算 <strong><a href="/math3-zh-cn/read/a3/symmetries/grp-symmetries/#idx-1">1.2</a></strong></p>
+<p>二面体群 <strong><a href="/math3-zh-cn/read/a3/symmetries/grp-dihedral/#idx-17">1.4</a></strong></p>
+<p>交换化 <strong><a href="/math3-zh-cn/read/a3/homomorphisms-quotients/hom-first-isomorphism/#idx-66">3.7</a></strong></p>
+<p>交换群 <strong><a href="/math3-zh-cn/read/a3/symmetries/grp-symmetries/#idx-5">1.2</a></strong></p>
+<p>交错群 <strong><a href="/math3-zh-cn/read/a3/symmetric-alternating/alt-sign/#idx-109">6.3</a></strong></p>
+<p>亨利·约翰·斯蒂芬·史密斯 <a href="/math3-zh-cn/read/a3/abelian-groups/#idx-155">8</a></p>
+<p>伊赛·舒尔 <a href="/math3-zh-cn/read/a3/products/#idx-137">7</a></p>
+<p>传递作用 <strong><a href="/math3-zh-cn/read/a3/group-actions/act-actions/#idx-72">4.2</a></strong></p>
+<p>伯恩赛德定理 <strong><a href="/math3-zh-cn/read/a3/solvable-nilpotent/solv-finite-nilpotent/#thm-solv-burnside">10.6</a></strong></p>
+<p>伯恩赛德引理 <strong><a href="/math3-zh-cn/read/a3/group-actions/act-class-equation/#idx-82">4.6</a></strong></p>
+<p>倍数 <a href="/math3-zh-cn/read/a3/symmetries/grp-order/#idx-26">1.6</a></p>
+<p>偶置换 <strong><a href="/math3-zh-cn/read/a3/symmetric-alternating/alt-sign/#idx-108">6.3</a></strong></p>
+<p>像 <a href="/math3-zh-cn/read/a3/homomorphisms-quotients/hom-homomorphisms/#idx-50">3.1</a></p>
+<p>元素的阶 <strong><a href="/math3-zh-cn/read/a3/symmetries/grp-order/#idx-27">1.6</a></strong></p>
+<p>克莱因四元群 <strong><a href="/math3-zh-cn/read/a3/symmetries/grp-symmetries/#idx-16">1.3</a></strong></p>
+<p>共轭 <strong><a href="/math3-zh-cn/read/a3/homomorphisms-quotients/hom-homomorphisms/#idx-52">3.2</a></strong></p>
+<p>共轭类 <strong><a href="/math3-zh-cn/read/a3/group-actions/act-class-equation/#idx-76">4.5</a></strong></p>
+<p>关系子 <strong><a href="/math3-zh-cn/read/a3/free-groups/pres-presentations/#idx-194">11.3</a></strong></p>
+<p>关系矩阵对应的群 <strong><a href="/math3-zh-cn/read/a3/abelian-groups/fab-smith/#alg-fab-structure">8.4</a></strong></p>
+<p>内直积 <strong><a href="/math3-zh-cn/read/a3/products/sdp-external/#idx-124">7.2</a></strong></p>
+<p>内直积与外直积 <strong><a href="/math3-zh-cn/read/a3/products/sdp-external/#thm-sdp-internal-direct">7.2</a></strong></p>
+<p>内自同构 <strong><a href="/math3-zh-cn/read/a3/homomorphisms-quotients/hom-homomorphisms/#idx-54">3.2</a></strong></p>
+<p>冯·迪克定理 <strong><a href="/math3-zh-cn/read/a3/free-groups/pres-presentations/#thm-pres-dyck">11.3</a></strong></p>
+<p>凯莱图 <strong><a href="/math3-zh-cn/read/a3/subgroups-cosets/cos-cayley-graphs/#idx-39">2.3</a></strong></p>
+<p>凯莱定理 <strong><a href="/math3-zh-cn/read/a3/group-actions/act-actions/#thm-act-cayley">4.4</a></strong></p>
+<p>凯莱表 <strong><a href="/math3-zh-cn/read/a3/symmetries/grp-symmetries/#idx-7">1.2</a></strong></p>
+<p>分裂扩张 <strong><a href="/math3-zh-cn/read/a3/products/sdp-extensions/#idx-132">7.5</a></strong></p>
+<p>列的加细 <strong><a href="/math3-zh-cn/read/a3/composition-series/jh-refinement/#idx-164">9.3</a></strong></p>
+<p>初等因子 <strong><a href="/math3-zh-cn/read/a3/abelian-groups/fab-elementary-divisors/#idx-151">8.5</a></strong></p>
+<p>初等因子的唯一性 <strong><a href="/math3-zh-cn/read/a3/abelian-groups/fab-elementary-divisors/#thm-fab-uniqueness">8.5</a></strong></p>
+<p>半直积 <strong><a href="/math3-zh-cn/read/a3/products/sdp-semidirect/#idx-127">7.3</a></strong></p>
+<p>半直积中的乘法 <strong><a href="/math3-zh-cn/read/a3/products/sdp-semidirect/#alg-sdp-multiply">7.3</a></strong></p>
+<p>半直积是群 <strong><a href="/math3-zh-cn/read/a3/products/sdp-semidirect/#thm-sdp-semidirect-group">7.3</a></strong></p>
+<p>单位 <a href="/math3-zh-cn/read/a3/symmetries/grp-symmetries/#idx-11">1.3</a></p>
+<p>单位上三角群 <strong><a href="/math3-zh-cn/read/a3/sylow/syl-matrix/#idx-96">5.4</a></strong></p>
+<p>单位元 <a href="/math3-zh-cn/read/a3/symmetries/grp-symmetries/#idx-3">1.2</a></p>
+<p>单位群 <strong><a href="/math3-zh-cn/read/a3/symmetries/grp-symmetries/#idx-10">1.3</a></strong></p>
+<p>单群 <strong><a href="/math3-zh-cn/read/a3/symmetric-alternating/alt-simplicity/#idx-110">6.6</a></strong></p>
+<p>卡尔·弗里德里希·高斯 <a href="/math3-zh-cn/read/a3/abelian-groups/#idx-154">8</a></p>
+<p>卡米尔·若尔当 <a href="/math3-zh-cn/read/a3/symmetric-alternating/#idx-121">6</a>, <a href="/math3-zh-cn/read/a3/composition-series/#idx-166">9</a></p>
+<p>双循环群 <strong><a href="/math3-zh-cn/read/a3/small-groups/cls-order-eight/#idx-215">12.5</a></strong></p>
+<p>双行记号 <a href="/math3-zh-cn/read/a3/symmetries/grp-dihedral/#idx-21">1.5</a></p>
+<p>可解的对称群 <strong><a href="/math3-zh-cn/read/a3/solvable-nilpotent/solv-solvable/#thm-solv-sn">10.1</a></strong></p>
+<p>可解群 <strong><a href="/math3-zh-cn/read/a3/solvable-nilpotent/solv-solvable/#idx-170">10.1</a></strong></p>
+<p>史密斯标准形 <strong><a href="/math3-zh-cn/read/a3/abelian-groups/fab-smith/#idx-145">8.3</a></strong></p>
+<p>合成列 <strong><a href="/math3-zh-cn/read/a3/composition-series/jh-series/#idx-159">9.1</a></strong></p>
+<p>合成因子 <strong><a href="/math3-zh-cn/read/a3/composition-series/jh-series/#idx-160">9.1</a></strong></p>
+<p>同态 <strong><a href="/math3-zh-cn/read/a3/homomorphisms-quotients/hom-homomorphisms/#idx-48">3.1</a></strong></p>
+<p>同态的核 <strong><a href="/math3-zh-cn/read/a3/homomorphisms-quotients/hom-homomorphisms/#idx-49">3.1</a></strong></p>
+<p>商群 <strong><a href="/math3-zh-cn/read/a3/homomorphisms-quotients/hom-normal/#idx-58">3.4</a></strong></p>
+<p>商群的表 <strong><a href="/math3-zh-cn/read/a3/homomorphisms-quotients/hom-normal/#alg-hom-quotient-table">3.4</a></strong></p>
+<p>四元数群 <strong><a href="/math3-zh-cn/read/a3/subgroups-cosets/cos-cayley-graphs/#idx-40">2.3</a></strong></p>
+<p>圆群 <a href="/math3-zh-cn/read/a3/symmetries/grp-symmetries/#idx-15">1.3</a></p>
+<p>圈积 <strong><a href="/math3-zh-cn/read/a3/products/sdp-extensions/#idx-134">7.6</a></strong></p>
+<p>在 <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>S</mi><mi>n</mi></msub></mrow><annotation encoding="application/x-tex">S_n</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.8333em;vertical-align:-0.15em;"></span><span class="mord"><span class="mord mathnormal" style="margin-right:0.0576em;">S</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.1514em;"><span style="top:-2.55em;margin-left:-0.0576em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mathnormal mtight">n</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span></span></span></span> 中共轭 <strong><a href="/math3-zh-cn/read/a3/symmetric-alternating/alt-cycles/#thm-alt-conjugacy">6.2</a></strong></p>
+<p>埃瓦里斯特·伽罗瓦 <a href="/math3-zh-cn/read/a3/symmetric-alternating/#idx-120">6</a></p>
+<p>埃米尔·阿廷 <a href="/math3-zh-cn/read/a3/free-groups/#idx-203">11</a></p>
+<p>基 <a href="/math3-zh-cn/read/a3/symmetric-alternating/alt-simplicity/#idx-113">6.7</a></p>
+<p>基本轨道 <a href="/math3-zh-cn/read/a3/symmetric-alternating/alt-simplicity/#idx-115">6.7</a></p>
+<p>奥古斯丁-路易·柯西 <a href="/math3-zh-cn/read/a3/group-actions/act-class-equation/#idx-87">4.7</a></p>
+<p>奥托·施赖尔 <a href="/math3-zh-cn/read/a3/composition-series/#idx-168">9</a>, <a href="/math3-zh-cn/read/a3/free-groups/#idx-205">11</a></p>
+<p>奥托·赫尔德 <a href="/math3-zh-cn/read/a3/products/#idx-136">7</a>, <a href="/math3-zh-cn/read/a3/composition-series/#idx-167">9</a>, <a href="/math3-zh-cn/read/a3/small-groups/#idx-220">12</a></p>
+<p>威廉·伯恩赛德 <a href="/math3-zh-cn/read/a3/solvable-nilpotent/#idx-182">10</a></p>
+<p>威廉·布恩 <a href="/math3-zh-cn/read/a3/free-groups/#idx-209">11</a></p>
+<p>威廉·罗恩·哈密顿 <a href="/math3-zh-cn/read/a3/free-groups/#idx-200">11</a></p>
+<p>子群 <strong><a href="/math3-zh-cn/read/a3/subgroups-cosets/cos-subgroups/#idx-30">2.1</a></strong></p>
+<p>子群格 <strong><a href="/math3-zh-cn/read/a3/subgroups-cosets/cos-lagrange/#idx-46">2.7</a></strong></p>
+<p>子群的指数 <strong><a href="/math3-zh-cn/read/a3/subgroups-cosets/cos-cayley-graphs/#idx-44">2.4</a></strong></p>
+<p>子群的陪集 <strong><a href="/math3-zh-cn/read/a3/subgroups-cosets/cos-cayley-graphs/#idx-42">2.4</a></strong></p>
+<p>字 <a href="/math3-zh-cn/read/a3/subgroups-cosets/cos-subgroups/#idx-35">2.2</a></p>
+<p>对应定理 <strong><a href="/math3-zh-cn/read/a3/homomorphisms-quotients/hom-first-isomorphism/#thm-hom-correspondence">3.6</a></strong></p>
+<p>对换 <a href="/math3-zh-cn/read/a3/symmetries/grp-dihedral/#idx-23">1.5</a>, <strong><a href="/math3-zh-cn/read/a3/symmetric-alternating/alt-sign/#idx-107">6.3</a></strong></p>
+<p>对称性 <strong><a href="/math3-zh-cn/read/a3/symmetries/grp-symmetries/#idx-0">1.1</a></strong></p>
+<p>对称群 <strong><a href="/math3-zh-cn/read/a3/symmetries/grp-dihedral/#idx-19">1.5</a></strong></p>
+<p>导列 <strong><a href="/math3-zh-cn/read/a3/solvable-nilpotent/solv-solvable/#idx-171">10.1</a></strong></p>
+<p>封闭性质 <strong><a href="/math3-zh-cn/read/a3/solvable-nilpotent/solv-solvable/#thm-solv-closure">10.2</a></strong></p>
+<p>小群的同构 <strong><a href="/math3-zh-cn/read/a3/small-groups/cls-table/#alg-cls-isomorphic">12.6</a></strong></p>
+<p>尼尔森-施赖尔定理 <strong><a href="/math3-zh-cn/read/a3/free-groups/pres-nielsen-schreier/#thm-pres-nielsen-schreier">11.5</a></strong></p>
+<p>幂零类 <strong><a href="/math3-zh-cn/read/a3/solvable-nilpotent/solv-galois/#idx-178">10.4</a></strong></p>
+<p>幂零群 <strong><a href="/math3-zh-cn/read/a3/solvable-nilpotent/solv-galois/#idx-175">10.4</a></strong></p>
+<p>平凡子群 <a href="/math3-zh-cn/read/a3/subgroups-cosets/cos-subgroups/#idx-31">2.1</a></p>
+<p>彼得·诺维科夫 <a href="/math3-zh-cn/read/a3/free-groups/#idx-208">11</a></p>
+<p>循环群 <strong><a href="/math3-zh-cn/read/a3/subgroups-cosets/cos-subgroups/#idx-36">2.2</a></strong></p>
+<p>循环群的子群 <strong><a href="/math3-zh-cn/read/a3/subgroups-cosets/cos-subgroups/#thm-cos-cyclic-subgroups">2.2</a></strong></p>
+<p>循环群的积 <strong><a href="/math3-zh-cn/read/a3/products/sdp-external/#thm-sdp-crt">7.1</a></strong></p>
+<p>忠实作用 <strong><a href="/math3-zh-cn/read/a3/group-actions/act-actions/#idx-68">4.1</a></strong></p>
+<p>扩张 <strong><a href="/math3-zh-cn/read/a3/products/sdp-extensions/#idx-131">7.5</a></strong></p>
+<p>拉丁方 <a href="/math3-zh-cn/read/a3/symmetries/grp-symmetries/#idx-8">1.2</a></p>
+<p>拉格朗日定理 <strong><a href="/math3-zh-cn/read/a3/subgroups-cosets/cos-lagrange/#thm-cos-lagrange">2.5</a></strong></p>
+<p>指数 <strong><a href="/math3-zh-cn/read/a3/abelian-groups/fab-elementary-divisors/#idx-153">8.6</a></strong></p>
+<p>挠子群 <strong><a href="/math3-zh-cn/read/a3/abelian-groups/fab-additive/#idx-140">8.1</a></strong></p>
+<p>换位子 <strong><a href="/math3-zh-cn/read/a3/homomorphisms-quotients/hom-first-isomorphism/#idx-64">3.7</a></strong></p>
+<p>换位子群 <strong><a href="/math3-zh-cn/read/a3/homomorphisms-quotients/hom-first-isomorphism/#idx-65">3.7</a></strong></p>
+<p>支集 <a href="/math3-zh-cn/read/a3/symmetric-alternating/alt-cycles/#idx-102">6.1</a></p>
+<p>整数上的史密斯标准形 <strong><a href="/math3-zh-cn/read/a3/abelian-groups/fab-smith/#alg-fab-smith">8.3</a></strong></p>
+<p>整数的子群 <strong><a href="/math3-zh-cn/read/a3/subgroups-cosets/cos-subgroups/#thm-cos-subgroups-of-z">2.2</a></strong></p>
+<p>施赖尔加细定理 <strong><a href="/math3-zh-cn/read/a3/composition-series/jh-refinement/#thm-jh-schreier">9.3</a></strong></p>
+<p>有补子群的群 <strong><a href="/math3-zh-cn/read/a3/products/sdp-semidirect/#thm-sdp-internal-semidirect">7.3</a></strong></p>
+<p>有限幂零群 <strong><a href="/math3-zh-cn/read/a3/solvable-nilpotent/solv-finite-nilpotent/#thm-solv-finite-nilpotent">10.5</a></strong></p>
+<p>有限生成 <strong><a href="/math3-zh-cn/read/a3/abelian-groups/fab-additive/#idx-139">8.1</a></strong></p>
+<p>有限生成交换群 <strong><a href="/math3-zh-cn/read/a3/abelian-groups/fab-smith/#thm-fab-structure">8.4</a></strong></p>
+<p>有限群的全部子群 <strong><a href="/math3-zh-cn/read/a3/subgroups-cosets/cos-lagrange/#alg-cos-all-subgroups">2.7</a></strong></p>
+<p>极大正规子群 <strong><a href="/math3-zh-cn/read/a3/composition-series/jh-series/#alg-jh-maximal-normal">9.1</a></strong></p>
+<p>柯西定理 <strong><a href="/math3-zh-cn/read/a3/group-actions/act-class-equation/#thm-act-cauchy">4.7</a></strong></p>
+<p>标准乘积 <a href="/math3-zh-cn/read/a3/symmetries/grp-symmetries/#idx-9">1.2</a></p>
+<p>横截集 <a href="/math3-zh-cn/read/a3/symmetric-alternating/alt-simplicity/#idx-116">6.7</a></p>
+<p>次正规列 <strong><a href="/math3-zh-cn/read/a3/composition-series/jh-series/#idx-158">9.1</a></strong></p>
+<p>正交群 <a href="/math3-zh-cn/read/a3/symmetries/grp-symmetries/#idx-14">1.3</a></p>
+<p>正规化子 <strong><a href="/math3-zh-cn/read/a3/group-actions/act-class-equation/#idx-78">4.5</a></strong></p>
+<p>正规子群 <strong><a href="/math3-zh-cn/read/a3/homomorphisms-quotients/hom-normal/#idx-56">3.3</a></strong></p>
+<p>正规性检验 <strong><a href="/math3-zh-cn/read/a3/homomorphisms-quotients/hom-normal/#alg-hom-normal-test">3.3</a></strong></p>
+<p>正规闭包 <strong><a href="/math3-zh-cn/read/a3/free-groups/pres-presentations/#idx-192">11.3</a></strong></p>
+<p>汉斯·乌尔里希·贝舍 <a href="/math3-zh-cn/read/a3/small-groups/#idx-221">12</a></p>
+<p>汉斯·扎森豪斯 <a href="/math3-zh-cn/read/a3/products/#idx-138">7</a>, <a href="/math3-zh-cn/read/a3/composition-series/#idx-169">9</a></p>
+<p>沃尔特·费特 <a href="/math3-zh-cn/read/a3/solvable-nilpotent/#idx-185">10</a></p>
+<p>泛性质 <strong><a href="/math3-zh-cn/read/a3/free-groups/pres-words/#thm-pres-universal">11.2</a></strong></p>
+<p>特殊线性群 <a href="/math3-zh-cn/read/a3/symmetries/grp-symmetries/#idx-13">1.3</a></p>
+<p>瓦尔特·冯·迪克 <a href="/math3-zh-cn/read/a3/free-groups/#idx-201">11</a></p>
+<p>生成元 <a href="/math3-zh-cn/read/a3/subgroups-cosets/cos-subgroups/#idx-34">2.2</a></p>
+<p>用不动点数轨道 <strong><a href="/math3-zh-cn/read/a3/group-actions/act-class-equation/#alg-act-burnside">4.6</a></strong></p>
+<p>由子集生成的子群 <strong><a href="/math3-zh-cn/read/a3/subgroups-cosets/cos-subgroups/#idx-33">2.2</a></strong></p>
+<p>由集合生成的子群 <strong><a href="/math3-zh-cn/read/a3/subgroups-cosets/cos-cayley-graphs/#alg-cos-closure">2.3</a></strong></p>
+<p>直积 <strong><a href="/math3-zh-cn/read/a3/products/sdp-external/#idx-122">7.1</a></strong></p>
+<p>真子群 <a href="/math3-zh-cn/read/a3/subgroups-cosets/cos-subgroups/#idx-32">2.1</a></p>
+<p>秩 <strong><a href="/math3-zh-cn/read/a3/abelian-groups/fab-additive/#idx-143">8.2</a></strong></p>
+<p>秩是良定义的 <strong><a href="/math3-zh-cn/read/a3/abelian-groups/fab-additive/#thm-fab-rank-invariant">8.2</a></strong></p>
+<p>稳定化子 <strong><a href="/math3-zh-cn/read/a3/group-actions/act-actions/#idx-70">4.2</a></strong></p>
+<p>稳定化子链 <strong><a href="/math3-zh-cn/read/a3/symmetric-alternating/alt-simplicity/#idx-114">6.7</a></strong></p>
+<p>第一同构定理 <strong><a href="/math3-zh-cn/read/a3/homomorphisms-quotients/hom-first-isomorphism/#thm-hom-first-isomorphism">3.5</a></strong></p>
+<p>第三同构定理 <strong><a href="/math3-zh-cn/read/a3/homomorphisms-quotients/hom-first-isomorphism/#thm-hom-third-isomorphism">3.6</a></strong></p>
+<p>第三定理留下的阶 <strong><a href="/math3-zh-cn/read/a3/sylow/syl-matrix/#alg-syl-sieve">5.5</a></strong></p>
+<p>第二同构定理 <strong><a href="/math3-zh-cn/read/a3/homomorphisms-quotients/hom-first-isomorphism/#thm-hom-second-isomorphism">3.6</a></strong></p>
+<p>等价列 <strong><a href="/math3-zh-cn/read/a3/composition-series/jh-series/#idx-162">9.2</a></strong></p>
+<p>筛选 <strong><a href="/math3-zh-cn/read/a3/symmetric-alternating/alt-simplicity/#alg-alt-sift">6.7</a></strong></p>
+<p>类方程 <strong><a href="/math3-zh-cn/read/a3/group-actions/act-class-equation/#idx-79">4.5</a></strong></p>
+<p>约化字 <strong><a href="/math3-zh-cn/read/a3/free-groups/pres-words/#idx-187">11.1</a></strong></p>
+<p>约化形唯一 <strong><a href="/math3-zh-cn/read/a3/free-groups/pres-words/#thm-pres-reduced-unique">11.1</a></strong></p>
+<p>置换 <a href="/math3-zh-cn/read/a3/symmetries/grp-dihedral/#idx-20">1.5</a></p>
+<p>置换的阶 <strong><a href="/math3-zh-cn/read/a3/symmetries/grp-order/#alg-grp-order">1.6</a></strong></p>
+<p>群 <strong><a href="/math3-zh-cn/read/a3/symmetries/grp-symmetries/#idx-2">1.2</a></strong></p>
+<p>群作用 <strong><a href="/math3-zh-cn/read/a3/group-actions/act-actions/#idx-67">4.1</a></strong></p>
+<p>群同构 <strong><a href="/math3-zh-cn/read/a3/symmetries/grp-order/#idx-29">1.7</a></strong></p>
+<p>群的阶 <strong><a href="/math3-zh-cn/read/a3/symmetries/grp-symmetries/#idx-6">1.2</a></strong></p>
+<p>自同构 <strong><a href="/math3-zh-cn/read/a3/homomorphisms-quotients/hom-homomorphisms/#idx-51">3.2</a></strong></p>
+<p>自由交换群 <strong><a href="/math3-zh-cn/read/a3/abelian-groups/fab-additive/#idx-141">8.2</a></strong></p>
+<p>自由约化 <strong><a href="/math3-zh-cn/read/a3/free-groups/pres-words/#alg-pres-reduce">11.1</a></strong></p>
+<p>自由群 <strong><a href="/math3-zh-cn/read/a3/free-groups/pres-words/#idx-190">11.2</a></strong></p>
+<p>舒尔-扎森豪斯定理 <strong><a href="/math3-zh-cn/read/a3/products/sdp-extensions/#thm-sdp-schur-zassenhaus">7.5</a></strong></p>
+<p>若尔当-赫尔德定理 <strong><a href="/math3-zh-cn/read/a3/composition-series/jh-series/#thm-jh-jordan-holder">9.2</a></strong></p>
+<p>若干置换的全部乘积 <strong><a href="/math3-zh-cn/read/a3/symmetries/grp-dihedral/#alg-grp-closure">1.5</a></strong></p>
+<p>菲利普·霍尔 <a href="/math3-zh-cn/read/a3/solvable-nilpotent/#idx-184">10</a></p>
+<p>补子群 <strong><a href="/math3-zh-cn/read/a3/products/sdp-semidirect/#idx-126">7.3</a></strong></p>
+<p>表现 <strong><a href="/math3-zh-cn/read/a3/free-groups/pres-presentations/#idx-193">11.3</a></strong></p>
+<p>詹姆斯·麦凯 <a href="/math3-zh-cn/read/a3/group-actions/act-class-equation/#idx-88">4.7</a></p>
+<p>诺维科夫-布恩定理 <strong><a href="/math3-zh-cn/read/a3/free-groups/pres-nielsen-schreier/#thm-pres-novikov-boone">11.6</a></strong></p>
+<p>贝蒂娜·艾克 <a href="/math3-zh-cn/read/a3/small-groups/#idx-222">12</a></p>
+<p>费特-汤普森定理 <strong><a href="/math3-zh-cn/read/a3/solvable-nilpotent/solv-finite-nilpotent/#thm-solv-feit-thompson">10.6</a></strong></p>
+<p>费迪南德·格奥尔格·弗罗贝尼乌斯 <a href="/math3-zh-cn/read/a3/abelian-groups/#idx-156">8</a>, <a href="/math3-zh-cn/read/a3/solvable-nilpotent/#idx-183">10</a></p>
+<p>超八面体群 <strong><a href="/math3-zh-cn/read/a3/products/sdp-extensions/#idx-135">7.6</a></strong></p>
+<p>路德维希·施蒂克尔贝格尔 <a href="/math3-zh-cn/read/a3/abelian-groups/#idx-157">8</a></p>
+<p>轨道 <strong><a href="/math3-zh-cn/read/a3/group-actions/act-actions/#idx-69">4.2</a></strong></p>
+<p>轨道-稳定化子定理 <strong><a href="/math3-zh-cn/read/a3/group-actions/act-actions/#thm-act-orbit-stabilizer">4.3</a></strong></p>
+<p>轨道与施赖埃尔向量 <strong><a href="/math3-zh-cn/read/a3/group-actions/act-actions/#alg-act-orbit">4.2</a></strong></p>
+<p>轮换 <a href="/math3-zh-cn/read/a3/symmetries/grp-dihedral/#idx-22">1.5</a>, <strong><a href="/math3-zh-cn/read/a3/symmetric-alternating/alt-cycles/#idx-100">6.1</a></strong></p>
+<p>轮换分解 <strong><a href="/math3-zh-cn/read/a3/symmetric-alternating/alt-cycles/#thm-alt-cycle-decomposition">6.1</a></strong></p>
+<p>轮换型 <strong><a href="/math3-zh-cn/read/a3/symmetric-alternating/alt-cycles/#idx-105">6.2</a></strong></p>
+<p>逆元 <a href="/math3-zh-cn/read/a3/symmetries/grp-symmetries/#idx-4">1.2</a></p>
+<p>阶型 <strong><a href="/math3-zh-cn/read/a3/small-groups/cls-tools/#idx-210">12.1</a></strong></p>
+<p>阿瑟·凯莱 <a href="/math3-zh-cn/read/a3/small-groups/#idx-219">12</a></p>
+<p>陪集代表元 <a href="/math3-zh-cn/read/a3/subgroups-cosets/cos-cayley-graphs/#idx-43">2.4</a></p>
+<p>陪集枚举 <strong><a href="/math3-zh-cn/read/a3/free-groups/pres-presentations/#idx-196">11.4</a></strong></p>
+<p>雅各布·尼尔森 <a href="/math3-zh-cn/read/a3/free-groups/#idx-204">11</a></p>
+<p>马克斯·德恩 <a href="/math3-zh-cn/read/a3/free-groups/#idx-202">11</a></p>
+<p>阶为 12 的群 <strong><a href="/math3-zh-cn/read/a3/small-groups/cls-order-eight/#thm-cls-order-twelve">12.5</a></strong></p>
+<p>阶不超过 15 的群 <strong><a href="/math3-zh-cn/read/a3/small-groups/cls-table/#thm-cls-table">12.6</a></strong></p>
+<p>阶为 8 的群 <strong><a href="/math3-zh-cn/read/a3/small-groups/cls-order-eight/#thm-cls-order-eight">12.4</a></strong></p>
+<p><span class="idxletter">E</span></p>
+<p>E. A. 奥布莱恩 <a href="/math3-zh-cn/read/a3/small-groups/#idx-223">12</a></p>
+<p><span class="idxletter">G</span></p>
+<p>约翰·G. 汤普森 <a href="/math3-zh-cn/read/a3/solvable-nilpotent/#idx-186">10</a></p>
+<p>Giovanni Frattini <a href="/math3-zh-cn/read/a3/sylow/syl-frattini/#idx-98">5.6</a></p>
+<p><span class="idxletter">H</span></p>
+<p>H. S. M. 考克斯特 <a href="/math3-zh-cn/read/a3/free-groups/#idx-207">11</a></p>
+<p>Helmut Wielandt <a href="/math3-zh-cn/read/a3/sylow/syl-question/#idx-92">5.2</a></p>
+<p><span class="idxletter">J</span></p>
+<ol start="10" type="a">
+<li>A. 托德 <a href="/math3-zh-cn/read/a3/free-groups/#idx-206">11</a></li>
+</ol>
+<p><span class="idxletter">L</span></p>
+<p>ludwig Sylow <a href="/math3-zh-cn/read/a3/sylow/#idx-99">5</a></p>
+<p><span class="idxletter">P</span></p>
+<p>p-群 <strong><a href="/math3-zh-cn/read/a3/group-actions/act-class-equation/#idx-81">4.5</a></strong></p>
+<p>阶为 pq 的群 <strong><a href="/math3-zh-cn/read/a3/small-groups/cls-tools/#thm-cls-pq">12.3</a></strong></p>
+<p><span class="idxletter">S</span></p>
+<p>Schreier 生成元 <a href="/math3-zh-cn/read/a3/symmetric-alternating/alt-simplicity/#idx-118">6.7</a></p>
+<p>Schreier-Sims 算法 <strong><a href="/math3-zh-cn/read/a3/symmetric-alternating/alt-simplicity/#alg-alt-schreier-sims">6.7</a></strong></p>
+<p>允许的 Sylow 子群的个数 <strong><a href="/math3-zh-cn/read/a3/sylow/syl-question/#alg-syl-admissible">5.3</a></strong></p>
+<p>第一 Sylow 定理 <strong><a href="/math3-zh-cn/read/a3/sylow/syl-question/#thm-syl-first">5.2</a></strong></p>
+<p>第三 Sylow 定理 <strong><a href="/math3-zh-cn/read/a3/sylow/syl-question/#thm-syl-third">5.3</a></strong></p>
+<p>第二 Sylow 定理 <strong><a href="/math3-zh-cn/read/a3/sylow/syl-question/#thm-syl-second">5.3</a></strong></p>
+<p>Sylow p-子群 <strong><a href="/math3-zh-cn/read/a3/sylow/syl-question/#idx-89">5.1</a></strong></p>
+<p>Sylow p-子群的个数 <strong><a href="/math3-zh-cn/read/a3/sylow/syl-question/#idx-90">5.1</a></strong></p>
+</div>
+
+  </main>
+  <nav class="pager" aria-label="上一页和下一页"><a class="prev" rel="prev" href="/math3-zh-cn/read/a3/small-groups/exercises/"><span class="pager-word">上一页</span> <span class="pager-title">第 12 章的习题</span></a></nav>
+</div>
+<footer class="colophon">
+  <div class="wrap colophon-in">
+    <p class="wordmark small">Math&#8202;<span>3.0</span></p>
+    <p><span data-built="于 {date} 从 math3-handbook {commit} 构建。">从 <a href="https://github.com/tamnd/math3-handbook">math3-handbook</a> 构建。</span> 作者：Duc-Tam Nguyen。</p>
+    <p class="fine">正文与插图：CC BY-NC-SA 4.0。</p>
+  </div>
+</footer>
+</body>
+</html>

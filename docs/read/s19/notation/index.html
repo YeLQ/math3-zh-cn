@@ -1,0 +1,191 @@
+<!doctype html>
+<!--
+  The template of a page of the reader. `mhb site pages` (tamnd/math3-agent)
+  fills each  field and writes the result under site/read/ (and
+  site/vi/read/ for Vietnamese). Pages under site/ are never edited by hand.
+  This file is not deployed.
+
+  Fields: lang, title, description, canonical, alternates (the hreflang
+  links), home, home_label, skip, breadcrumbs_label, breadcrumbs, languages
+  (the links to the other languages), dark, volume_code, volume_title, toc,
+  toc_label, body, pager, footer, byline, licence, edition, font (the
+  regular face to preload), page_class (vol-page on the page of a volume,
+  shelf-page on /read/, else empty).
+-->
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>记号: S19 三角函数: Math 3.0</title>
+<meta name="description" content="记号 本附录列出本卷的符号、含义以及每个符号首次出现的节。 其他符号 符号 含义 章 arccos y y 的反余弦，即 [0, π] 中余弦为 y 的角 11 arcsin y y 的反正弦，即 [-π/2, π/2] 中正弦为 y 的角 11 arctan y y 的反正切，即 (-π/2, π/2) 中正切为 ...">
+<meta name="color-scheme" content="light">
+<meta name="theme-color" content="#ffffff">
+<script src="/math3-zh-cn/js/theme.js?v=633878c387"></script>
+<link rel="canonical" href="https://math3.tamnd.com/zh-cn/read/s19/notation/">
+<link rel="alternate" hreflang="en" href="https://math3.tamnd.com/read/s19/notation/">
+<link rel="alternate" hreflang="zh-CN" href="https://math3.tamnd.com/zh-cn/read/s19/notation/">
+<link rel="alternate" hreflang="x-default" href="https://math3.tamnd.com/read/s19/notation/">
+<link rel="icon" href="/math3-zh-cn/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="/math3-zh-cn/fonts/libertinus-serif-regular.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/math3-zh-cn/katex/katex.css?v=c3f977bb52">
+<link rel="stylesheet" href="/math3-zh-cn/css/math3.css?v=613d522e01">
+<link rel="stylesheet" href="/math3-zh-cn/css/read.css?v=b2f2d30c12">
+<link rel="stylesheet" href="/math3-zh-cn/read/code-a6d4343f.css">
+<link rel="stylesheet" href="/math3-zh-cn/read/covers-10bec3bb.css">
+<script src="/math3-zh-cn/read/build.js?v=e5d7709452" defer></script>
+<script src="/math3-zh-cn/read/nav.js?v=9a3c330c10" defer></script>
+</head>
+<body class="reading ">
+<a class="skip" href="#main">跳到正文</a>
+<header class="masthead">
+  <div class="wrap masthead-in">
+    <a class="wordmark" href="/math3-zh-cn/" aria-label="Math 3.0，首页">Math&#8202;<span>3.0</span></a>
+    <nav aria-label="面包屑导航"><ol class="crumbs"><li><a href="/math3-zh-cn/">首页</a></li><li><a href="/math3-zh-cn/read/">阅读</a></li><li><a href="/math3-zh-cn/read/s19/">S19 三角函数</a></li><li><span aria-current="page">记号</span></li></ol></nav>
+    <nav class="langs" aria-label="语言"><a href="https://math3.tamnd.com/read/s19/notation/" hreflang="en" lang="en">English</a></nav>
+    <button type="button" class="theme-switch" aria-pressed="false" hidden><span class="disc" aria-hidden="true"></span>深色</button>
+  </div>
+</header>
+<div class="wrap page">
+  <nav class="toc" aria-label="目录"><p class="toc-head"><a href="/math3-zh-cn/read/s19/">S19 三角函数</a></p><ol class="toc-list"><li class="toc-front"><a href="/math3-zh-cn/read/s19/s19-how-to-use/">如何使用本书</a></li><li class="toc-front"><a href="/math3-zh-cn/read/s19/s19-how-to-use/#sec-s19-are-you-ready">你准备好了吗？</a></li><li class="toc-front"><a href="/math3-zh-cn/read/s19/s19-for-teachers/">给教师和家长的说明</a></li><li class="toc-chapter"><a href="/math3-zh-cn/read/s19/right-triangles/"><span class="num">1</span> 相似的直角三角形：正弦、余弦与正切</a></li><li class="toc-chapter"><a href="/math3-zh-cn/read/s19/special-angles/"><span class="num">2</span> 特殊角与精确值</a></li><li class="toc-chapter"><a href="/math3-zh-cn/read/s19/heights-distances/"><span class="num">3</span> 高度与距离</a></li><li class="toc-chapter"><a href="/math3-zh-cn/read/s19/sine-cosine-laws/"><span class="num">4</span> 正弦定理与余弦定理</a></li><li class="toc-chapter"><a href="/math3-zh-cn/read/s19/any-angle/"><span class="num">5</span> 绕圆一周：任意大小的角</a></li><li class="toc-chapter"><a href="/math3-zh-cn/read/s19/radians/"><span class="num">6</span> 弧度：用弧度量角</a></li><li class="toc-chapter"><a href="/math3-zh-cn/read/s19/waves/"><span class="num">7</span> 波：正弦与余弦的图象</a></li><li class="toc-chapter"><a href="/math3-zh-cn/read/s19/identities/"><span class="num">8</span> <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mrow><mi>sin</mi><mo>⁡</mo></mrow><mn>2</mn></msup><mi>x</mi><mo>+</mo><msup><mrow><mi>cos</mi><mo>⁡</mo></mrow><mn>2</mn></msup><mi>x</mi><mo>=</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">\sin^2 x + \cos^2 x = 1</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.9552em;vertical-align:-0.0833em;"></span><span class="mop"><span class="mop">sin</span><span class="msupsub"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:0.8719em;"><span style="top:-3.1208em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mtight">2</span></span></span></span></span></span></span></span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mord mathnormal">x</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">+</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="katex-base"><span class="katex-strut" style="height:0.8141em;"></span><span class="mop"><span class="mop">cos</span><span class="msupsub"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:0.8141em;"><span style="top:-3.063em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mtight">2</span></span></span></span></span></span></span></span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mord mathnormal">x</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="katex-base"><span class="katex-strut" style="height:0.6444em;"></span><span class="mord">1</span></span></span></span> 与其他恒等式</a></li><li class="toc-chapter"><a href="/math3-zh-cn/read/s19/addition-formulas/"><span class="num">9</span> 和角公式</a></li><li class="toc-chapter"><a href="/math3-zh-cn/read/s19/double-half-angles/"><span class="num">10</span> 二倍角与半角</a></li><li class="toc-chapter"><a href="/math3-zh-cn/read/s19/inverse-trig/"><span class="num">11</span> 反三角函数</a></li><li class="toc-chapter"><a href="/math3-zh-cn/read/s19/trig-equations/"><span class="num">12</span> 解三角方程</a></li><li class="toc-back"><a href="/math3-zh-cn/read/s19/s19-milestone-check/">附录 A：里程碑检查</a></li><li class="toc-back"><a href="/math3-zh-cn/read/s19/s19-how-to-use/#sec-s19-answers">附录 B：里程碑检查的答案</a></li><li class="toc-back"><a href="/math3-zh-cn/read/s19/s19-after/">附录 C：接下来学什么</a></li><li class="toc-notation"><a href="/math3-zh-cn/read/s19/notation/" aria-current="page">记号</a></li><li class="toc-index"><a href="/math3-zh-cn/read/s19/notation/#index">索引</a></li></ol></nav>
+  <main id="main" class="prose">
+<h1 id="notation">记号</h1>
+<p>本附录列出本卷的符号、含义以及每个符号首次出现的节。</p>
+<h2 id="notation-other">其他符号</h2>
+<table>
+<thead>
+<tr>
+<th class="al-l">符号</th>
+<th class="al-l">含义</th>
+<th class="al-l">章</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td class="al-l"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>arccos</mi><mo>⁡</mo><mi>y</mi></mrow><annotation encoding="application/x-tex">\arccos y</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.625em;vertical-align:-0.1944em;"></span><span class="mop">arccos</span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mord mathnormal" style="margin-right:0.0359em;">y</span></span></span></span></td>
+<td class="al-l"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>y</mi></mrow><annotation encoding="application/x-tex">y</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.625em;vertical-align:-0.1944em;"></span><span class="mord mathnormal" style="margin-right:0.0359em;">y</span></span></span></span> 的反余弦，即 <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="false">[</mo><mn>0</mn><mo separator="true">,</mo><mi>π</mi><mo stretchy="false">]</mo></mrow><annotation encoding="application/x-tex">[0, \pi]</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mopen">[</span><span class="mord">0</span><span class="mpunct">,</span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mord mathnormal" style="margin-right:0.0359em;">π</span><span class="mclose">]</span></span></span></span> 中余弦为 <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>y</mi></mrow><annotation encoding="application/x-tex">y</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.625em;vertical-align:-0.1944em;"></span><span class="mord mathnormal" style="margin-right:0.0359em;">y</span></span></span></span> 的角</td>
+<td class="al-l"><a href="/math3-zh-cn/read/s19/inverse-trig/atr-arcsine/#sec-atr-arccos-arctan">11</a></td>
+</tr>
+<tr>
+<td class="al-l"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>arcsin</mi><mo>⁡</mo><mi>y</mi></mrow><annotation encoding="application/x-tex">\arcsin y</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.8623em;vertical-align:-0.1944em;"></span><span class="mop">arcsin</span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mord mathnormal" style="margin-right:0.0359em;">y</span></span></span></span></td>
+<td class="al-l"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>y</mi></mrow><annotation encoding="application/x-tex">y</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.625em;vertical-align:-0.1944em;"></span><span class="mord mathnormal" style="margin-right:0.0359em;">y</span></span></span></span> 的反正弦，即 <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo fence="true">[</mo><mo>−</mo><mfrac><mi>π</mi><mn>2</mn></mfrac><mo separator="true">,</mo><mfrac><mi>π</mi><mn>2</mn></mfrac><mo fence="true">]</mo></mrow><annotation encoding="application/x-tex">\left[-\frac{\pi}{2}, \frac{\pi}{2}\right]</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:1.2em;vertical-align:-0.35em;"></span><span class="minner"><span class="mopen delimcenter" style="top:0em;"><span class="delimsizing size1">[</span></span><span class="mord">−</span><span class="mord"><span class="mopen nulldelimiter"></span><span class="mfrac"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.6954em;"><span style="top:-2.655em;"><span class="pstrut" style="height:3em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mtight">2</span></span></span></span><span style="top:-3.23em;"><span class="pstrut" style="height:3em;"></span><span class="frac-line" style="border-bottom-width:0.04em;"></span></span><span style="top:-3.394em;"><span class="pstrut" style="height:3em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mathnormal mtight" style="margin-right:0.0359em;">π</span></span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.345em;"><span></span></span></span></span></span><span class="mclose nulldelimiter"></span></span><span class="mpunct">,</span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mord"><span class="mopen nulldelimiter"></span><span class="mfrac"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.6954em;"><span style="top:-2.655em;"><span class="pstrut" style="height:3em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mtight">2</span></span></span></span><span style="top:-3.23em;"><span class="pstrut" style="height:3em;"></span><span class="frac-line" style="border-bottom-width:0.04em;"></span></span><span style="top:-3.394em;"><span class="pstrut" style="height:3em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mathnormal mtight" style="margin-right:0.0359em;">π</span></span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.345em;"><span></span></span></span></span></span><span class="mclose nulldelimiter"></span></span><span class="mclose delimcenter" style="top:0em;"><span class="delimsizing size1">]</span></span></span></span></span></span> 中正弦为 <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>y</mi></mrow><annotation encoding="application/x-tex">y</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.625em;vertical-align:-0.1944em;"></span><span class="mord mathnormal" style="margin-right:0.0359em;">y</span></span></span></span> 的角</td>
+<td class="al-l"><a href="/math3-zh-cn/read/s19/inverse-trig/atr-arcsine/#sec-atr-arcsine">11</a></td>
+</tr>
+<tr>
+<td class="al-l"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>arctan</mi><mo>⁡</mo><mi>y</mi></mrow><annotation encoding="application/x-tex">\arctan y</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.8095em;vertical-align:-0.1944em;"></span><span class="mop">arctan</span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mord mathnormal" style="margin-right:0.0359em;">y</span></span></span></span></td>
+<td class="al-l"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>y</mi></mrow><annotation encoding="application/x-tex">y</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.625em;vertical-align:-0.1944em;"></span><span class="mord mathnormal" style="margin-right:0.0359em;">y</span></span></span></span> 的反正切，即 <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo fence="true">(</mo><mo>−</mo><mfrac><mi>π</mi><mn>2</mn></mfrac><mo separator="true">,</mo><mfrac><mi>π</mi><mn>2</mn></mfrac><mo fence="true">)</mo></mrow><annotation encoding="application/x-tex">\left(-\frac{\pi}{2}, \frac{\pi}{2}\right)</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:1.2em;vertical-align:-0.35em;"></span><span class="minner"><span class="mopen delimcenter" style="top:0em;"><span class="delimsizing size1">(</span></span><span class="mord">−</span><span class="mord"><span class="mopen nulldelimiter"></span><span class="mfrac"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.6954em;"><span style="top:-2.655em;"><span class="pstrut" style="height:3em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mtight">2</span></span></span></span><span style="top:-3.23em;"><span class="pstrut" style="height:3em;"></span><span class="frac-line" style="border-bottom-width:0.04em;"></span></span><span style="top:-3.394em;"><span class="pstrut" style="height:3em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mathnormal mtight" style="margin-right:0.0359em;">π</span></span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.345em;"><span></span></span></span></span></span><span class="mclose nulldelimiter"></span></span><span class="mpunct">,</span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mord"><span class="mopen nulldelimiter"></span><span class="mfrac"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.6954em;"><span style="top:-2.655em;"><span class="pstrut" style="height:3em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mtight">2</span></span></span></span><span style="top:-3.23em;"><span class="pstrut" style="height:3em;"></span><span class="frac-line" style="border-bottom-width:0.04em;"></span></span><span style="top:-3.394em;"><span class="pstrut" style="height:3em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mathnormal mtight" style="margin-right:0.0359em;">π</span></span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.345em;"><span></span></span></span></span></span><span class="mclose nulldelimiter"></span></span><span class="mclose delimcenter" style="top:0em;"><span class="delimsizing size1">)</span></span></span></span></span></span> 中正切为 <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>y</mi></mrow><annotation encoding="application/x-tex">y</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.625em;vertical-align:-0.1944em;"></span><span class="mord mathnormal" style="margin-right:0.0359em;">y</span></span></span></span> 的角</td>
+<td class="al-l"><a href="/math3-zh-cn/read/s19/inverse-trig/atr-arcsine/#sec-atr-arccos-arctan">11</a></td>
+</tr>
+<tr>
+<td class="al-l"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>cos</mi><mo>⁡</mo><mi>A</mi></mrow><annotation encoding="application/x-tex">\cos A</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.6833em;"></span><span class="mop">cos</span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mord mathnormal">A</span></span></span></span></td>
+<td class="al-l">直角三角形锐角的余弦，邻边比斜边</td>
+<td class="al-l"><a href="/math3-zh-cn/read/s19/right-triangles/rtt-sides/#sec-rtt-ratios">1</a></td>
+</tr>
+<tr>
+<td class="al-l"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>cos</mi><mo>⁡</mo><mi>θ</mi></mrow><annotation encoding="application/x-tex">\cos\theta</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.6944em;"></span><span class="mop">cos</span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mord mathnormal" style="margin-right:0.0278em;">θ</span></span></span></span></td>
+<td class="al-l">一个角的余弦，即其在单位圆上的点的 <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>x</mi></mrow><annotation encoding="application/x-tex">x</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.4306em;"></span><span class="mord mathnormal">x</span></span></span></span> 坐标</td>
+<td class="al-l"><a href="/math3-zh-cn/read/s19/any-angle/uci-standard/#sec-uci-unit-circle">5</a></td>
+</tr>
+<tr>
+<td class="al-l"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>sin</mi><mo>⁡</mo><mi>A</mi></mrow><annotation encoding="application/x-tex">\sin A</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.6833em;"></span><span class="mop">sin</span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mord mathnormal">A</span></span></span></span></td>
+<td class="al-l">直角三角形锐角的正弦，对边比斜边</td>
+<td class="al-l"><a href="/math3-zh-cn/read/s19/right-triangles/rtt-sides/#sec-rtt-ratios">1</a></td>
+</tr>
+<tr>
+<td class="al-l"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>sin</mi><mo>⁡</mo><mi>θ</mi></mrow><annotation encoding="application/x-tex">\sin\theta</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.6944em;"></span><span class="mop">sin</span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mord mathnormal" style="margin-right:0.0278em;">θ</span></span></span></span></td>
+<td class="al-l">一个角的正弦，即其在单位圆上的点的 <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>y</mi></mrow><annotation encoding="application/x-tex">y</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.625em;vertical-align:-0.1944em;"></span><span class="mord mathnormal" style="margin-right:0.0359em;">y</span></span></span></span> 坐标</td>
+<td class="al-l"><a href="/math3-zh-cn/read/s19/any-angle/uci-standard/#sec-uci-unit-circle">5</a></td>
+</tr>
+<tr>
+<td class="al-l"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>tan</mi><mo>⁡</mo><mi>A</mi></mrow><annotation encoding="application/x-tex">\tan A</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.6833em;"></span><span class="mop">tan</span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mord mathnormal">A</span></span></span></span></td>
+<td class="al-l">直角三角形锐角的正切，对边比邻边</td>
+<td class="al-l"><a href="/math3-zh-cn/read/s19/right-triangles/rtt-sides/#sec-rtt-ratios">1</a></td>
+</tr>
+<tr>
+<td class="al-l"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>tan</mi><mo>⁡</mo><mi>θ</mi></mrow><annotation encoding="application/x-tex">\tan\theta</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.6944em;"></span><span class="mop">tan</span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mord mathnormal" style="margin-right:0.0278em;">θ</span></span></span></span></td>
+<td class="al-l">一个角的正切，当 <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>cos</mi><mo>⁡</mo><mi>θ</mi><mo mathvariant="normal">≠</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">\cos\theta \ne 0</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.8889em;vertical-align:-0.1944em;"></span><span class="mop">cos</span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mord mathnormal" style="margin-right:0.0278em;">θ</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel"><span class="mrel">≠</span></span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="katex-base"><span class="katex-strut" style="height:0.6444em;"></span><span class="mord">0</span></span></span></span> 时为 <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mfrac><mrow><mi>sin</mi><mo>⁡</mo><mi>θ</mi></mrow><mrow><mi>cos</mi><mo>⁡</mo><mi>θ</mi></mrow></mfrac></mrow><annotation encoding="application/x-tex">\frac{\sin\theta}{\cos\theta}</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:1.2251em;vertical-align:-0.345em;"></span><span class="mord"><span class="mopen nulldelimiter"></span><span class="mfrac"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.8801em;"><span style="top:-2.655em;"><span class="pstrut" style="height:3em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mop mtight"><span class="mtight">c</span><span class="mtight">o</span><span class="mtight">s</span></span><span class="mspace mtight" style="margin-right:0.1952em;"></span><span class="mord mathnormal mtight" style="margin-right:0.0278em;">θ</span></span></span></span><span style="top:-3.23em;"><span class="pstrut" style="height:3em;"></span><span class="frac-line" style="border-bottom-width:0.04em;"></span></span><span style="top:-3.394em;"><span class="pstrut" style="height:3em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mop mtight"><span class="mtight">s</span><span class="mtight">i</span><span class="mtight">n</span></span><span class="mspace mtight" style="margin-right:0.1952em;"></span><span class="mord mathnormal mtight" style="margin-right:0.0278em;">θ</span></span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.345em;"><span></span></span></span></span></span><span class="mclose nulldelimiter"></span></span></span></span></span></td>
+<td class="al-l"><a href="/math3-zh-cn/read/s19/any-angle/uci-standard/#sec-uci-unit-circle">5</a></td>
+</tr>
+</tbody>
+</table>
+<h2 id="index">索引</h2>
+<div class="index">
+<p>每个术语链接到其出现的节。粗体节是术语定义所在处。</p>
+<p><span class="idxletter">符号</span></p>
+<p><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mn>36</mn><mo>∘</mo></msup></mrow><annotation encoding="application/x-tex">36^\circ</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.6741em;"></span><span class="mord">3</span><span class="mord"><span class="mord">6</span><span class="msupsub"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:0.6741em;"><span style="top:-3.063em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mbin mtight">∘</span></span></span></span></span></span></span></span></span></span></span> 的余弦 <strong><a href="/math3-zh-cn/read/s19/double-half-angles/dha-double/#thm-dha-cos36">10.3</a></strong></p>
+<p><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>A</mi><mi>sin</mi><mo>⁡</mo><mi>B</mi><mi>x</mi></mrow><annotation encoding="application/x-tex">A\sin Bx</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.6833em;"></span><span class="mord mathnormal">A</span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mop">sin</span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mord mathnormal" style="margin-right:0.0502em;">B</span><span class="mord mathnormal">x</span></span></span></span> 的振幅与周期 <strong><a href="/math3-zh-cn/read/s19/waves/wav-graphs/#thm-wav-stretch">7.2</a></strong></p>
+<p>一个周期上的正切 <strong><a href="/math3-zh-cn/read/s19/waves/wav-tangent/#thm-wav-tangent">7.4</a></strong></p>
+<p>万能公式 <strong><a href="/math3-zh-cn/read/s19/double-half-angles/dha-double/#idx-64">10.4</a></strong></p>
+<p>三倍角公式 <strong><a href="/math3-zh-cn/read/s19/double-half-angles/dha-double/#idx-61">10.3</a></strong></p>
+<p>三角函数 <strong><a href="/math3-zh-cn/read/s19/radians/rad-radian/#idx-32">6.3</a></strong></p>
+<p>三角恒等式 <strong><a href="/math3-zh-cn/read/s19/identities/idn-pythagorean/#idx-48">8.3</a></strong></p>
+<p>三角方程 <strong><a href="/math3-zh-cn/read/s19/trig-equations/teq-basic/#idx-70">12.1</a></strong></p>
+<p>两波合成一波 <strong><a href="/math3-zh-cn/read/s19/addition-formulas/afm-one-wave/#thm-afm-harmonic">9.4</a></strong></p>
+<p>两直线的夹角 <strong><a href="/math3-zh-cn/read/s19/addition-formulas/afm-difference/#idx-53">9.3</a></strong></p>
+<p>两角和与两角差的正切 <strong><a href="/math3-zh-cn/read/s19/addition-formulas/afm-difference/#thm-afm-tangent">9.3</a></strong></p>
+<p>两角差的余弦 <strong><a href="/math3-zh-cn/read/s19/addition-formulas/afm-difference/#thm-afm-cos-difference">9.1</a></strong></p>
+<p>中线 <strong><a href="/math3-zh-cn/read/s19/waves/wav-graphs/#idx-41">7.3</a></strong></p>
+<p>主值 <strong><a href="/math3-zh-cn/read/s19/inverse-trig/atr-arcsine/#idx-66">11.1</a></strong></p>
+<p>二倍角公式 <strong><a href="/math3-zh-cn/read/s19/double-half-angles/dha-double/#thm-dha-double">10.1</a></strong></p>
+<p>互余角 <strong><a href="/math3-zh-cn/read/s19/inverse-trig/atr-arcsine/#thm-atr-complement">11.3</a></strong></p>
+<p>仰角 <strong><a href="/math3-zh-cn/read/s19/heights-distances/hgt-elevation/#idx-11">3.1</a></strong></p>
+<p>余弦 <strong><a href="/math3-zh-cn/read/s19/right-triangles/rtt-sides/#idx-4">1.2</a></strong>, <strong><a href="/math3-zh-cn/read/s19/any-angle/uci-standard/#idx-24">5.2</a></strong></p>
+<p>余弦定理 <strong><a href="/math3-zh-cn/read/s19/sine-cosine-laws/law-obtuse/#thm-law-cosines">4.3</a></strong></p>
+<p>俯角 <strong><a href="/math3-zh-cn/read/s19/heights-distances/hgt-elevation/#idx-12">3.1</a></strong></p>
+<p>倾斜角 <strong><a href="/math3-zh-cn/read/s19/any-angle/uci-coordinates/#idx-29">5.4</a></strong></p>
+<p>公共比等于直径 <strong><a href="/math3-zh-cn/read/s19/sine-cosine-laws/law-obtuse/#thm-law-sines-circle">4.2</a></strong></p>
+<p>勾股恒等式 <strong><a href="/math3-zh-cn/read/s19/identities/idn-pythagorean/#thm-idn-pythagorean">8.1</a></strong></p>
+<p>半角公式 <strong><a href="/math3-zh-cn/read/s19/double-half-angles/dha-double/#thm-dha-half">10.2</a></strong></p>
+<p>单位圆 <strong><a href="/math3-zh-cn/read/s19/any-angle/uci-standard/#idx-23">5.2</a></strong></p>
+<p>参考角 <strong><a href="/math3-zh-cn/read/s19/any-angle/uci-standard/#idx-28">5.3</a></strong></p>
+<p>反余弦 <strong><a href="/math3-zh-cn/read/s19/inverse-trig/atr-arcsine/#idx-67">11.2</a></strong></p>
+<p>反正切之和 <strong><a href="/math3-zh-cn/read/s19/inverse-trig/atr-sums/#thm-atr-arctan-sum">11.4</a></strong></p>
+<p>反正弦 <strong><a href="/math3-zh-cn/read/s19/inverse-trig/atr-arcsine/#idx-65">11.1</a></strong></p>
+<p>周期 <strong><a href="/math3-zh-cn/read/s19/waves/wav-graphs/#idx-36">7.1</a></strong></p>
+<p>周期函数 <strong><a href="/math3-zh-cn/read/s19/waves/wav-graphs/#idx-35">7.1</a></strong></p>
+<p>和角公式 <strong><a href="/math3-zh-cn/read/s19/addition-formulas/afm-difference/#thm-afm-addition">9.2</a></strong></p>
+<p>多解情形 <strong><a href="/math3-zh-cn/read/s19/sine-cosine-laws/law-solving/#idx-20">4.4</a></strong></p>
+<p>对称法则 <strong><a href="/math3-zh-cn/read/s19/any-angle/uci-standard/#thm-uci-symmetry">5.3</a></strong></p>
+<p>对边 <strong><a href="/math3-zh-cn/read/s19/right-triangles/rtt-sides/#idx-0">1.1</a></strong></p>
+<p>小角近似 <strong><a href="/math3-zh-cn/read/s19/radians/rad-small/#idx-34">6.4</a></strong></p>
+<p>弧度 <strong><a href="/math3-zh-cn/read/s19/radians/rad-radian/#idx-30">6.1</a></strong></p>
+<p>振幅 <strong><a href="/math3-zh-cn/read/s19/waves/wav-graphs/#idx-38">7.2</a></strong></p>
+<p>方位角 <strong><a href="/math3-zh-cn/read/s19/heights-distances/hgt-elevation/#idx-13">3.3</a></strong></p>
+<p>方程 <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>sin</mi><mo>⁡</mo><mi>x</mi><mo>=</mo><mi>a</mi></mrow><annotation encoding="application/x-tex">\sin x = a</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.6679em;"></span><span class="mop">sin</span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mord mathnormal">x</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="katex-base"><span class="katex-strut" style="height:0.4306em;"></span><span class="mord mathnormal">a</span></span></span></span> 的全部解 <strong><a href="/math3-zh-cn/read/s19/trig-equations/teq-basic/#thm-teq-sine">12.1</a></strong></p>
+<p>标准位置 <strong><a href="/math3-zh-cn/read/s19/any-angle/uci-standard/#idx-21">5.1</a></strong></p>
+<p>正切 <strong><a href="/math3-zh-cn/read/s19/right-triangles/rtt-sides/#idx-5">1.2</a></strong>, <strong><a href="/math3-zh-cn/read/s19/any-angle/uci-standard/#idx-26">5.2</a></strong></p>
+<p>正切的渐近线 <strong><a href="/math3-zh-cn/read/s19/waves/wav-tangent/#thm-wav-asymptote">7.4</a></strong></p>
+<p>正弦 <strong><a href="/math3-zh-cn/read/s19/right-triangles/rtt-sides/#idx-3">1.2</a></strong>, <strong><a href="/math3-zh-cn/read/s19/any-angle/uci-standard/#idx-25">5.2</a></strong></p>
+<p>正弦、角与正切 <strong><a href="/math3-zh-cn/read/s19/radians/rad-small/#thm-rad-squeeze">6.4</a></strong></p>
+<p>正弦与余弦的周期 <strong><a href="/math3-zh-cn/read/s19/waves/wav-graphs/#thm-wav-period">7.1</a></strong></p>
+<p>正弦型曲线 <strong><a href="/math3-zh-cn/read/s19/waves/wav-graphs/#idx-40">7.3</a></strong></p>
+<p>正弦型曲线的各个部分 <strong><a href="/math3-zh-cn/read/s19/waves/wav-graphs/#thm-wav-sinusoid">7.3</a></strong></p>
+<p>正弦定理 <strong><a href="/math3-zh-cn/read/s19/sine-cosine-laws/law-obtuse/#thm-law-sines">4.2</a></strong></p>
+<p>比值只依赖于角 <strong><a href="/math3-zh-cn/read/s19/right-triangles/rtt-sides/#thm-rtt-ratios">1.1</a></strong></p>
+<p>特殊角 <strong><a href="/math3-zh-cn/read/s19/special-angles/spa-values/#idx-7">2.1</a></strong></p>
+<p>由 <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>t</mi></mrow><annotation encoding="application/x-tex">t</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.6151em;"></span><span class="mord mathnormal">t</span></span></span></span> 求正弦和余弦 <strong><a href="/math3-zh-cn/read/s19/double-half-angles/dha-double/#thm-dha-t">10.4</a></strong></p>
+<p>直线与平面的夹角 <strong><a href="/math3-zh-cn/read/s19/heights-distances/hgt-space/#idx-14">3.4</a></strong></p>
+<p>相位平移 <strong><a href="/math3-zh-cn/read/s19/waves/wav-graphs/#idx-42">7.3</a></strong></p>
+<p>精确值 <strong><a href="/math3-zh-cn/read/s19/special-angles/spa-values/#idx-8">2.2</a></strong></p>
+<p>终边相同的角 <strong><a href="/math3-zh-cn/read/s19/any-angle/uci-standard/#idx-22">5.1</a></strong></p>
+<p>角速度 <strong><a href="/math3-zh-cn/read/s19/radians/rad-radian/#idx-31">6.2</a></strong></p>
+<p>解三角形 <strong><a href="/math3-zh-cn/read/s19/right-triangles/rtt-solve/#idx-6">1.4</a></strong></p>
+<p>辅助角形式 <strong><a href="/math3-zh-cn/read/s19/addition-formulas/afm-one-wave/#idx-55">9.4</a></strong></p>
+<p>通解 <strong><a href="/math3-zh-cn/read/s19/trig-equations/teq-basic/#idx-72">12.1</a></strong></p>
+<p>邻边 <strong><a href="/math3-zh-cn/read/s19/right-triangles/rtt-sides/#idx-1">1.1</a></strong></p>
+<p>降幂公式 <strong><a href="/math3-zh-cn/read/s19/double-half-angles/dha-double/#idx-58">10.2</a></strong></p>
+<p>黄金三角形 <strong><a href="/math3-zh-cn/read/s19/special-angles/spa-golden/#idx-9">2.4</a></strong></p>
+<p>黄金三角形的底边 <strong><a href="/math3-zh-cn/read/s19/special-angles/spa-golden/#thm-spa-golden">2.4</a></strong></p>
+</div>
+
+  </main>
+  <nav class="pager" aria-label="上一页和下一页"><a class="prev" rel="prev" href="/math3-zh-cn/read/s19/s19-after/"><span class="pager-word">上一页</span> <span class="pager-title">附录 C：接下来学什么</span></a></nav>
+</div>
+<footer class="colophon">
+  <div class="wrap colophon-in">
+    <p class="wordmark small">Math&#8202;<span>3.0</span></p>
+    <p><span data-built="于 {date} 从 math3-handbook {commit} 构建。">从 <a href="https://github.com/tamnd/math3-handbook">math3-handbook</a> 构建。</span> 作者：Duc-Tam Nguyen。</p>
+    <p class="fine">正文与插图：CC BY-NC-SA 4.0。</p>
+  </div>
+</footer>
+</body>
+</html>

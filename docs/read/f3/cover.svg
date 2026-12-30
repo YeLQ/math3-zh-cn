@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 1000" width="700" height="1000">
+<!-- The cover of F3 Set Theory, drawn by mhb/cover.py of tamnd/math3-agent from content/F3-set-theory/volume.yaml. -->
+<rect width="700" height="1000" fill="#17283E"/>
+<g stroke-linecap="round" stroke-linejoin="round">
+<circle cx="350" cy="370" r="238" fill="none" stroke="#515C69" stroke-width="2"/>
+<circle cx="435" cy="370" r="165" fill="none" stroke="#A1A5A5" stroke-width="2.4"/>
+<circle cx="265" cy="370" r="165" fill="none" stroke="#A1A5A5" stroke-width="2.4"/>
+<circle cx="350" cy="370" r="11" fill="#E9C46A"/>
+</g>
+</svg>

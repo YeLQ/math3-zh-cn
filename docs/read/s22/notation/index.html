@@ -1,0 +1,306 @@
+<!doctype html>
+<!--
+  The template of a page of the reader. `mhb site pages` (tamnd/math3-agent)
+  fills each  field and writes the result under site/read/ (and
+  site/vi/read/ for Vietnamese). Pages under site/ are never edited by hand.
+  This file is not deployed.
+
+  Fields: lang, title, description, canonical, alternates (the hreflang
+  links), home, home_label, skip, breadcrumbs_label, breadcrumbs, languages
+  (the links to the other languages), dark, volume_code, volume_title, toc,
+  toc_label, body, pager, footer, byline, licence, edition, font (the
+  regular face to preload), page_class (vol-page on the page of a volume,
+  shelf-page on /read/, else empty).
+-->
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>记号: S22 统计学: Math 3.0</title>
+<meta name="description" content="记号 本附录列出本卷的符号、含义以及每个符号首次出现的节。 拉丁字母 符号 含义 章 eᵢ 点 (xᵢ, yᵢ) 的残差 7 H₀ 检验的原假设 10 Hₐ 检验的备择假设 10 p̂ 样本比例，样本中具有某种特征的成员所占的比例 8 r 一列数对的相关系数 6 s 样本标准差，除数为 n - 1 3 SE(T) ...">
+<meta name="color-scheme" content="light">
+<meta name="theme-color" content="#ffffff">
+<script src="/math3-zh-cn/js/theme.js?v=633878c387"></script>
+<link rel="canonical" href="https://math3.tamnd.com/zh-cn/read/s22/notation/">
+<link rel="alternate" hreflang="en" href="https://math3.tamnd.com/read/s22/notation/">
+<link rel="alternate" hreflang="zh-CN" href="https://math3.tamnd.com/zh-cn/read/s22/notation/">
+<link rel="alternate" hreflang="x-default" href="https://math3.tamnd.com/read/s22/notation/">
+<link rel="icon" href="/math3-zh-cn/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="/math3-zh-cn/fonts/libertinus-serif-regular.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/math3-zh-cn/katex/katex.css?v=c3f977bb52">
+<link rel="stylesheet" href="/math3-zh-cn/css/math3.css?v=613d522e01">
+<link rel="stylesheet" href="/math3-zh-cn/css/read.css?v=b2f2d30c12">
+<link rel="stylesheet" href="/math3-zh-cn/read/code-a6d4343f.css">
+<link rel="stylesheet" href="/math3-zh-cn/read/covers-53988cd2.css">
+<script src="/math3-zh-cn/read/build.js?v=e5d7709452" defer></script>
+<script src="/math3-zh-cn/read/nav.js?v=9a3c330c10" defer></script>
+</head>
+<body class="reading ">
+<a class="skip" href="#main">跳到正文</a>
+<header class="masthead">
+  <div class="wrap masthead-in">
+    <a class="wordmark" href="/math3-zh-cn/" aria-label="Math 3.0，首页">Math&#8202;<span>3.0</span></a>
+    <nav aria-label="面包屑导航"><ol class="crumbs"><li><a href="/math3-zh-cn/">首页</a></li><li><a href="/math3-zh-cn/read/">阅读</a></li><li><a href="/math3-zh-cn/read/s22/">S22 统计学</a></li><li><span aria-current="page">记号</span></li></ol></nav>
+    <nav class="langs" aria-label="语言"><a href="https://math3.tamnd.com/read/s22/notation/" hreflang="en" lang="en">English</a></nav>
+    <button type="button" class="theme-switch" aria-pressed="false" hidden><span class="disc" aria-hidden="true"></span>深色</button>
+  </div>
+</header>
+<div class="wrap page">
+  <nav class="toc" aria-label="目录"><p class="toc-head"><a href="/math3-zh-cn/read/s22/">S22 统计学</a></p><ol class="toc-list"><li class="toc-front"><a href="/math3-zh-cn/read/s22/s22-how-to-use/">如何使用本书</a></li><li class="toc-front"><a href="/math3-zh-cn/read/s22/s22-how-to-use/#sec-s22-are-you-ready">你准备好了吗？</a></li><li class="toc-front"><a href="/math3-zh-cn/read/s22/s22-for-teachers/">给教师和家长的说明</a></li><li class="toc-chapter"><a href="/math3-zh-cn/read/s22/studies-experiments/"><span class="num">1</span> 问的是谁？研究与试验</a></li><li class="toc-chapter"><a href="/math3-zh-cn/read/s22/distributions/"><span class="num">2</span> 描述一个分布</a></li><li class="toc-chapter"><a href="/math3-zh-cn/read/s22/standard-deviation/"><span class="num">3</span> 标准差</a></li><li class="toc-chapter"><a href="/math3-zh-cn/read/s22/normal-curve/"><span class="num">4</span> 正态曲线</a></li><li class="toc-chapter"><a href="/math3-zh-cn/read/s22/z-scores/"><span class="num">5</span> z 分数与百分位数</a></li><li class="toc-chapter"><a href="/math3-zh-cn/read/s22/correlation/"><span class="num">6</span> 相关</a></li><li class="toc-chapter"><a href="/math3-zh-cn/read/s22/least-squares-line/"><span class="num">7</span> 最小二乘直线</a></li><li class="toc-chapter"><a href="/math3-zh-cn/read/s22/sampling-distributions/"><span class="num">8</span> 样本在变：抽样分布</a></li><li class="toc-chapter"><a href="/math3-zh-cn/read/s22/confidence-intervals/"><span class="num">9</span> 我们有多大把握？置信区间</a></li><li class="toc-chapter"><a href="/math3-zh-cn/read/s22/significance-tests/"><span class="num">10</span> 这是偶然吗？显著性检验</a></li><li class="toc-chapter"><a href="/math3-zh-cn/read/s22/mistakes/"><span class="num">11</span> 统计中的谬误</a></li><li class="toc-back"><a href="/math3-zh-cn/read/s22/s22-milestone-check/">附录 A：里程碑检查</a></li><li class="toc-back"><a href="/math3-zh-cn/read/s22/s22-how-to-use/#sec-s22-answers">附录 B：里程碑检查的答案</a></li><li class="toc-back"><a href="/math3-zh-cn/read/s22/s22-after/">附录 C：接下来去哪里</a></li><li class="toc-notation"><a href="/math3-zh-cn/read/s22/notation/" aria-current="page">记号</a></li><li class="toc-index"><a href="/math3-zh-cn/read/s22/notation/#index">索引</a></li></ol></nav>
+  <main id="main" class="prose">
+<h1 id="notation">记号</h1>
+<p>本附录列出本卷的符号、含义以及每个符号首次出现的节。</p>
+<h2 id="notation-latin">拉丁字母</h2>
+<table>
+<thead>
+<tr>
+<th class="al-l">符号</th>
+<th class="al-l">含义</th>
+<th class="al-l">章</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td class="al-l"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>e</mi><mi>i</mi></msub></mrow><annotation encoding="application/x-tex">e_i</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.5806em;vertical-align:-0.15em;"></span><span class="mord"><span class="mord mathnormal">e</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.3117em;"><span style="top:-2.55em;margin-left:0em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mathnormal mtight">i</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span></span></span></span></td>
+<td class="al-l">点 <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="false">(</mo><msub><mi>x</mi><mi>i</mi></msub><mo separator="true">,</mo><msub><mi>y</mi><mi>i</mi></msub><mo stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">(x_i, y_i)</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mopen">(</span><span class="mord"><span class="mord mathnormal">x</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.3117em;"><span style="top:-2.55em;margin-left:0em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mathnormal mtight">i</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span><span class="mpunct">,</span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mord"><span class="mord mathnormal" style="margin-right:0.0359em;">y</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.3117em;"><span style="top:-2.55em;margin-left:-0.0359em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mathnormal mtight">i</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span><span class="mclose">)</span></span></span></span> 的残差</td>
+<td class="al-l"><a href="/math3-zh-cn/read/s22/least-squares-line/lsl-residuals/#sec-lsl-residuals">7</a></td>
+</tr>
+<tr>
+<td class="al-l"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>H</mi><mn>0</mn></msub></mrow><annotation encoding="application/x-tex">H_0</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.8333em;vertical-align:-0.15em;"></span><span class="mord"><span class="mord mathnormal" style="margin-right:0.0813em;">H</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.3011em;"><span style="top:-2.55em;margin-left:-0.0813em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mtight">0</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span></span></span></span></td>
+<td class="al-l">检验的原假设</td>
+<td class="al-l"><a href="/math3-zh-cn/read/s22/significance-tests/tst-hypotheses/#sec-tst-hypotheses">10</a></td>
+</tr>
+<tr>
+<td class="al-l"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>H</mi><mi>a</mi></msub></mrow><annotation encoding="application/x-tex">H_a</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.8333em;vertical-align:-0.15em;"></span><span class="mord"><span class="mord mathnormal" style="margin-right:0.0813em;">H</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.1514em;"><span style="top:-2.55em;margin-left:-0.0813em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mathnormal mtight">a</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span></span></span></span></td>
+<td class="al-l">检验的备择假设</td>
+<td class="al-l"><a href="/math3-zh-cn/read/s22/significance-tests/tst-hypotheses/#sec-tst-hypotheses">10</a></td>
+</tr>
+<tr>
+<td class="al-l"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mover accent="true"><mi>p</mi><mo>^</mo></mover></mrow><annotation encoding="application/x-tex">\hat{p}</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.8889em;vertical-align:-0.1944em;"></span><span class="mord katex-accent"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.6944em;"><span style="top:-3em;"><span class="pstrut" style="height:3em;"></span><span class="mord mathnormal">p</span></span><span style="top:-3em;"><span class="pstrut" style="height:3em;"></span><span class="accent-body" style="left:-0.1667em;"><span class="mord">^</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.1944em;"><span></span></span></span></span></span></span></span></span></td>
+<td class="al-l">样本比例，样本中具有某种特征的成员所占的比例</td>
+<td class="al-l"><a href="/math3-zh-cn/read/s22/sampling-distributions/sdi-parameter/#sec-sdi-parameter">8</a></td>
+</tr>
+<tr>
+<td class="al-l"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>r</mi></mrow><annotation encoding="application/x-tex">r</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.4306em;"></span><span class="mord mathnormal" style="margin-right:0.0278em;">r</span></span></span></span></td>
+<td class="al-l">一列数对的相关系数</td>
+<td class="al-l"><a href="/math3-zh-cn/read/s22/correlation/crr-association/#sec-crr-coefficient">6</a></td>
+</tr>
+<tr>
+<td class="al-l"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>s</mi></mrow><annotation encoding="application/x-tex">s</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.4306em;"></span><span class="mord mathnormal">s</span></span></span></span></td>
+<td class="al-l">样本标准差，除数为 <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>n</mi><mo>−</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">n - 1</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.6667em;vertical-align:-0.0833em;"></span><span class="mord mathnormal">n</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">−</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="katex-base"><span class="katex-strut" style="height:0.6444em;"></span><span class="mord">1</span></span></span></span></td>
+<td class="al-l"><a href="/math3-zh-cn/read/s22/standard-deviation/sdv-chebyshev/#sec-sdv-sample">3</a></td>
+</tr>
+<tr>
+<td class="al-l"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi mathvariant="normal">SE</mi><mo>⁡</mo><mo stretchy="false">(</mo><mi>T</mi><mo stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">\operatorname{SE}(T)</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mop"><span class="mord mathrm">SE</span></span><span class="mopen">(</span><span class="mord mathnormal" style="margin-right:0.1389em;">T</span><span class="mclose">)</span></span></span></span></td>
+<td class="al-l">统计量 <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>T</mi></mrow><annotation encoding="application/x-tex">T</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.6833em;"></span><span class="mord mathnormal" style="margin-right:0.1389em;">T</span></span></span></span> 的标准误，即其抽样分布的标准差</td>
+<td class="al-l"><a href="/math3-zh-cn/read/s22/sampling-distributions/sdi-parameter/#sec-sdi-proportion">8</a></td>
+</tr>
+<tr>
+<td class="al-l"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mi>t</mi><mo lspace="0em" rspace="0em">∗</mo></msup></mrow><annotation encoding="application/x-tex">t^{*}</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.6887em;"></span><span class="mord"><span class="mord mathnormal">t</span><span class="msupsub"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:0.6887em;"><span style="top:-3.063em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mtight">∗</span></span></span></span></span></span></span></span></span></span></span></span></td>
+<td class="al-l">水平 <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>C</mi></mrow><annotation encoding="application/x-tex">C</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.6833em;"></span><span class="mord mathnormal" style="margin-right:0.0715em;">C</span></span></span></span> 的 <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>t</mi></mrow><annotation encoding="application/x-tex">t</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.6151em;"></span><span class="mord mathnormal">t</span></span></span></span> 分布的临界值</td>
+<td class="al-l"><a href="/math3-zh-cn/read/s22/confidence-intervals/cfi-mean/#sec-cfi-mean">9</a></td>
+</tr>
+<tr>
+<td class="al-l"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mover accent="true"><mi>x</mi><mo>ˉ</mo></mover></mrow><annotation encoding="application/x-tex">\bar{x}</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.5678em;"></span><span class="mord katex-accent"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:0.5678em;"><span style="top:-3em;"><span class="pstrut" style="height:3em;"></span><span class="mord mathnormal">x</span></span><span style="top:-3em;"><span class="pstrut" style="height:3em;"></span><span class="accent-body" style="left:-0.2222em;"><span class="mord">ˉ</span></span></span></span></span></span></span></span></span></span></td>
+<td class="al-l">一列数 <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>x</mi><mn>1</mn></msub><mo separator="true">,</mo><mo>…</mo><mo separator="true">,</mo><msub><mi>x</mi><mi>n</mi></msub></mrow><annotation encoding="application/x-tex">x_1, \ldots, x_n</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.625em;vertical-align:-0.1944em;"></span><span class="mord"><span class="mord mathnormal">x</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.3011em;"><span style="top:-2.55em;margin-left:0em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mtight">1</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span><span class="mpunct">,</span><span class="mspace" style="margin-right:0.1667em;"></span><span class="minner">…</span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mpunct">,</span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mord"><span class="mord mathnormal">x</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.1514em;"><span style="top:-2.55em;margin-left:0em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mathnormal mtight">n</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span></span></span></span> 的平均数</td>
+<td class="al-l"><a href="/math3-zh-cn/read/s22/distributions/dst-variables/#sec-dst-mean">2</a></td>
+</tr>
+<tr>
+<td class="al-l"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>x</mi><mrow><mo stretchy="false">(</mo><mi>i</mi><mo stretchy="false">)</mo></mrow></msub></mrow><annotation encoding="application/x-tex">x_{(i)}</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.7858em;vertical-align:-0.3552em;"></span><span class="mord"><span class="mord mathnormal">x</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.3448em;"><span style="top:-2.5198em;margin-left:0em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mopen mtight">(</span><span class="mord mathnormal mtight">i</span><span class="mclose mtight">)</span></span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.3552em;"><span></span></span></span></span></span></span></span></span></span></td>
+<td class="al-l">有序列表中位于第 <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>i</mi></mrow><annotation encoding="application/x-tex">i</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.6595em;"></span><span class="mord mathnormal">i</span></span></span></span> 个位置的数值</td>
+<td class="al-l"><a href="/math3-zh-cn/read/s22/z-scores/zsc-checking/#sec-zsc-checking">5</a></td>
+</tr>
+<tr>
+<td class="al-l"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mover accent="true"><mi>y</mi><mo>^</mo></mover></mrow><annotation encoding="application/x-tex">\hat{y}</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.8889em;vertical-align:-0.1944em;"></span><span class="mord katex-accent"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.6944em;"><span style="top:-3em;"><span class="pstrut" style="height:3em;"></span><span class="mord mathnormal" style="margin-right:0.0359em;">y</span></span><span style="top:-3em;"><span class="pstrut" style="height:3em;"></span><span class="accent-body" style="left:-0.1944em;"><span class="mord">^</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.1944em;"><span></span></span></span></span></span></span></span></span></td>
+<td class="al-l">直线所预测的 <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>y</mi></mrow><annotation encoding="application/x-tex">y</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.625em;vertical-align:-0.1944em;"></span><span class="mord mathnormal" style="margin-right:0.0359em;">y</span></span></span></span> 值</td>
+<td class="al-l"><a href="/math3-zh-cn/read/s22/least-squares-line/lsl-residuals/#sec-lsl-residuals">7</a></td>
+</tr>
+<tr>
+<td class="al-l"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>z</mi></mrow><annotation encoding="application/x-tex">z</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.4306em;"></span><span class="mord mathnormal" style="margin-right:0.044em;">z</span></span></span></span></td>
+<td class="al-l">一个数值的 z 分数</td>
+<td class="al-l"><a href="/math3-zh-cn/read/s22/z-scores/zsc-scores/#sec-zsc-scores">5</a></td>
+</tr>
+<tr>
+<td class="al-l"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>z</mi><mi>p</mi></msub></mrow><annotation encoding="application/x-tex">z_p</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.7167em;vertical-align:-0.2861em;"></span><span class="mord"><span class="mord mathnormal" style="margin-right:0.044em;">z</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.1514em;"><span style="top:-2.55em;margin-left:-0.044em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mathnormal mtight">p</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.2861em;"><span></span></span></span></span></span></span></span></span></span></td>
+<td class="al-l">标准正态曲线的第 <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>p</mi></mrow><annotation encoding="application/x-tex">p</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.625em;vertical-align:-0.1944em;"></span><span class="mord mathnormal">p</span></span></span></span> 百分位数</td>
+<td class="al-l"><a href="/math3-zh-cn/read/s22/z-scores/zsc-scores/#sec-zsc-percentiles">5</a></td>
+</tr>
+<tr>
+<td class="al-l"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mi>z</mi><mo lspace="0em" rspace="0em">∗</mo></msup></mrow><annotation encoding="application/x-tex">z^{*}</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.6887em;"></span><span class="mord"><span class="mord mathnormal" style="margin-right:0.044em;">z</span><span class="msupsub"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:0.6887em;"><span style="top:-3.063em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mtight">∗</span></span></span></span></span></span></span></span></span></span></span></span></td>
+<td class="al-l">水平 <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>C</mi></mrow><annotation encoding="application/x-tex">C</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.6833em;"></span><span class="mord mathnormal" style="margin-right:0.0715em;">C</span></span></span></span> 的临界值，在标准正态曲线下其相反数与它本身之间的面积为 <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>C</mi></mrow><annotation encoding="application/x-tex">C</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.6833em;"></span><span class="mord mathnormal" style="margin-right:0.0715em;">C</span></span></span></span></td>
+<td class="al-l"><a href="/math3-zh-cn/read/s22/confidence-intervals/cfi-estimate/#sec-cfi-meaning">9</a></td>
+</tr>
+</tbody>
+</table>
+<h2 id="notation-greek">希腊字母</h2>
+<table>
+<thead>
+<tr>
+<th class="al-l">符号</th>
+<th class="al-l">含义</th>
+<th class="al-l">章</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td class="al-l"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>α</mi></mrow><annotation encoding="application/x-tex">\alpha</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.4306em;"></span><span class="mord mathnormal" style="margin-right:0.0037em;">α</span></span></span></span></td>
+<td class="al-l">检验的显著性水平</td>
+<td class="al-l"><a href="/math3-zh-cn/read/s22/significance-tests/tst-hypotheses/#sec-tst-pvalue">10</a></td>
+</tr>
+<tr>
+<td class="al-l"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>μ</mi></mrow><annotation encoding="application/x-tex">\mu</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.625em;vertical-align:-0.1944em;"></span><span class="mord mathnormal">μ</span></span></span></span></td>
+<td class="al-l">作为整个总体的一列数的平均数</td>
+<td class="al-l"><a href="/math3-zh-cn/read/s22/standard-deviation/sdv-rms/#sec-sdv-sd">3</a></td>
+</tr>
+<tr>
+<td class="al-l"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>μ</mi></mrow><annotation encoding="application/x-tex">\mu</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.625em;vertical-align:-0.1944em;"></span><span class="mord mathnormal">μ</span></span></span></span></td>
+<td class="al-l">正态曲线的平均数</td>
+<td class="al-l"><a href="/math3-zh-cn/read/s22/normal-curve/nor-any/#sec-nor-any">4</a></td>
+</tr>
+<tr>
+<td class="al-l"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>σ</mi></mrow><annotation encoding="application/x-tex">\sigma</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.4306em;"></span><span class="mord mathnormal" style="margin-right:0.0359em;">σ</span></span></span></span></td>
+<td class="al-l">一列数的标准差，除数为 <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>n</mi></mrow><annotation encoding="application/x-tex">n</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.4306em;"></span><span class="mord mathnormal">n</span></span></span></span></td>
+<td class="al-l"><a href="/math3-zh-cn/read/s22/standard-deviation/sdv-rms/#sec-sdv-sd">3</a></td>
+</tr>
+<tr>
+<td class="al-l"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>σ</mi></mrow><annotation encoding="application/x-tex">\sigma</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.4306em;"></span><span class="mord mathnormal" style="margin-right:0.0359em;">σ</span></span></span></span></td>
+<td class="al-l">正态曲线的标准差</td>
+<td class="al-l"><a href="/math3-zh-cn/read/s22/normal-curve/nor-any/#sec-nor-any">4</a></td>
+</tr>
+<tr>
+<td class="al-l"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>σ</mi><mi>e</mi></msub></mrow><annotation encoding="application/x-tex">\sigma_e</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.5806em;vertical-align:-0.15em;"></span><span class="mord"><span class="mord mathnormal" style="margin-right:0.0359em;">σ</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.1514em;"><span style="top:-2.55em;margin-left:-0.0359em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mathnormal mtight">e</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span></span></span></span></td>
+<td class="al-l">残差的标准差</td>
+<td class="al-l"><a href="/math3-zh-cn/read/s22/least-squares-line/lsl-fit/#sec-lsl-fit">7</a></td>
+</tr>
+<tr>
+<td class="al-l"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>σ</mi><mi>x</mi></msub></mrow><annotation encoding="application/x-tex">\sigma_x</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.5806em;vertical-align:-0.15em;"></span><span class="mord"><span class="mord mathnormal" style="margin-right:0.0359em;">σ</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.1514em;"><span style="top:-2.55em;margin-left:-0.0359em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mathnormal mtight">x</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span></span></span></span></td>
+<td class="al-l">数对中 <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>x</mi></mrow><annotation encoding="application/x-tex">x</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.4306em;"></span><span class="mord mathnormal">x</span></span></span></span> 值的标准差</td>
+<td class="al-l"><a href="/math3-zh-cn/read/s22/correlation/crr-association/#sec-crr-association">6</a></td>
+</tr>
+<tr>
+<td class="al-l"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi mathvariant="normal">Φ</mi><mo stretchy="false">(</mo><mi>z</mi><mo stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">\Phi(z)</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mord">Φ</span><span class="mopen">(</span><span class="mord mathnormal" style="margin-right:0.044em;">z</span><span class="mclose">)</span></span></span></span></td>
+<td class="al-l">标准正态曲线下 <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>z</mi></mrow><annotation encoding="application/x-tex">z</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.4306em;"></span><span class="mord mathnormal" style="margin-right:0.044em;">z</span></span></span></span> 左侧的面积</td>
+<td class="al-l"><a href="/math3-zh-cn/read/s22/normal-curve/nor-density/#sec-nor-areas">4</a></td>
+</tr>
+<tr>
+<td class="al-l"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>φ</mi><mo stretchy="false">(</mo><mi>z</mi><mo stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">\varphi(z)</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mord mathnormal">φ</span><span class="mopen">(</span><span class="mord mathnormal" style="margin-right:0.044em;">z</span><span class="mclose">)</span></span></span></span></td>
+<td class="al-l">标准正态曲线在 <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>z</mi></mrow><annotation encoding="application/x-tex">z</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.4306em;"></span><span class="mord mathnormal" style="margin-right:0.044em;">z</span></span></span></span> 处的高度</td>
+<td class="al-l"><a href="/math3-zh-cn/read/s22/normal-curve/nor-density/#sec-nor-standard">4</a></td>
+</tr>
+</tbody>
+</table>
+<h2 id="index">索引</h2>
+<div class="index">
+<p>每个术语链接到其出现的节。粗体节是术语定义所在处。</p>
+<p><span class="idxletter">符号</span></p>
+<p>一列数的切比雪夫不等式 <strong><a href="/math3-zh-cn/read/s22/standard-deviation/sdv-chebyshev/#thm-sdv-chebyshev">3.4</a></strong></p>
+<p>一列数的平均数 <strong><a href="/math3-zh-cn/read/s22/distributions/dst-variables/#idx-17">2.4</a></strong></p>
+<p>一列数的方差 <strong><a href="/math3-zh-cn/read/s22/standard-deviation/sdv-rms/#idx-22">3.2</a></strong></p>
+<p>一列数的标准差 <strong><a href="/math3-zh-cn/read/s22/standard-deviation/sdv-rms/#idx-23">3.2</a></strong></p>
+<p>中心极限定理 <strong><a href="/math3-zh-cn/read/s22/sampling-distributions/sdi-clt/#idx-63">8.5</a></strong></p>
+<p>临界值 <strong><a href="/math3-zh-cn/read/s22/confidence-intervals/cfi-estimate/#idx-70">9.3</a></strong></p>
+<p>事后归因谬误 <strong><a href="/math3-zh-cn/read/s22/mistakes/mis-graphs/#idx-91">11.3</a></strong></p>
+<p>偏差 <strong><a href="/math3-zh-cn/read/s22/distributions/dst-variables/#idx-18">2.4</a></strong></p>
+<p>决定系数 <strong><a href="/math3-zh-cn/read/s22/least-squares-line/lsl-fit/#idx-53">7.4</a></strong></p>
+<p>分层样本 <strong><a href="/math3-zh-cn/read/s22/studies-experiments/sty-population/#idx-4">1.2</a></strong></p>
+<p>分布 <strong><a href="/math3-zh-cn/read/s22/distributions/dst-variables/#idx-13">2.1</a></strong></p>
+<p>加权平均数 <strong><a href="/math3-zh-cn/read/s22/distributions/dst-variables/#idx-19">2.4</a></strong></p>
+<p>区间覆盖参数 <strong><a href="/math3-zh-cn/read/s22/confidence-intervals/cfi-estimate/#thm-cfi-cover">9.2</a></strong></p>
+<p>单侧检验 <strong><a href="/math3-zh-cn/read/s22/significance-tests/tst-hypotheses/#idx-82">10.3</a></strong></p>
+<p>单峰 <strong><a href="/math3-zh-cn/read/s22/distributions/dst-variables/#idx-15">2.3</a></strong></p>
+<p>原假设 <strong><a href="/math3-zh-cn/read/s22/significance-tests/tst-hypotheses/#idx-75">10.1</a></strong></p>
+<p>参数 <strong><a href="/math3-zh-cn/read/s22/studies-experiments/sty-population/#idx-0">1.1</a></strong></p>
+<p>双侧检验 <strong><a href="/math3-zh-cn/read/s22/significance-tests/tst-hypotheses/#idx-83">10.3</a></strong></p>
+<p>双峰 <strong><a href="/math3-zh-cn/read/s22/distributions/dst-variables/#idx-16">2.3</a></strong></p>
+<p>双盲试验 <strong><a href="/math3-zh-cn/read/s22/studies-experiments/sty-observational/#idx-12">1.5</a></strong></p>
+<p>和的方差 <strong><a href="/math3-zh-cn/read/s22/sampling-distributions/sdi-parameter/#thm-sdi-variance-sum">8.3</a></strong></p>
+<p>回归效应 <strong><a href="/math3-zh-cn/read/s22/least-squares-line/lsl-residuals/#idx-51">7.3</a></strong></p>
+<p>均方根 <strong><a href="/math3-zh-cn/read/s22/standard-deviation/sdv-rms/#idx-21">3.1</a></strong></p>
+<p>备择假设 <strong><a href="/math3-zh-cn/read/s22/significance-tests/tst-hypotheses/#idx-76">10.1</a></strong></p>
+<p>外推 <strong><a href="/math3-zh-cn/read/s22/least-squares-line/lsl-fit/#idx-55">7.5</a></strong></p>
+<p>安慰剂 <strong><a href="/math3-zh-cn/read/s22/studies-experiments/sty-observational/#idx-11">1.5</a></strong></p>
+<p>密度刻度 <strong><a href="/math3-zh-cn/read/s22/distributions/dst-variables/#idx-14">2.2</a></strong></p>
+<p>密度曲线 <strong><a href="/math3-zh-cn/read/s22/normal-curve/nor-density/#idx-26">4.1</a></strong></p>
+<p>密度曲线的中位数 <strong><a href="/math3-zh-cn/read/s22/normal-curve/nor-density/#idx-27">4.1</a></strong></p>
+<p>差的离散程度 <strong><a href="/math3-zh-cn/read/s22/confidence-intervals/cfi-mean/#thm-cfi-difference">9.6</a></strong></p>
+<p>强影响点 <strong><a href="/math3-zh-cn/read/s22/correlation/crr-limits/#idx-45">6.4</a></strong></p>
+<p>截断坐标轴 <strong><a href="/math3-zh-cn/read/s22/mistakes/mis-graphs/#idx-88">11.1</a></strong></p>
+<p>抽样分布 <strong><a href="/math3-zh-cn/read/s22/sampling-distributions/sdi-parameter/#idx-57">8.2</a></strong></p>
+<p>抽样框 <strong><a href="/math3-zh-cn/read/s22/studies-experiments/sty-population/#idx-3">1.2</a></strong></p>
+<p>无偏估计 <strong><a href="/math3-zh-cn/read/s22/confidence-intervals/cfi-estimate/#idx-65">9.1</a></strong></p>
+<p>无应答偏倚 <strong><a href="/math3-zh-cn/read/s22/studies-experiments/sty-population/#idx-6">1.3</a></strong></p>
+<p>显著性水平 <strong><a href="/math3-zh-cn/read/s22/significance-tests/tst-hypotheses/#idx-79">10.2</a></strong></p>
+<p>最小二乘直线 <strong><a href="/math3-zh-cn/read/s22/least-squares-line/lsl-residuals/#thm-lsl-line">7.2</a></strong></p>
+<p>最小二乘直线的残差 <strong><a href="/math3-zh-cn/read/s22/least-squares-line/lsl-fit/#thm-lsl-residuals">7.4</a></strong></p>
+<p>标准正态曲线 <strong><a href="/math3-zh-cn/read/s22/normal-curve/nor-density/#idx-28">4.2</a></strong></p>
+<p>标准正态曲线的形状 <strong><a href="/math3-zh-cn/read/s22/normal-curve/nor-density/#thm-nor-shape">4.2</a></strong></p>
+<p>标准正态表 <strong><a href="/math3-zh-cn/read/s22/normal-curve/nor-density/#idx-30">4.3</a></strong></p>
+<p>标准误 <strong><a href="/math3-zh-cn/read/s22/sampling-distributions/sdi-parameter/#idx-61">8.3</a></strong></p>
+<p>样本容量 <strong><a href="/math3-zh-cn/read/s22/confidence-intervals/cfi-estimate/#thm-cfi-size">9.4</a></strong></p>
+<p>样本平均数的中心与离散程度 <strong><a href="/math3-zh-cn/read/s22/sampling-distributions/sdi-parameter/#thm-sdi-mean">8.4</a></strong></p>
+<p>样本标准差 <strong><a href="/math3-zh-cn/read/s22/standard-deviation/sdv-chebyshev/#idx-25">3.5</a></strong></p>
+<p>样本比例 <strong><a href="/math3-zh-cn/read/s22/sampling-distributions/sdi-parameter/#idx-56">8.1</a></strong></p>
+<p>样本比例的中心与离散程度 <strong><a href="/math3-zh-cn/read/s22/sampling-distributions/sdi-parameter/#thm-sdi-proportion">8.3</a></strong></p>
+<p>检验与区间一致 <strong><a href="/math3-zh-cn/read/s22/significance-tests/tst-hypotheses/#thm-tst-duality">10.4</a></strong></p>
+<p>检验功效 <strong><a href="/math3-zh-cn/read/s22/significance-tests/tst-errors/#idx-87">10.5</a></strong></p>
+<p>检验统计量 <strong><a href="/math3-zh-cn/read/s22/significance-tests/tst-hypotheses/#idx-77">10.1</a></strong></p>
+<p>正关联 <strong><a href="/math3-zh-cn/read/s22/correlation/crr-association/#idx-40">6.1</a></strong></p>
+<p>正态曲线 <strong><a href="/math3-zh-cn/read/s22/normal-curve/nor-any/#idx-31">4.4</a></strong></p>
+<p>正态曲线的百分位数 <strong><a href="/math3-zh-cn/read/s22/z-scores/zsc-scores/#idx-38">5.4</a></strong></p>
+<p>正态百分位图 <strong><a href="/math3-zh-cn/read/s22/z-scores/zsc-checking/#idx-39">5.5</a></strong></p>
+<p>残差 <strong><a href="/math3-zh-cn/read/s22/least-squares-line/lsl-residuals/#idx-47">7.1</a></strong></p>
+<p>残差图 <strong><a href="/math3-zh-cn/read/s22/least-squares-line/lsl-fit/#idx-54">7.4</a></strong></p>
+<p>残差平方和 <strong><a href="/math3-zh-cn/read/s22/least-squares-line/lsl-residuals/#idx-48">7.1</a></strong></p>
+<p>每条正态曲线都来自标准正态曲线 <strong><a href="/math3-zh-cn/read/s22/normal-curve/nor-any/#thm-nor-any">4.4</a></strong></p>
+<p>混杂变量 <strong><a href="/math3-zh-cn/read/s22/studies-experiments/sty-observational/#idx-9">1.4</a></strong></p>
+<p>独立随机变量 <strong><a href="/math3-zh-cn/read/s22/sampling-distributions/sdi-parameter/#idx-58">8.3</a></strong></p>
+<p>生态相关 <strong><a href="/math3-zh-cn/read/s22/correlation/crr-limits/#idx-46">6.4</a></strong></p>
+<p>百分位数 <strong><a href="/math3-zh-cn/read/s22/z-scores/zsc-scores/#idx-37">5.4</a></strong></p>
+<p>百分点 <strong><a href="/math3-zh-cn/read/s22/studies-experiments/sty-population/#idx-7">1.3</a></strong></p>
+<p>百分等级 <strong><a href="/math3-zh-cn/read/s22/z-scores/zsc-scores/#idx-36">5.4</a></strong></p>
+<p>相关系数 <strong><a href="/math3-zh-cn/read/s22/correlation/crr-association/#idx-42">6.2</a></strong></p>
+<p>稳健 <strong><a href="/math3-zh-cn/read/s22/distributions/dst-centre/#idx-20">2.5</a></strong></p>
+<p>第一类错误 <strong><a href="/math3-zh-cn/read/s22/significance-tests/tst-errors/#idx-85">10.5</a></strong></p>
+<p>第二类错误 <strong><a href="/math3-zh-cn/read/s22/significance-tests/tst-errors/#idx-86">10.5</a></strong></p>
+<p>简单随机样本 <strong><a href="/math3-zh-cn/read/s22/studies-experiments/sty-population/#idx-2">1.2</a></strong></p>
+<p>统计显著 <strong><a href="/math3-zh-cn/read/s22/significance-tests/tst-hypotheses/#idx-80">10.2</a></strong></p>
+<p>统计量 <strong><a href="/math3-zh-cn/read/s22/studies-experiments/sty-population/#idx-1">1.1</a></strong></p>
+<p>置信区间 <strong><a href="/math3-zh-cn/read/s22/confidence-intervals/cfi-estimate/#idx-68">9.2</a></strong></p>
+<p>置信水平 <strong><a href="/math3-zh-cn/read/s22/confidence-intervals/cfi-estimate/#idx-69">9.2</a></strong></p>
+<p>自由度 <strong><a href="/math3-zh-cn/read/s22/confidence-intervals/cfi-mean/#idx-72">9.5</a></strong></p>
+<p>观察性研究 <strong><a href="/math3-zh-cn/read/s22/studies-experiments/sty-observational/#idx-8">1.4</a></strong></p>
+<p>误差范围 <strong><a href="/math3-zh-cn/read/s22/confidence-intervals/cfi-estimate/#idx-64">9.1</a></strong></p>
+<p>象形图 <strong><a href="/math3-zh-cn/read/s22/mistakes/mis-graphs/#idx-89">11.1</a></strong></p>
+<p>负关联 <strong><a href="/math3-zh-cn/read/s22/correlation/crr-association/#idx-41">6.1</a></strong></p>
+<p>辛普森悖论 <strong><a href="/math3-zh-cn/read/s22/mistakes/mis-graphs/#idx-90">11.2</a></strong></p>
+<p>连续性修正 <strong><a href="/math3-zh-cn/read/s22/normal-curve/nor-any/#idx-34">4.5</a></strong></p>
+<p>选择偏倚 <strong><a href="/math3-zh-cn/read/s22/studies-experiments/sty-population/#idx-5">1.3</a></strong></p>
+<p>邦费罗尼校正 <strong><a href="/math3-zh-cn/read/s22/mistakes/mis-pvalue/#idx-92">11.4</a></strong></p>
+<p>随机对照试验 <strong><a href="/math3-zh-cn/read/s22/studies-experiments/sty-observational/#idx-10">1.5</a></strong></p>
+<p>68-95-99.7 法则 <strong><a href="/math3-zh-cn/read/s22/normal-curve/nor-any/#idx-33">4.4</a></strong></p>
+<p><span class="idxletter">N</span></p>
+<p>除数 n - 1 <strong><a href="/math3-zh-cn/read/s22/confidence-intervals/cfi-estimate/#thm-cfi-variance-unbiased">9.1</a></strong></p>
+<p><span class="idxletter">P</span></p>
+<p>p 值 <strong><a href="/math3-zh-cn/read/s22/significance-tests/tst-hypotheses/#idx-78">10.2</a></strong></p>
+<p><span class="idxletter">R</span></p>
+<p>r 介于 -1 与 1 之间 <strong><a href="/math3-zh-cn/read/s22/correlation/crr-association/#thm-crr-range">6.3</a></strong></p>
+<p>当且仅当点位于一条直线上时 r = 1 或 r = -1 <strong><a href="/math3-zh-cn/read/s22/correlation/crr-association/#thm-crr-line">6.3</a></strong></p>
+<p><span class="idxletter">T</span></p>
+<p>t 分布 <strong><a href="/math3-zh-cn/read/s22/confidence-intervals/cfi-mean/#idx-73">9.5</a></strong></p>
+<p><span class="idxletter">Z</span></p>
+<p>z 分数 <strong><a href="/math3-zh-cn/read/s22/z-scores/zsc-scores/#idx-35">5.1</a></strong></p>
+<p>原假设下的 z 统计量 <strong><a href="/math3-zh-cn/read/s22/significance-tests/tst-hypotheses/#thm-tst-z-normal">10.3</a></strong></p>
+</div>
+
+  </main>
+  <nav class="pager" aria-label="上一页和下一页"><a class="prev" rel="prev" href="/math3-zh-cn/read/s22/s22-after/"><span class="pager-word">上一页</span> <span class="pager-title">附录 C：接下来去哪里</span></a></nav>
+</div>
+<footer class="colophon">
+  <div class="wrap colophon-in">
+    <p class="wordmark small">Math&#8202;<span>3.0</span></p>
+    <p><span data-built="于 {date} 从 math3-handbook {commit} 构建。">从 <a href="https://github.com/tamnd/math3-handbook">math3-handbook</a> 构建。</span> 作者：Duc-Tam Nguyen。</p>
+    <p class="fine">正文与插图：CC BY-NC-SA 4.0。</p>
+  </div>
+</footer>
+</body>
+</html>

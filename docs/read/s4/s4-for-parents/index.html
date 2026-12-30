@@ -1,0 +1,94 @@
+<!doctype html>
+<!--
+  The template of a page of the reader. `mhb site pages` (tamnd/math3-agent)
+  fills each  field and writes the result under site/read/ (and
+  site/vi/read/ for Vietnamese). Pages under site/ are never edited by hand.
+  This file is not deployed.
+
+  Fields: lang, title, description, canonical, alternates (the hreflang
+  links), home, home_label, skip, breadcrumbs_label, breadcrumbs, languages
+  (the links to the other languages), dark, volume_code, volume_title, toc,
+  toc_label, body, pager, footer, byline, licence, edition, font (the
+  regular face to preload), page_class (vol-page on the page of a volume,
+  shelf-page on /read/, else empty).
+-->
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>给家长和教师的说明: S4 大数: Math 3.0</title>
+<meta name="description" content="给家长和教师的说明 本书面向小学三、四年级的儿童，也面向任何想从头重新学习非负整数和竖式方法的成年人。它承接《加法与减法》（Adding and Subtracting，S2）和《乘法与除法》（Multiplying and ...">
+<meta name="color-scheme" content="light">
+<meta name="theme-color" content="#ffffff">
+<script src="/math3-zh-cn/js/theme.js?v=633878c387"></script>
+<link rel="canonical" href="https://math3.tamnd.com/zh-cn/read/s4/s4-for-parents/">
+<link rel="alternate" hreflang="en" href="https://math3.tamnd.com/read/s4/s4-for-parents/">
+<link rel="alternate" hreflang="zh-CN" href="https://math3.tamnd.com/zh-cn/read/s4/s4-for-parents/">
+<link rel="alternate" hreflang="x-default" href="https://math3.tamnd.com/read/s4/s4-for-parents/">
+<link rel="icon" href="/math3-zh-cn/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="/math3-zh-cn/fonts/libertinus-serif-regular.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/math3-zh-cn/katex/katex.css?v=c3f977bb52">
+<link rel="stylesheet" href="/math3-zh-cn/css/math3.css?v=613d522e01">
+<link rel="stylesheet" href="/math3-zh-cn/css/read.css?v=b2f2d30c12">
+<link rel="stylesheet" href="/math3-zh-cn/read/code-a6d4343f.css">
+<link rel="stylesheet" href="/math3-zh-cn/read/covers-b16c4a22.css">
+<script src="/math3-zh-cn/read/build.js?v=e5d7709452" defer></script>
+<script src="/math3-zh-cn/read/nav.js?v=9a3c330c10" defer></script>
+</head>
+<body class="reading ">
+<a class="skip" href="#main">跳到正文</a>
+<header class="masthead">
+  <div class="wrap masthead-in">
+    <a class="wordmark" href="/math3-zh-cn/" aria-label="Math 3.0，首页">Math&#8202;<span>3.0</span></a>
+    <nav aria-label="面包屑导航"><ol class="crumbs"><li><a href="/math3-zh-cn/">首页</a></li><li><a href="/math3-zh-cn/read/">阅读</a></li><li><a href="/math3-zh-cn/read/s4/">S4 大数</a></li><li><span aria-current="page">给家长和教师的说明</span></li></ol></nav>
+    <nav class="langs" aria-label="语言"><a href="https://math3.tamnd.com/read/s4/s4-for-parents/" hreflang="en" lang="en">English</a></nav>
+    <button type="button" class="theme-switch" aria-pressed="false" hidden><span class="disc" aria-hidden="true"></span>深色</button>
+  </div>
+</header>
+<div class="wrap page">
+  <nav class="toc" aria-label="目录"><p class="toc-head"><a href="/math3-zh-cn/read/s4/">S4 大数</a></p><ol class="toc-list"><li class="toc-front"><a href="/math3-zh-cn/read/s4/s4-how-to-use/">如何使用本书</a></li><li class="toc-front"><a href="/math3-zh-cn/read/s4/s4-how-to-use/#sec-s4-are-you-ready">准备好了吗？</a></li><li class="toc-front"><a href="/math3-zh-cn/read/s4/s4-for-parents/" aria-current="page">给家长和教师的说明</a></li><li class="toc-chapter"><a href="/math3-zh-cn/read/s4/thousand-and-million/"><span class="num">1</span> 一千有多大？一百万有多大？</a></li><li class="toc-chapter"><a href="/math3-zh-cn/read/s4/reading-big-numbers/"><span class="num">2</span> 分级读写大数</a></li><li class="toc-chapter"><a href="/math3-zh-cn/read/s4/rounding-big-numbers/"><span class="num">3</span> 大约有多少？四舍五入</a></li><li class="toc-chapter"><a href="/math3-zh-cn/read/s4/multiply-by-ten/"><span class="num">4</span> 乘 10、100 和 1000</a></li><li class="toc-chapter"><a href="/math3-zh-cn/read/s4/long-multiplication/"><span class="num">5</span> 竖式乘法</a></li><li class="toc-chapter"><a href="/math3-zh-cn/read/s4/long-division/"><span class="num">6</span> 竖式除法</a></li><li class="toc-chapter"><a href="/math3-zh-cn/read/s4/which-comes-first/"><span class="num">7</span> 先算什么？运算顺序</a></li><li class="toc-chapter"><a href="/math3-zh-cn/read/s4/factors-and-multiples/"><span class="num">8</span> 因数和倍数</a></li><li class="toc-chapter"><a href="/math3-zh-cn/read/s4/prime-numbers/"><span class="num">9</span> 质数：无法分解的数</a></li><li class="toc-chapter"><a href="/math3-zh-cn/read/s4/kilograms-litres-kilometres/"><span class="num">10</span> 千克、升和千米</a></li><li class="toc-chapter"><a href="/math3-zh-cn/read/s4/estimate-then-compute/"><span class="num">11</span> 先估计，再计算</a></li><li class="toc-back"><a href="/math3-zh-cn/read/s4/s4-milestone-check/">附录 A：里程碑检测</a></li><li class="toc-back"><a href="/math3-zh-cn/read/s4/s4-how-to-use/#sec-s4-answers">附录 B：测试答案</a></li><li class="toc-index"><a href="/math3-zh-cn/read/s4/index/">索引</a></li></ol></nav>
+  <main id="main" class="prose">
+<h1 id="sec-s4-for-parents">给家长和教师的说明</h1>
+<p>本书面向小学三、四年级的儿童，也面向任何想从头重新学习非负整数和竖式方法的成年人。它承接《加法与减法》（Adding and Subtracting，S2）和《乘法与除法》（Multiplying and Dividing，S3）。从本书开始，孩子可以自己独立阅读正文：句子很短，每页都有问题，答案就在书里。成年人仍然能提供很多帮助，比如请孩子讲解一幅图，以及陪孩子玩其中的游戏。</p>
+<h2>本书教什么</h2>
+<p>本书有一个核心思想：数位。每个数位的值都是它右边数位的 10 倍，所以数位依次是 1、10、100、1000，依此类推。书中的每种方法都源于这一思想，并且本书为每一步给出理由。一本为教师编写的、系统讲述非负整数及其方法的著作也采用同样的做法 [<a href="#ref-front-s4-for-parents-wu2011">Wu 2011</a>]。</p>
+<p>第 1 章到第 3 章把数扩展到一百万甚至更大。孩子会看到一千和一百万有多大，学会按数字分组读一个较长的数，并比较大数、对大数四舍五入。第 2 章还展示了中文和日文中四位一组的做法，这样孩子用哪种系统都能读出一个数。</p>
+<p>第 4 章到第 6 章讲竖式方法。乘 10 就是把每个数字向左移一位。竖式乘法把一个数按数位拆分，再把各部分相加。竖式除法先分百位，再分十位，再分个位，并把余下的部分换算成下一个较低的数位。</p>
+<p>第 7 章给出运算顺序，使 <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>5</mn><mo>+</mo><mn>3</mn><mo>×</mo><mn>4</mn></mrow><annotation encoding="application/x-tex">5 + 3 \times 4</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.7278em;vertical-align:-0.0833em;"></span><span class="mord">5</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">+</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="katex-base"><span class="katex-strut" style="height:0.7278em;vertical-align:-0.0833em;"></span><span class="mord">3</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">×</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="katex-base"><span class="katex-strut" style="height:0.6444em;"></span><span class="mord">4</span></span></span></span> 有唯一的含义。第 8 章和第 9 章深入数的内部：因数、倍数和质数，质数除了 1 和它本身没有别的因数。第 10 章用大数来测量：1 km 是 1000 m，1 kg 是 1000 g，1 L 是 1000 mL。第 11 章把所有内容综合起来：先估计，再计算，然后检查答案是否接近估计值。</p>
+<p>到最后，孩子能读、写、四舍五入并比较一百万以内乃至更大的任意非负整数，并能用竖式方法计算非负整数的乘法和除法。这就是本书的里程碑。</p>
+<h3>三种常见的困难</h3>
+<p>这三种错误在儿童和成年人中都很常见。它们并不表示学习者能力弱。每一章都有一篇标题为“给家长”的说明，告诉你本章的目标、常见错误以及怎样帮助孩子。</p>
+<h4>商中出现零</h4>
+<p>许多学习者会算出 <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>816</mn><mo>÷</mo><mn>8</mn><mo>=</mo><mn>12</mn></mrow><annotation encoding="application/x-tex">816 \div 8 = 12</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.7278em;vertical-align:-0.0833em;"></span><span class="mord">816</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">÷</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="katex-base"><span class="katex-strut" style="height:0.6444em;"></span><span class="mord">8</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="katex-base"><span class="katex-strut" style="height:0.6444em;"></span><span class="mord">12</span></span></span></span>。他们用 8 个百除以 8 得到 1 个百，再用 16 个一除以 8 得到 2。他们忘了十位。那里有 1 个十，把 1 个十平均分成 8 份，每份分到 0 个十，还剩 1 个十。所以答案是 102。第 6 章要求为每个数位都在商中写一个数字，即使这个数字是 0。快速估算也有帮助：<span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>816</mn><mo>÷</mo><mn>8</mn></mrow><annotation encoding="application/x-tex">816 \div 8</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.7278em;vertical-align:-0.0833em;"></span><span class="mord">816</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">÷</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="katex-base"><span class="katex-strut" style="height:0.6444em;"></span><span class="mord">8</span></span></span></span> 大约是 <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>800</mn><mo>÷</mo><mn>8</mn><mo>=</mo><mn>100</mn></mrow><annotation encoding="application/x-tex">800 \div 8 = 100</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.7278em;vertical-align:-0.0833em;"></span><span class="mord">800</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">÷</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="katex-base"><span class="katex-strut" style="height:0.6444em;"></span><span class="mord">8</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="katex-base"><span class="katex-strut" style="height:0.6444em;"></span><span class="mord">100</span></span></span></span>，所以 12 太小了。</p>
+<h4>部分积写错了位置</h4>
+<p>在 <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>46</mn><mo>×</mo><mn>25</mn></mrow><annotation encoding="application/x-tex">46 \times 25</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.7278em;vertical-align:-0.0833em;"></span><span class="mord">46</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">×</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="katex-base"><span class="katex-strut" style="height:0.6444em;"></span><span class="mord">25</span></span></span></span> 中，25 里的 2 表示 2 个十。所以竖式乘法的第二行是 <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>46</mn><mo>×</mo><mn>20</mn><mo>=</mo><mn>920</mn></mrow><annotation encoding="application/x-tex">46 \times 20 = 920</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.7278em;vertical-align:-0.0833em;"></span><span class="mord">46</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">×</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="katex-base"><span class="katex-strut" style="height:0.6444em;"></span><span class="mord">20</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="katex-base"><span class="katex-strut" style="height:0.6444em;"></span><span class="mord">920</span></span></span></span>，而不是 <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>46</mn><mo>×</mo><mn>2</mn><mo>=</mo><mn>92</mn></mrow><annotation encoding="application/x-tex">46 \times 2 = 92</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.7278em;vertical-align:-0.0833em;"></span><span class="mord">46</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">×</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="katex-base"><span class="katex-strut" style="height:0.6444em;"></span><span class="mord">2</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="katex-base"><span class="katex-strut" style="height:0.6444em;"></span><span class="mord">92</span></span></span></span>。忘记这一点的孩子会把 92 写在 230 下面，相加得到 322。一项针对中国和美国教师的研究发现，美国许多教师只把这一步当作“数字该写在哪里”的规则来讲解 [<a href="#ref-front-s4-for-parents-ma1999">Ma 1999</a>]。第 5 章把积的各部分表示为长方形的各部分，让孩子看到 0 为什么在那里。</p>
+<h4>对以 5 结尾的数四舍五入</h4>
+<p>把 4350 四舍五入到最接近的百，它该归到哪里？它正好在 4300 和 4400 中间。本书沿用 S2 的规则：正好在中间的数向上舍入，所以 4350 四舍五入为 4400。孩子常常看错数位，或者连续舍入两次：先把 4349 舍入为 4350，再舍入为 4400。第 3 章借助数线进行四舍五入，孩子能看到 4349 更接近 4300。</p>
+<h3>怎样帮助孩子</h3>
+<ul>
+<li>多问“你怎么知道的？”，少问“这对吗？”。能解释一幅图的孩子，比只给出一个数字的孩子学到的更多。</li>
+<li>一起找大数：你所在城镇的人口、一条河的长度、一座山的高度。一组一组地大声读出来。</li>
+<li>计算之前先猜一猜。问：“大约是多少？”猜测能发现竖式方法中的大多数错误。</li>
+<li>让孩子在方格纸上书写，每格一个数字，这样数位就能对齐。</li>
+<li>一开始一起做“自我检查”的问题。尝试之后再对答案。</li>
+<li>游戏多玩几次。每一轮都会有新的数字可以练习。</li>
+</ul>
+<p>每章末尾的说明给出了这些思想的来源，以及一些提供更多活动的书目。如果成年人想了解竖式方法背后的数学，[<a href="#ref-front-s4-for-parents-wu2011">Wu 2011</a>] 是一本很好的指南。</p>
+<h2 id="works-s4-for-parents">参考文献</h2>
+<div class="mhbrefs">
+<p><span id="ref-front-s4-for-parents-wu2011"></span>Hung-Hsi Wu. <em>Understanding Numbers in Elementary School Mathematics</em>. American Mathematical Society, 2011. 面向教师。第1部分细致地建立自然数、位值与四则运算，并且从一开始就使用数轴。.</p>
+<p><span id="ref-front-s4-for-parents-ma1999"></span>Liping Ma. <em>Knowing and Teaching Elementary Mathematics: Teachers’ Understanding of Fundamental Mathematics in China and the United States</em>. Lawrence Erlbaum Associates, 1999. 面向教师。第 1 章比较中国与美国的教师如何教退位减法，以及“拆十”为什么有效。.</p>
+</div>
+<p class="page-src"><a href="https://github.com/tamnd/math3-handbook/blob/main/i18n/zh-cn/S4-big-numbers/00-front/03-s4-for-parents.md">本页源文件</a></p>
+  </main>
+  <nav class="pager" aria-label="上一页和下一页"><a class="prev" rel="prev" href="/math3-zh-cn/read/s4/s4-how-to-use/"><span class="pager-word">上一页</span> <span class="pager-title">如何使用本书</span></a><a class="next" rel="next" href="/math3-zh-cn/read/s4/thousand-and-million/"><span class="pager-word">下一页</span> <span class="pager-title"><span class="num">1</span> 一千有多大？一百万有多大？</span></a></nav>
+</div>
+<footer class="colophon">
+  <div class="wrap colophon-in">
+    <p class="wordmark small">Math&#8202;<span>3.0</span></p>
+    <p><span data-built="于 {date} 从 math3-handbook {commit} 构建。">从 <a href="https://github.com/tamnd/math3-handbook">math3-handbook</a> 构建。</span> 作者：Duc-Tam Nguyen。</p>
+    <p class="fine">正文与插图：CC BY-NC-SA 4.0。</p>
+  </div>
+</footer>
+</body>
+</html>
