@@ -100,6 +100,8 @@ Duc-Tam Nguyen 的 [Math 3.0](https://math3.tamnd.com/) 系列教材中译本（
 
 欢迎通过 [GitHub Issues](https://github.com/YeLQ/math3-zh-cn/issues) 提出修改意见（译误、错字、排版、链接失效等）。已处理的修订记录见 [errata.md](errata.md)；英文原书本身的问题可反馈至上游 [tamnd/math3-handbook Issues](https://github.com/tamnd/math3-handbook/issues)。
 
+每个书页底部另设评论区（[giscus](https://giscus.app)，数据挂在本仓库 GitHub Discussions）：可用 GitHub 账号就这一页留言；评论里可直接写数学公式（`$...$` 行内，`$$...$$` 独立成行）。
+
 ## 维护
 
 - 本 README 由 `math3-source/gen_readme.py` 自动生成；新增卷后重新运行即可同时给出 PDF 与 EPUB 链接。
