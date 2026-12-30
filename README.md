@@ -1,6 +1,6 @@
 # Math 3.0 中文译本
 
-Duc-Tam Nguyen 的 [Math 3.0](https://math3.tamnd.com/) 系列教材中译本（译者：[叶卢庆](https://github.com/YeLQ)），逐步更新。欢迎通过 [Issues](https://github.com/YeLQ/math3-zh-cn/issues) 提出修改意见。
+Duc-Tam Nguyen 的 [Math 3.0](https://math3.tamnd.com/) 系列教材中译本（译者：[叶卢庆](https://github.com/YeLQ)），逐步更新。欢迎在每页底部评论区写下读书感悟或指正，或通过 [Issues](https://github.com/YeLQ/math3-zh-cn/issues) 提出修改意见。
 
 - 原作者：Duc-Tam Nguyen（Math 3.0，内容源码：[tamnd/math3-handbook](https://github.com/tamnd/math3-handbook)）
 - 译本基于原书版本：v0.1.54（2026-12-24 发布）
@@ -18,7 +18,7 @@ Duc-Tam Nguyen 的 [Math 3.0](https://math3.tamnd.com/) 系列教材中译本（
 使用 [Math 3.0](https://math3.tamnd.com/) 官方工具 `mhb site pages` 生成的中文网页版（与官方站点同一套阅读器，KaTeX 排版、深浅色切换、目录与检索）：
 
 - 在线阅读入口：[https://yelq.github.io/math3-zh-cn/](https://yelq.github.io/math3-zh-cn/)
-- 已收录：S 系列 S1–S24、F 系列 F1、A 系列 A1–A3、N 系列 N1–N4、T 系列 T1、D 系列 D1–D2、P 系列 P1；每册首页提供 PDF / EPUB 下载按钮，页面无草稿提示
+- 已收录：S 系列 S1–S24、F 系列 F1、A 系列 A1–A3、N 系列 N1–N4、T 系列 T1、D 系列 D1–D2、P 系列 P1；每册首页提供 PDF / EPUB 下载按钮，页面无草稿提示；每个书页底部有评论区（giscus + GitHub Discussions）
 
 ## 目录
 
@@ -96,11 +96,13 @@ Duc-Tam Nguyen 的 [Math 3.0](https://math3.tamnd.com/) 系列教材中译本（
 |---|---|---|---|
 | P1 | 概率论 | [P1-probability-0.1.54-zh-cn.pdf](https://github.com/YeLQ/math3-zh-cn/releases/latest/download/P1-probability-0.1.54-zh-cn.pdf) | [P1-probability-0.1.54-zh-cn.epub](https://github.com/YeLQ/math3-zh-cn/releases/latest/download/P1-probability-0.1.54-zh-cn.epub) |
 
-## 反馈与勘误
+## 评论、反馈与共读
 
-欢迎通过 [GitHub Issues](https://github.com/YeLQ/math3-zh-cn/issues) 提出修改意见（译误、错字、排版、链接失效等）。已处理的修订记录见 [errata.md](errata.md)；英文原书本身的问题可反馈至上游 [tamnd/math3-handbook Issues](https://github.com/tamnd/math3-handbook/issues)。
+**每个书页底部都设有评论区**（[giscus](https://giscus.app)，数据存于本仓库 GitHub Discussions）：用 GitHub 账号即可就这一页留言。欢迎指出译误、错字、排版或链接失效；**也欢迎写下你的读书感悟**——任何与这一页数学有关的心得：一个直观解释、另一种证明、一个例子、一处疑问、一句联想，都可以写进评论。评论里可直接写数学公式（`$...$` 行内，`$$...$$` 独立成行）。
 
-每个书页底部另设评论区（[giscus](https://giscus.app)，数据挂在本仓库 GitHub Discussions）：可用 GitHub 账号就这一页留言；评论里可直接写数学公式（`$...$` 行内，`$$...$$` 独立成行）。
+希望这些留言汇成一处「共读一本书」的讨论氛围：同一页的读者彼此答疑、补充、切磋。欢迎积极评论。
+
+较长的修改意见也可以走 [GitHub Issues](https://github.com/YeLQ/math3-zh-cn/issues)；已处理的修订记录见 [errata.md](errata.md)；英文原书本身的问题可反馈至上游 [tamnd/math3-handbook Issues](https://github.com/tamnd/math3-handbook/issues)。
 
 ## 维护
 
