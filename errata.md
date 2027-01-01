@@ -137,3 +137,15 @@
 - **N1** `06-intervals/02-int-roots-fixed-points.md:7`："For large negative x, x³ is negative and again larger than the rest" 表述不严（应为绝对值大于其余各项之和）；中文已按数学含义译为「其绝对值同样大于其余各项之和」。
 - **A1** `13-svd/solutions.md:21`："so no column of V is needed: both belong to positive singular values" 中 both 指代不清（指 V 的两个列），中文忠实保留。
 - **N1** `05-continuity/06-cont-gallery.md:29`："Near any a other than these seven, all values are below ε" 对 q=5 的点 T=1/5 恰等于 ε，用词略宽；中文照译。
+
+## 2027-01-01 新译五卷审校优化（Qwen 4 Max）
+
+本轮对新译的五卷 A4、A5、A6、N3、N5（均由 DeepSeek V4 Pro 于 2027-01-01 初译）逐本全量通读审校：改通顺不通的中文、纠正误译、统一术语与体例、把参考文献英文评语中的人名统一为中文。每卷审校后在 `credits.yaml` 增加 `polished_by: Qwen 4 Max`，并重跑官方编译全流程（`style_check` 0、`refs_check` missing 0、`mhb check` ×2 0/0、`mhb build --no-cache`、`check_pdf_cjk` 0 NUL、`m3_docprep` ALL CHECKS PASSED、`m3_webcheck` 一致），PDF/EPUB 经 GitHub Releases 替换原文件、官方规范网页版更新推送。审校完一本即上传一本。
+
+| 卷 | 代表性修订（原译 -> 优化后 / 主要问题） |
+|---|---|
+| A4 | 审校 140 个 md 文件（11 章 + 前言 + 附录，全量通读），refs_check 40/40 missing 0，check_pdf_cjk 0 NUL（412 页），mhb check ×2 0/0，m3_docprep ALL CHECKS PASSED（800 编号），m3_webcheck 801 查 800 一致（1 处前置图属已知）。代表性修订：修复 2 处漏译 not 的反义错误（`02-quotient-rings/solutions.md`「$m_T=x(x-1)$ 不可约」->「可约」、`04-factorization-domains/solutions.md`「5 不可约」->「5 不是不可约元」）；`06-irreducibility` 修正 units 误译「单位元」->「单位」、「永不可约」->「总是可约」、小结「恰有一个是平方」->「至少有一个」、「首二次」->「首一二次」；`03-domains-fractions`「so that」误译「即」->「从而」；`04-factorization-domains` inert 统一「惰性」；`08-modules` presentation 误译「展示」->「表示」；`10-canonical-forms` 清除 diagonal 英文残留->「对角」、「最小多项式」统一「极小多项式」、「有理形」统一「有理标准形」。全卷统一「单射/满射/当且仅当/求值/泛性质/单射同态/良定义/最大公因子/子模判别法/因式定理/高斯素数/第 N 章/工具箱/## 自我检查」及数学家译名（史密斯、卡普兰斯基、克努特、利德尔、尼德赖特、本-奥尔、莫茨金、坎波利、扎森豪斯、加纳、默比乌斯）；`refs.yaml` 评语人名中文化（brechenmacher2007/euler1770/garner1959/knuth1997/lang2002/lenstra2002）；恢复 5 处初译压缩的行内数学符号。`credits.yaml` 署名 `polished_by: Qwen 4 Max`。发现原著措辞笔误 1 处并提交上游 Issue #4105。 |
+
+### 上游英文原书勘误（已提交 GitHub Issue #4105）
+
+- **A4** `04-factorization-domains/solutions.md:94`（`exr:ufd-lcm` 第 1 部分）：英文「since $c$ times a factor of $a/c$ is a factorization of $a$」中「a factor」应为「a factorization」（$c$ 乘以 $a/c$ 的一个分解才得到 $a$ 的分解）；中文已按正确数学含义译为「$c$ 乘以 $a/c$ 的一个分解是 $a$ 的一个分解」。Issue：https://github.com/tamnd/math3-handbook/issues/4105 。
