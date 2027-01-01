@@ -1,0 +1,128 @@
+<!doctype html>
+<!--
+  The template of a page of the reader. `mhb site pages` (tamnd/math3-agent)
+  fills each  field and writes the result under site/read/ (and
+  site/vi/read/ for Vietnamese). Pages under site/ are never edited by hand.
+  This file is not deployed.
+
+  Fields: lang, title, description, canonical, alternates (the hreflang
+  links), home, home_label, skip, breadcrumbs_label, breadcrumbs, languages
+  (the links to the other languages), dark, volume_code, volume_title, toc,
+  toc_label, body, pager, footer, byline, licence, edition, font (the
+  regular face to preload), page_class (vol-page on the page of a volume,
+  shelf-page on /read/, else empty).
+-->
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>A4 环: Math 3.0</title>
+<meta name="description" content="整数与多项式共享同一个理论：理想、因式分解与商。本卷把这个理论讲得精确，并指出它在何处失效，例如在 ℤ[√(-5)] 中，有 6 = 2 · 3 = (1+√(-5))(1-√(-5))。本卷的最后一个结果，主理想整环上的结构定理，一举解释了有限阿贝尔群与 A2 的标准形。">
+<meta name="color-scheme" content="light">
+<meta name="theme-color" content="#ffffff">
+<script src="/math3-zh-cn/js/theme.js?v=633878c387"></script>
+<link rel="canonical" href="https://math3.tamnd.com/zh-cn/read/a4/">
+<link rel="alternate" hreflang="en" href="https://math3.tamnd.com/read/a4/">
+<link rel="alternate" hreflang="zh-CN" href="https://math3.tamnd.com/zh-cn/read/a4/">
+<link rel="alternate" hreflang="x-default" href="https://math3.tamnd.com/read/a4/">
+<link rel="icon" href="/math3-zh-cn/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="/math3-zh-cn/fonts/libertinus-serif-regular.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/math3-zh-cn/katex/katex.css?v=c3f977bb52">
+<link rel="stylesheet" href="/math3-zh-cn/css/math3.css?v=613d522e01">
+<link rel="stylesheet" href="/math3-zh-cn/css/read.css?v=2eeeee9cf8">
+<link rel="stylesheet" href="/math3-zh-cn/read/code-a6d4343f.css">
+<link rel="stylesheet" href="/math3-zh-cn/read/covers-ff11c80e.css">
+<script src="/math3-zh-cn/read/build.js?v=e5d7709452" defer></script>
+<script src="/math3-zh-cn/read/nav.js?v=9a3c330c10" defer></script>
+</head>
+<body class="reading vol-page">
+<a class="skip" href="#main">跳到正文</a>
+<header class="masthead">
+  <div class="wrap masthead-in">
+    <a class="wordmark" href="/math3-zh-cn/" aria-label="Math 3.0，首页">Math&#8202;<span>3.0</span></a>
+    <nav aria-label="面包屑导航"><ol class="crumbs"><li><a href="/math3-zh-cn/">首页</a></li><li><a href="/math3-zh-cn/read/">阅读</a></li><li><span aria-current="page">A4 环</span></li></ol></nav>
+    <nav class="langs" aria-label="语言"><a href="https://math3.tamnd.com/read/a4/" hreflang="en" lang="en">English</a></nav>
+    <button type="button" class="theme-switch" aria-pressed="false" hidden><span class="disc" aria-hidden="true"></span>深色</button>
+  </div>
+</header>
+<div class="wrap page">
+  <nav class="toc" aria-label="目录"></nav>
+  <main id="main" class="prose">
+<div class="vol-head">
+<div class="vol-cover"><span class="cover shelf-A cloth-A4" aria-hidden="true" lang="zh-CN"><img src="/math3-zh-cn/read/a4/cover.svg" alt="" width="700" height="1000" decoding="async"><span class="cover-top"><span>Math 3.0</span><span>本科</span></span><span class="cover-code">A4</span><span class="cover-title">环</span><span class="cover-author">Duc-Tam Nguyen</span></span></div>
+<div class="vol-info">
+<p class="vol-kicker">代数，本科</p>
+<h1><span class="vol-code">A4</span> 环</h1>
+<p class="vol-blurb">整数与多项式共享同一个理论：理想、因式分解与商。本卷把这个理论讲得精确，并指出它在何处失效，例如在 <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi mathvariant="double-struck">Z</mi><mo stretchy="false">[</mo><msqrt><mrow><mo>−</mo><mn>5</mn></mrow></msqrt><mo stretchy="false">]</mo></mrow><annotation encoding="application/x-tex">\mathbb{Z}[\sqrt{-5}]</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:1.1156em;vertical-align:-0.25em;"></span><span class="mord mathbb">Z</span><span class="mopen">[</span><span class="mord sqrt"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.8656em;"><span class="svg-align" style="top:-3em;"><span class="pstrut" style="height:3em;"></span><span class="mord" style="padding-left:0.833em;"><span class="mord">−</span><span class="mord">5</span></span></span><span style="top:-2.8256em;"><span class="pstrut" style="height:3em;"></span><span class="hide-tail" style="min-width:0.853em;height:1.08em;"><svg xmlns="http://www.w3.org/2000/svg" width="400em" height="1.08em" viewBox="0 0 400000 1080" preserveAspectRatio="xMinYMin slice"><path d="M95,702
+c-2.7,0,-7.17,-2.7,-13.5,-8c-5.8,-5.3,-9.5,-10,-9.5,-14
+c0,-2,0.3,-3.3,1,-4c1.3,-2.7,23.83,-20.7,67.5,-54
+c44.2,-33.3,65.8,-50.3,66.5,-51c1.3,-1.3,3,-2,5,-2c4.7,0,8.7,3.3,12,10
+s173,378,173,378c0.7,0,35.3,-71,104,-213c68.7,-142,137.5,-285,206.5,-429
+c69,-144,104.5,-217.7,106.5,-221
+l0 -0
+c5.3,-9.3,12,-14,20,-14
+H400000v40H845.2724
+s-225.272,467,-225.272,467s-235,486,-235,486c-2.7,4.7,-9,7,-19,7
+c-6,0,-10,-1,-12,-3s-194,-422,-194,-422s-65,47,-65,47z
+M834 80h400000v40h-400000z"/></svg></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.1744em;"><span></span></span></span></span></span><span class="mclose">]</span></span></span></span> 中，有 <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>6</mn><mo>=</mo><mn>2</mn><mo>⋅</mo><mn>3</mn><mo>=</mo><mo stretchy="false">(</mo><mn>1</mn><mo>+</mo><msqrt><mrow><mo>−</mo><mn>5</mn></mrow></msqrt><mo stretchy="false">)</mo><mo stretchy="false">(</mo><mn>1</mn><mo>−</mo><msqrt><mrow><mo>−</mo><mn>5</mn></mrow></msqrt><mo stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">6 = 2 \cdot 3 = (1+\sqrt{-5})(1-\sqrt{-5})</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.6444em;"></span><span class="mord">6</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="katex-base"><span class="katex-strut" style="height:0.6444em;"></span><span class="mord">2</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">⋅</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="katex-base"><span class="katex-strut" style="height:0.6444em;"></span><span class="mord">3</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="katex-base"><span class="katex-strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mopen">(</span><span class="mord">1</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">+</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="katex-base"><span class="katex-strut" style="height:1.1156em;vertical-align:-0.25em;"></span><span class="mord sqrt"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.8656em;"><span class="svg-align" style="top:-3em;"><span class="pstrut" style="height:3em;"></span><span class="mord" style="padding-left:0.833em;"><span class="mord">−</span><span class="mord">5</span></span></span><span style="top:-2.8256em;"><span class="pstrut" style="height:3em;"></span><span class="hide-tail" style="min-width:0.853em;height:1.08em;"><svg xmlns="http://www.w3.org/2000/svg" width="400em" height="1.08em" viewBox="0 0 400000 1080" preserveAspectRatio="xMinYMin slice"><path d="M95,702
+c-2.7,0,-7.17,-2.7,-13.5,-8c-5.8,-5.3,-9.5,-10,-9.5,-14
+c0,-2,0.3,-3.3,1,-4c1.3,-2.7,23.83,-20.7,67.5,-54
+c44.2,-33.3,65.8,-50.3,66.5,-51c1.3,-1.3,3,-2,5,-2c4.7,0,8.7,3.3,12,10
+s173,378,173,378c0.7,0,35.3,-71,104,-213c68.7,-142,137.5,-285,206.5,-429
+c69,-144,104.5,-217.7,106.5,-221
+l0 -0
+c5.3,-9.3,12,-14,20,-14
+H400000v40H845.2724
+s-225.272,467,-225.272,467s-235,486,-235,486c-2.7,4.7,-9,7,-19,7
+c-6,0,-10,-1,-12,-3s-194,-422,-194,-422s-65,47,-65,47z
+M834 80h400000v40h-400000z"/></svg></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.1744em;"><span></span></span></span></span></span><span class="mclose">)</span><span class="mopen">(</span><span class="mord">1</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">−</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="katex-base"><span class="katex-strut" style="height:1.1156em;vertical-align:-0.25em;"></span><span class="mord sqrt"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.8656em;"><span class="svg-align" style="top:-3em;"><span class="pstrut" style="height:3em;"></span><span class="mord" style="padding-left:0.833em;"><span class="mord">−</span><span class="mord">5</span></span></span><span style="top:-2.8256em;"><span class="pstrut" style="height:3em;"></span><span class="hide-tail" style="min-width:0.853em;height:1.08em;"><svg xmlns="http://www.w3.org/2000/svg" width="400em" height="1.08em" viewBox="0 0 400000 1080" preserveAspectRatio="xMinYMin slice"><path d="M95,702
+c-2.7,0,-7.17,-2.7,-13.5,-8c-5.8,-5.3,-9.5,-10,-9.5,-14
+c0,-2,0.3,-3.3,1,-4c1.3,-2.7,23.83,-20.7,67.5,-54
+c44.2,-33.3,65.8,-50.3,66.5,-51c1.3,-1.3,3,-2,5,-2c4.7,0,8.7,3.3,12,10
+s173,378,173,378c0.7,0,35.3,-71,104,-213c68.7,-142,137.5,-285,206.5,-429
+c69,-144,104.5,-217.7,106.5,-221
+l0 -0
+c5.3,-9.3,12,-14,20,-14
+H400000v40H845.2724
+s-225.272,467,-225.272,467s-235,486,-235,486c-2.7,4.7,-9,7,-19,7
+c-6,0,-10,-1,-12,-3s-194,-422,-194,-422s-65,47,-65,47z
+M834 80h400000v40h-400000z"/></svg></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.1744em;"><span></span></span></span></span></span><span class="mclose">)</span></span></span></span>。本卷的最后一个结果，主理想整环上的结构定理，一举解释了有限阿贝尔群与 A2 的标准形。</p>
+<p class="vol-status">已完成，共 11 章</p>
+<p class="vol-actions"><a class="btn" href="/math3-zh-cn/read/a4/a4-how-to-use/">开始阅读</a><a class="btn quiet" href="https://github.com/YeLQ/math3-zh-cn/releases/latest/download/A4-rings-0.1.54-zh-cn.pdf">下载 PDF</a><a class="btn quiet" href="https://github.com/YeLQ/math3-zh-cn/releases/latest/download/A4-rings-0.1.54-zh-cn.epub">下载 EPUB</a></p>
+</div>
+</div>
+<h2>目录</h2>
+<ol class="toc-list"><li class="toc-front"><a href="/math3-zh-cn/read/a4/a4-how-to-use/">如何使用本书</a></li><li class="toc-front"><a href="/math3-zh-cn/read/a4/a4-how-to-use/#sec-a4-are-you-ready">你准备好了吗？</a></li><li class="toc-chapter"><a href="/math3-zh-cn/read/a4/rings-ideals/"><span class="num">1</span> 环、理想与同态</a></li><li class="toc-chapter"><a href="/math3-zh-cn/read/a4/quotient-rings/"><span class="num">2</span> 商环与同构定理</a></li><li class="toc-chapter"><a href="/math3-zh-cn/read/a4/domains-fractions/"><span class="num">3</span> 整环与分式域</a></li><li class="toc-chapter"><a href="/math3-zh-cn/read/a4/factorization-domains/"><span class="num">4</span> 欧几里得整环、主理想整环与唯一分解整环</a></li><li class="toc-chapter"><a href="/math3-zh-cn/read/a4/polynomial-rings/"><span class="num">5</span> 多项式环与高斯引理</a></li><li class="toc-chapter"><a href="/math3-zh-cn/read/a4/irreducibility/"><span class="num">6</span> 多项式的不可约性判别</a></li><li class="toc-chapter"><a href="/math3-zh-cn/read/a4/chinese-remainder-rings/"><span class="num">7</span> 环的中国剩余定理</a></li><li class="toc-chapter"><a href="/math3-zh-cn/read/a4/modules/"><span class="num">8</span> 模及其同态</a></li><li class="toc-chapter"><a href="/math3-zh-cn/read/a4/pid-modules/"><span class="num">9</span> 主理想整环上的模与史密斯标准形</a></li><li class="toc-chapter"><a href="/math3-zh-cn/read/a4/canonical-forms/"><span class="num">10</span> 重新得到 A2 的标准形</a></li><li class="toc-chapter"><a href="/math3-zh-cn/read/a4/noetherian-rings/"><span class="num">11</span> 诺特环与希尔伯特基定理</a></li><li class="toc-back"><a href="/math3-zh-cn/read/a4/a4-how-to-use/#sec-a4-answers">附录 A：测试答案</a></li><li class="toc-notation"><a href="/math3-zh-cn/read/a4/notation/">记号</a></li><li class="toc-index"><a href="/math3-zh-cn/read/a4/notation/#index">索引</a></li></ol>
+    <section class="comments" id="comments" aria-label="讨论与勘误">
+      <h2 class="comments-title">讨论与勘误</h2>
+      <p class="comments-hint">欢迎指出译误、排版问题或提出建议（留言需登录 GitHub）。数学公式可直接写 <code>$...$</code>（行内）或 <code>$$...$$</code>（独立成行）。评论保存在 GitHub Discussions 中，也可<a href="https://github.com/YeLQ/math3-zh-cn/discussions">在 GitHub 上查看</a>。</p>
+      <div class="giscus"></div>
+    </section>
+  </main>
+  <nav class="pager" aria-label="上一页和下一页"><a class="next" rel="next" href="/math3-zh-cn/read/a4/a4-how-to-use/"><span class="pager-word">下一页</span> <span class="pager-title">如何使用本书</span></a></nav>
+</div>
+<footer class="colophon">
+  <div class="wrap colophon-in">
+    <p class="wordmark small">Math&#8202;<span>3.0</span></p>
+    <p><span data-built="于 {date} 从 math3-handbook {commit} 构建。">从 <a href="https://github.com/tamnd/math3-handbook">math3-handbook</a> 构建。</span> 作者：Duc-Tam Nguyen。</p>
+    <p class="fine">正文与插图：CC BY-NC-SA 4.0。</p>
+  </div>
+</footer>
+<script src="https://giscus.app/client.js"
+        data-repo="YeLQ/math3-zh-cn"
+        data-repo-id="R_kgDOWgxu-w"
+        data-category="Announcements"
+        data-category-id="DIC_kwDOWgxu-84DOw1K"
+        data-mapping="pathname"
+        data-strict="0"
+        data-reactions-enabled="1"
+        data-emit-metadata="0"
+        data-input-position="bottom"
+        data-theme="light"
+        data-lang="zh-CN"
+        data-loading="lazy"
+        crossorigin="anonymous"
+        async></script>
+<script src="/math3-zh-cn/js/giscus-theme.js?v=8430ac738d" defer></script>
+</body>
+</html>

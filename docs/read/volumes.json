@@ -3176,6 +3176,92 @@
     174,
     174
    ]
+  },
+  {
+   "code": "A4",
+   "title": "环",
+   "slug": "rings",
+   "url": "/math3-zh-cn/read/a4/",
+   "chapters": 11,
+   "complete": true,
+   "status": "已完成，共 11 章",
+   "level": "undergraduate",
+   "level_name": "本科",
+   "shelf": "A",
+   "shelf_name": "代数",
+   "pages_planned": 400,
+   "needs": [
+    "A2",
+    "A3"
+   ],
+   "cover": "/math3-zh-cn/read/a4/cover.svg",
+   "cover_html": "<span class=\"cover shelf-A cloth-A4\" aria-hidden=\"true\" lang=\"zh-CN\"><img src=\"/math3-zh-cn/read/a4/cover.svg\" alt=\"\" width=\"700\" height=\"1000\" decoding=\"async\"><span class=\"cover-top\"><span>Math 3.0</span><span>本科</span></span><span class=\"cover-code\">A4</span><span class=\"cover-title\">环</span><span class=\"cover-author\">Duc-Tam Nguyen</span></span>",
+   "blurb": "整数与多项式共享同一个理论：理想、因式分解与商。本卷把这个理论讲得精确，并指出它在何处失效，例如在 $\\mathbb{Z}[\\sqrt{-5}]$ 中，有 $6 = 2 \\cdot 3 = (1+\\sqrt{-5})(1-\\sqrt{-5})$。本卷的最后一个结果，主理想整环上的结构定理，一举解释了有限阿贝尔群与 A2 的标准形。",
+   "first": "/math3-zh-cn/read/a4/a4-how-to-use/",
+   "written": [
+    {
+     "num": 1,
+     "title": "1 环、理想与同态",
+     "url": "/math3-zh-cn/read/a4/rings-ideals/"
+    },
+    {
+     "num": 2,
+     "title": "2 商环与同构定理",
+     "url": "/math3-zh-cn/read/a4/quotient-rings/"
+    },
+    {
+     "num": 3,
+     "title": "3 整环与分式域",
+     "url": "/math3-zh-cn/read/a4/domains-fractions/"
+    },
+    {
+     "num": 4,
+     "title": "4 欧几里得整环、主理想整环与唯一分解整环",
+     "url": "/math3-zh-cn/read/a4/factorization-domains/"
+    },
+    {
+     "num": 5,
+     "title": "5 多项式环与高斯引理",
+     "url": "/math3-zh-cn/read/a4/polynomial-rings/"
+    },
+    {
+     "num": 6,
+     "title": "6 多项式的不可约性判别",
+     "url": "/math3-zh-cn/read/a4/irreducibility/"
+    },
+    {
+     "num": 7,
+     "title": "7 环的中国剩余定理",
+     "url": "/math3-zh-cn/read/a4/chinese-remainder-rings/"
+    },
+    {
+     "num": 8,
+     "title": "8 模及其同态",
+     "url": "/math3-zh-cn/read/a4/modules/"
+    },
+    {
+     "num": 9,
+     "title": "9 主理想整环上的模与史密斯标准形",
+     "url": "/math3-zh-cn/read/a4/pid-modules/"
+    },
+    {
+     "num": 10,
+     "title": "10 重新得到 A2 的标准形",
+     "url": "/math3-zh-cn/read/a4/canonical-forms/"
+    },
+    {
+     "num": 11,
+     "title": "11 诺特环与希尔伯特基定理",
+     "url": "/math3-zh-cn/read/a4/noetherian-rings/"
+    }
+   ],
+   "files": {},
+   "figures": 112,
+   "pages": 64,
+   "translated": [
+    152,
+    152
+   ]
   }
  ],
  "next": [
