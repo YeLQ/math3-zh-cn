@@ -3352,6 +3352,107 @@
     158,
     158
    ]
+  },
+  {
+   "code": "A6",
+   "title": "模",
+   "slug": "modules",
+   "url": "/math3-zh-cn/read/a6/",
+   "chapters": 14,
+   "complete": true,
+   "status": "已完成，共 14 章",
+   "level": "undergraduate",
+   "level_name": "本科",
+   "shelf": "A",
+   "shelf_name": "代数",
+   "pages_planned": 400,
+   "needs": [
+    "A2",
+    "A4"
+   ],
+   "cover": "/math3-zh-cn/read/a6/cover.svg",
+   "cover_html": "<span class=\"cover shelf-A cloth-A6\" aria-hidden=\"true\" lang=\"zh-CN\"><img src=\"/math3-zh-cn/read/a6/cover.svg\" alt=\"\" width=\"700\" height=\"1000\" decoding=\"async\"><span class=\"cover-top\"><span>Math 3.0</span><span>本科</span></span><span class=\"cover-code\">A6</span><span class=\"cover-title\">模</span><span class=\"cover-author\">Duc-Tam Nguyen</span></span>",
+   "blurb": "模是环上的向量空间。本卷给出后续所有代数都要用到的构造：张量积、Hom、正合列、投射模与平坦模。它以半单环的分类结束，这是有限群表示背后的代数。",
+   "first": "/math3-zh-cn/read/a6/a6-how-to-use/",
+   "written": [
+    {
+     "num": 1,
+     "title": "1 环上的模",
+     "url": "/math3-zh-cn/read/a6/modules-over-rings/"
+    },
+    {
+     "num": 2,
+     "title": "2 正合列与蛇形引理",
+     "url": "/math3-zh-cn/read/a6/exact-sequences/"
+    },
+    {
+     "num": 3,
+     "title": "3 自由模与投射模",
+     "url": "/math3-zh-cn/read/a6/projective-modules/"
+    },
+    {
+     "num": 4,
+     "title": "4 结构定理的应用",
+     "url": "/math3-zh-cn/read/a6/pid-modules-at-work/"
+    },
+    {
+     "num": 5,
+     "title": "5 模的张量积",
+     "url": "/math3-zh-cn/read/a6/tensor-modules/"
+    },
+    {
+     "num": 6,
+     "title": "6 Hom 与张量-Hom 伴随",
+     "url": "/math3-zh-cn/read/a6/hom-adjunction/"
+    },
+    {
+     "num": 7,
+     "title": "7 内射模、平坦模与局部化",
+     "url": "/math3-zh-cn/read/a6/injective-flat/"
+    },
+    {
+     "num": 8,
+     "title": "8 张量代数、对称代数与外代数",
+     "url": "/math3-zh-cn/read/a6/tensor-algebras/"
+    },
+    {
+     "num": 9,
+     "title": "9 链条件、长度与克鲁尔-施密特定理",
+     "url": "/math3-zh-cn/read/a6/length-krull-schmidt/"
+    },
+    {
+     "num": 10,
+     "title": "10 单模与半单模",
+     "url": "/math3-zh-cn/read/a6/semisimple-modules/"
+    },
+    {
+     "num": 11,
+     "title": "11 阿廷环与阿廷-韦德伯恩定理",
+     "url": "/math3-zh-cn/read/a6/artin-wedderburn/"
+    },
+    {
+     "num": 12,
+     "title": "12 雅各布森根与中山引理",
+     "url": "/math3-zh-cn/read/a6/jacobson-radical/"
+    },
+    {
+     "num": 13,
+     "title": "13 中心单代数与布饶尔群",
+     "url": "/math3-zh-cn/read/a6/central-simple-algebras/"
+    },
+    {
+     "num": 14,
+     "title": "14 森田等价",
+     "url": "/math3-zh-cn/read/a6/morita-equivalence/"
+    }
+   ],
+   "files": {},
+   "figures": 129,
+   "pages": 77,
+   "translated": [
+    189,
+    189
+   ]
   }
  ],
  "next": [

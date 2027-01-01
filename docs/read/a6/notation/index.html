@@ -1,0 +1,389 @@
+<!doctype html>
+<!--
+  The template of a page of the reader. `mhb site pages` (tamnd/math3-agent)
+  fills each  field and writes the result under site/read/ (and
+  site/vi/read/ for Vietnamese). Pages under site/ are never edited by hand.
+  This file is not deployed.
+
+  Fields: lang, title, description, canonical, alternates (the hreflang
+  links), home, home_label, skip, breadcrumbs_label, breadcrumbs, languages
+  (the links to the other languages), dark, volume_code, volume_title, toc,
+  toc_label, body, pager, footer, byline, licence, edition, font (the
+  regular face to preload), page_class (vol-page on the page of a volume,
+  shelf-page on /read/, else empty).
+-->
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>记号: A6 模: Math 3.0</title>
+<meta name="description" content="记号 本附录列出本卷的符号、含义以及每个符号首次出现的节。 拉丁字母 符号 含义 章 A₁(k) k 上的外尔代数 1 coker f 模同态的余核，即其目标模除以其像所得的商 2 End_R(M) M 的自同态环 1 Hₖ(C) 链复形 C 的第 k 个同调 2 ℍ 四元数 1 i(f) 映射 f ...">
+<meta name="color-scheme" content="light">
+<meta name="theme-color" content="#ffffff">
+<script src="/math3-zh-cn/js/theme.js?v=633878c387"></script>
+<link rel="canonical" href="https://math3.tamnd.com/zh-cn/read/a6/notation/">
+<link rel="alternate" hreflang="en" href="https://math3.tamnd.com/read/a6/notation/">
+<link rel="alternate" hreflang="zh-CN" href="https://math3.tamnd.com/zh-cn/read/a6/notation/">
+<link rel="alternate" hreflang="x-default" href="https://math3.tamnd.com/read/a6/notation/">
+<link rel="icon" href="/math3-zh-cn/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="/math3-zh-cn/fonts/libertinus-serif-regular.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/math3-zh-cn/katex/katex.css?v=c3f977bb52">
+<link rel="stylesheet" href="/math3-zh-cn/css/math3.css?v=613d522e01">
+<link rel="stylesheet" href="/math3-zh-cn/css/read.css?v=2eeeee9cf8">
+<link rel="stylesheet" href="/math3-zh-cn/read/code-a6d4343f.css">
+<link rel="stylesheet" href="/math3-zh-cn/read/covers-7d7eab8b.css">
+<script src="/math3-zh-cn/read/build.js?v=e5d7709452" defer></script>
+<script src="/math3-zh-cn/read/nav.js?v=9a3c330c10" defer></script>
+</head>
+<body class="reading ">
+<a class="skip" href="#main">跳到正文</a>
+<header class="masthead">
+  <div class="wrap masthead-in">
+    <a class="wordmark" href="/math3-zh-cn/" aria-label="Math 3.0，首页">Math&#8202;<span>3.0</span></a>
+    <nav aria-label="面包屑导航"><ol class="crumbs"><li><a href="/math3-zh-cn/">首页</a></li><li><a href="/math3-zh-cn/read/">阅读</a></li><li><a href="/math3-zh-cn/read/a6/">A6 模</a></li><li><span aria-current="page">记号</span></li></ol></nav>
+    <nav class="langs" aria-label="语言"><a href="https://math3.tamnd.com/read/a6/notation/" hreflang="en" lang="en">English</a></nav>
+    <button type="button" class="theme-switch" aria-pressed="false" hidden><span class="disc" aria-hidden="true"></span>深色</button>
+  </div>
+</header>
+<div class="wrap page">
+  <nav class="toc" aria-label="目录"><p class="toc-head"><a href="/math3-zh-cn/read/a6/">A6 模</a></p><ol class="toc-list"><li class="toc-front"><a href="/math3-zh-cn/read/a6/a6-how-to-use/">如何使用本书</a></li><li class="toc-front"><a href="/math3-zh-cn/read/a6/a6-how-to-use/#sec-a6-are-you-ready">你准备好了吗？</a></li><li class="toc-chapter"><a href="/math3-zh-cn/read/a6/modules-over-rings/"><span class="num">1</span> 环上的模</a></li><li class="toc-chapter"><a href="/math3-zh-cn/read/a6/exact-sequences/"><span class="num">2</span> 正合列与蛇形引理</a></li><li class="toc-chapter"><a href="/math3-zh-cn/read/a6/projective-modules/"><span class="num">3</span> 自由模与投射模</a></li><li class="toc-chapter"><a href="/math3-zh-cn/read/a6/pid-modules-at-work/"><span class="num">4</span> 结构定理的应用</a></li><li class="toc-chapter"><a href="/math3-zh-cn/read/a6/tensor-modules/"><span class="num">5</span> 模的张量积</a></li><li class="toc-chapter"><a href="/math3-zh-cn/read/a6/hom-adjunction/"><span class="num">6</span> Hom 与张量-Hom 伴随</a></li><li class="toc-chapter"><a href="/math3-zh-cn/read/a6/injective-flat/"><span class="num">7</span> 内射模、平坦模与局部化</a></li><li class="toc-chapter"><a href="/math3-zh-cn/read/a6/tensor-algebras/"><span class="num">8</span> 张量代数、对称代数与外代数</a></li><li class="toc-chapter"><a href="/math3-zh-cn/read/a6/length-krull-schmidt/"><span class="num">9</span> 链条件、长度与克鲁尔-施密特定理</a></li><li class="toc-chapter"><a href="/math3-zh-cn/read/a6/semisimple-modules/"><span class="num">10</span> 单模与半单模</a></li><li class="toc-chapter"><a href="/math3-zh-cn/read/a6/artin-wedderburn/"><span class="num">11</span> 阿廷环与阿廷-韦德伯恩定理</a></li><li class="toc-chapter"><a href="/math3-zh-cn/read/a6/jacobson-radical/"><span class="num">12</span> 雅各布森根与中山引理</a></li><li class="toc-chapter"><a href="/math3-zh-cn/read/a6/central-simple-algebras/"><span class="num">13</span> 中心单代数与布饶尔群</a></li><li class="toc-chapter"><a href="/math3-zh-cn/read/a6/morita-equivalence/"><span class="num">14</span> 森田等价</a></li><li class="toc-back"><a href="/math3-zh-cn/read/a6/a6-how-to-use/#sec-a6-answers">附录 A：测验答案</a></li><li class="toc-back"><a href="/math3-zh-cn/read/a6/a6-how-to-use/#sec-a6-where-next">附录 B：下一步去哪里</a></li><li class="toc-notation"><a href="/math3-zh-cn/read/a6/notation/" aria-current="page">记号</a></li><li class="toc-index"><a href="/math3-zh-cn/read/a6/notation/#index">索引</a></li></ol></nav>
+  <main id="main" class="prose">
+<h1 id="notation">记号</h1>
+<p>本附录列出本卷的符号、含义以及每个符号首次出现的节。</p>
+<h2 id="notation-latin">拉丁字母</h2>
+<table>
+<thead>
+<tr>
+<th class="al-l">符号</th>
+<th class="al-l">含义</th>
+<th class="al-l">章</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td class="al-l"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>A</mi><mn>1</mn></msub><mo stretchy="false">(</mo><mi>k</mi><mo stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">A_1(k)</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mord"><span class="mord mathnormal">A</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.3011em;"><span style="top:-2.55em;margin-left:0em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mtight">1</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span><span class="mopen">(</span><span class="mord mathnormal" style="margin-right:0.0315em;">k</span><span class="mclose">)</span></span></span></span></td>
+<td class="al-l"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>k</mi></mrow><annotation encoding="application/x-tex">k</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.6944em;"></span><span class="mord mathnormal" style="margin-right:0.0315em;">k</span></span></span></span> 上的外尔代数</td>
+<td class="al-l"><a href="/math3-zh-cn/read/a6/modules-over-rings/lmod-concrete/#sec-lmod-left">1</a></td>
+</tr>
+<tr>
+<td class="al-l"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi mathvariant="normal">coker</mi><mo>⁡</mo><mi>f</mi></mrow><annotation encoding="application/x-tex">\operatorname{coker} f</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.8889em;vertical-align:-0.1944em;"></span><span class="mop"><span class="mord mathrm">coker</span></span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mord mathnormal" style="margin-right:0.1076em;">f</span></span></span></span></td>
+<td class="al-l">模同态的余核，即其目标模除以其像所得的商</td>
+<td class="al-l"><a href="/math3-zh-cn/read/a6/exact-sequences/exsq-diagrams/#sec-exsq-diagrams">2</a></td>
+</tr>
+<tr>
+<td class="al-l"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mrow><mi mathvariant="normal">End</mi><mo>⁡</mo></mrow><mi>R</mi></msub><mo stretchy="false">(</mo><mi>M</mi><mo stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">\operatorname{End}_R(M)</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mop"><span class="mop"><span class="mord mathrm">End</span></span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.3283em;"><span style="top:-2.55em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mathnormal mtight" style="margin-right:0.0077em;">R</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span><span class="mopen">(</span><span class="mord mathnormal" style="margin-right:0.109em;">M</span><span class="mclose">)</span></span></span></span></td>
+<td class="al-l"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>M</mi></mrow><annotation encoding="application/x-tex">M</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.6833em;"></span><span class="mord mathnormal" style="margin-right:0.109em;">M</span></span></span></span> 的自同态环</td>
+<td class="al-l"><a href="/math3-zh-cn/read/a6/modules-over-rings/lmod-endomorphisms/#sec-lmod-endomorphisms">1</a></td>
+</tr>
+<tr>
+<td class="al-l"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>H</mi><mi>k</mi></msub><mo stretchy="false">(</mo><mi>C</mi><mo stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">H_k(C)</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mord"><span class="mord mathnormal" style="margin-right:0.0813em;">H</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.3361em;"><span style="top:-2.55em;margin-left:-0.0813em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mathnormal mtight" style="margin-right:0.0315em;">k</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span><span class="mopen">(</span><span class="mord mathnormal" style="margin-right:0.0715em;">C</span><span class="mclose">)</span></span></span></span></td>
+<td class="al-l">链复形 <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>C</mi></mrow><annotation encoding="application/x-tex">C</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.6833em;"></span><span class="mord mathnormal" style="margin-right:0.0715em;">C</span></span></span></span> 的第 <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>k</mi></mrow><annotation encoding="application/x-tex">k</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.6944em;"></span><span class="mord mathnormal" style="margin-right:0.0315em;">k</span></span></span></span> 个同调</td>
+<td class="al-l"><a href="/math3-zh-cn/read/a6/exact-sequences/exsq-index/#sec-exsq-homology">2</a></td>
+</tr>
+<tr>
+<td class="al-l"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi mathvariant="double-struck">H</mi></mrow><annotation encoding="application/x-tex">\mathbb{H}</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.6889em;"></span><span class="mord mathbb">H</span></span></span></span></td>
+<td class="al-l">四元数</td>
+<td class="al-l"><a href="/math3-zh-cn/read/a6/modules-over-rings/lmod-concrete/#sec-lmod-left">1</a></td>
+</tr>
+<tr>
+<td class="al-l"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>i</mi><mo stretchy="false">(</mo><mi>f</mi><mo stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">i(f)</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mord mathnormal">i</span><span class="mopen">(</span><span class="mord mathnormal" style="margin-right:0.1076em;">f</span><span class="mclose">)</span></span></span></span></td>
+<td class="al-l">映射 <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>f</mi></mrow><annotation encoding="application/x-tex">f</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.8889em;vertical-align:-0.1944em;"></span><span class="mord mathnormal" style="margin-right:0.1076em;">f</span></span></span></span> 的指标，即其余核的阶除以其核的阶</td>
+<td class="al-l"><a href="/math3-zh-cn/read/a6/exact-sequences/exsq-index/#sec-exsq-index">2</a></td>
+</tr>
+<tr>
+<td class="al-l"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>k</mi><mi>Q</mi></mrow><annotation encoding="application/x-tex">kQ</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.8889em;vertical-align:-0.1944em;"></span><span class="mord mathnormal" style="margin-right:0.0315em;">k</span><span class="mord mathnormal">Q</span></span></span></span></td>
+<td class="al-l">箭图 <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>Q</mi></mrow><annotation encoding="application/x-tex">Q</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.8778em;vertical-align:-0.1944em;"></span><span class="mord mathnormal">Q</span></span></span></span> 在 <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>k</mi></mrow><annotation encoding="application/x-tex">k</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.6944em;"></span><span class="mord mathnormal" style="margin-right:0.0315em;">k</span></span></span></span> 上的路径代数</td>
+<td class="al-l"><a href="/math3-zh-cn/read/a6/modules-over-rings/lmod-quivers/#sec-lmod-quivers">1</a></td>
+</tr>
+<tr>
+<td class="al-l"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>k</mi><mo stretchy="false">[</mo><mi>G</mi><mo stretchy="false">]</mo></mrow><annotation encoding="application/x-tex">k[G]</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mord mathnormal" style="margin-right:0.0315em;">k</span><span class="mopen">[</span><span class="mord mathnormal">G</span><span class="mclose">]</span></span></span></span></td>
+<td class="al-l">群 <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>G</mi></mrow><annotation encoding="application/x-tex">G</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.6833em;"></span><span class="mord mathnormal">G</span></span></span></span> 在 <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>k</mi></mrow><annotation encoding="application/x-tex">k</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.6944em;"></span><span class="mord mathnormal" style="margin-right:0.0315em;">k</span></span></span></span> 上的群代数</td>
+<td class="al-l"><a href="/math3-zh-cn/read/a6/modules-over-rings/lmod-concrete/#sec-lmod-left">1</a></td>
+</tr>
+<tr>
+<td class="al-l"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>M</mi><mi>R</mi></msub></mrow><annotation encoding="application/x-tex">M_R</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.8333em;vertical-align:-0.15em;"></span><span class="mord"><span class="mord mathnormal" style="margin-right:0.109em;">M</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.3283em;"><span style="top:-2.55em;margin-left:-0.109em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mathnormal mtight" style="margin-right:0.0077em;">R</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span></span></span></span></td>
+<td class="al-l">一个右 <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>R</mi></mrow><annotation encoding="application/x-tex">R</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.6833em;"></span><span class="mord mathnormal" style="margin-right:0.0077em;">R</span></span></span></span>-模 <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>M</mi></mrow><annotation encoding="application/x-tex">M</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.6833em;"></span><span class="mord mathnormal" style="margin-right:0.109em;">M</span></span></span></span></td>
+<td class="al-l"><a href="/math3-zh-cn/read/a6/modules-over-rings/lmod-right/#sec-lmod-right">1</a></td>
+</tr>
+<tr>
+<td class="al-l"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mi>R</mi><mrow><mi mathvariant="normal">o</mi><mi mathvariant="normal">p</mi></mrow></msup></mrow><annotation encoding="application/x-tex">R^{\mathrm{op}}</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.6833em;"></span><span class="mord"><span class="mord mathnormal" style="margin-right:0.0077em;">R</span><span class="msupsub"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:0.6644em;"><span style="top:-3.063em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mtight"><span class="mord mathrm mtight">op</span></span></span></span></span></span></span></span></span></span></span></span></span></td>
+<td class="al-l"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>R</mi></mrow><annotation encoding="application/x-tex">R</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.6833em;"></span><span class="mord mathnormal" style="margin-right:0.0077em;">R</span></span></span></span> 的反环，其乘积为 <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>r</mi><mo>∗</mo><mi>s</mi><mo>=</mo><mi>s</mi><mi>r</mi></mrow><annotation encoding="application/x-tex">r * s = sr</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.4653em;"></span><span class="mord mathnormal" style="margin-right:0.0278em;">r</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">∗</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="katex-base"><span class="katex-strut" style="height:0.4306em;"></span><span class="mord mathnormal">s</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="katex-base"><span class="katex-strut" style="height:0.4306em;"></span><span class="mord mathnormal" style="margin-right:0.0278em;">sr</span></span></span></span></td>
+<td class="al-l"><a href="/math3-zh-cn/read/a6/modules-over-rings/lmod-right/#sec-lmod-right">1</a></td>
+</tr>
+<tr>
+<td class="al-l"><span class="nobr"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mi>S</mi><mo mathvariant="normal" lspace="0em" rspace="0em">′</mo></msup></mrow><annotation encoding="application/x-tex">S&#x27;</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.7519em;"></span><span class="mord"><span class="mord mathnormal" style="margin-right:0.0576em;">S</span><span class="msupsub"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:0.7519em;"><span style="top:-3.063em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mtight">′</span></span></span></span></span></span></span></span></span></span></span></span>,</span> <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mi>S</mi><mrow><mo mathvariant="normal">′</mo><mo mathvariant="normal">′</mo></mrow></msup></mrow><annotation encoding="application/x-tex">S&#x27;&#x27;</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.7519em;"></span><span class="mord"><span class="mord mathnormal" style="margin-right:0.0576em;">S</span><span class="msupsub"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:0.7519em;"><span style="top:-3.063em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mtight">′′</span></span></span></span></span></span></span></span></span></span></span></span></td>
+<td class="al-l">一组矩阵的交换子和双交换子</td>
+<td class="al-l"><a href="/math3-zh-cn/read/a6/modules-over-rings/lmod-endomorphisms/#sec-lmod-endomorphisms">1</a></td>
+</tr>
+<tr>
+<td class="al-l"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>T</mi><mn>2</mn></msub><mo stretchy="false">(</mo><mi>k</mi><mo stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">T_2(k)</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mord"><span class="mord mathnormal" style="margin-right:0.1389em;">T</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.3011em;"><span style="top:-2.55em;margin-left:-0.1389em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mtight">2</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span><span class="mopen">(</span><span class="mord mathnormal" style="margin-right:0.0315em;">k</span><span class="mclose">)</span></span></span></span></td>
+<td class="al-l">上三角 <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>2</mn><mo>×</mo><mn>2</mn></mrow><annotation encoding="application/x-tex">2 \times 2</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.7278em;vertical-align:-0.0833em;"></span><span class="mord">2</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">×</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="katex-base"><span class="katex-strut" style="height:0.6444em;"></span><span class="mord">2</span></span></span></span> 矩阵</td>
+<td class="al-l"><a href="/math3-zh-cn/read/a6/modules-over-rings/lmod-concrete/#sec-lmod-left">1</a></td>
+</tr>
+<tr>
+<td class="al-l"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>V</mi><mi>A</mi></msub></mrow><annotation encoding="application/x-tex">V_A</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.8333em;vertical-align:-0.15em;"></span><span class="mord"><span class="mord mathnormal" style="margin-right:0.2222em;">V</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.3283em;"><span style="top:-2.55em;margin-left:-0.2222em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mathnormal mtight">A</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span></span></span></span></td>
+<td class="al-l">矩阵 <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>A</mi></mrow><annotation encoding="application/x-tex">A</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.6833em;"></span><span class="mord mathnormal">A</span></span></span></span> 的 <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>k</mi><mo stretchy="false">[</mo><mi>x</mi><mo stretchy="false">]</mo></mrow><annotation encoding="application/x-tex">k[x]</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mord mathnormal" style="margin-right:0.0315em;">k</span><span class="mopen">[</span><span class="mord mathnormal">x</span><span class="mclose">]</span></span></span></span>-模</td>
+<td class="al-l"><a href="/math3-zh-cn/read/a6/modules-over-rings/lmod-concrete/#sec-lmod-concrete">1</a></td>
+</tr>
+</tbody>
+</table>
+<h2 id="notation-greek">希腊字母</h2>
+<table>
+<thead>
+<tr>
+<th class="al-l">符号</th>
+<th class="al-l">含义</th>
+<th class="al-l">章</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td class="al-l"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>ρ</mi><mi>a</mi></msub></mrow><annotation encoding="application/x-tex">\rho_a</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.625em;vertical-align:-0.1944em;"></span><span class="mord"><span class="mord mathnormal">ρ</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.1514em;"><span style="top:-2.55em;margin-left:0em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mathnormal mtight">a</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span></span></span></span></td>
+<td class="al-l">用 <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>a</mi></mrow><annotation encoding="application/x-tex">a</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.4306em;"></span><span class="mord mathnormal">a</span></span></span></span> 作的右乘</td>
+<td class="al-l"><a href="/math3-zh-cn/read/a6/modules-over-rings/lmod-endomorphisms/#sec-lmod-endomorphisms">1</a></td>
+</tr>
+</tbody>
+</table>
+<h2 id="notation-other">其他符号</h2>
+<table>
+<thead>
+<tr>
+<th class="al-l">符号</th>
+<th class="al-l">含义</th>
+<th class="al-l">章</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td class="al-l"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mrow></mrow><mi>R</mi></msub><mi>M</mi></mrow><annotation encoding="application/x-tex">{}_RM</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.8333em;vertical-align:-0.15em;"></span><span class="mord"><span class="mord"></span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.3283em;"><span style="top:-2.55em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mathnormal mtight" style="margin-right:0.0077em;">R</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span><span class="mord mathnormal" style="margin-right:0.109em;">M</span></span></span></span></td>
+<td class="al-l">一个左 <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>R</mi></mrow><annotation encoding="application/x-tex">R</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.6833em;"></span><span class="mord mathnormal" style="margin-right:0.0077em;">R</span></span></span></span>-模 <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>M</mi></mrow><annotation encoding="application/x-tex">M</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.6833em;"></span><span class="mord mathnormal" style="margin-right:0.109em;">M</span></span></span></span></td>
+<td class="al-l"><a href="/math3-zh-cn/read/a6/modules-over-rings/lmod-concrete/#sec-lmod-left">1</a></td>
+</tr>
+<tr>
+<td class="al-l"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mrow></mrow><mi>R</mi></msub><msub><mi>M</mi><mi>S</mi></msub></mrow><annotation encoding="application/x-tex">{}_RM_S</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.8333em;vertical-align:-0.15em;"></span><span class="mord"><span class="mord"></span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.3283em;"><span style="top:-2.55em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mathnormal mtight" style="margin-right:0.0077em;">R</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span><span class="mord"><span class="mord mathnormal" style="margin-right:0.109em;">M</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.3283em;"><span style="top:-2.55em;margin-left:-0.109em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mathnormal mtight" style="margin-right:0.0576em;">S</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span></span></span></span></td>
+<td class="al-l">一个 <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="false">(</mo><mi>R</mi><mo separator="true">,</mo><mi>S</mi><mo stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">(R, S)</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mopen">(</span><span class="mord mathnormal" style="margin-right:0.0077em;">R</span><span class="mpunct">,</span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mord mathnormal" style="margin-right:0.0576em;">S</span><span class="mclose">)</span></span></span></span>-双模 <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>M</mi></mrow><annotation encoding="application/x-tex">M</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.6833em;"></span><span class="mord mathnormal" style="margin-right:0.109em;">M</span></span></span></span></td>
+<td class="al-l"><a href="/math3-zh-cn/read/a6/modules-over-rings/lmod-right/#sec-lmod-right">1</a></td>
+</tr>
+</tbody>
+</table>
+<h2 id="index">索引</h2>
+<div class="index">
+<p>每个术语链接到其出现的节。粗体节是术语定义所在处。</p>
+<p><span class="idxletter">符号</span></p>
+<p>一个投射但不自由的理想 <strong><a href="/math3-zh-cn/read/a6/projective-modules/proj-ideal/#thm-proj-ideal-not-free">3.4</a></strong></p>
+<p>不变基数 <strong><a href="/math3-zh-cn/read/a6/modules-over-rings/lmod-quivers/#idx-15">1.7</a></strong></p>
+<p>不可分解模 <strong><a href="/math3-zh-cn/read/a6/length-krull-schmidt/flen-length/#idx-116">9.5</a></strong></p>
+<p>与中心单代数的张量积 <strong><a href="/math3-zh-cn/read/a6/central-simple-algebras/csa-central-simple/#thm-csa-tensor">13.2</a></strong></p>
+<p>与商环的张量积 <strong><a href="/math3-zh-cn/read/a6/tensor-modules/tnsm-over-z/#thm-tnsm-quotient">5.3</a></strong></p>
+<p>与添加根的张量积 <strong><a href="/math3-zh-cn/read/a6/tensor-modules/tnsm-algebras/#thm-tnsm-fields">5.7</a></strong></p>
+<p>两个代数的张量积 <strong><a href="/math3-zh-cn/read/a6/tensor-modules/tnsm-algebras/#thm-tnsm-algebra">5.6</a></strong></p>
+<p>两个叶片的乘积 <strong><a href="/math3-zh-cn/read/a6/tensor-algebras/talg-fitting/#alg-talg-clifford">8.6</a></strong></p>
+<p>两个有限阿贝尔群的张量积 <strong><a href="/math3-zh-cn/read/a6/tensor-modules/tnsm-over-z/#alg-tnsm-groups">5.3</a></strong></p>
+<p>中山引理 <strong><a href="/math3-zh-cn/read/a6/jacobson-radical/jrad-nakayama/#thm-jrad-nakayama">12.3</a></strong></p>
+<p>中心单代数 <strong><a href="/math3-zh-cn/read/a6/central-simple-algebras/csa-central-simple/#idx-164">13.2</a></strong></p>
+<p>中心是森田不变的 <strong><a href="/math3-zh-cn/read/a6/morita-equivalence/mrt-invariants/#thm-mrt-center">14.5</a></strong></p>
+<p>临界群 <strong><a href="/math3-zh-cn/read/a6/pid-modules-at-work/pidm-critical/#idx-50">4.4</a></strong></p>
+<p>临界群的阶 <strong><a href="/math3-zh-cn/read/a6/pid-modules-at-work/pidm-critical/#thm-pidm-critical-order">4.4</a></strong></p>
+<p>主不可分解模 <strong><a href="/math3-zh-cn/read/a6/jacobson-radical/jrad-idempotents/#idx-160">12.6</a></strong></p>
+<p>主理想整环上的投射模 <strong><a href="/math3-zh-cn/read/a6/projective-modules/proj-free/#thm-proj-pid-free">3.3</a></strong></p>
+<p>主理想整环上的线性方程组 <strong><a href="/math3-zh-cn/read/a6/pid-modules-at-work/pidm-hermite/#thm-pidm-integer-systems">4.3</a></strong></p>
+<p>五引理 <strong><a href="/math3-zh-cn/read/a6/exact-sequences/exsq-diagrams/#idx-17">2.2</a></strong></p>
+<p>交换半单环 <strong><a href="/math3-zh-cn/read/a6/artin-wedderburn/artw-commutative/#thm-artw-commutative">11.7</a></strong></p>
+<p>交换环 <strong><a href="/math3-zh-cn/read/a6/morita-equivalence/mrt-invariants/#thm-mrt-commutative">14.5</a></strong></p>
+<p>交换环上的凯莱-哈密顿定理 <strong><a href="/math3-zh-cn/read/a6/tensor-algebras/talg-exterior/#thm-talg-cayley-hamilton">8.4</a></strong></p>
+<p>从局部到整体 <strong><a href="/math3-zh-cn/read/a6/injective-flat/injf-localization/#thm-injf-local-global">7.6</a></strong></p>
+<p>从投射模出发的映射是张量 <strong><a href="/math3-zh-cn/read/a6/hom-adjunction/hadj-dual/#thm-hadj-dual-tensor">6.3</a></strong></p>
+<p>代数的分裂域 <strong><a href="/math3-zh-cn/read/a6/central-simple-algebras/csa-little-wedderburn/#idx-179">13.7</a></strong></p>
+<p>代数的张量积 <strong><a href="/math3-zh-cn/read/a6/tensor-modules/tnsm-algebras/#idx-66">5.6</a></strong></p>
+<p>克利福德代数 <strong><a href="/math3-zh-cn/read/a6/tensor-algebras/talg-fitting/#idx-104">8.6</a></strong></p>
+<p>克利福德代数的一组基 <strong><a href="/math3-zh-cn/read/a6/tensor-algebras/talg-fitting/#thm-talg-clifford-dimension">8.6</a></strong></p>
+<p>克鲁尔-施密特 <strong><a href="/math3-zh-cn/read/a6/length-krull-schmidt/flen-local/#thm-flen-krull-schmidt">9.7</a></strong></p>
+<p>克鲁尔-施密特定理 <strong><a href="/math3-zh-cn/read/a6/length-krull-schmidt/flen-local/#idx-119">9.7</a></strong></p>
+<p>内射模 <strong><a href="/math3-zh-cn/read/a6/injective-flat/injf-injective/#idx-80">7.1</a></strong></p>
+<p>内射模即可除模 <strong><a href="/math3-zh-cn/read/a6/injective-flat/injf-injective/#thm-injf-pid-divisible">7.2</a></strong></p>
+<p>到除环的映射给出不变基数 <strong><a href="/math3-zh-cn/read/a6/modules-over-rings/lmod-quivers/#thm-lmod-ibn-division">1.7</a></strong></p>
+<p>半单代数 <strong><a href="/math3-zh-cn/read/a6/artin-wedderburn/artw-artin-wedderburn/#idx-141">11.4</a></strong></p>
+<p>半单性的三种形式 <strong><a href="/math3-zh-cn/read/a6/semisimple-modules/ssm-simple/#thm-ssm-equivalent">10.3</a></strong></p>
+<p>半单模 <strong><a href="/math3-zh-cn/read/a6/semisimple-modules/ssm-simple/#idx-124">10.3</a></strong></p>
+<p>半单模的自同态 <strong><a href="/math3-zh-cn/read/a6/semisimple-modules/ssm-isotypic/#thm-ssm-end-isotypic">10.6</a></strong></p>
+<p>半单环 <strong><a href="/math3-zh-cn/read/a6/semisimple-modules/ssm-isotypic/#idx-133">10.7</a></strong></p>
+<p>半单环上的模 <strong><a href="/math3-zh-cn/read/a6/semisimple-modules/ssm-isotypic/#thm-ssm-ring-modules">10.7</a></strong></p>
+<p>半单算子 <strong><a href="/math3-zh-cn/read/a6/semisimple-modules/ssm-operators/#thm-ssm-operator">10.4</a></strong></p>
+<p>单模 <strong><a href="/math3-zh-cn/read/a6/semisimple-modules/ssm-simple/#idx-121">10.1</a></strong></p>
+<p>单环 <strong><a href="/math3-zh-cn/read/a6/artin-wedderburn/artw-matrix-rings/#idx-136">11.1</a></strong></p>
+<p>原生成子 <strong><a href="/math3-zh-cn/read/a6/morita-equivalence/mrt-progenerators/#idx-185">14.3</a></strong></p>
+<p>双中心化子定理 <strong><a href="/math3-zh-cn/read/a6/central-simple-algebras/csa-centralizer/#thm-csa-double-centralizer">13.4</a></strong></p>
+<p>双模 <strong><a href="/math3-zh-cn/read/a6/modules-over-rings/lmod-right/#idx-5">1.3</a></strong></p>
+<p>反环 <strong><a href="/math3-zh-cn/read/a6/modules-over-rings/lmod-right/#idx-4">1.3</a></strong></p>
+<p>可除代数 <strong><a href="/math3-zh-cn/read/a6/central-simple-algebras/csa-central-simple/#idx-165">13.2</a></strong></p>
+<p>可除模 <strong><a href="/math3-zh-cn/read/a6/injective-flat/injf-injective/#idx-82">7.2</a></strong></p>
+<p>右模 <strong><a href="/math3-zh-cn/read/a6/modules-over-rings/lmod-right/#idx-3">1.3</a></strong></p>
+<p>同型分量 <strong><a href="/math3-zh-cn/read/a6/semisimple-modules/ssm-isotypic/#idx-130">10.6</a></strong></p>
+<p>同调的长正合列 <strong><a href="/math3-zh-cn/read/a6/exact-sequences/exsq-index/#thm-exsq-long-exact">2.7</a></strong></p>
+<p>四元数代数 <strong><a href="/math3-zh-cn/read/a6/central-simple-algebras/csa-quaternions/#idx-161">13.1</a></strong></p>
+<p>四元数代数中的运算 <strong><a href="/math3-zh-cn/read/a6/central-simple-algebras/csa-quaternions/#alg-csa-quaternion">13.1</a></strong></p>
+<p>四元数的范数 <strong><a href="/math3-zh-cn/read/a6/central-simple-algebras/csa-quaternions/#idx-162">13.1</a></strong></p>
+<p>图的临界群 <strong><a href="/math3-zh-cn/read/a6/pid-modules-at-work/pidm-critical/#alg-pidm-critical">4.4</a></strong></p>
+<p>在素域上分裂四元数代数 <strong><a href="/math3-zh-cn/read/a6/central-simple-algebras/csa-little-wedderburn/#alg-csa-split">13.6</a></strong></p>
+<p>埃尔米特标准形 <strong><a href="/math3-zh-cn/read/a6/pid-modules-at-work/pidm-hermite/#idx-44">4.3</a></strong></p>
+<p>基座 <strong><a href="/math3-zh-cn/read/a6/semisimple-modules/ssm-isotypic/#idx-132">10.6</a></strong></p>
+<p>基本代数 <strong><a href="/math3-zh-cn/read/a6/morita-equivalence/mrt-invariants/#idx-189">14.6</a></strong></p>
+<p>外尔代数 <strong><a href="/math3-zh-cn/read/a6/modules-over-rings/lmod-concrete/#idx-2">1.2</a></strong></p>
+<p>外幂的基 <strong><a href="/math3-zh-cn/read/a6/tensor-algebras/talg-exterior/#thm-talg-exterior-basis">8.3</a></strong></p>
+<p>奎伦-苏斯林 <strong><a href="/math3-zh-cn/read/a6/projective-modules/proj-stably-free/#thm-proj-quillen-suslin">3.6</a></strong></p>
+<p>子代数的中心化子 <strong><a href="/math3-zh-cn/read/a6/central-simple-algebras/csa-centralizer/#idx-169">13.4</a></strong></p>
+<p>对偶模 <strong><a href="/math3-zh-cn/read/a6/hom-adjunction/hadj-dual/#idx-72">6.3</a></strong></p>
+<p>对称代数 <strong><a href="/math3-zh-cn/read/a6/tensor-algebras/talg-tensor-algebra/#idx-97">8.2</a></strong></p>
+<p>对称代数与多项式 <strong><a href="/math3-zh-cn/read/a6/tensor-algebras/talg-tensor-algebra/#thm-talg-polynomials">8.2</a></strong></p>
+<p>小代数的根 <strong><a href="/math3-zh-cn/read/a6/jacobson-radical/jrad-nakayama/#alg-jrad-radical">12.4</a></strong></p>
+<p>小群代数的块 <strong><a href="/math3-zh-cn/read/a6/artin-wedderburn/artw-group-algebras/#alg-artw-blocks">11.6</a></strong></p>
+<p>局部化是张量积 <strong><a href="/math3-zh-cn/read/a6/injective-flat/injf-localization/#thm-injf-localization-tensor">7.5</a></strong></p>
+<p>局部化模 <strong><a href="/math3-zh-cn/read/a6/injective-flat/injf-localization/#idx-90">7.5</a></strong></p>
+<p>局部环 <strong><a href="/math3-zh-cn/read/a6/length-krull-schmidt/flen-local/#idx-117">9.6</a></strong></p>
+<p>局部自同态环 <strong><a href="/math3-zh-cn/read/a6/length-krull-schmidt/flen-local/#thm-flen-local-endomorphisms">9.6</a></strong></p>
+<p>左模 <strong><a href="/math3-zh-cn/read/a6/modules-over-rings/lmod-concrete/#idx-0">1.2</a></strong></p>
+<p>布饶尔等价 <strong><a href="/math3-zh-cn/read/a6/central-simple-algebras/csa-centralizer/#idx-172">13.5</a></strong></p>
+<p>布饶尔群 <strong><a href="/math3-zh-cn/read/a6/central-simple-algebras/csa-centralizer/#thm-csa-brauer-group">13.5</a></strong></p>
+<p>希尔伯特合冲定理 <strong><a href="/math3-zh-cn/read/a6/projective-modules/proj-stably-free/#thm-proj-syzygy">3.7</a></strong></p>
+<p>常返配置 <strong><a href="/math3-zh-cn/read/a6/pid-modules-at-work/pidm-critical/#thm-pidm-recurrent-group">4.4</a></strong></p>
+<p>幂等元的提升 <strong><a href="/math3-zh-cn/read/a6/jacobson-radical/jrad-idempotents/#thm-jrad-lifting-idempotents">12.6</a></strong></p>
+<p>幂零理想 <strong><a href="/math3-zh-cn/read/a6/jacobson-radical/jrad-radical/#idx-150">12.2</a></strong></p>
+<p>平坦即无挠 <strong><a href="/math3-zh-cn/read/a6/injective-flat/injf-divisible/#thm-injf-flat-torsion-free">7.4</a></strong></p>
+<p>平坦模 <strong><a href="/math3-zh-cn/read/a6/injective-flat/injf-divisible/#idx-88">7.4</a></strong></p>
+<p>平方和 <strong><a href="/math3-zh-cn/read/a6/artin-wedderburn/artw-group-algebras/#thm-artw-sum-of-squares">11.6</a></strong></p>
+<p>平衡映射 <strong><a href="/math3-zh-cn/read/a6/tensor-modules/tnsm-balanced/#idx-56">5.1</a></strong></p>
+<p>弗罗贝尼乌斯定理 <strong><a href="/math3-zh-cn/read/a6/central-simple-algebras/csa-centralizer/#thm-csa-frobenius">13.5</a></strong></p>
+<p>张量代数 <strong><a href="/math3-zh-cn/read/a6/tensor-algebras/talg-tensor-algebra/#idx-94">8.1</a></strong></p>
+<p>张量代数的泛性质 <strong><a href="/math3-zh-cn/read/a6/tensor-algebras/talg-tensor-algebra/#thm-talg-universal">8.1</a></strong></p>
+<p>张量积是右正合的 <strong><a href="/math3-zh-cn/read/a6/tensor-modules/tnsm-right-exact/#thm-tnsm-right-exact">5.4</a></strong></p>
+<p>张量积的泛性质 <strong><a href="/math3-zh-cn/read/a6/tensor-modules/tnsm-balanced/#thm-tnsm-universal">5.2</a></strong></p>
+<p>循环群的群代数 <strong><a href="/math3-zh-cn/read/a6/semisimple-modules/ssm-operators/#thm-ssm-cyclic-group">10.5</a></strong></p>
+<p>循环群群代数的单直和项 <strong><a href="/math3-zh-cn/read/a6/semisimple-modules/ssm-operators/#alg-ssm-cyclic">10.5</a></strong></p>
+<p>投射分解 <strong><a href="/math3-zh-cn/read/a6/projective-modules/proj-stably-free/#idx-39">3.7</a></strong></p>
+<p>投射性的四种形式 <strong><a href="/math3-zh-cn/read/a6/projective-modules/proj-free/#thm-proj-equivalent">3.2</a></strong></p>
+<p>投射模 <strong><a href="/math3-zh-cn/read/a6/projective-modules/proj-free/#idx-30">3.2</a></strong></p>
+<p>投射模与幂等矩阵 <strong><a href="/math3-zh-cn/read/a6/projective-modules/proj-ideal/#thm-proj-idempotent">3.5</a></strong></p>
+<p>指标是乘性的 <strong><a href="/math3-zh-cn/read/a6/exact-sequences/exsq-index/#thm-exsq-index-product">2.6</a></strong></p>
+<p>提升一个幂等元 <strong><a href="/math3-zh-cn/read/a6/jacobson-radical/jrad-idempotents/#alg-jrad-lift">12.6</a></strong></p>
+<p>数域张量积的因子 <strong><a href="/math3-zh-cn/read/a6/tensor-modules/tnsm-algebras/#alg-tnsm-fields">5.7</a></strong></p>
+<p>整数上的菲廷理想 <strong><a href="/math3-zh-cn/read/a6/tensor-algebras/talg-fitting/#alg-talg-fitting">8.5</a></strong></p>
+<p>斯科伦-诺特定理 <strong><a href="/math3-zh-cn/read/a6/central-simple-algebras/csa-central-simple/#thm-csa-skolem-noether">13.3</a></strong></p>
+<p>施泰尼茨 <strong><a href="/math3-zh-cn/read/a6/projective-modules/proj-ideal/#thm-proj-steinitz">3.4</a></strong></p>
+<p>映射的指标 <strong><a href="/math3-zh-cn/read/a6/exact-sequences/exsq-index/#idx-24">2.6</a></strong></p>
+<p>普吕弗群 <strong><a href="/math3-zh-cn/read/a6/injective-flat/injf-divisible/#idx-84">7.3</a></strong></p>
+<p>普吕弗群中的除法 <strong><a href="/math3-zh-cn/read/a6/injective-flat/injf-divisible/#alg-injf-prufer">7.3</a></strong></p>
+<p>有限模的子模 <strong><a href="/math3-zh-cn/read/a6/modules-over-rings/lmod-right/#alg-lmod-submodules">1.4</a></strong></p>
+<p>有限长度意味着两个链条件 <strong><a href="/math3-zh-cn/read/a6/length-krull-schmidt/flen-chains/#thm-flen-finite-length">9.3</a></strong></p>
+<p>有限长度模 <strong><a href="/math3-zh-cn/read/a6/length-krull-schmidt/flen-chains/#idx-109">9.3</a></strong></p>
+<p>有限阿贝尔群的局部化 <strong><a href="/math3-zh-cn/read/a6/injective-flat/injf-localization/#alg-injf-localize">7.5</a></strong></p>
+<p>有限阿贝尔群的蛇形映射 <strong><a href="/math3-zh-cn/read/a6/exact-sequences/exsq-diagrams/#alg-exsq-snake">2.3</a></strong></p>
+<p>本原幂等元 <strong><a href="/math3-zh-cn/read/a6/jacobson-radical/jrad-idempotents/#idx-159">12.6</a></strong></p>
+<p>极小左理想 <strong><a href="/math3-zh-cn/read/a6/artin-wedderburn/artw-matrix-rings/#idx-135">11.1</a></strong></p>
+<p>标量扩张 <strong><a href="/math3-zh-cn/read/a6/tensor-modules/tnsm-right-exact/#idx-63">5.5</a></strong></p>
+<p>标量的扩张与限制 <strong><a href="/math3-zh-cn/read/a6/hom-adjunction/hadj-scalars/#thm-hadj-scalars">6.5</a></strong></p>
+<p>根的特征 <strong><a href="/math3-zh-cn/read/a6/jacobson-radical/jrad-radical/#thm-jrad-characterizations">12.1</a></strong></p>
+<p>检验幂等矩阵 <strong><a href="/math3-zh-cn/read/a6/projective-modules/proj-ideal/#alg-proj-idempotent">3.5</a></strong></p>
+<p>检验算子的半单性 <strong><a href="/math3-zh-cn/read/a6/semisimple-modules/ssm-operators/#alg-ssm-test">10.4</a></strong></p>
+<p>森田定理 <strong><a href="/math3-zh-cn/read/a6/morita-equivalence/mrt-progenerators/#thm-mrt-morita">14.4</a></strong></p>
+<p>森田等价 <strong><a href="/math3-zh-cn/read/a6/morita-equivalence/mrt-matrices/#idx-182">14.2</a></strong></p>
+<p>森田类的基本代数 <strong><a href="/math3-zh-cn/read/a6/morita-equivalence/mrt-invariants/#thm-mrt-basic">14.6</a></strong></p>
+<p>模去根的商 <strong><a href="/math3-zh-cn/read/a6/jacobson-radical/jrad-nakayama/#thm-jrad-semisimple-quotient">12.4</a></strong></p>
+<p>模的张量积 <strong><a href="/math3-zh-cn/read/a6/tensor-modules/tnsm-balanced/#idx-57">5.2</a></strong></p>
+<p>模的扩张 <strong><a href="/math3-zh-cn/read/a6/exact-sequences/exsq-split/#idx-23">2.5</a></strong></p>
+<p>模的若尔当-赫尔德定理 <strong><a href="/math3-zh-cn/read/a6/length-krull-schmidt/flen-chains/#thm-flen-jordan-holder">9.3</a></strong></p>
+<p>模的长度 <strong><a href="/math3-zh-cn/read/a6/length-krull-schmidt/flen-chains/#idx-110">9.3</a></strong></p>
+<p>模范畴的生成元 <strong><a href="/math3-zh-cn/read/a6/morita-equivalence/mrt-progenerators/#idx-184">14.3</a></strong></p>
+<p>欧几里得整环上的自由分解 <strong><a href="/math3-zh-cn/read/a6/projective-modules/proj-stably-free/#alg-proj-resolution">3.7</a></strong></p>
+<p>满足 <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>X</mi><mi>A</mi><mo>=</mo><mi>B</mi><mi>X</mi></mrow><annotation encoding="application/x-tex">XA = BX</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.6833em;"></span><span class="mord mathnormal" style="margin-right:0.0785em;">X</span><span class="mord mathnormal">A</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="katex-base"><span class="katex-strut" style="height:0.6833em;"></span><span class="mord mathnormal" style="margin-right:0.0502em;">B</span><span class="mord mathnormal" style="margin-right:0.0785em;">X</span></span></span></span> 的 <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>X</mi></mrow><annotation encoding="application/x-tex">X</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.6833em;"></span><span class="mord mathnormal" style="margin-right:0.0785em;">X</span></span></span></span> 的空间维数 <strong><a href="/math3-zh-cn/read/a6/hom-adjunction/hadj-scalars/#alg-hadj-commutant-dimension">6.6</a></strong></p>
+<p>满足 <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>X</mi><mi>A</mi><mo>=</mo><mi>B</mi><mi>X</mi></mrow><annotation encoding="application/x-tex">XA = BX</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.6833em;"></span><span class="mord mathnormal" style="margin-right:0.0785em;">X</span><span class="mord mathnormal">A</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="katex-base"><span class="katex-strut" style="height:0.6833em;"></span><span class="mord mathnormal" style="margin-right:0.0502em;">B</span><span class="mord mathnormal" style="margin-right:0.0785em;">X</span></span></span></span> 的矩阵 <strong><a href="/math3-zh-cn/read/a6/hom-adjunction/hadj-scalars/#thm-hadj-commuting-dimension">6.6</a></strong></p>
+<p>特征模 <strong><a href="/math3-zh-cn/read/a6/injective-flat/injf-divisible/#idx-86">7.3</a></strong></p>
+<p>环上的代数 <strong><a href="/math3-zh-cn/read/a6/tensor-modules/tnsm-algebras/#idx-64">5.6</a></strong></p>
+<p>环的自同态 <strong><a href="/math3-zh-cn/read/a6/modules-over-rings/lmod-endomorphisms/#thm-lmod-end-of-r">1.5</a></strong></p>
+<p>用幂零理想刻画半单环 <strong><a href="/math3-zh-cn/read/a6/artin-wedderburn/artw-artin-wedderburn/#thm-artw-no-nilpotent">11.5</a></strong></p>
+<p>由分解求长度 <strong><a href="/math3-zh-cn/read/a6/length-krull-schmidt/flen-length/#alg-flen-length">9.4</a></strong></p>
+<p>由矩阵给出的模的两条通道 <strong><a href="/math3-zh-cn/read/a6/morita-equivalence/mrt-matrices/#alg-mrt-columns">14.1</a></strong></p>
+<p>直和项与幂等元 <strong><a href="/math3-zh-cn/read/a6/modules-over-rings/lmod-endomorphisms/#thm-lmod-summands-idempotents">1.5</a></strong></p>
+<p>矩阵列表的中心化子 <strong><a href="/math3-zh-cn/read/a6/modules-over-rings/lmod-endomorphisms/#alg-lmod-commutant">1.5</a></strong></p>
+<p>矩阵环上的模 <strong><a href="/math3-zh-cn/read/a6/morita-equivalence/mrt-matrices/#thm-mrt-matrix">14.1</a></strong></p>
+<p>矩阵环之积的基本代数 <strong><a href="/math3-zh-cn/read/a6/morita-equivalence/mrt-invariants/#alg-mrt-basic">14.6</a></strong></p>
+<p>科斯居尔分解 <strong><a href="/math3-zh-cn/read/a6/projective-modules/proj-stably-free/#thm-proj-koszul">3.7</a></strong></p>
+<p>科斯居尔复形 <strong><a href="/math3-zh-cn/read/a6/projective-modules/proj-stably-free/#idx-42">3.7</a></strong></p>
+<p>稳定自由模 <strong><a href="/math3-zh-cn/read/a6/projective-modules/proj-stably-free/#idx-37">3.6</a></strong></p>
+<p>等价保持模论 <strong><a href="/math3-zh-cn/read/a6/morita-equivalence/mrt-matrices/#thm-mrt-keeps">14.2</a></strong></p>
+<p>筹码点火 <strong><a href="/math3-zh-cn/read/a6/pid-modules-at-work/pidm-critical/#idx-49">4.4</a></strong></p>
+<p>箭图 <strong><a href="/math3-zh-cn/read/a6/modules-over-rings/lmod-quivers/#idx-12">1.6</a></strong></p>
+<p>箭图的表示 <strong><a href="/math3-zh-cn/read/a6/modules-over-rings/lmod-quivers/#idx-13">1.6</a></strong></p>
+<p>线性方程组的整数解 <strong><a href="/math3-zh-cn/read/a6/pid-modules-at-work/pidm-hermite/#alg-pidm-solve">4.3</a></strong></p>
+<p>线性递推 <strong><a href="/math3-zh-cn/read/a6/pid-modules-at-work/pidm-recurrences/#thm-pidm-recurrence">4.6</a></strong></p>
+<p>群代数 <strong><a href="/math3-zh-cn/read/a6/modules-over-rings/lmod-concrete/#idx-1">1.2</a></strong></p>
+<p>群代数的中心 <strong><a href="/math3-zh-cn/read/a6/artin-wedderburn/artw-group-algebras/#alg-artw-center">11.6</a></strong></p>
+<p>自同态环 <strong><a href="/math3-zh-cn/read/a6/modules-over-rings/lmod-endomorphisms/#idx-7">1.5</a></strong></p>
+<p>自由代数 <strong><a href="/math3-zh-cn/read/a6/tensor-algebras/talg-tensor-algebra/#idx-95">8.1</a></strong></p>
+<p>自由模的张量积 <strong><a href="/math3-zh-cn/read/a6/tensor-modules/tnsm-right-exact/#thm-tnsm-free">5.4</a></strong></p>
+<p>自由模的自同态 <strong><a href="/math3-zh-cn/read/a6/modules-over-rings/lmod-endomorphisms/#thm-lmod-end-free">1.5</a></strong></p>
+<p>舒尔引理 <strong><a href="/math3-zh-cn/read/a6/semisimple-modules/ssm-simple/#thm-ssm-schur">10.2</a></strong></p>
+<p>菲廷引理 <strong><a href="/math3-zh-cn/read/a6/length-krull-schmidt/flen-length/#thm-flen-fitting">9.5</a></strong></p>
+<p>菲廷理想 <strong><a href="/math3-zh-cn/read/a6/tensor-algebras/talg-fitting/#idx-101">8.5</a></strong></p>
+<p>菲廷理想是不变量 <strong><a href="/math3-zh-cn/read/a6/tensor-algebras/talg-fitting/#thm-talg-fitting-invariant">8.5</a></strong></p>
+<p>蛇形引理 <strong><a href="/math3-zh-cn/read/a6/exact-sequences/exsq-diagrams/#idx-19">2.3</a></strong></p>
+<p>诣零理想 <strong><a href="/math3-zh-cn/read/a6/jacobson-radical/jrad-radical/#idx-149">12.2</a></strong></p>
+<p>诱导模 <strong><a href="/math3-zh-cn/read/a6/hom-adjunction/hadj-scalars/#idx-77">6.5</a></strong></p>
+<p>贝尔判别法 <strong><a href="/math3-zh-cn/read/a6/injective-flat/injf-injective/#thm-injf-baer">7.2</a></strong></p>
+<p>贝尔和施佩克尔 <strong><a href="/math3-zh-cn/read/a6/pid-modules-at-work/pidm-recurrences/#thm-pidm-baer-specker">4.7</a></strong></p>
+<p>足够的内射模 <strong><a href="/math3-zh-cn/read/a6/injective-flat/injf-divisible/#thm-injf-enough-injectives">7.3</a></strong></p>
+<p>路径代数 <strong><a href="/math3-zh-cn/read/a6/modules-over-rings/lmod-quivers/#idx-14">1.6</a></strong></p>
+<p>连接同态 <strong><a href="/math3-zh-cn/read/a6/exact-sequences/exsq-diagrams/#idx-21">2.3</a></strong></p>
+<p>通过秩的菲廷分解 <strong><a href="/math3-zh-cn/read/a6/length-krull-schmidt/flen-length/#alg-flen-fitting">9.5</a></strong></p>
+<p>链复形 <strong><a href="/math3-zh-cn/read/a6/exact-sequences/exsq-index/#idx-26">2.7</a></strong></p>
+<p>链复形的同调 <strong><a href="/math3-zh-cn/read/a6/exact-sequences/exsq-index/#idx-27">2.7</a></strong></p>
+<p>长度是可加的 <strong><a href="/math3-zh-cn/read/a6/length-krull-schmidt/flen-length/#thm-flen-length-additive">9.4</a></strong></p>
+<p>阿廷-韦德伯恩定理 <strong><a href="/math3-zh-cn/read/a6/artin-wedderburn/artw-artin-wedderburn/#thm-artw-artin-wedderburn">11.4</a></strong></p>
+<p>阿廷模 <strong><a href="/math3-zh-cn/read/a6/length-krull-schmidt/flen-chains/#idx-107">9.1</a></strong></p>
+<p>阿廷环的根是幂零的 <strong><a href="/math3-zh-cn/read/a6/jacobson-radical/jrad-nakayama/#thm-jrad-artinian-nilpotent">12.4</a></strong></p>
+<p>除环上的矩阵环 <strong><a href="/math3-zh-cn/read/a6/artin-wedderburn/artw-matrix-rings/#thm-artw-matrix-simple">11.1</a></strong></p>
+<p>雅各布森根 <strong><a href="/math3-zh-cn/read/a6/jacobson-radical/jrad-radical/#idx-147">12.1</a></strong></p>
+<p>霍普金斯-列维茨基定理 <strong><a href="/math3-zh-cn/read/a6/jacobson-radical/jrad-nakayama/#thm-jrad-hopkins-levitzki">12.5</a></strong></p>
+<p>韦德伯恩定理 <strong><a href="/math3-zh-cn/read/a6/artin-wedderburn/artw-matrix-rings/#thm-artw-wedderburn">11.3</a></strong></p>
+<p>韦德伯恩小定理 <strong><a href="/math3-zh-cn/read/a6/central-simple-algebras/csa-little-wedderburn/#thm-csa-little-wedderburn">13.6</a></strong></p>
+<p><span class="idxletter">H</span></p>
+<p>Hom 是左正合的 <strong><a href="/math3-zh-cn/read/a6/hom-adjunction/hadj-hom/#thm-hadj-left-exact">6.2</a></strong></p>
+<p>张量-Hom 伴随 <strong><a href="/math3-zh-cn/read/a6/hom-adjunction/hadj-dual/#thm-hadj-adjunction">6.4</a></strong></p>
+<p>有限阿贝尔群之间的 Hom <strong><a href="/math3-zh-cn/read/a6/hom-adjunction/hadj-hom/#alg-hadj-hom-groups">6.1</a></strong></p>
+<p>用 Hom 刻画投射性 <strong><a href="/math3-zh-cn/read/a6/hom-adjunction/hadj-hom/#thm-hadj-projective">6.2</a></strong></p>
+<p><span class="idxletter">Z</span></p>
+<p>自由 ℤ-模复形的同调 <strong><a href="/math3-zh-cn/read/a6/exact-sequences/exsq-index/#alg-exsq-homology">2.7</a></strong></p>
+</div>
+
+    <section class="comments" id="comments" aria-label="讨论与勘误">
+      <h2 class="comments-title">讨论与勘误</h2>
+      <p class="comments-hint">欢迎指出译误、排版问题或提出建议（留言需登录 GitHub）。数学公式可直接写 <code>$...$</code>（行内）或 <code>$$...$$</code>（独立成行）。评论保存在 GitHub Discussions 中，也可<a href="https://github.com/YeLQ/math3-zh-cn/discussions">在 GitHub 上查看</a>。</p>
+      <div class="giscus"></div>
+    </section>
+  </main>
+  <nav class="pager" aria-label="上一页和下一页"><a class="prev" rel="prev" href="/math3-zh-cn/read/a6/morita-equivalence/exercises/"><span class="pager-word">上一页</span> <span class="pager-title">第 14 章的习题</span></a></nav>
+</div>
+<footer class="colophon">
+  <div class="wrap colophon-in">
+    <p class="wordmark small">Math&#8202;<span>3.0</span></p>
+    <p><span data-built="于 {date} 从 math3-handbook {commit} 构建。">从 <a href="https://github.com/tamnd/math3-handbook">math3-handbook</a> 构建。</span> 作者：Duc-Tam Nguyen。</p>
+    <p class="fine">正文与插图：CC BY-NC-SA 4.0。</p>
+  </div>
+</footer>
+<script src="https://giscus.app/client.js"
+        data-repo="YeLQ/math3-zh-cn"
+        data-repo-id="R_kgDOWgxu-w"
+        data-category="Announcements"
+        data-category-id="DIC_kwDOWgxu-84DOw1K"
+        data-mapping="pathname"
+        data-strict="0"
+        data-reactions-enabled="1"
+        data-emit-metadata="0"
+        data-input-position="bottom"
+        data-theme="light"
+        data-lang="zh-CN"
+        data-loading="lazy"
+        crossorigin="anonymous"
+        async></script>
+<script src="/math3-zh-cn/js/giscus-theme.js?v=8430ac738d" defer></script>
+</body>
+</html>
