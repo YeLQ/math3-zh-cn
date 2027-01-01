@@ -3262,6 +3262,96 @@
     152,
     152
    ]
+  },
+  {
+   "code": "A5",
+   "title": "伽罗瓦理论",
+   "slug": "galois-theory",
+   "url": "/math3-zh-cn/read/a5/",
+   "chapters": 12,
+   "complete": true,
+   "status": "已完成，共 12 章",
+   "level": "undergraduate",
+   "level_name": "本科",
+   "shelf": "A",
+   "shelf_name": "代数",
+   "pages_planned": 400,
+   "needs": [
+    "A4"
+   ],
+   "cover": "/math3-zh-cn/read/a5/cover.svg",
+   "cover_html": "<span class=\"cover shelf-A cloth-A5\" aria-hidden=\"true\" lang=\"zh-CN\"><img src=\"/math3-zh-cn/read/a5/cover.svg\" alt=\"\" width=\"700\" height=\"1000\" decoding=\"async\"><span class=\"cover-top\"><span>Math 3.0</span><span>本科</span></span><span class=\"cover-code\">A5</span><span class=\"cover-title\">伽罗瓦理论</span><span class=\"cover-author\">Duc-Tam Nguyen</span></span>",
+   "blurb": "为什么四次方程的根有公式，而五次方程没有？为什么尺规作图不能三等分任意角？伽罗瓦理论把域的问题化为有限群的问题，一举回答了这两个问题。它是通向代数数论与 T 书架伽罗瓦表示的大门。",
+   "first": "/math3-zh-cn/read/a5/a5-how-to-use/",
+   "written": [
+    {
+     "num": 1,
+     "title": "1 域扩张与次数",
+     "url": "/math3-zh-cn/read/a5/field-extensions/"
+    },
+    {
+     "num": 2,
+     "title": "2 代数扩张与分裂域",
+     "url": "/math3-zh-cn/read/a5/splitting-fields/"
+    },
+    {
+     "num": 3,
+     "title": "3 尺规作图",
+     "url": "/math3-zh-cn/read/a5/ruler-compass/"
+    },
+    {
+     "num": 4,
+     "title": "4 可分性与正规性",
+     "url": "/math3-zh-cn/read/a5/separability-normality/"
+    },
+    {
+     "num": 5,
+     "title": "5 有限域",
+     "url": "/math3-zh-cn/read/a5/finite-fields/"
+    },
+    {
+     "num": 6,
+     "title": "6 伽罗瓦理论基本定理",
+     "url": "/math3-zh-cn/read/a5/galois-fundamental-theorem/"
+    },
+    {
+     "num": 7,
+     "title": "7 分圆扩张",
+     "url": "/math3-zh-cn/read/a5/cyclotomic/"
+    },
+    {
+     "num": 8,
+     "title": "8 库默尔扩张与根式可解性",
+     "url": "/math3-zh-cn/read/a5/radicals/"
+    },
+    {
+     "num": 9,
+     "title": "9 五次方程与阿贝尔-鲁菲尼定理",
+     "url": "/math3-zh-cn/read/a5/quintic/"
+    },
+    {
+     "num": 10,
+     "title": "10 计算伽罗瓦群",
+     "url": "/math3-zh-cn/read/a5/computing-galois-groups/"
+    },
+    {
+     "num": 11,
+     "title": "11 代数闭包与超越基",
+     "url": "/math3-zh-cn/read/a5/algebraic-closure/"
+    },
+    {
+     "num": 12,
+     "title": "12 无限伽罗瓦理论",
+     "url": "/math3-zh-cn/read/a5/infinite-galois/"
+    }
+   ],
+   "files": {},
+   "figures": 108,
+   "pages": 66,
+   "translated": [
+    158,
+    158
+   ]
   }
  ],
  "next": [
