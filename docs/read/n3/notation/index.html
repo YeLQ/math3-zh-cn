@@ -1,0 +1,506 @@
+<!doctype html>
+<!--
+  The template of a page of the reader. `mhb site pages` (tamnd/math3-agent)
+  fills each  field and writes the result under site/read/ (and
+  site/vi/read/ for Vietnamese). Pages under site/ are never edited by hand.
+  This file is not deployed.
+
+  Fields: lang, title, description, canonical, alternates (the hreflang
+  links), home, home_label, skip, breadcrumbs_label, breadcrumbs, languages
+  (the links to the other languages), dark, volume_code, volume_title, toc,
+  toc_label, body, pager, footer, byline, licence, edition, font (the
+  regular face to preload), page_class (vol-page on the page of a volume,
+  shelf-page on /read/, else empty).
+-->
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>记号: N3 实分析: Math 3.0</title>
+<meta name="description" content="记号 本附录列出本卷的符号、含义以及每个符号首次出现的节。 拉丁字母 符号 含义 章 Ā 度量空间集合 A 的闭包，到 A 的距离为 0 的点的集合 2 B(x, r) 度量空间点 x 附近半径为 r 的开球；B(X) 是集合 X 上有界实函数的空间，带一致距离 1 B_Y(y, r) 子空间 Y 的点 y ...">
+<meta name="color-scheme" content="light">
+<meta name="theme-color" content="#ffffff">
+<script src="/math3-zh-cn/js/theme.js?v=633878c387"></script>
+<link rel="canonical" href="https://math3.tamnd.com/zh-cn/read/n3/notation/">
+<link rel="alternate" hreflang="en" href="https://math3.tamnd.com/read/n3/notation/">
+<link rel="alternate" hreflang="zh-CN" href="https://math3.tamnd.com/zh-cn/read/n3/notation/">
+<link rel="alternate" hreflang="x-default" href="https://math3.tamnd.com/read/n3/notation/">
+<link rel="icon" href="/math3-zh-cn/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="/math3-zh-cn/fonts/libertinus-serif-regular.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/math3-zh-cn/katex/katex.css?v=c3f977bb52">
+<link rel="stylesheet" href="/math3-zh-cn/css/math3.css?v=613d522e01">
+<link rel="stylesheet" href="/math3-zh-cn/css/read.css?v=2eeeee9cf8">
+<link rel="stylesheet" href="/math3-zh-cn/read/code-a6d4343f.css">
+<link rel="stylesheet" href="/math3-zh-cn/read/covers-78b14469.css">
+<script src="/math3-zh-cn/read/build.js?v=e5d7709452" defer></script>
+<script src="/math3-zh-cn/read/nav.js?v=9a3c330c10" defer></script>
+</head>
+<body class="reading ">
+<a class="skip" href="#main">跳到正文</a>
+<header class="masthead">
+  <div class="wrap masthead-in">
+    <a class="wordmark" href="/math3-zh-cn/" aria-label="Math 3.0，首页">Math&#8202;<span>3.0</span></a>
+    <nav aria-label="面包屑导航"><ol class="crumbs"><li><a href="/math3-zh-cn/">首页</a></li><li><a href="/math3-zh-cn/read/">阅读</a></li><li><a href="/math3-zh-cn/read/n3/">N3 实分析</a></li><li><span aria-current="page">记号</span></li></ol></nav>
+    <nav class="langs" aria-label="语言"><a href="https://math3.tamnd.com/read/n3/notation/" hreflang="en" lang="en">English</a></nav>
+    <button type="button" class="theme-switch" aria-pressed="false" hidden><span class="disc" aria-hidden="true"></span>深色</button>
+  </div>
+</header>
+<div class="wrap page">
+  <nav class="toc" aria-label="目录"><p class="toc-head"><a href="/math3-zh-cn/read/n3/">N3 实分析</a></p><ol class="toc-list"><li class="toc-front"><a href="/math3-zh-cn/read/n3/n3-how-to-use/">如何使用本书</a></li><li class="toc-front"><a href="/math3-zh-cn/read/n3/n3-how-to-use/#sec-n3-are-you-ready">准备好了吗？</a></li><li class="toc-chapter"><a href="/math3-zh-cn/read/n3/metric-spaces/"><span class="num">1</span> 距离：来自例子的度量空间</a></li><li class="toc-chapter"><a href="/math3-zh-cn/read/n3/open-closed/"><span class="num">2</span> 开集、闭集与收敛</a></li><li class="toc-chapter"><a href="/math3-zh-cn/read/n3/complete-spaces/"><span class="num">3</span> 完备性与完备化</a></li><li class="toc-chapter"><a href="/math3-zh-cn/read/n3/compactness/"><span class="num">4</span> 紧性</a></li><li class="toc-chapter"><a href="/math3-zh-cn/read/n3/continuous-maps/"><span class="num">5</span> 度量空间之间的连续映射</a></li><li class="toc-chapter"><a href="/math3-zh-cn/read/n3/connectedness/"><span class="num">6</span> 连通性</a></li><li class="toc-chapter"><a href="/math3-zh-cn/read/n3/normed-spaces/"><span class="num">7</span> 一致收敛、赋范空间与 C(K)</a></li><li class="toc-chapter"><a href="/math3-zh-cn/read/n3/contractions/"><span class="num">8</span> 压缩映射原理及其应用</a></li><li class="toc-chapter"><a href="/math3-zh-cn/read/n3/baire/"><span class="num">9</span> 贝尔纲定理与处处不可微函数</a></li><li class="toc-chapter"><a href="/math3-zh-cn/read/n3/arzela-ascoli/"><span class="num">10</span> 等度连续与阿尔泽拉-阿斯科利定理</a></li><li class="toc-chapter"><a href="/math3-zh-cn/read/n3/banach-derivatives/"><span class="num">11</span> 赋范空间中的导数与反函数定理</a></li><li class="toc-chapter"><a href="/math3-zh-cn/read/n3/bounded-variation/"><span class="num">12</span> 有界变差与黎曼-斯蒂尔切斯积分</a></li><li class="toc-chapter"><a href="/math3-zh-cn/read/n3/lebesgue/"><span class="num">13</span> 零测度、勒贝格准则与第一个勒贝格积分</a></li><li class="toc-chapter"><a href="/math3-zh-cn/read/n3/stone-weierstrass/"><span class="num">14</span> 斯通-魏尔斯特拉斯定理</a></li><li class="toc-back"><a href="/math3-zh-cn/read/n3/n3-how-to-use/#sec-n3-answers">附录 A：测验答案</a></li><li class="toc-notation"><a href="/math3-zh-cn/read/n3/notation/" aria-current="page">记号</a></li><li class="toc-index"><a href="/math3-zh-cn/read/n3/notation/#index">索引</a></li></ol></nav>
+  <main id="main" class="prose">
+<h1 id="notation">记号</h1>
+<p>本附录列出本卷的符号、含义以及每个符号首次出现的节。</p>
+<h2 id="notation-latin">拉丁字母</h2>
+<table>
+<thead>
+<tr>
+<th class="al-l">符号</th>
+<th class="al-l">含义</th>
+<th class="al-l">章</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td class="al-l"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mover accent="true"><mi>A</mi><mo stretchy="true">‾</mo></mover></mrow><annotation encoding="application/x-tex">\overline{A}</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.8833em;"></span><span class="mord katex-overline"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:0.8833em;"><span style="top:-3em;"><span class="pstrut" style="height:3em;"></span><span class="mord"><span class="mord mathnormal">A</span></span></span><span style="top:-3.8033em;"><span class="pstrut" style="height:3em;"></span><span class="overline-line" style="border-bottom-width:0.04em;"></span></span></span></span></span></span></span></span></span></td>
+<td class="al-l">度量空间集合 <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>A</mi></mrow><annotation encoding="application/x-tex">A</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.6833em;"></span><span class="mord mathnormal">A</span></span></span></span> 的闭包，到 <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>A</mi></mrow><annotation encoding="application/x-tex">A</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.6833em;"></span><span class="mord mathnormal">A</span></span></span></span> 的距离为 0 的点的集合</td>
+<td class="al-l"><a href="/math3-zh-cn/read/n3/open-closed/mtop-closure/#sec-mtop-closure">2</a></td>
+</tr>
+<tr>
+<td class="al-l"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>B</mi><mo stretchy="false">(</mo><mi>x</mi><mo separator="true">,</mo><mi>r</mi><mo stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">B(x, r)</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mord mathnormal" style="margin-right:0.0502em;">B</span><span class="mopen">(</span><span class="mord mathnormal">x</span><span class="mpunct">,</span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mord mathnormal" style="margin-right:0.0278em;">r</span><span class="mclose">)</span></span></span></span></td>
+<td class="al-l">度量空间点 <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>x</mi></mrow><annotation encoding="application/x-tex">x</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.4306em;"></span><span class="mord mathnormal">x</span></span></span></span> 附近半径为 <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>r</mi></mrow><annotation encoding="application/x-tex">r</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.4306em;"></span><span class="mord mathnormal" style="margin-right:0.0278em;">r</span></span></span></span> 的开球；<span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>B</mi><mo stretchy="false">(</mo><mi>X</mi><mo stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">B(X)</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mord mathnormal" style="margin-right:0.0502em;">B</span><span class="mopen">(</span><span class="mord mathnormal" style="margin-right:0.0785em;">X</span><span class="mclose">)</span></span></span></span> 是集合 <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>X</mi></mrow><annotation encoding="application/x-tex">X</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.6833em;"></span><span class="mord mathnormal" style="margin-right:0.0785em;">X</span></span></span></span> 上有界实函数的空间，带一致距离</td>
+<td class="al-l"><a href="/math3-zh-cn/read/n3/metric-spaces/ms-balls/#sec-ms-balls">1</a></td>
+</tr>
+<tr>
+<td class="al-l"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>B</mi><mi>Y</mi></msub><mo stretchy="false">(</mo><mi>y</mi><mo separator="true">,</mo><mi>r</mi><mo stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">B_Y(y, r)</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mord"><span class="mord mathnormal" style="margin-right:0.0502em;">B</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.3283em;"><span style="top:-2.55em;margin-left:-0.0502em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mathnormal mtight" style="margin-right:0.2222em;">Y</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span><span class="mopen">(</span><span class="mord mathnormal" style="margin-right:0.0359em;">y</span><span class="mpunct">,</span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mord mathnormal" style="margin-right:0.0278em;">r</span><span class="mclose">)</span></span></span></span></td>
+<td class="al-l">子空间 <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>Y</mi></mrow><annotation encoding="application/x-tex">Y</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.6833em;"></span><span class="mord mathnormal" style="margin-right:0.2222em;">Y</span></span></span></span> 的点 <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>y</mi></mrow><annotation encoding="application/x-tex">y</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.625em;vertical-align:-0.1944em;"></span><span class="mord mathnormal" style="margin-right:0.0359em;">y</span></span></span></span> 附近半径为 <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>r</mi></mrow><annotation encoding="application/x-tex">r</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.4306em;"></span><span class="mord mathnormal" style="margin-right:0.0278em;">r</span></span></span></span> 的开球，<span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>X</mi></mrow><annotation encoding="application/x-tex">X</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.6833em;"></span><span class="mord mathnormal" style="margin-right:0.0785em;">X</span></span></span></span> 的球在 <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>Y</mi></mrow><annotation encoding="application/x-tex">Y</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.6833em;"></span><span class="mord mathnormal" style="margin-right:0.2222em;">Y</span></span></span></span> 上的迹</td>
+<td class="al-l"><a href="/math3-zh-cn/read/n3/open-closed/mtop-subspaces/#sec-mtop-subspaces">2</a></td>
+</tr>
+<tr>
+<td class="al-l"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mover accent="true"><mi>B</mi><mo stretchy="true">‾</mo></mover><mo stretchy="false">(</mo><mi>x</mi><mo separator="true">,</mo><mi>r</mi><mo stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">\overline{B}(x, r)</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:1.1333em;vertical-align:-0.25em;"></span><span class="mord katex-overline"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:0.8833em;"><span style="top:-3em;"><span class="pstrut" style="height:3em;"></span><span class="mord"><span class="mord mathnormal" style="margin-right:0.0502em;">B</span></span></span><span style="top:-3.8033em;"><span class="pstrut" style="height:3em;"></span><span class="overline-line" style="border-bottom-width:0.04em;"></span></span></span></span></span></span><span class="mopen">(</span><span class="mord mathnormal">x</span><span class="mpunct">,</span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mord mathnormal" style="margin-right:0.0278em;">r</span><span class="mclose">)</span></span></span></span></td>
+<td class="al-l">度量空间点 <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>x</mi></mrow><annotation encoding="application/x-tex">x</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.4306em;"></span><span class="mord mathnormal">x</span></span></span></span> 附近半径为 <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>r</mi></mrow><annotation encoding="application/x-tex">r</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.4306em;"></span><span class="mord mathnormal" style="margin-right:0.0278em;">r</span></span></span></span> 的闭球</td>
+<td class="al-l"><a href="/math3-zh-cn/read/n3/metric-spaces/ms-balls/#sec-ms-balls">1</a></td>
+</tr>
+<tr>
+<td class="al-l"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>C</mi></mrow><annotation encoding="application/x-tex">C</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.6833em;"></span><span class="mord mathnormal" style="margin-right:0.0715em;">C</span></span></span></span></td>
+<td class="al-l">康托尔集，[0, 1] 中三进制数字为 0 与 2 的点</td>
+<td class="al-l"><a href="/math3-zh-cn/read/n3/compactness/cpt-products/#sec-cpt-cantor-set">4</a></td>
+</tr>
+<tr>
+<td class="al-l"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>d</mi><mo stretchy="false">(</mo><mi>x</mi><mo separator="true">,</mo><mi>y</mi><mo stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">d(x, y)</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mord mathnormal">d</span><span class="mopen">(</span><span class="mord mathnormal">x</span><span class="mpunct">,</span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mord mathnormal" style="margin-right:0.0359em;">y</span><span class="mclose">)</span></span></span></span></td>
+<td class="al-l">度量空间两点之间的距离，即其度量的值；<span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>d</mi><mo stretchy="false">(</mo><mi>x</mi><mo separator="true">,</mo><mi>A</mi><mo stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">d(x, A)</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mord mathnormal">d</span><span class="mopen">(</span><span class="mord mathnormal">x</span><span class="mpunct">,</span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mord mathnormal">A</span><span class="mclose">)</span></span></span></span> 是从点 <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>x</mi></mrow><annotation encoding="application/x-tex">x</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.4306em;"></span><span class="mord mathnormal">x</span></span></span></span> 到集合 <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>A</mi></mrow><annotation encoding="application/x-tex">A</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.6833em;"></span><span class="mord mathnormal">A</span></span></span></span> 的距离，即距离 <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>d</mi><mo stretchy="false">(</mo><mi>x</mi><mo separator="true">,</mo><mi>a</mi><mo stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">d(x, a)</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mord mathnormal">d</span><span class="mopen">(</span><span class="mord mathnormal">x</span><span class="mpunct">,</span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mord mathnormal">a</span><span class="mclose">)</span></span></span></span>（<span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>a</mi></mrow><annotation encoding="application/x-tex">a</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.4306em;"></span><span class="mord mathnormal">a</span></span></span></span> 在 <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>A</mi></mrow><annotation encoding="application/x-tex">A</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.6833em;"></span><span class="mord mathnormal">A</span></span></span></span> 中）的下确界</td>
+<td class="al-l"><a href="/math3-zh-cn/read/n3/metric-spaces/ms-distances/#sec-ms-metric-spaces">1</a></td>
+</tr>
+<tr>
+<td class="al-l"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>d</mi><mi>E</mi></msub><mo stretchy="false">(</mo><mi>s</mi><mo separator="true">,</mo><mi>t</mi><mo stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">d_E(s, t)</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mord"><span class="mord mathnormal">d</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.3283em;"><span style="top:-2.55em;margin-left:0em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mathnormal mtight" style="margin-right:0.0576em;">E</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span><span class="mopen">(</span><span class="mord mathnormal">s</span><span class="mpunct">,</span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mord mathnormal">t</span><span class="mclose">)</span></span></span></span></td>
+<td class="al-l">两个字符串的编辑距离，即把一个变成另一个所需的最少插入、删除与替换次数</td>
+<td class="al-l"><a href="/math3-zh-cn/read/n3/metric-spaces/ms-hamming/#sec-ms-hamming">1</a></td>
+</tr>
+<tr>
+<td class="al-l"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>d</mi><mi>H</mi></msub><mo stretchy="false">(</mo><mi>u</mi><mo separator="true">,</mo><mi>v</mi><mo stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">d_H(u, v)</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mord"><span class="mord mathnormal">d</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.3283em;"><span style="top:-2.55em;margin-left:0em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mathnormal mtight" style="margin-right:0.0813em;">H</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span><span class="mopen">(</span><span class="mord mathnormal">u</span><span class="mpunct">,</span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mord mathnormal" style="margin-right:0.0359em;">v</span><span class="mclose">)</span></span></span></span></td>
+<td class="al-l">两个等长词的汉明距离，即它们不同的位数</td>
+<td class="al-l"><a href="/math3-zh-cn/read/n3/metric-spaces/ms-hamming/#sec-ms-hamming">1</a></td>
+</tr>
+<tr>
+<td class="al-l"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi mathvariant="normal">diam</mi><mo>⁡</mo><mi>A</mi></mrow><annotation encoding="application/x-tex">\operatorname{diam} A</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.6944em;"></span><span class="mop"><span class="mord mathrm">diam</span></span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mord mathnormal">A</span></span></span></span></td>
+<td class="al-l">度量空间集合 <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>A</mi></mrow><annotation encoding="application/x-tex">A</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.6833em;"></span><span class="mord mathnormal">A</span></span></span></span> 的直径，即它两个点之间距离的上确界</td>
+<td class="al-l"><a href="/math3-zh-cn/read/n3/metric-spaces/ms-balls/#sec-ms-balls">1</a></td>
+</tr>
+<tr>
+<td class="al-l"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>H</mi></mrow><annotation encoding="application/x-tex">H</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.6833em;"></span><span class="mord mathnormal" style="margin-right:0.0813em;">H</span></span></span></span></td>
+<td class="al-l">希尔伯特立方体，满足 <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>0</mn><mo>≤</mo><msub><mi>x</mi><mi>n</mi></msub><mo>≤</mo><mn>1</mn><mi mathvariant="normal">/</mi><mi>n</mi></mrow><annotation encoding="application/x-tex">0 \le x_n \le 1/n</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.7804em;vertical-align:-0.136em;"></span><span class="mord">0</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">≤</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="katex-base"><span class="katex-strut" style="height:0.786em;vertical-align:-0.15em;"></span><span class="mord"><span class="mord mathnormal">x</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.1514em;"><span style="top:-2.55em;margin-left:0em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mathnormal mtight">n</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">≤</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="katex-base"><span class="katex-strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mord">1/</span><span class="mord mathnormal">n</span></span></span></span> 的序列 <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>x</mi></mrow><annotation encoding="application/x-tex">x</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.4306em;"></span><span class="mord mathnormal">x</span></span></span></span>，带 <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mi mathvariant="normal">ℓ</mi><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">\ell^2</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.8141em;"></span><span class="mord"><span class="mord">ℓ</span><span class="msupsub"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:0.8141em;"><span style="top:-3.063em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mtight">2</span></span></span></span></span></span></span></span></span></span></span> 的度量</td>
+<td class="al-l"><a href="/math3-zh-cn/read/n3/compactness/cpt-equivalence/#sec-cpt-heine-borel">4</a></td>
+</tr>
+<tr>
+<td class="al-l"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi mathvariant="normal">int</mi><mo>⁡</mo><mi>A</mi></mrow><annotation encoding="application/x-tex">\operatorname{int} A</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.6833em;"></span><span class="mop"><span class="mord mathrm">int</span></span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mord mathnormal">A</span></span></span></span></td>
+<td class="al-l">度量空间集合 <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>A</mi></mrow><annotation encoding="application/x-tex">A</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.6833em;"></span><span class="mord mathnormal">A</span></span></span></span> 的内部，<span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>A</mi></mrow><annotation encoding="application/x-tex">A</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.6833em;"></span><span class="mord mathnormal">A</span></span></span></span> 内球的中心的集合</td>
+<td class="al-l"><a href="/math3-zh-cn/read/n3/open-closed/mtop-closure/#sec-mtop-closure">2</a></td>
+</tr>
+<tr>
+<td class="al-l"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mi mathvariant="normal">ℓ</mi><mi>p</mi></msup></mrow><annotation encoding="application/x-tex">\ell^p</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.6944em;"></span><span class="mord"><span class="mord">ℓ</span><span class="msupsub"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:0.6644em;"><span style="top:-3.063em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mathnormal mtight">p</span></span></span></span></span></span></span></span></span></span></span></td>
+<td class="al-l">满足 <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mo>∑</mo><mi>k</mi></msub><mo stretchy="false">∣</mo><msub><mi>x</mi><mi>k</mi></msub><msup><mo stretchy="false">∣</mo><mi>p</mi></msup></mrow><annotation encoding="application/x-tex">\sum_k \lvert x_k \rvert^p</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:1.0497em;vertical-align:-0.2997em;"></span><span class="mop"><span class="mop op-symbol small-op" style="position:relative;top:0em;">∑</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.1864em;"><span style="top:-2.4003em;margin-left:0em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mathnormal mtight" style="margin-right:0.0315em;">k</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.2997em;"><span></span></span></span></span></span></span><span class="mopen">∣</span><span class="mord"><span class="mord mathnormal">x</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.3361em;"><span style="top:-2.55em;margin-left:0em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mathnormal mtight" style="margin-right:0.0315em;">k</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span><span class="mclose"><span class="mclose">∣</span><span class="msupsub"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:0.6644em;"><span style="top:-3.063em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mathnormal mtight">p</span></span></span></span></span></span></span></span></span></span></span> 有限的实序列 <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>x</mi></mrow><annotation encoding="application/x-tex">x</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.4306em;"></span><span class="mord mathnormal">x</span></span></span></span> 的空间，带 <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>p</mi></mrow><annotation encoding="application/x-tex">p</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.625em;vertical-align:-0.1944em;"></span><span class="mord mathnormal">p</span></span></span></span>-范数；<span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mi mathvariant="normal">ℓ</mi><mi mathvariant="normal">∞</mi></msup></mrow><annotation encoding="application/x-tex">\ell^\infty</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.6944em;"></span><span class="mord"><span class="mord">ℓ</span><span class="msupsub"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:0.6644em;"><span style="top:-3.063em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mtight">∞</span></span></span></span></span></span></span></span></span></span></span> 是有界序列的空间</td>
+<td class="al-l"><a href="/math3-zh-cn/read/n3/metric-spaces/ms-function-spaces/#sec-ms-function-spaces">1</a></td>
+</tr>
+<tr>
+<td class="al-l"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>N</mi><mo stretchy="false">(</mo><mi>A</mi><mo separator="true">,</mo><mi>ε</mi><mo stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">N(A, \varepsilon)</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mord mathnormal" style="margin-right:0.109em;">N</span><span class="mopen">(</span><span class="mord mathnormal">A</span><span class="mpunct">,</span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mord mathnormal">ε</span><span class="mclose">)</span></span></span></span></td>
+<td class="al-l">覆盖数，<span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>A</mi></mrow><annotation encoding="application/x-tex">A</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.6833em;"></span><span class="mord mathnormal">A</span></span></span></span> 的由 <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>A</mi></mrow><annotation encoding="application/x-tex">A</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.6833em;"></span><span class="mord mathnormal">A</span></span></span></span> 的点构成的 <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>ε</mi></mrow><annotation encoding="application/x-tex">\varepsilon</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.4306em;"></span><span class="mord mathnormal">ε</span></span></span></span> 网的最小大小</td>
+<td class="al-l"><a href="/math3-zh-cn/read/n3/compactness/cpt-covers/#sec-cpt-totally-bounded">4</a></td>
+</tr>
+<tr>
+<td class="al-l"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi mathvariant="double-struck">Q</mi><mi>p</mi></msub></mrow><annotation encoding="application/x-tex">\mathbb{Q}_p</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.975em;vertical-align:-0.2861em;"></span><span class="mord"><span class="mord mathbb">Q</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.1514em;"><span style="top:-2.55em;margin-left:0em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mathnormal mtight">p</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.2861em;"><span></span></span></span></span></span></span></span></span></span></td>
+<td class="al-l"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>p</mi></mrow><annotation encoding="application/x-tex">p</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.625em;vertical-align:-0.1944em;"></span><span class="mord mathnormal">p</span></span></span></span>-进数的域，<span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi mathvariant="double-struck">Q</mi></mrow><annotation encoding="application/x-tex">\mathbb{Q}</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.8556em;vertical-align:-0.1667em;"></span><span class="mord mathbb">Q</span></span></span></span> 对 <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>p</mi></mrow><annotation encoding="application/x-tex">p</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.625em;vertical-align:-0.1944em;"></span><span class="mord mathnormal">p</span></span></span></span>-进距离的完备化</td>
+<td class="al-l"><a href="/math3-zh-cn/read/n3/complete-spaces/cmpl-extension/#sec-cmpl-reals-padics">3</a></td>
+</tr>
+<tr>
+<td class="al-l"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>v</mi><mi>p</mi></msub><mo stretchy="false">(</mo><mi>x</mi><mo stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">v_p(x)</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:1.0361em;vertical-align:-0.2861em;"></span><span class="mord"><span class="mord mathnormal" style="margin-right:0.0359em;">v</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.1514em;"><span style="top:-2.55em;margin-left:-0.0359em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mathnormal mtight">p</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.2861em;"><span></span></span></span></span></span></span><span class="mopen">(</span><span class="mord mathnormal">x</span><span class="mclose">)</span></span></span></span></td>
+<td class="al-l">非零有理数 <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>x</mi></mrow><annotation encoding="application/x-tex">x</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.4306em;"></span><span class="mord mathnormal">x</span></span></span></span> 的 <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>p</mi></mrow><annotation encoding="application/x-tex">p</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.625em;vertical-align:-0.1944em;"></span><span class="mord mathnormal">p</span></span></span></span>-进赋值，即素数 <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>p</mi></mrow><annotation encoding="application/x-tex">p</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.625em;vertical-align:-0.1944em;"></span><span class="mord mathnormal">p</span></span></span></span> 在 <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>x</mi></mrow><annotation encoding="application/x-tex">x</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.4306em;"></span><span class="mord mathnormal">x</span></span></span></span> 中的指数</td>
+<td class="al-l"><a href="/math3-zh-cn/read/n3/metric-spaces/ms-hamming/#sec-ms-p-adic">1</a></td>
+</tr>
+<tr>
+<td class="al-l"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>x</mi><mi>n</mi></msub><mo>→</mo><mi>x</mi></mrow><annotation encoding="application/x-tex">x_n \to x</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.5806em;vertical-align:-0.15em;"></span><span class="mord"><span class="mord mathnormal">x</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.1514em;"><span style="top:-2.55em;margin-left:0em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mathnormal mtight">n</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">→</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="katex-base"><span class="katex-strut" style="height:0.4306em;"></span><span class="mord mathnormal">x</span></span></span></span></td>
+<td class="al-l">序列 <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>x</mi><mi>n</mi></msub></mrow><annotation encoding="application/x-tex">x_n</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.5806em;vertical-align:-0.15em;"></span><span class="mord"><span class="mord mathnormal">x</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.1514em;"><span style="top:-2.55em;margin-left:0em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mathnormal mtight">n</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span></span></span></span> 在度量空间中收敛到 <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>x</mi></mrow><annotation encoding="application/x-tex">x</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.4306em;"></span><span class="mord mathnormal">x</span></span></span></span>，<span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>d</mi><mo stretchy="false">(</mo><msub><mi>x</mi><mi>n</mi></msub><mo separator="true">,</mo><mi>x</mi><mo stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">d(x_n, x)</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mord mathnormal">d</span><span class="mopen">(</span><span class="mord"><span class="mord mathnormal">x</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.1514em;"><span style="top:-2.55em;margin-left:0em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mathnormal mtight">n</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span><span class="mpunct">,</span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mord mathnormal">x</span><span class="mclose">)</span></span></span></span> 趋于 0</td>
+<td class="al-l"><a href="/math3-zh-cn/read/n3/open-closed/mtop-open-sets/#sec-mtop-convergence">2</a></td>
+</tr>
+<tr>
+<td class="al-l"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mover accent="true"><mi>X</mi><mo stretchy="true">^</mo></mover></mrow><annotation encoding="application/x-tex">\widehat{X}</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.9233em;"></span><span class="mord katex-accent"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:0.9233em;"><span style="top:-3em;"><span class="pstrut" style="height:3em;"></span><span class="mord mathnormal" style="margin-right:0.0785em;">X</span></span><span class="svg-align" style="width:calc(100% - 0.1667em);margin-left:0.1667em;top:-3.6833em;"><span class="pstrut" style="height:3em;"></span><span style="height:0.24em;"><svg xmlns="http://www.w3.org/2000/svg" width="100%" height="0.24em" viewBox="0 0 1062 239" preserveAspectRatio="none"><path d="M529 0h5l519 115c5 1 9 5 9 10 0 1-1 2-1 3l-4 22
+c-1 5-5 9-11 9h-2L532 67 19 159h-2c-5 0-9-4-11-9l-5-22c-1-6 2-12 8-13z"/></svg></span></span></span></span></span></span></span></span></span></td>
+<td class="al-l">度量空间 <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>X</mi></mrow><annotation encoding="application/x-tex">X</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.6833em;"></span><span class="mord mathnormal" style="margin-right:0.0785em;">X</span></span></span></span> 的完备化，<span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>X</mi></mrow><annotation encoding="application/x-tex">X</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.6833em;"></span><span class="mord mathnormal" style="margin-right:0.0785em;">X</span></span></span></span> 在其中稠密地躺着的完备空间</td>
+<td class="al-l"><a href="/math3-zh-cn/read/n3/complete-spaces/cmpl-nested/#sec-cmpl-completion">3</a></td>
+</tr>
+<tr>
+<td class="al-l"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi mathvariant="double-struck">Z</mi><mi>p</mi></msub></mrow><annotation encoding="application/x-tex">\mathbb{Z}_p</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.975em;vertical-align:-0.2861em;"></span><span class="mord"><span class="mord mathbb">Z</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.1514em;"><span style="top:-2.55em;margin-left:0em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mathnormal mtight">p</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.2861em;"><span></span></span></span></span></span></span></span></span></span></td>
+<td class="al-l"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>p</mi></mrow><annotation encoding="application/x-tex">p</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.625em;vertical-align:-0.1944em;"></span><span class="mord mathnormal">p</span></span></span></span>-进整数的环，<span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi mathvariant="double-struck">Q</mi><mi>p</mi></msub></mrow><annotation encoding="application/x-tex">\mathbb{Q}_p</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.975em;vertical-align:-0.2861em;"></span><span class="mord"><span class="mord mathbb">Q</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.1514em;"><span style="top:-2.55em;margin-left:0em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mathnormal mtight">p</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.2861em;"><span></span></span></span></span></span></span></span></span></span> 的闭单位球</td>
+<td class="al-l"><a href="/math3-zh-cn/read/n3/complete-spaces/cmpl-extension/#sec-cmpl-reals-padics">3</a></td>
+</tr>
+</tbody>
+</table>
+<h2 id="notation-greek">希腊字母</h2>
+<table>
+<thead>
+<tr>
+<th class="al-l">符号</th>
+<th class="al-l">含义</th>
+<th class="al-l">章</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td class="al-l"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>ω</mi><mi>f</mi></msub><mo stretchy="false">(</mo><mi>δ</mi><mo stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">\omega_f(\delta)</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:1.0361em;vertical-align:-0.2861em;"></span><span class="mord"><span class="mord mathnormal" style="margin-right:0.0359em;">ω</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.3361em;"><span style="top:-2.55em;margin-left:-0.0359em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mathnormal mtight" style="margin-right:0.1076em;">f</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.2861em;"><span></span></span></span></span></span></span><span class="mopen">(</span><span class="mord mathnormal" style="margin-right:0.0379em;">δ</span><span class="mclose">)</span></span></span></span></td>
+<td class="al-l"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>f</mi></mrow><annotation encoding="application/x-tex">f</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.8889em;vertical-align:-0.1944em;"></span><span class="mord mathnormal" style="margin-right:0.1076em;">f</span></span></span></span> 的连续模，<span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>d</mi><mo stretchy="false">(</mo><mi>f</mi><mo stretchy="false">(</mo><mi>x</mi><mo stretchy="false">)</mo><mo separator="true">,</mo><mi>f</mi><mo stretchy="false">(</mo><mi>y</mi><mo stretchy="false">)</mo><mo stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">d(f(x), f(y))</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mord mathnormal">d</span><span class="mopen">(</span><span class="mord mathnormal" style="margin-right:0.1076em;">f</span><span class="mopen">(</span><span class="mord mathnormal">x</span><span class="mclose">)</span><span class="mpunct">,</span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mord mathnormal" style="margin-right:0.1076em;">f</span><span class="mopen">(</span><span class="mord mathnormal" style="margin-right:0.0359em;">y</span><span class="mclose">))</span></span></span></span> 在 <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>d</mi><mo stretchy="false">(</mo><mi>x</mi><mo separator="true">,</mo><mi>y</mi><mo stretchy="false">)</mo><mo>≤</mo><mi>δ</mi></mrow><annotation encoding="application/x-tex">d(x, y) \le \delta</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mord mathnormal">d</span><span class="mopen">(</span><span class="mord mathnormal">x</span><span class="mpunct">,</span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mord mathnormal" style="margin-right:0.0359em;">y</span><span class="mclose">)</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">≤</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="katex-base"><span class="katex-strut" style="height:0.6944em;"></span><span class="mord mathnormal" style="margin-right:0.0379em;">δ</span></span></span></span> 上的上确界</td>
+<td class="al-l"><a href="/math3-zh-cn/read/n3/continuous-maps/mcont-uniform/#sec-mcont-uniform">5</a></td>
+</tr>
+</tbody>
+</table>
+<h2 id="notation-other">其他符号</h2>
+<table>
+<thead>
+<tr>
+<th class="al-l">符号</th>
+<th class="al-l">含义</th>
+<th class="al-l">章</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td class="al-l"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="false">[</mo><msub><mi>x</mi><mi>n</mi></msub><mo stretchy="false">]</mo></mrow><annotation encoding="application/x-tex">[x_n]</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mopen">[</span><span class="mord"><span class="mord mathnormal">x</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.1514em;"><span style="top:-2.55em;margin-left:0em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mathnormal mtight">n</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span><span class="mclose">]</span></span></span></span></td>
+<td class="al-l">柯西序列 <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="false">(</mo><msub><mi>x</mi><mi>n</mi></msub><mo stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">(x_n)</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mopen">(</span><span class="mord"><span class="mord mathnormal">x</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.1514em;"><span style="top:-2.55em;margin-left:0em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mathnormal mtight">n</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span><span class="mclose">)</span></span></span></span> 的类，即到它距离趋于 0 的序列</td>
+<td class="al-l"><a href="/math3-zh-cn/read/n3/complete-spaces/cmpl-nested/#sec-cmpl-completion">3</a></td>
+</tr>
+<tr>
+<td class="al-l"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi mathvariant="normal">∂</mi><mi>A</mi></mrow><annotation encoding="application/x-tex">\partial A</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.6944em;"></span><span class="mord" style="margin-right:0.0556em;">∂</span><span class="mord mathnormal">A</span></span></span></span></td>
+<td class="al-l">度量空间集合 <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>A</mi></mrow><annotation encoding="application/x-tex">A</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.6833em;"></span><span class="mord mathnormal">A</span></span></span></span> 的边界，<span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>A</mi></mrow><annotation encoding="application/x-tex">A</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.6833em;"></span><span class="mord mathnormal">A</span></span></span></span> 的闭包去掉它的内部</td>
+<td class="al-l"><a href="/math3-zh-cn/read/n3/open-closed/mtop-closure/#sec-mtop-closure">2</a></td>
+</tr>
+<tr>
+<td class="al-l"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="false">∣</mo><mi>x</mi><msub><mo stretchy="false">∣</mo><mi>p</mi></msub></mrow><annotation encoding="application/x-tex">\lvert x\rvert_p</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:1.0361em;vertical-align:-0.2861em;"></span><span class="mopen">∣</span><span class="mord mathnormal">x</span><span class="mclose"><span class="mclose">∣</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.1514em;"><span style="top:-2.55em;margin-left:0em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mathnormal mtight">p</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.2861em;"><span></span></span></span></span></span></span></span></span></span></td>
+<td class="al-l">有理数 <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>x</mi></mrow><annotation encoding="application/x-tex">x</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.4306em;"></span><span class="mord mathnormal">x</span></span></span></span> 的 <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>p</mi></mrow><annotation encoding="application/x-tex">p</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.625em;vertical-align:-0.1944em;"></span><span class="mord mathnormal">p</span></span></span></span>-进绝对值，<span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>x</mi><mo mathvariant="normal">≠</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">x \ne 0</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.8889em;vertical-align:-0.1944em;"></span><span class="mord mathnormal">x</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel"><span class="mrel">≠</span></span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="katex-base"><span class="katex-strut" style="height:0.6444em;"></span><span class="mord">0</span></span></span></span> 时等于 <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mi>p</mi><mrow><mo>−</mo><msub><mi>v</mi><mi>p</mi></msub><mo stretchy="false">(</mo><mi>x</mi><mo stretchy="false">)</mo></mrow></msup></mrow><annotation encoding="application/x-tex">p^{-v_p(x)}</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:1.0824em;vertical-align:-0.1944em;"></span><span class="mord"><span class="mord mathnormal">p</span><span class="msupsub"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:0.888em;"><span style="top:-3.063em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mtight">−</span><span class="mord mtight"><span class="mord mathnormal mtight" style="margin-right:0.0359em;">v</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.1645em;"><span style="top:-2.357em;margin-left:-0.0359em;margin-right:0.0714em;"><span class="pstrut" style="height:2.5em;"></span><span class="katex-sizing reset-size3 size1 mtight"><span class="mord mathnormal mtight">p</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.2819em;"><span></span></span></span></span></span></span><span class="mopen mtight">(</span><span class="mord mathnormal mtight">x</span><span class="mclose mtight">)</span></span></span></span></span></span></span></span></span></span></span></span>，<span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>x</mi><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">x = 0</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.4306em;"></span><span class="mord mathnormal">x</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="katex-base"><span class="katex-strut" style="height:0.6444em;"></span><span class="mord">0</span></span></span></span> 时为 0</td>
+<td class="al-l"><a href="/math3-zh-cn/read/n3/metric-spaces/ms-hamming/#sec-ms-p-adic">1</a></td>
+</tr>
+</tbody>
+</table>
+<h2 id="index">索引</h2>
+<div class="index">
+<p>每个术语链接到其出现的节。粗体节是术语定义所在处。</p>
+<p><span class="idxletter">符号</span></p>
+<p><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mi>C</mi><mn>1</mn></msup></mrow><annotation encoding="application/x-tex">C^1</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.8141em;"></span><span class="mord"><span class="mord mathnormal" style="margin-right:0.0715em;">C</span><span class="msupsub"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:0.8141em;"><span style="top:-3.063em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mtight">1</span></span></span></span></span></span></span></span></span></span></span> 映射 <strong><a href="/math3-zh-cn/read/n3/banach-derivatives/bder-c1/#idx-213">11.5</a></strong></p>
+<p><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mi mathvariant="double-struck">R</mi><mi>n</mi></msup></mrow><annotation encoding="application/x-tex">\mathbb{R}^n</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.6889em;"></span><span class="mord"><span class="mord mathbb">R</span><span class="msupsub"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:0.6644em;"><span style="top:-3.063em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mathnormal mtight">n</span></span></span></span></span></span></span></span></span></span></span> 的开连通集 <strong><a href="/math3-zh-cn/read/n3/connectedness/mcon-paths/#thm-mcon-open-path-connected">6.5</a></strong></p>
+<p>ε 网 <strong><a href="/math3-zh-cn/read/n3/compactness/cpt-covers/#idx-78">4.3</a></strong></p>
+<p>ε 连通分支 <a href="/math3-zh-cn/read/n3/connectedness/mcon-connected/#idx-114">6.4</a></p>
+<p>ε 链 <strong><a href="/math3-zh-cn/read/n3/connectedness/mcon-connected/#idx-113">6.4</a></strong></p>
+<p>一致收敛 <strong><a href="/math3-zh-cn/read/n3/normed-spaces/nsp-normed/#idx-131">7.2</a></strong></p>
+<p>一致有界 <strong><a href="/math3-zh-cn/read/n3/arzela-ascoli/asc-equicontinuous/#idx-192">10.2</a></strong></p>
+<p>一致有界原理 <strong><a href="/math3-zh-cn/read/n3/baire/baire-class-one/#thm-baire-uniform-boundedness">9.6</a></strong></p>
+<p>一致柯西序列 <strong><a href="/math3-zh-cn/read/n3/normed-spaces/nsp-normed/#idx-134">7.2</a></strong></p>
+<p>一致等度连续 <strong><a href="/math3-zh-cn/read/n3/arzela-ascoli/asc-equicontinuous/#idx-189">10.1</a></strong></p>
+<p>一致连续 <a href="/math3-zh-cn/read/n3/complete-spaces/cmpl-extension/#idx-68">3.6</a></p>
+<p>一致连续映射 <strong><a href="/math3-zh-cn/read/n3/continuous-maps/mcont-uniform/#idx-99">5.5</a></strong></p>
+<p>一致连续映射的延拓 <strong><a href="/math3-zh-cn/read/n3/complete-spaces/cmpl-extension/#thm-cmpl-extension">3.6</a></strong></p>
+<p>三角多项式 <strong><a href="/math3-zh-cn/read/n3/stone-weierstrass/sw-lattices/#idx-266">14.5</a></strong></p>
+<p>上函数 <strong><a href="/math3-zh-cn/read/n3/lebesgue/leb-riesz-integral/#idx-249">13.6</a></strong></p>
+<p>上函数的积分良定义 <strong><a href="/math3-zh-cn/read/n3/lebesgue/leb-riesz-integral/#thm-leb-well-defined">13.6</a></strong></p>
+<p>上确界范数的认证界 <strong><a href="/math3-zh-cn/read/n3/normed-spaces/nsp-banach/#alg-nsp-certified-sup">7.4</a></strong></p>
+<p>不动点 <a href="/math3-zh-cn/read/n3/contractions/cmap-banach/#idx-149">8.1</a></p>
+<p>不动点性质 <a href="/math3-zh-cn/read/n3/connectedness/mcon-paths/#idx-125">6.6</a></p>
+<p>两个积分一致 <strong><a href="/math3-zh-cn/read/n3/lebesgue/leb-riesz-integral/#thm-leb-riemann-agree">13.6</a></strong></p>
+<p>严格导数 <strong><a href="/math3-zh-cn/read/n3/banach-derivatives/bder-c1/#idx-214">11.5</a></strong></p>
+<p>中值不等式 <strong><a href="/math3-zh-cn/read/n3/banach-derivatives/bder-gateaux/#thm-bder-mean-value">11.4</a></strong></p>
+<p>临界点 <a href="/math3-zh-cn/read/n3/banach-derivatives/bder-frechet/#idx-206">11.2</a></p>
+<p>二进制码 <a href="/math3-zh-cn/read/n3/metric-spaces/ms-hamming/#idx-17">1.4</a></p>
+<p>偏导数 <a href="/math3-zh-cn/read/n3/banach-derivatives/bder-implicit/#idx-217">11.7</a></p>
+<p>全变差 <strong><a href="/math3-zh-cn/read/n3/bounded-variation/bv-variation/#idx-222">12.1</a></strong></p>
+<p>全有界 <strong><a href="/math3-zh-cn/read/n3/compactness/cpt-covers/#idx-79">4.3</a></strong></p>
+<p>内部 <strong><a href="/math3-zh-cn/read/n3/open-closed/mtop-closure/#idx-48">2.4</a></strong></p>
+<p>几乎处处 <strong><a href="/math3-zh-cn/read/n3/lebesgue/leb-consequences/#idx-246">13.5</a></strong></p>
+<p>凸 <a href="/math3-zh-cn/read/n3/banach-derivatives/bder-gateaux/#idx-212">11.4</a></p>
+<p>出租车距离 <a href="/math3-zh-cn/read/n3/metric-spaces/ms-distances/#idx-1">1.1</a></p>
+<p>函数与序列空间完备 <strong><a href="/math3-zh-cn/read/n3/normed-spaces/nsp-banach/#thm-nsp-ck-banach">7.3</a></strong></p>
+<p>函数代数 <strong><a href="/math3-zh-cn/read/n3/stone-weierstrass/sw-weierstrass/#idx-259">14.2</a></strong></p>
+<p>函数格 <strong><a href="/math3-zh-cn/read/n3/stone-weierstrass/sw-lattices/#idx-262">14.3</a></strong></p>
+<p>分割的坏格 <strong><a href="/math3-zh-cn/read/n3/lebesgue/leb-measure-zero/#alg-leb-bad-intervals">13.3</a></strong></p>
+<p>分离 <strong><a href="/math3-zh-cn/read/n3/connectedness/mcon-connected/#idx-105">6.1</a></strong></p>
+<p>分离点 <strong><a href="/math3-zh-cn/read/n3/stone-weierstrass/sw-weierstrass/#idx-260">14.2</a></strong></p>
+<p>分部积分 <strong><a href="/math3-zh-cn/read/n3/bounded-variation/bv-existence/#thm-bv-parts">12.5</a></strong></p>
+<p>切比雪夫多项式 <strong><a href="/math3-zh-cn/read/n3/stone-weierstrass/sw-applications/#idx-270">14.7</a></strong></p>
+<p>切比雪夫等振荡定理 <strong><a href="/math3-zh-cn/read/n3/stone-weierstrass/sw-applications/#thm-sw-equioscillation">14.7</a></strong></p>
+<p>列梅兹交换算法 <strong><a href="/math3-zh-cn/read/n3/stone-weierstrass/sw-applications/#alg-sw-remez">14.7</a></strong></p>
+<p>列紧 <strong><a href="/math3-zh-cn/read/n3/compactness/cpt-covers/#idx-77">4.2</a></strong></p>
+<p>利普希茨映射 <strong><a href="/math3-zh-cn/read/n3/continuous-maps/mcont-uniform/#idx-101">5.5</a></strong></p>
+<p>利普希茨条件 <a href="/math3-zh-cn/read/n3/contractions/cmap-integral-equations/#idx-157">8.4</a></p>
+<p>到集合的距离 <strong><a href="/math3-zh-cn/read/n3/metric-spaces/ms-balls/#idx-34">1.6</a></strong></p>
+<p>剩余集 <strong><a href="/math3-zh-cn/read/n3/baire/baire-meagre/#idx-175">9.1</a></strong></p>
+<p>割点 <strong><a href="/math3-zh-cn/read/n3/connectedness/mcon-paths/#idx-124">6.6</a></strong></p>
+<p>加托导数 <strong><a href="/math3-zh-cn/read/n3/banach-derivatives/bder-gateaux/#idx-208">11.3</a></strong></p>
+<p>加权上确界范数 <strong><a href="/math3-zh-cn/read/n3/contractions/cmap-integral-equations/#idx-158">8.4</a></strong></p>
+<p>勒贝格判别法 <strong><a href="/math3-zh-cn/read/n3/lebesgue/leb-measure-zero/#thm-leb-criterion">13.3</a></strong></p>
+<p>勒贝格可积 <strong><a href="/math3-zh-cn/read/n3/lebesgue/leb-riesz-integral/#idx-251">13.6</a></strong></p>
+<p>勒贝格数 <strong><a href="/math3-zh-cn/read/n3/compactness/cpt-equivalence/#idx-82">4.4</a></strong></p>
+<p>勒贝格数引理 <strong><a href="/math3-zh-cn/read/n3/compactness/cpt-equivalence/#thm-cpt-lebesgue-number">4.4</a></strong></p>
+<p>勒贝格积分 <strong><a href="/math3-zh-cn/read/n3/lebesgue/leb-riesz-integral/#idx-252">13.6</a></strong></p>
+<p>区域 <a href="/math3-zh-cn/read/n3/connectedness/mcon-paths/#idx-123">6.5</a></p>
+<p>区间 <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="false">[</mo><mi>a</mi><mo separator="true">,</mo><mi>b</mi><mo stretchy="false">]</mo></mrow><annotation encoding="application/x-tex">[a, b]</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mopen">[</span><span class="mord mathnormal">a</span><span class="mpunct">,</span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mord mathnormal">b</span><span class="mclose">]</span></span></span></span> 上的阶梯函数 <strong><a href="/math3-zh-cn/read/n3/lebesgue/leb-consequences/#idx-247">13.5</a></strong></p>
+<p>区间的覆盖 <strong><a href="/math3-zh-cn/read/n3/lebesgue/leb-measure-zero/#thm-leb-interval-not-null">13.1</a></strong></p>
+<p>单调收敛 <strong><a href="/math3-zh-cn/read/n3/lebesgue/leb-riesz-integral/#thm-leb-monotone-convergence">13.7</a></strong></p>
+<p>压缩映射 <strong><a href="/math3-zh-cn/read/n3/contractions/cmap-banach/#idx-150">8.1</a></strong></p>
+<p>反函数定理 <strong><a href="/math3-zh-cn/read/n3/banach-derivatives/bder-c1/#thm-bder-inverse-function">11.6</a></strong></p>
+<p>变差函数 <strong><a href="/math3-zh-cn/read/n3/bounded-variation/bv-jordan/#idx-225">12.2</a></strong></p>
+<p>叠加算子 <a href="/math3-zh-cn/read/n3/banach-derivatives/bder-frechet/#idx-205">11.2</a></p>
+<p>可分 <strong><a href="/math3-zh-cn/read/n3/open-closed/mtop-closure/#idx-54">2.5</a></strong></p>
+<p>同胚 <strong><a href="/math3-zh-cn/read/n3/continuous-maps/mcont-homeomorphisms/#idx-94">5.3</a></strong></p>
+<p>向量空间 <a href="/math3-zh-cn/read/n3/normed-spaces/nsp-normed/#idx-126">7.1</a></p>
+<p>吸引子 <strong><a href="/math3-zh-cn/read/n3/contractions/cmap-parameters/#idx-167">8.6</a></strong></p>
+<p>哈钦森定理 <strong><a href="/math3-zh-cn/read/n3/contractions/cmap-parameters/#thm-cmap-hutchinson">8.6</a></strong></p>
+<p>基 <a href="/math3-zh-cn/read/n3/normed-spaces/nsp-operators/#idx-146">7.6</a></p>
+<p>复斯通-魏尔斯特拉斯定理 <strong><a href="/math3-zh-cn/read/n3/stone-weierstrass/sw-lattices/#thm-sw-complex">14.5</a></strong></p>
+<p>大多数连续函数无处可微 <strong><a href="/math3-zh-cn/read/n3/baire/baire-nowhere/#thm-baire-nowhere-differentiable">9.4</a></strong></p>
+<p>子空间 <strong><a href="/math3-zh-cn/read/n3/metric-spaces/ms-distances/#idx-9">1.2</a></strong>, <a href="/math3-zh-cn/read/n3/normed-spaces/nsp-normed/#idx-127">7.1</a></p>
+<p>子空间度量 <strong><a href="/math3-zh-cn/read/n3/metric-spaces/ms-distances/#idx-7">1.2</a></strong></p>
+<p>子覆盖 <strong><a href="/math3-zh-cn/read/n3/compactness/cpt-covers/#idx-74">4.1</a></strong></p>
+<p>孤立点 <strong><a href="/math3-zh-cn/read/n3/open-closed/mtop-open-sets/#idx-47">2.3</a></strong></p>
+<p>完全不连通 <strong><a href="/math3-zh-cn/read/n3/connectedness/mcon-connected/#idx-112">6.4</a></strong></p>
+<p>完备 <strong><a href="/math3-zh-cn/read/n3/complete-spaces/cmpl-cauchy/#idx-62">3.2</a></strong></p>
+<p>完备化 <strong><a href="/math3-zh-cn/read/n3/complete-spaces/cmpl-nested/#idx-66">3.5</a></strong></p>
+<p>完备化的存在与唯一 <strong><a href="/math3-zh-cn/read/n3/complete-spaces/cmpl-nested/#thm-cmpl-completion-exists">3.5</a></strong></p>
+<p>完备子空间 <strong><a href="/math3-zh-cn/read/n3/complete-spaces/cmpl-cauchy/#thm-cmpl-closed-subspace">3.2</a></strong></p>
+<p>完备度量空间 <strong><a href="/math3-zh-cn/read/n3/complete-spaces/cmpl-cauchy/#idx-61">3.2</a></strong></p>
+<p>完满集 <a href="/math3-zh-cn/read/n3/compactness/cpt-products/#idx-91">4.7</a></p>
+<p>对偶空间 <a href="/math3-zh-cn/read/n3/bounded-variation/bv-riesz/#idx-239">12.7</a></p>
+<p>对数据的连续依赖 <strong><a href="/math3-zh-cn/read/n3/contractions/cmap-parameters/#thm-cmap-dependence">8.5</a></strong></p>
+<p>局部存在与唯一 <strong><a href="/math3-zh-cn/read/n3/contractions/cmap-integral-equations/#thm-cmap-picard-local">8.4</a></strong></p>
+<p>局部逆 <strong><a href="/math3-zh-cn/read/n3/banach-derivatives/bder-c1/#idx-215">11.6</a></strong></p>
+<p>巴拿赫不动点定理 <strong><a href="/math3-zh-cn/read/n3/contractions/cmap-banach/#thm-cmap-banach">8.1</a></strong></p>
+<p>巴拿赫空间 <strong><a href="/math3-zh-cn/read/n3/normed-spaces/nsp-banach/#idx-135">7.3</a></strong></p>
+<p>布劳威尔不动点定理 <strong><a href="/math3-zh-cn/read/n3/contractions/cmap-parameters/#thm-cmap-brouwer">8.7</a></strong></p>
+<p>希尔伯特立方体 <strong><a href="/math3-zh-cn/read/n3/compactness/cpt-equivalence/#idx-86">4.5</a></strong></p>
+<p>平方根的亨泽尔提升 <strong><a href="/math3-zh-cn/read/n3/complete-spaces/cmpl-extension/#alg-cmpl-hensel">3.7</a></strong></p>
+<p>平方根的迭代 <strong><a href="/math3-zh-cn/read/n3/stone-weierstrass/sw-lattices/#alg-sw-square-root">14.3</a></strong></p>
+<p>序列的柯西-施瓦茨不等式 <strong><a href="/math3-zh-cn/read/n3/metric-spaces/ms-function-spaces/#thm-ms-cauchy-schwarz-sequences">1.3</a></strong></p>
+<p>序列空间 <strong><a href="/math3-zh-cn/read/n3/metric-spaces/ms-function-spaces/#idx-10">1.3</a></strong></p>
+<p>度量 <strong><a href="/math3-zh-cn/read/n3/metric-spaces/ms-distances/#idx-3">1.2</a></strong></p>
+<p>度量子空间 <strong><a href="/math3-zh-cn/read/n3/metric-spaces/ms-distances/#idx-8">1.2</a></strong></p>
+<p>度量空间 <strong><a href="/math3-zh-cn/read/n3/metric-spaces/ms-distances/#idx-4">1.2</a></strong></p>
+<p>度量规则的检验 <strong><a href="/math3-zh-cn/read/n3/open-closed/mtop-closure/#alg-mtop-axiom-check">2.6</a></strong></p>
+<p>康托尔交定理 <strong><a href="/math3-zh-cn/read/n3/complete-spaces/cmpl-nested/#thm-cmpl-cantor-intersection">3.4</a></strong></p>
+<p>康托尔函数 <strong><a href="/math3-zh-cn/read/n3/bounded-variation/bv-jordan/#idx-230">12.3</a></strong></p>
+<p>康托尔集 <strong><a href="/math3-zh-cn/read/n3/compactness/cpt-products/#idx-89">4.7</a></strong></p>
+<p>康托罗维奇 <strong><a href="/math3-zh-cn/read/n3/banach-derivatives/bder-newton/#thm-bder-kantorovich">11.8</a></strong></p>
+<p>开 <strong><a href="/math3-zh-cn/read/n3/open-closed/mtop-open-sets/#idx-40">2.1</a></strong>, <strong><a href="/math3-zh-cn/read/n3/open-closed/mtop-subspaces/#idx-58">2.7</a></strong></p>
+<p>开球 <strong><a href="/math3-zh-cn/read/n3/metric-spaces/ms-balls/#idx-28">1.6</a></strong></p>
+<p>开覆盖 <strong><a href="/math3-zh-cn/read/n3/compactness/cpt-covers/#idx-73">4.1</a></strong></p>
+<p>开集 <strong><a href="/math3-zh-cn/read/n3/open-closed/mtop-open-sets/#idx-39">2.1</a></strong></p>
+<p>开集的并与交 <strong><a href="/math3-zh-cn/read/n3/open-closed/mtop-open-sets/#thm-mtop-open-set-algebra">2.1</a></strong></p>
+<p>弗雷歇导数 <strong><a href="/math3-zh-cn/read/n3/banach-derivatives/bder-frechet/#idx-204">11.1</a></strong></p>
+<p>折线道路 <a href="/math3-zh-cn/read/n3/connectedness/mcon-paths/#idx-121">6.5</a></p>
+<p>拓扑学家的正弦曲线 <strong><a href="/math3-zh-cn/read/n3/connectedness/mcon-paths/#idx-120">6.5</a></strong></p>
+<p>拓扑性质 <strong><a href="/math3-zh-cn/read/n3/continuous-maps/mcont-homeomorphisms/#idx-95">5.3</a></strong></p>
+<p>振荡 <strong><a href="/math3-zh-cn/read/n3/lebesgue/leb-measure-zero/#idx-242">13.2</a></strong></p>
+<p>控制收敛 <strong><a href="/math3-zh-cn/read/n3/lebesgue/leb-riesz-integral/#thm-leb-dominated-convergence">13.7</a></strong></p>
+<p>收敛 <a href="/math3-zh-cn/read/n3/normed-spaces/nsp-banach/#idx-137">7.3</a></p>
+<p>斯通-魏尔斯特拉斯定理 <strong><a href="/math3-zh-cn/read/n3/stone-weierstrass/sw-lattices/#thm-sw-stone-weierstrass">14.4</a></strong></p>
+<p>斯通-魏尔斯特拉斯定理的格形式 <strong><a href="/math3-zh-cn/read/n3/stone-weierstrass/sw-lattices/#thm-sw-lattice">14.3</a></strong></p>
+<p>方向导数 <a href="/math3-zh-cn/read/n3/banach-derivatives/bder-gateaux/#idx-207">11.3</a></p>
+<p>无处稠密 <strong><a href="/math3-zh-cn/read/n3/baire/baire-meagre/#idx-172">9.1</a></strong></p>
+<p>无处稠密集 <strong><a href="/math3-zh-cn/read/n3/baire/baire-meagre/#idx-171">9.1</a></strong></p>
+<p>最佳一致逼近 <strong><a href="/math3-zh-cn/read/n3/stone-weierstrass/sw-applications/#idx-267">14.7</a></strong></p>
+<p>最大差商 <strong><a href="/math3-zh-cn/read/n3/baire/baire-nowhere/#alg-baire-difference-quotients">9.4</a></strong></p>
+<p>最大距离 <a href="/math3-zh-cn/read/n3/metric-spaces/ms-distances/#idx-2">1.1</a></p>
+<p>最小距离 <a href="/math3-zh-cn/read/n3/metric-spaces/ms-hamming/#idx-18">1.4</a></p>
+<p>最短长度的曲线 <strong><a href="/math3-zh-cn/read/n3/arzela-ascoli/asc-compact-operators/#thm-asc-shortest-curve">10.6</a></strong></p>
+<p>有界 <strong><a href="/math3-zh-cn/read/n3/metric-spaces/ms-balls/#idx-32">1.6</a></strong></p>
+<p>有界函数空间 <strong><a href="/math3-zh-cn/read/n3/metric-spaces/ms-function-spaces/#thm-ms-uniform-distance">1.3</a></strong></p>
+<p>有界函数空间完备 <strong><a href="/math3-zh-cn/read/n3/complete-spaces/cmpl-cauchy/#thm-cmpl-bounded-functions">3.3</a></strong></p>
+<p>有界即连续 <strong><a href="/math3-zh-cn/read/n3/normed-spaces/nsp-operators/#thm-nsp-bounded-continuous">7.5</a></strong></p>
+<p>有界变差 <strong><a href="/math3-zh-cn/read/n3/bounded-variation/bv-variation/#idx-223">12.1</a></strong></p>
+<p>有界序列不可分 <strong><a href="/math3-zh-cn/read/n3/open-closed/mtop-closure/#thm-mtop-linf-not-separable">2.5</a></strong></p>
+<p>有界线性映射 <strong><a href="/math3-zh-cn/read/n3/normed-spaces/nsp-operators/#idx-142">7.5</a></strong></p>
+<p>有界线性映射空间 <strong><a href="/math3-zh-cn/read/n3/normed-spaces/nsp-operators/#idx-143">7.5</a></strong></p>
+<p>有界集 <strong><a href="/math3-zh-cn/read/n3/metric-spaces/ms-balls/#idx-31">1.6</a></strong></p>
+<p>有限交性质 <strong><a href="/math3-zh-cn/read/n3/compactness/cpt-products/#idx-87">4.6</a></strong></p>
+<p>有限秩算子 <a href="/math3-zh-cn/read/n3/arzela-ascoli/asc-compact-operators/#idx-198">10.5</a></p>
+<p>有限集的 ε 连通分支 <strong><a href="/math3-zh-cn/read/n3/connectedness/mcon-connected/#alg-mcon-epsilon-chains">6.4</a></strong></p>
+<p>朗道核 <a href="/math3-zh-cn/read/n3/stone-weierstrass/sw-weierstrass/#idx-257">14.1</a></p>
+<p>朗道核的魏尔斯特拉斯定理 <strong><a href="/math3-zh-cn/read/n3/stone-weierstrass/sw-weierstrass/#thm-sw-weierstrass">14.1</a></strong></p>
+<p>极值定理 <strong><a href="/math3-zh-cn/read/n3/continuous-maps/mcont-homeomorphisms/#thm-mcont-extreme-value">5.4</a></strong></p>
+<p>极限 <strong><a href="/math3-zh-cn/read/n3/open-closed/mtop-open-sets/#idx-42">2.2</a></strong></p>
+<p>极限点 <strong><a href="/math3-zh-cn/read/n3/open-closed/mtop-open-sets/#idx-46">2.3</a></strong></p>
+<p>柯西序列 <strong><a href="/math3-zh-cn/read/n3/complete-spaces/cmpl-cauchy/#idx-60">3.1</a></strong></p>
+<p>核 <a href="/math3-zh-cn/read/n3/contractions/cmap-integral-equations/#idx-155">8.3</a></p>
+<p>欧几里得距离 <a href="/math3-zh-cn/read/n3/metric-spaces/ms-distances/#idx-0">1.1</a></p>
+<p>正泛函 <a href="/math3-zh-cn/read/n3/bounded-variation/bv-riesz/#idx-237">12.7</a></p>
+<p>正规族 <a href="/math3-zh-cn/read/n3/arzela-ascoli/asc-compact-operators/#idx-203">10.6</a></p>
+<p>步减半的欧拉折线 <strong><a href="/math3-zh-cn/read/n3/arzela-ascoli/asc-peano/#alg-asc-euler-polygon">10.4</a></strong></p>
+<p>汉明距离 <strong><a href="/math3-zh-cn/read/n3/metric-spaces/ms-hamming/#idx-13">1.4</a></strong></p>
+<p>沃尔泰拉方程 <strong><a href="/math3-zh-cn/read/n3/contractions/cmap-integral-equations/#thm-cmap-volterra">8.3</a></strong></p>
+<p>法国铁路度量 <a href="/math3-zh-cn/read/n3/metric-spaces/ms-balls/#idx-30">1.6</a></p>
+<p>海涅-博雷尔定理 <strong><a href="/math3-zh-cn/read/n3/compactness/cpt-equivalence/#thm-cpt-heine-borel">4.5</a></strong></p>
+<p>海涅-康托尔定理 <strong><a href="/math3-zh-cn/read/n3/continuous-maps/mcont-uniform/#thm-mcont-heine-cantor">5.5</a></strong></p>
+<p>混沌游戏 <strong><a href="/math3-zh-cn/read/n3/contractions/cmap-parameters/#alg-cmap-chaos-game">8.6</a></strong></p>
+<p>牛顿法二次收敛 <strong><a href="/math3-zh-cn/read/n3/banach-derivatives/bder-newton/#thm-bder-newton">11.8</a></strong></p>
+<p>用开集刻画连续性 <strong><a href="/math3-zh-cn/read/n3/continuous-maps/mcont-continuity/#thm-mcont-open-preimage">5.2</a></strong></p>
+<p>用表计算编辑距离 <strong><a href="/math3-zh-cn/read/n3/metric-spaces/ms-hamming/#alg-ms-edit-distance">1.4</a></strong></p>
+<p>皮亚诺存在定理 <strong><a href="/math3-zh-cn/read/n3/arzela-ascoli/asc-peano/#thm-asc-peano">10.4</a></strong></p>
+<p>皮卡-林德洛夫定理 <strong><a href="/math3-zh-cn/read/n3/contractions/cmap-integral-equations/#thm-cmap-picard-lindelof">8.4</a></strong></p>
+<p>直径 <strong><a href="/math3-zh-cn/read/n3/metric-spaces/ms-balls/#idx-33">1.6</a></strong></p>
+<p>直接方法 <a href="/math3-zh-cn/read/n3/arzela-ascoli/asc-compact-operators/#idx-202">10.6</a></p>
+<p>直线的连通集 <strong><a href="/math3-zh-cn/read/n3/connectedness/mcon-connected/#thm-mcon-intervals">6.2</a></strong></p>
+<p>相对开 <strong><a href="/math3-zh-cn/read/n3/open-closed/mtop-subspaces/#idx-59">2.7</a></strong></p>
+<p>相对紧 <strong><a href="/math3-zh-cn/read/n3/arzela-ascoli/asc-theorem/#idx-193">10.3</a></strong></p>
+<p>离散度量 <strong><a href="/math3-zh-cn/read/n3/metric-spaces/ms-distances/#idx-6">1.2</a></strong></p>
+<p>离散问题的牛顿法 <strong><a href="/math3-zh-cn/read/n3/banach-derivatives/bder-newton/#alg-bder-newton">11.8</a></strong></p>
+<p>积分器 <strong><a href="/math3-zh-cn/read/n3/bounded-variation/bv-stieltjes/#idx-232">12.4</a></strong></p>
+<p>积分方程 <strong><a href="/math3-zh-cn/read/n3/contractions/cmap-integral-equations/#idx-154">8.3</a></strong></p>
+<p>积分的存在性 <strong><a href="/math3-zh-cn/read/n3/bounded-variation/bv-existence/#thm-bv-rs-exists">12.5</a></strong></p>
+<p>积分算子紧 <strong><a href="/math3-zh-cn/read/n3/arzela-ascoli/asc-compact-operators/#thm-asc-integral-operator">10.5</a></strong></p>
+<p>积度量 <strong><a href="/math3-zh-cn/read/n3/metric-spaces/ms-balls/#idx-38">1.7</a></strong></p>
+<p>稠密 <strong><a href="/math3-zh-cn/read/n3/open-closed/mtop-closure/#idx-53">2.5</a></strong></p>
+<p>稠密子集 <strong><a href="/math3-zh-cn/read/n3/open-closed/mtop-closure/#idx-52">2.5</a></strong></p>
+<p>空间 <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mi>L</mi><mn>1</mn></msup></mrow><annotation encoding="application/x-tex">L^1</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.8141em;"></span><span class="mord"><span class="mord mathnormal">L</span><span class="msupsub"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:0.8141em;"><span style="top:-3.063em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mtight">1</span></span></span></span></span></span></span></span></span></span></span> 完备 <strong><a href="/math3-zh-cn/read/n3/lebesgue/leb-riesz-integral/#thm-leb-l1-complete">13.7</a></strong></p>
+<p>等价度量 <strong><a href="/math3-zh-cn/read/n3/open-closed/mtop-closure/#idx-56">2.6</a></strong></p>
+<p>等价范数 <a href="/math3-zh-cn/read/n3/normed-spaces/nsp-normed/#idx-130">7.1</a></p>
+<p>等度连续 <strong><a href="/math3-zh-cn/read/n3/arzela-ascoli/asc-equicontinuous/#idx-187">10.1</a></strong></p>
+<p>等度连续族 <strong><a href="/math3-zh-cn/read/n3/arzela-ascoli/asc-equicontinuous/#idx-188">10.1</a></strong></p>
+<p>等振荡 <strong><a href="/math3-zh-cn/read/n3/stone-weierstrass/sw-applications/#idx-269">14.7</a></strong></p>
+<p>等距 <strong><a href="/math3-zh-cn/read/n3/metric-spaces/ms-balls/#idx-36">1.7</a></strong></p>
+<p>等距嵌入 <strong><a href="/math3-zh-cn/read/n3/metric-spaces/ms-balls/#idx-35">1.7</a></strong></p>
+<p>算子范数 <strong><a href="/math3-zh-cn/read/n3/normed-spaces/nsp-operators/#idx-144">7.5</a></strong></p>
+<p>紧 <strong><a href="/math3-zh-cn/read/n3/compactness/cpt-covers/#idx-76">4.1</a></strong></p>
+<p>紧性的三种形式 <strong><a href="/math3-zh-cn/read/n3/compactness/cpt-equivalence/#thm-cpt-sequential-equivalence">4.4</a></strong></p>
+<p>紧空间上的等度连续是一致等度连续 <strong><a href="/math3-zh-cn/read/n3/arzela-ascoli/asc-equicontinuous/#thm-asc-uniform-equicontinuity">10.1</a></strong></p>
+<p>紧空间的可数乘积 <strong><a href="/math3-zh-cn/read/n3/compactness/cpt-products/#thm-cpt-countable-product">4.6</a></strong></p>
+<p>紧空间的连续双射 <strong><a href="/math3-zh-cn/read/n3/continuous-maps/mcont-homeomorphisms/#thm-mcont-compact-bijection">5.4</a></strong></p>
+<p>紧算子 <strong><a href="/math3-zh-cn/read/n3/arzela-ascoli/asc-compact-operators/#idx-197">10.5</a></strong></p>
+<p>紧集 <strong><a href="/math3-zh-cn/read/n3/compactness/cpt-covers/#idx-75">4.1</a></strong></p>
+<p>紧集构成完备空间 <strong><a href="/math3-zh-cn/read/n3/contractions/cmap-parameters/#thm-cmap-hausdorff-complete">8.6</a></strong></p>
+<p>紧集的连续像 <strong><a href="/math3-zh-cn/read/n3/continuous-maps/mcont-homeomorphisms/#thm-mcont-compact-image">5.4</a></strong></p>
+<p>线性映射 <a href="/math3-zh-cn/read/n3/normed-spaces/nsp-operators/#idx-141">7.5</a></p>
+<p>线段 <a href="/math3-zh-cn/read/n3/banach-derivatives/bder-gateaux/#idx-210">11.4</a></p>
+<p>绝对收敛 <a href="/math3-zh-cn/read/n3/normed-spaces/nsp-banach/#idx-138">7.3</a></p>
+<p>绝对收敛级数 <strong><a href="/math3-zh-cn/read/n3/normed-spaces/nsp-banach/#thm-nsp-absolute-series">7.3</a></strong></p>
+<p>维数 <a href="/math3-zh-cn/read/n3/normed-spaces/nsp-operators/#idx-147">7.6</a></p>
+<p>编辑距离 <strong><a href="/math3-zh-cn/read/n3/metric-spaces/ms-hamming/#idx-14">1.4</a></strong></p>
+<p>编辑距离是度量 <strong><a href="/math3-zh-cn/read/n3/metric-spaces/ms-hamming/#thm-ms-edit-distance">1.4</a></strong></p>
+<p>网格上的皮卡迭代 <strong><a href="/math3-zh-cn/read/n3/contractions/cmap-integral-equations/#alg-cmap-picard">8.4</a></strong></p>
+<p>胖康托尔集 <strong><a href="/math3-zh-cn/read/n3/lebesgue/leb-consequences/#idx-245">13.4</a></strong></p>
+<p>若尔当分解 <strong><a href="/math3-zh-cn/read/n3/bounded-variation/bv-jordan/#thm-bv-jordan">12.2</a></strong></p>
+<p>范数 <a href="/math3-zh-cn/read/n3/normed-spaces/nsp-normed/#idx-128">7.1</a></p>
+<p>装填界 <strong><a href="/math3-zh-cn/read/n3/metric-spaces/ms-hamming/#thm-ms-packing-bound">1.4</a></strong></p>
+<p>覆盖数 <a href="/math3-zh-cn/read/n3/compactness/cpt-covers/#idx-80">4.3</a></p>
+<p>诺伊曼级数 <strong><a href="/math3-zh-cn/read/n3/contractions/cmap-banach/#idx-152">8.2</a></strong></p>
+<p>豪斯多夫距离 <strong><a href="/math3-zh-cn/read/n3/contractions/cmap-parameters/#idx-163">8.6</a></strong></p>
+<p>贝尔一类 <strong><a href="/math3-zh-cn/read/n3/baire/baire-class-one/#idx-184">9.5</a></strong></p>
+<p>贝尔关于连续函数极限的定理 <strong><a href="/math3-zh-cn/read/n3/baire/baire-class-one/#thm-baire-class-one">9.5</a></strong></p>
+<p>贝尔空间 <strong><a href="/math3-zh-cn/read/n3/baire/baire-meagre/#idx-179">9.2</a></strong></p>
+<p>贝尔纲定理 <strong><a href="/math3-zh-cn/read/n3/baire/baire-meagre/#thm-baire-category">9.2</a></strong></p>
+<p>贪心 ε 网 <strong><a href="/math3-zh-cn/read/n3/compactness/cpt-covers/#alg-cpt-greedy-net">4.3</a></strong></p>
+<p>贫 <strong><a href="/math3-zh-cn/read/n3/baire/baire-meagre/#idx-174">9.1</a></strong></p>
+<p>贫集 <strong><a href="/math3-zh-cn/read/n3/baire/baire-meagre/#idx-173">9.1</a></strong></p>
+<p>赋范空间 <strong><a href="/math3-zh-cn/read/n3/normed-spaces/nsp-normed/#idx-129">7.1</a></strong></p>
+<p>赫尔德连续 <strong><a href="/math3-zh-cn/read/n3/continuous-maps/mcont-uniform/#idx-102">5.5</a></strong></p>
+<p>超度量 <strong><a href="/math3-zh-cn/read/n3/metric-spaces/ms-hamming/#idx-23">1.5</a></strong></p>
+<p>超度量不等式 <strong><a href="/math3-zh-cn/read/n3/metric-spaces/ms-hamming/#idx-24">1.5</a></strong></p>
+<p>超度量空间 <strong><a href="/math3-zh-cn/read/n3/metric-spaces/ms-hamming/#idx-25">1.5</a></strong></p>
+<p>超度量空间中的球 <strong><a href="/math3-zh-cn/read/n3/metric-spaces/ms-hamming/#thm-ms-ultrametric-balls">1.5</a></strong></p>
+<p>距离函数 <strong><a href="/math3-zh-cn/read/n3/metric-spaces/ms-distances/#idx-5">1.2</a></strong></p>
+<p>跳跃与连续部分 <strong><a href="/math3-zh-cn/read/n3/bounded-variation/bv-jordan/#thm-bv-jumps">12.3</a></strong></p>
+<p>跳跃函数 <strong><a href="/math3-zh-cn/read/n3/bounded-variation/bv-jordan/#idx-228">12.3</a></strong></p>
+<p>边界 <strong><a href="/math3-zh-cn/read/n3/open-closed/mtop-closure/#idx-50">2.4</a></strong></p>
+<p>连续映射 <strong><a href="/math3-zh-cn/read/n3/continuous-maps/mcont-continuity/#idx-92">5.1</a></strong></p>
+<p>连续映射的一致极限 <strong><a href="/math3-zh-cn/read/n3/normed-spaces/nsp-normed/#thm-nsp-uniform-limit">7.2</a></strong></p>
+<p>连续模 <strong><a href="/math3-zh-cn/read/n3/continuous-maps/mcont-uniform/#idx-103">5.5</a></strong></p>
+<p>连通 <strong><a href="/math3-zh-cn/read/n3/connectedness/mcon-connected/#idx-106">6.1</a></strong></p>
+<p>连通分支 <strong><a href="/math3-zh-cn/read/n3/connectedness/mcon-connected/#idx-110">6.4</a></strong></p>
+<p>连通集 <strong><a href="/math3-zh-cn/read/n3/connectedness/mcon-connected/#idx-107">6.1</a></strong></p>
+<p>连通集的连续像 <strong><a href="/math3-zh-cn/read/n3/connectedness/mcon-connected/#thm-mcon-image">6.3</a></strong></p>
+<p>迭代函数系统 <strong><a href="/math3-zh-cn/read/n3/contractions/cmap-parameters/#idx-165">8.6</a></strong></p>
+<p>逐点 <a href="/math3-zh-cn/read/n3/normed-spaces/nsp-normed/#idx-132">7.2</a></p>
+<p>逐点有界 <strong><a href="/math3-zh-cn/read/n3/arzela-ascoli/asc-equicontinuous/#idx-191">10.2</a></strong></p>
+<p>道路 <strong><a href="/math3-zh-cn/read/n3/connectedness/mcon-paths/#idx-116">6.5</a></strong></p>
+<p>道路连通 <strong><a href="/math3-zh-cn/read/n3/connectedness/mcon-paths/#idx-117">6.5</a></strong></p>
+<p>道路连通分支 <a href="/math3-zh-cn/read/n3/connectedness/mcon-paths/#idx-118">6.5</a></p>
+<p>道路连通空间连通 <strong><a href="/math3-zh-cn/read/n3/connectedness/mcon-paths/#thm-mcon-path-connected">6.5</a></strong></p>
+<p>采样值的模 <strong><a href="/math3-zh-cn/read/n3/continuous-maps/mcont-uniform/#alg-mcont-modulus">5.5</a></strong></p>
+<p>采样函数的变差 <strong><a href="/math3-zh-cn/read/n3/bounded-variation/bv-variation/#alg-bv-variation">12.1</a></strong></p>
+<p>里斯引理 <strong><a href="/math3-zh-cn/read/n3/normed-spaces/nsp-operators/#thm-nsp-riesz-lemma">7.6</a></strong></p>
+<p>里斯表示定理 <strong><a href="/math3-zh-cn/read/n3/bounded-variation/bv-riesz/#thm-bv-riesz">12.7</a></strong></p>
+<p>链法则 <strong><a href="/math3-zh-cn/read/n3/banach-derivatives/bder-gateaux/#thm-bder-chain-rule">11.4</a></strong></p>
+<p>长度 <a href="/math3-zh-cn/read/n3/arzela-ascoli/asc-compact-operators/#idx-200">10.6</a></p>
+<p>闭 <strong><a href="/math3-zh-cn/read/n3/open-closed/mtop-open-sets/#idx-44">2.3</a></strong></p>
+<p>闭包 <strong><a href="/math3-zh-cn/read/n3/open-closed/mtop-closure/#idx-49">2.4</a></strong></p>
+<p>闭包、内部与极限 <strong><a href="/math3-zh-cn/read/n3/open-closed/mtop-closure/#thm-mtop-closure-limits">2.4</a></strong></p>
+<p>闭球 <strong><a href="/math3-zh-cn/read/n3/metric-spaces/ms-balls/#idx-29">1.6</a></strong></p>
+<p>闭集 <strong><a href="/math3-zh-cn/read/n3/open-closed/mtop-open-sets/#idx-43">2.3</a></strong></p>
+<p>闭集保留它们的极限 <strong><a href="/math3-zh-cn/read/n3/open-closed/mtop-open-sets/#thm-mtop-closed-sequential">2.3</a></strong></p>
+<p>阶梯函数的单调序列 <strong><a href="/math3-zh-cn/read/n3/lebesgue/leb-riesz-integral/#thm-leb-monotone-lemmas">13.6</a></strong></p>
+<p>阿尔泽拉-阿斯科利定理 <strong><a href="/math3-zh-cn/read/n3/arzela-ascoli/asc-theorem/#thm-asc-arzela-ascoli">10.3</a></strong></p>
+<p>隐函数定理 <strong><a href="/math3-zh-cn/read/n3/banach-derivatives/bder-implicit/#thm-bder-implicit-function">11.7</a></strong></p>
+<p>雅可比迭代 <a href="/math3-zh-cn/read/n3/contractions/cmap-banach/#idx-153">8.2</a></p>
+<p>集合的迭代 <strong><a href="/math3-zh-cn/read/n3/contractions/cmap-parameters/#alg-cmap-set-iteration">8.6</a></strong></p>
+<p>零测度 <strong><a href="/math3-zh-cn/read/n3/lebesgue/leb-measure-zero/#idx-240">13.1</a></strong></p>
+<p>魏尔斯特拉斯函数 <strong><a href="/math3-zh-cn/read/n3/baire/baire-nowhere/#idx-181">9.4</a></strong></p>
+<p>黎曼-斯蒂尔杰斯和 <strong><a href="/math3-zh-cn/read/n3/bounded-variation/bv-stieltjes/#idx-231">12.4</a></strong></p>
+<p>黎曼-斯蒂尔杰斯积分 <strong><a href="/math3-zh-cn/read/n3/bounded-variation/bv-stieltjes/#idx-233">12.4</a></strong></p>
+<p><span class="idxletter">F</span></p>
+<p>F-sigma 集 <strong><a href="/math3-zh-cn/read/n3/baire/baire-meagre/#idx-177">9.1</a></strong></p>
+<p><span class="idxletter">G</span></p>
+<p>G-delta 集 <strong><a href="/math3-zh-cn/read/n3/baire/baire-meagre/#idx-176">9.1</a></strong></p>
+<p>连续点构成 G-delta 集 <strong><a href="/math3-zh-cn/read/n3/baire/baire-meagre/#thm-baire-continuity-points">9.3</a></strong></p>
+<p><span class="idxletter">P</span></p>
+<p>p 进数 <strong><a href="/math3-zh-cn/read/n3/complete-spaces/cmpl-extension/#idx-70">3.7</a></strong></p>
+<p>p 进整数 <strong><a href="/math3-zh-cn/read/n3/complete-spaces/cmpl-extension/#idx-71">3.7</a></strong></p>
+<p>p 进绝对值 <strong><a href="/math3-zh-cn/read/n3/metric-spaces/ms-hamming/#idx-21">1.5</a></strong></p>
+<p>p 进赋值 <a href="/math3-zh-cn/read/n3/metric-spaces/ms-hamming/#idx-20">1.5</a></p>
+<p>p 进距离 <strong><a href="/math3-zh-cn/read/n3/metric-spaces/ms-hamming/#idx-22">1.5</a></strong></p>
+<p>有理数的 p 进赋值 <strong><a href="/math3-zh-cn/read/n3/metric-spaces/ms-hamming/#alg-ms-p-adic-valuation">1.5</a></strong></p>
+</div>
+
+    <section class="comments" id="comments" aria-label="讨论与勘误">
+      <h2 class="comments-title">讨论与勘误</h2>
+      <p class="comments-hint">欢迎指出译误、排版问题或提出建议（留言需登录 GitHub）。数学公式可直接写 <code>$...$</code>（行内）或 <code>$$...$$</code>（独立成行）。评论保存在 GitHub Discussions 中，也可<a href="https://github.com/YeLQ/math3-zh-cn/discussions">在 GitHub 上查看</a>。</p>
+      <div class="giscus"></div>
+    </section>
+  </main>
+  <nav class="pager" aria-label="上一页和下一页"><a class="prev" rel="prev" href="/math3-zh-cn/read/n3/stone-weierstrass/exercises/"><span class="pager-word">上一页</span> <span class="pager-title">第 14 章的习题</span></a></nav>
+</div>
+<footer class="colophon">
+  <div class="wrap colophon-in">
+    <p class="wordmark small">Math&#8202;<span>3.0</span></p>
+    <p><span data-built="于 {date} 从 math3-handbook {commit} 构建。">从 <a href="https://github.com/tamnd/math3-handbook">math3-handbook</a> 构建。</span> 作者：Duc-Tam Nguyen。</p>
+    <p class="fine">正文与插图：CC BY-NC-SA 4.0。</p>
+  </div>
+</footer>
+<script src="https://giscus.app/client.js"
+        data-repo="YeLQ/math3-zh-cn"
+        data-repo-id="R_kgDOWgxu-w"
+        data-category="Announcements"
+        data-category-id="DIC_kwDOWgxu-84DOw1K"
+        data-mapping="pathname"
+        data-strict="0"
+        data-reactions-enabled="1"
+        data-emit-metadata="0"
+        data-input-position="bottom"
+        data-theme="light"
+        data-lang="zh-CN"
+        data-loading="lazy"
+        crossorigin="anonymous"
+        async></script>
+<script src="/math3-zh-cn/js/giscus-theme.js?v=8430ac738d" defer></script>
+</body>
+</html>

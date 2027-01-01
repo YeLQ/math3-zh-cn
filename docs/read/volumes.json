@@ -3453,6 +3453,106 @@
     189,
     189
    ]
+  },
+  {
+   "code": "N3",
+   "title": "实分析",
+   "slug": "real-analysis",
+   "url": "/math3-zh-cn/read/n3/",
+   "chapters": 14,
+   "complete": true,
+   "status": "已完成，共 14 章",
+   "level": "undergraduate",
+   "level_name": "本科",
+   "shelf": "N",
+   "shelf_name": "分析",
+   "pages_planned": 464,
+   "needs": [
+    "N1"
+   ],
+   "cover": "/math3-zh-cn/read/n3/cover.svg",
+   "cover_html": "<span class=\"cover shelf-N cloth-N3\" aria-hidden=\"true\" lang=\"zh-CN\"><img src=\"/math3-zh-cn/read/n3/cover.svg\" alt=\"\" width=\"700\" height=\"1000\" decoding=\"async\"><span class=\"cover-top\"><span>Math 3.0</span><span>本科</span></span><span class=\"cover-code\">N3</span><span class=\"cover-title\">实分析</span><span class=\"cover-author\">Duc-Tam Nguyen</span></span>",
+   "blurb": "N1 证明关于区间上函数的定理。实分析把这些定理一次性地对任何带距离的空间证明，于是同一个证明给出微分方程解的存在性、连续函数的多项式逼近，以及之后每一本分析书都要用的紧性论证。",
+   "first": "/math3-zh-cn/read/n3/n3-how-to-use/",
+   "written": [
+    {
+     "num": 1,
+     "title": "1 距离：来自例子的度量空间",
+     "url": "/math3-zh-cn/read/n3/metric-spaces/"
+    },
+    {
+     "num": 2,
+     "title": "2 开集、闭集与收敛",
+     "url": "/math3-zh-cn/read/n3/open-closed/"
+    },
+    {
+     "num": 3,
+     "title": "3 完备性与完备化",
+     "url": "/math3-zh-cn/read/n3/complete-spaces/"
+    },
+    {
+     "num": 4,
+     "title": "4 紧性",
+     "url": "/math3-zh-cn/read/n3/compactness/"
+    },
+    {
+     "num": 5,
+     "title": "5 度量空间之间的连续映射",
+     "url": "/math3-zh-cn/read/n3/continuous-maps/"
+    },
+    {
+     "num": 6,
+     "title": "6 连通性",
+     "url": "/math3-zh-cn/read/n3/connectedness/"
+    },
+    {
+     "num": 7,
+     "title": "7 一致收敛、赋范空间与 C(K)",
+     "url": "/math3-zh-cn/read/n3/normed-spaces/"
+    },
+    {
+     "num": 8,
+     "title": "8 压缩映射原理及其应用",
+     "url": "/math3-zh-cn/read/n3/contractions/"
+    },
+    {
+     "num": 9,
+     "title": "9 贝尔纲定理与处处不可微函数",
+     "url": "/math3-zh-cn/read/n3/baire/"
+    },
+    {
+     "num": 10,
+     "title": "10 等度连续与阿尔泽拉-阿斯科利定理",
+     "url": "/math3-zh-cn/read/n3/arzela-ascoli/"
+    },
+    {
+     "num": 11,
+     "title": "11 赋范空间中的导数与反函数定理",
+     "url": "/math3-zh-cn/read/n3/banach-derivatives/"
+    },
+    {
+     "num": 12,
+     "title": "12 有界变差与黎曼-斯蒂尔切斯积分",
+     "url": "/math3-zh-cn/read/n3/bounded-variation/"
+    },
+    {
+     "num": 13,
+     "title": "13 零测度、勒贝格准则与第一个勒贝格积分",
+     "url": "/math3-zh-cn/read/n3/lebesgue/"
+    },
+    {
+     "num": 14,
+     "title": "14 斯通-魏尔斯特拉斯定理",
+     "url": "/math3-zh-cn/read/n3/stone-weierstrass/"
+    }
+   ],
+   "files": {},
+   "figures": 126,
+   "pages": 77,
+   "translated": [
+    186,
+    186
+   ]
   }
  ],
  "next": [
