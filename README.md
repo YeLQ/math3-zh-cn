@@ -18,12 +18,12 @@ Duc-Tam Nguyen 的 [Math 3.0](https://math3.tamnd.com/) 系列教材中译本（
 使用 [Math 3.0](https://math3.tamnd.com/) 官方工具 `mhb site pages` 生成的中文网页版（与官方站点同一套阅读器，KaTeX 排版、深浅色切换、目录与检索）：
 
 - 在线阅读入口：[https://yelq.github.io/math3-zh-cn/](https://yelq.github.io/math3-zh-cn/)
-- 已收录：S 系列 S1–S24、F 系列 F1、A 系列 A1–A3、N 系列 N1–N4、T 系列 T1、D 系列 D1–D2、P 系列 P1；每册首页提供 PDF / EPUB 下载按钮，页面无草稿提示；每个书页底部有评论区（giscus + GitHub Discussions）
+- 已收录：S 系列 S1–S24、F 系列 F1、A 系列 A1–A4、N 系列 N1–N4、T 系列 T1、D 系列 D1–D2、P 系列 P1；每册首页提供 PDF / EPUB 下载按钮，页面无草稿提示；每个书页底部有评论区（giscus + GitHub Discussions）
 
 ## 目录
 
 - `docs/`：中文网页版（GitHub Pages）；在线阅读：https://yelq.github.io/math3-zh-cn/
-- [GitHub Releases](https://github.com/YeLQ/math3-zh-cn/releases/latest)：PDF / EPUB 下载（35 册，共 70 个附件）
+- [GitHub Releases](https://github.com/YeLQ/math3-zh-cn/releases/latest)：PDF / EPUB 下载（36 册，共 72 个附件）
 - [errata.md](errata.md)：勘误与修订记录；[术语表.md](术语表.md)；[LICENSE](LICENSE)
 
 ## S 系列（学校卷 24 册）
@@ -68,6 +68,7 @@ Duc-Tam Nguyen 的 [Math 3.0](https://math3.tamnd.com/) 系列教材中译本（
 | A1 | 线性代数 | [A1-linear-algebra-0.1.54-zh-cn.pdf](https://github.com/YeLQ/math3-zh-cn/releases/latest/download/A1-linear-algebra-0.1.54-zh-cn.pdf) | [A1-linear-algebra-0.1.54-zh-cn.epub](https://github.com/YeLQ/math3-zh-cn/releases/latest/download/A1-linear-algebra-0.1.54-zh-cn.epub) |
 | A2 | 高等线性代数 | [A2-advanced-linear-algebra-0.1.54-zh-cn.pdf](https://github.com/YeLQ/math3-zh-cn/releases/latest/download/A2-advanced-linear-algebra-0.1.54-zh-cn.pdf) | [A2-advanced-linear-algebra-0.1.54-zh-cn.epub](https://github.com/YeLQ/math3-zh-cn/releases/latest/download/A2-advanced-linear-algebra-0.1.54-zh-cn.epub) |
 | A3 | 群 | [A3-groups-0.1.54-zh-cn.pdf](https://github.com/YeLQ/math3-zh-cn/releases/latest/download/A3-groups-0.1.54-zh-cn.pdf) | [A3-groups-0.1.54-zh-cn.epub](https://github.com/YeLQ/math3-zh-cn/releases/latest/download/A3-groups-0.1.54-zh-cn.epub) |
+| A4 | 环 | [A4-rings-0.1.54-zh-cn.pdf](https://github.com/YeLQ/math3-zh-cn/releases/latest/download/A4-rings-0.1.54-zh-cn.pdf) | [A4-rings-0.1.54-zh-cn.epub](https://github.com/YeLQ/math3-zh-cn/releases/latest/download/A4-rings-0.1.54-zh-cn.epub) |
 
 ## N 系列（分析）
 
