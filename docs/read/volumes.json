@@ -3553,6 +3553,102 @@
     186,
     186
    ]
+  },
+  {
+   "code": "N5",
+   "title": "复分析",
+   "slug": "complex-analysis",
+   "url": "/math3-zh-cn/read/n5/",
+   "chapters": 13,
+   "complete": true,
+   "status": "已完成，共 13 章",
+   "level": "undergraduate",
+   "level_name": "本科",
+   "shelf": "N",
+   "shelf_name": "分析",
+   "pages_planned": 450,
+   "needs": [
+    "N2",
+    "N3"
+   ],
+   "cover": "/math3-zh-cn/read/n5/cover.svg",
+   "cover_html": "<span class=\"cover shelf-N cloth-N5\" aria-hidden=\"true\" lang=\"zh-CN\"><img src=\"/math3-zh-cn/read/n5/cover.svg\" alt=\"\" width=\"700\" height=\"1000\" decoding=\"async\"><span class=\"cover-top\"><span>Math 3.0</span><span>本科</span></span><span class=\"cover-code\">N5</span><span class=\"cover-title\">复分析</span><span class=\"cover-author\">Duc-Tam Nguyen</span></span>",
+   "blurb": "一个函数有一阶复导数就有全部导数，它在圆周上的值决定它在圆内的值。由这种刚性带来留数方法，它算出 N1 的一切技巧都算不动的实积分，物理与工程中的共形映射，以及解析数论的工具。",
+   "first": "/math3-zh-cn/read/n5/n5-how-to-use/",
+   "written": [
+    {
+     "num": 1,
+     "title": "1 复数与全纯函数",
+     "url": "/math3-zh-cn/read/n5/holomorphic/"
+    },
+    {
+     "num": 2,
+     "title": "2 幂级数与复指数",
+     "url": "/math3-zh-cn/read/n5/complex-power-series/"
+    },
+    {
+     "num": 3,
+     "title": "3 沿曲线的积分与柯西定理",
+     "url": "/math3-zh-cn/read/n5/cauchy-theorem/"
+    },
+    {
+     "num": 4,
+     "title": "4 柯西积分公式及其推论",
+     "url": "/math3-zh-cn/read/n5/integral-formula/"
+    },
+    {
+     "num": 5,
+     "title": "5 洛朗级数与孤立奇点",
+     "url": "/math3-zh-cn/read/n5/laurent/"
+    },
+    {
+     "num": 6,
+     "title": "6 留数定理与实积分",
+     "url": "/math3-zh-cn/read/n5/residues/"
+    },
+    {
+     "num": 7,
+     "title": "7 辐角原理与鲁歇定理",
+     "url": "/math3-zh-cn/read/n5/argument-principle/"
+    },
+    {
+     "num": 8,
+     "title": "8 调和函数与圆盘上的狄利克雷问题",
+     "url": "/math3-zh-cn/read/n5/harmonic/"
+    },
+    {
+     "num": 9,
+     "title": "9 共形映射与默比乌斯变换",
+     "url": "/math3-zh-cn/read/n5/conformal/"
+    },
+    {
+     "num": 10,
+     "title": "10 正规族与黎曼映射定理",
+     "url": "/math3-zh-cn/read/n5/riemann-mapping/"
+    },
+    {
+     "num": 11,
+     "title": "11 整函数与魏尔斯特拉斯乘积",
+     "url": "/math3-zh-cn/read/n5/entire/"
+    },
+    {
+     "num": 12,
+     "title": "12 解析延拓、伽马函数与 ζ 函数",
+     "url": "/math3-zh-cn/read/n5/gamma-zeta/"
+    },
+    {
+     "num": 13,
+     "title": "13 椭圆函数",
+     "url": "/math3-zh-cn/read/n5/elliptic/"
+    }
+   ],
+   "files": {},
+   "figures": 122,
+   "pages": 74,
+   "translated": [
+    184,
+    184
+   ]
   }
  ],
  "next": [
