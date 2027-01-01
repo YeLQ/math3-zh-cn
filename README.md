@@ -23,7 +23,7 @@ Duc-Tam Nguyen 的 [Math 3.0](https://math3.tamnd.com/) 系列教材中译本（
 ## 目录
 
 - `docs/`：中文网页版（GitHub Pages）；在线阅读：https://yelq.github.io/math3-zh-cn/
-- [GitHub Releases](https://github.com/YeLQ/math3-zh-cn/releases/latest)：PDF / EPUB 下载（38 册，共 76 个附件）
+- [GitHub Releases](https://github.com/YeLQ/math3-zh-cn/releases/latest)：PDF / EPUB 下载（39 册，共 78 个附件）
 - [errata.md](errata.md)：勘误与修订记录；[术语表.md](术语表.md)；[LICENSE](LICENSE)
 
 ## S 系列（学校卷 24 册）
@@ -78,6 +78,7 @@ Duc-Tam Nguyen 的 [Math 3.0](https://math3.tamnd.com/) 系列教材中译本（
 |---|---|---|---|
 | N1 | 微积分 | [N1-calculus-0.1.54-zh-cn.pdf](https://github.com/YeLQ/math3-zh-cn/releases/latest/download/N1-calculus-0.1.54-zh-cn.pdf) | [N1-calculus-0.1.54-zh-cn.epub](https://github.com/YeLQ/math3-zh-cn/releases/latest/download/N1-calculus-0.1.54-zh-cn.epub) |
 | N2 | 多元微积分 | [N2-multivariable-calculus-0.1.54-zh-cn.pdf](https://github.com/YeLQ/math3-zh-cn/releases/latest/download/N2-multivariable-calculus-0.1.54-zh-cn.pdf) | [N2-multivariable-calculus-0.1.54-zh-cn.epub](https://github.com/YeLQ/math3-zh-cn/releases/latest/download/N2-multivariable-calculus-0.1.54-zh-cn.epub) |
+| N3 | 实分析 | [N3-real-analysis-0.1.54-zh-cn.pdf](https://github.com/YeLQ/math3-zh-cn/releases/latest/download/N3-real-analysis-0.1.54-zh-cn.pdf) | [N3-real-analysis-0.1.54-zh-cn.epub](https://github.com/YeLQ/math3-zh-cn/releases/latest/download/N3-real-analysis-0.1.54-zh-cn.epub) |
 | N4 | 常微分方程 | [N4-ordinary-differential-equations-0.1.54-zh-cn.pdf](https://github.com/YeLQ/math3-zh-cn/releases/latest/download/N4-ordinary-differential-equations-0.1.54-zh-cn.pdf) | [N4-ordinary-differential-equations-0.1.54-zh-cn.epub](https://github.com/YeLQ/math3-zh-cn/releases/latest/download/N4-ordinary-differential-equations-0.1.54-zh-cn.epub) |
 
 ## T 系列（数论）
