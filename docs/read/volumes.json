@@ -3649,6 +3649,102 @@
     184,
     184
    ]
+  },
+  {
+   "code": "N6",
+   "title": "测度",
+   "slug": "measure",
+   "url": "/math3-zh-cn/read/n6/",
+   "chapters": 13,
+   "complete": true,
+   "status": "已完成，共 13 章",
+   "level": "undergraduate",
+   "level_name": "本科",
+   "shelf": "N",
+   "shelf_name": "分析",
+   "pages_planned": 450,
+   "needs": [
+    "N2",
+    "G1"
+   ],
+   "cover": "/math3-zh-cn/read/n6/cover.svg",
+   "cover_html": "<span class=\"cover shelf-N cloth-N6\" aria-hidden=\"true\" lang=\"zh-CN\"><img src=\"/math3-zh-cn/read/n6/cover.svg\" alt=\"\" width=\"700\" height=\"1000\" decoding=\"async\"><span class=\"cover-top\"><span>Math 3.0</span><span>本科</span></span><span class=\"cover-code\">N6</span><span class=\"cover-title\">测度</span><span class=\"cover-author\">Duc-Tam Nguyen</span></span>",
+   "blurb": "黎曼积分在极限运算下会出现缺陷：可积函数的逐点极限未必可积，极限与积分也不总能交换。勒贝格积分修复了这些问题。概率论、傅里叶分析、偏微分方程和遍历理论都使用这套语言，因此本卷是通往本书架上后续大多数卷册的门户。",
+   "first": "/math3-zh-cn/read/n6/n6-how-to-use/",
+   "written": [
+    {
+     "num": 1,
+     "title": "1 为什么黎曼积分还不够",
+     "url": "/math3-zh-cn/read/n6/riemann-not-enough/"
+    },
+    {
+     "num": 2,
+     "title": "2 σ-代数与测度",
+     "url": "/math3-zh-cn/read/n6/sigma-algebras/"
+    },
+    {
+     "num": 3,
+     "title": "3 外测度与勒贝格测度的构造",
+     "url": "/math3-zh-cn/read/n6/lebesgue-measure/"
+    },
+    {
+     "num": 4,
+     "title": "4 可测函数",
+     "url": "/math3-zh-cn/read/n6/measurable-functions/"
+    },
+    {
+     "num": 5,
+     "title": "5 勒贝格积分",
+     "url": "/math3-zh-cn/read/n6/lebesgue-integral/"
+    },
+    {
+     "num": 6,
+     "title": "6 单调收敛定理与控制收敛定理",
+     "url": "/math3-zh-cn/read/n6/convergence-theorems/"
+    },
+    {
+     "num": 7,
+     "title": "7 积测度与富比尼-托内利定理",
+     "url": "/math3-zh-cn/read/n6/fubini-tonelli/"
+    },
+    {
+     "num": 8,
+     "title": "8 Lᵖ 空间",
+     "url": "/math3-zh-cn/read/n6/lp-spaces/"
+    },
+    {
+     "num": 9,
+     "title": "9 带号测度与拉东-尼科迪姆定理",
+     "url": "/math3-zh-cn/read/n6/radon-nikodym/"
+    },
+    {
+     "num": 10,
+     "title": "10 极大函数与勒贝格微分定理",
+     "url": "/math3-zh-cn/read/n6/differentiation/"
+    },
+    {
+     "num": 11,
+     "title": "11 ℝⁿ 中的变量替换",
+     "url": "/math3-zh-cn/read/n6/change-of-variables-rn/"
+    },
+    {
+     "num": 12,
+     "title": "12 拉东测度与里斯表示定理",
+     "url": "/math3-zh-cn/read/n6/riesz-representation/"
+    },
+    {
+     "num": 13,
+     "title": "13 豪斯多夫测度与维数",
+     "url": "/math3-zh-cn/read/n6/hausdorff/"
+    }
+   ],
+   "files": {},
+   "figures": 123,
+   "pages": 70,
+   "translated": [
+    180,
+    180
+   ]
   }
  ],
  "next": [
