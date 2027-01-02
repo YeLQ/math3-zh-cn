@@ -9,7 +9,7 @@ Duc-Tam Nguyen 的 [Math 3.0](https://math3.tamnd.com/) 系列教材中译本（
 - 本仓库含官方规范网页版（`docs/`）；PDF / EPUB 通过 [GitHub Releases](https://github.com/YeLQ/math3-zh-cn/releases/latest) 发布（下载链接见下表）；术语与修订记录见 [术语表.md](术语表.md)、[errata.md](errata.md)
 
 - 原项目：[tamnd/math3-handbook](https://github.com/tamnd/math3-handbook)
-- 中文译文由 AI（DeepSeek-V4.1-Flash-1214）辅助翻译；全部 35 册已完成审校优化：学校卷 S1-S24、F1、T1、A2-A3、D1-D2、P1、N4 由 Gemini 4 Neon (High) 审校，A1、N1、N2 由 DeepSeek V4 Pro 审校。
+- 中文译文由 AI（DeepSeek 系列模型）辅助翻译；全部 40 册已完成审校优化：学校卷 S1-S24 与 F1、T1、A2-A3、D1-D2、P1、N4 由 Gemini 4 Neon (High) 审校，A1、N1、N2 由 DeepSeek V4 Pro 审校，A4、A5、A6、N3、N5 由 Qwen 4 Max 审校。
 - 本书译文采用与原书一致的许可：CC BY-NC-SA 4.0。
 - 版本：0.1.54（对应原书 v0.1.54）。
 
