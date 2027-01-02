@@ -3573,7 +3573,7 @@
    ],
    "cover": "/math3-zh-cn/read/n5/cover.svg",
    "cover_html": "<span class=\"cover shelf-N cloth-N5\" aria-hidden=\"true\" lang=\"zh-CN\"><img src=\"/math3-zh-cn/read/n5/cover.svg\" alt=\"\" width=\"700\" height=\"1000\" decoding=\"async\"><span class=\"cover-top\"><span>Math 3.0</span><span>本科</span></span><span class=\"cover-code\">N5</span><span class=\"cover-title\">复分析</span><span class=\"cover-author\">Duc-Tam Nguyen</span></span>",
-   "blurb": "一个函数有一阶复导数就有全部导数，它在圆周上的值决定它在圆内的值。由这种刚性带来留数方法，它算出 N1 的一切技巧都算不动的实积分，物理与工程中的共形映射，以及解析数论的工具。",
+   "blurb": "一个函数有一阶复导数就有全部导数，它在圆周上的值决定它在圆内的值。这种刚性带来留数方法，能算出 N1 的一切技巧都算不出的实积分，也带来物理与工程中的共形映射，以及解析数论的工具。",
    "first": "/math3-zh-cn/read/n5/n5-how-to-use/",
    "written": [
     {
