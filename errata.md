@@ -160,3 +160,11 @@
 - **N5** `03-cauchy-theorem/exercises.md:75`（`exr:cint-lean` 第 2 部分）：英文「Use `circleIntegral.integral_sub_zpow_of_ne` to prove that $\oint_{C(c, R)} (z - c)^2 \, dz = 0$, with the exponent as an integer.」被积函数写死为 $(z-c)^2$，却又说「指数为整数」，且所引 Mathlib 引理针对一般整数幂 $n\ne -1$；疑应为 $(z-c)^n$（整数 $n\ne -1$）。中译本忠实保留。
 - **N5** `06-residues/05-res-fourier.md:24`（`thm:res-jordan-lemma` 证明）：英文「The integrand is symmetric about $\theta = \frac{\pi}{2}$.」对一般 $f$，被积函数 $f(Re^{i\theta})e^{iaRe^{i\theta}}$ 并不关于 $\theta=\pi/2$ 对称，对称的是指数因子的模 $e^{-aR\sin\theta}$；估计本身正确，仅表述不精确。中译本忠实保留。
 - 追评链接：https://github.com/tamnd/math3-handbook/issues/3993#issuecomment-8301068021 。
+
+## 2027-01-02 N5 参考文献说明中文化（Qwen 4 Max）
+
+- **背景**：网页版参考文献的说明文字此前直接渲染英文 refs 的 `note` 字段，中文评语（`i18n/zh-cn/refs.yaml`）只用于 PDF/EPUB，导致网页上参考文献说明仍为英文。
+- **工具修正**：mhb `book.py` 增加译本注记覆盖——构建译本时以 `i18n/<lang>/refs.yaml` 的中文评语覆盖 refs 的英文 `note`，使网页版与 PDF/EPUB 一致显示中文说明（英文原版不受影响）。补丁副本存 `math3-source/patches/book.py`。
+- **补译**：为 N5 被引的 `ahlfors1979`、`steinshakarchi2003`、`needham2023` 三书补中文评语；另补 25 条推荐书目中文评语（`conway1978`、`rudin1987`、`duren1983`、`pommerenke1992`、`garnettmarshall2005`、`ransford1995`、`hayman1964`、`boas1954`、`levin1980`、`levin1996`、`chandrasekharan1985`、`diamondshurman2005`、`koblitz1993`、`apostol1990`、`iwanieckowalski2004`、`davenport1967`、`montgomeryvaughan2006`、`titchmarsh1986`、`patterson1988`、`ivic1985`、`borweinbailey2004`、`marsdenhoffman1999`、`lang1999`、`titchmarsh1932`、`whittakerwatson2021`），供更新版书目的中文覆盖层使用。
+- **标点修正**：中文评语上网页后暴露 4 处页码范围 en dash（`abel1827b` 160–190、`gauss1813b` 123–162、`picard1879` 745–747、`weierstrass1876` 77–124），按项目惯例改半角连字符，以通过官方站点检查（en dash 属禁用标点）。
+- **发布**：全流程 `m3_pipeline N5 --web` 通过（style 0、refs 79/79、mhb check 0/0、docprep ALL CHECKS PASSED、webcheck 1096/1095、站点检查 0 faults）；Release v0.1.54 的 N5 PDF/EPUB 与网页已替换（网页 commit `7fa0f0339882`）。
